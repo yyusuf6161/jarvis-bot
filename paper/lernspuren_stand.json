@@ -1,0 +1,17 @@
+{
+ "spuren": {
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
+   "konto": 1000.0,
+   "offen": [],
+   "geschlossen": [],
+   "start": 1795974521309
+  },
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF": {
+   "konto": 1000.0,
+   "offen": [],
+   "geschlossen": [],
+   "start": 1795974521873
+  }
+ },
+ "gemeldet": []
+}
