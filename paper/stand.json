@@ -1,7 +1,21 @@
 {
  "start": 1795123533945,
  "konto": 1058.28,
- "offen": [],
+ "offen": [
+  {
+   "coin": "DOGEUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "KAUF",
+   "einstieg": 0.05828,
+   "stop": 0.05713,
+   "ziel": 0.060579999999999995,
+   "risiko_usd": 10.58,
+   "eroeffnet": 1796162400000,
+   "geprueft_bis": 1796162400000,
+   "kerzen": 1
+  }
+ ],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -63,6 +77,7 @@
   "DOGEUSDT-1h-verkauf-1795086000000",
   "LINKUSDT-1h-verkauf-1794956400000",
   "BTCUSDT-1h-kauf-1795399200000",
-  "LTCUSDT-1h-kauf-1795489200000"
+  "LTCUSDT-1h-kauf-1795489200000",
+  "DOGEUSDT-1h-kauf-1796050800000"
  ]
 }
