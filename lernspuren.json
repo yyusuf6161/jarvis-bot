@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-01",
+ "getestet": "2026-12-02",
  "spuren": [
   {
    "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
@@ -20,7 +20,7 @@
     "quote": 48,
     "summe": 98.4,
     "pro_trade": 0.15,
-    "guete": 3.078377956395082
+    "guete": 3.078377956229665
    },
    "pruefung_a": {
     "n": 259,
@@ -56,7 +56,7 @@
     "quote": 42,
     "summe": 79.3,
     "pro_trade": 0.209,
-    "guete": 2.7530148809714476
+    "guete": 2.753014880828641
    },
    "pruefung_a": {
     "n": 123,
