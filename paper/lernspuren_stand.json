@@ -2,7 +2,44 @@
  "spuren": {
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
    "konto": 1000.0,
-   "offen": [],
+   "offen": [
+    {
+     "coin": "BTCUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 56173.55,
+     "stop": 59098.38237776779,
+     "ziel": 51786.30143334832,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796270400000,
+     "geprueft_bis": 1796270400000,
+     "kerzen": 0
+    },
+    {
+     "coin": "SOLUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 67.07,
+     "stop": 71.28679270738556,
+     "ziel": 60.744810938921646,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796270400000,
+     "geprueft_bis": 1796270400000,
+     "kerzen": 0
+    },
+    {
+     "coin": "LTCUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 40.37,
+     "stop": 42.5031069652432,
+     "ziel": 37.1703395521352,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796270400000,
+     "geprueft_bis": 1796270400000,
+     "kerzen": 0
+    }
+   ],
    "geschlossen": [],
    "start": 1795974521309
   },
@@ -13,5 +50,9 @@
    "start": 1795974521873
   }
  },
- "gemeldet": []
+ "gemeldet": [
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|BTCUSDT|1796270400000",
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|SOLUSDT|1796270400000",
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|LTCUSDT|1796270400000"
+ ]
 }

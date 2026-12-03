@@ -1,21 +1,7 @@
 {
  "start": 1795123533945,
- "konto": 1058.28,
- "offen": [
-  {
-   "coin": "DOGEUSDT",
-   "intervall": "1h",
-   "strategie": "TJR 1h Ziel 2R + Trendfilter",
-   "richtung": "KAUF",
-   "einstieg": 0.05828,
-   "stop": 0.05713,
-   "ziel": 0.060579999999999995,
-   "risiko_usd": 10.58,
-   "eroeffnet": 1796162400000,
-   "geprueft_bis": 1796270400000,
-   "kerzen": 31
-  }
- ],
+ "konto": 1046.63,
+ "offen": [],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -70,6 +56,24 @@
    "r": 1.959,
    "gewinn_usd": 19.59,
    "geschlossen": 1795233600000
+  },
+  {
+   "coin": "DOGEUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "KAUF",
+   "einstieg": 0.05828,
+   "stop": 0.05713,
+   "ziel": 0.060579999999999995,
+   "risiko_usd": 10.58,
+   "eroeffnet": 1796162400000,
+   "geprueft_bis": 1796274000000,
+   "kerzen": 32,
+   "ergebnis": "STOP",
+   "ausstieg": 0.05713,
+   "r": -1.101,
+   "gewinn_usd": -11.65,
+   "geschlossen": 1796274000000
   }
  ],
  "gemeldet": [
