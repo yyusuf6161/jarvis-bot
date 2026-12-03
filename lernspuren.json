@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-02",
+ "getestet": "2026-12-03",
  "spuren": [
   {
    "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
@@ -16,18 +16,18 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 656,
-    "quote": 48,
-    "summe": 98.4,
-    "pro_trade": 0.15,
-    "guete": 3.078377956229665
+    "n": 657,
+    "quote": 47,
+    "summe": 97.3,
+    "pro_trade": 0.148,
+    "guete": 3.043702657641418
    },
    "pruefung_a": {
-    "n": 259,
+    "n": 258,
     "quote": 44,
-    "summe": 11.2,
-    "pro_trade": 0.043,
-    "guete": 0.5613898986363308
+    "summe": 12.2,
+    "pro_trade": 0.047,
+    "guete": 0.6145314582927469
    },
    "pruefung_b": {
     "n": 192,
@@ -52,18 +52,18 @@
     "richtung": "nur_kauf"
    },
    "training": {
-    "n": 379,
+    "n": 380,
     "quote": 42,
-    "summe": 79.3,
-    "pro_trade": 0.209,
-    "guete": 2.753014880828641
+    "summe": 78.3,
+    "pro_trade": 0.206,
+    "guete": 2.714347415622567
    },
    "pruefung_a": {
-    "n": 123,
+    "n": 122,
     "quote": 37,
-    "summe": 6.1,
-    "pro_trade": 0.049,
-    "guete": 0.37791677588072664
+    "summe": 7.1,
+    "pro_trade": 0.058,
+    "guete": 0.4436822528968882
    },
    "pruefung_b": {
     "n": 91,
