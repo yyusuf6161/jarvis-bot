@@ -12,8 +12,8 @@
      "ziel": 60.744810938921646,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796328000000,
-     "kerzen": 4
+     "geprueft_bis": 1796342400000,
+     "kerzen": 5
     },
     {
      "coin": "LTCUSDT",
@@ -24,8 +24,8 @@
      "ziel": 37.1703395521352,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796328000000,
-     "kerzen": 4
+     "geprueft_bis": 1796342400000,
+     "kerzen": 5
     },
     {
      "coin": "BNBUSDT",
@@ -36,8 +36,8 @@
      "ziel": 470.1412138432047,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796328000000,
-     "kerzen": 3
+     "geprueft_bis": 1796342400000,
+     "kerzen": 4
     },
     {
      "coin": "XRPUSDT",
@@ -48,8 +48,8 @@
      "ziel": 0.8014947231002121,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796328000000,
-     "kerzen": 3
+     "geprueft_bis": 1796342400000,
+     "kerzen": 4
     },
     {
      "coin": "LINKUSDT",
@@ -60,8 +60,8 @@
      "ziel": 7.564850703350556,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796328000000,
-     "kerzen": 3
+     "geprueft_bis": 1796342400000,
+     "kerzen": 4
     }
    ],
    "geschlossen": [
