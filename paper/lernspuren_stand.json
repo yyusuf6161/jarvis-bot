@@ -1,7 +1,7 @@
 {
  "spuren": {
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
-   "konto": 983.68,
+   "konto": 998.3,
    "offen": [
     {
      "coin": "SOLUSDT",
@@ -12,8 +12,8 @@
      "ziel": 60.744810938921646,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796371200000,
-     "kerzen": 7
+     "geprueft_bis": 1796385600000,
+     "kerzen": 8
     },
     {
      "coin": "LTCUSDT",
@@ -24,8 +24,8 @@
      "ziel": 37.1703395521352,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796371200000,
-     "kerzen": 7
+     "geprueft_bis": 1796385600000,
+     "kerzen": 8
     },
     {
      "coin": "BNBUSDT",
@@ -36,20 +36,8 @@
      "ziel": 470.1412138432047,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796371200000,
-     "kerzen": 6
-    },
-    {
-     "coin": "XRPUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 0.8702,
-     "stop": 0.9160035179331919,
-     "ziel": 0.8014947231002121,
-     "risiko_usd": 10.0,
-     "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796371200000,
-     "kerzen": 6
+     "geprueft_bis": 1796385600000,
+     "kerzen": 7
     },
     {
      "coin": "LINKUSDT",
@@ -60,8 +48,8 @@
      "ziel": 7.564850703350556,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796371200000,
-     "kerzen": 6
+     "geprueft_bis": 1796385600000,
+     "kerzen": 7
     }
    ],
    "geschlossen": [
@@ -128,6 +116,22 @@
      "ausstieg": 6.37349831980496,
      "r": -1.031,
      "gewinn_usd": -10.31
+    },
+    {
+     "coin": "XRPUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 0.8702,
+     "stop": 0.9160035179331919,
+     "ziel": 0.8014947231002121,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796284800000,
+     "geprueft_bis": 1796385600000,
+     "kerzen": 7,
+     "ergebnis": "ZIEL",
+     "ausstieg": 0.8014947231002121,
+     "r": 1.462,
+     "gewinn_usd": 14.62
     }
    ],
    "start": 1795974521309
