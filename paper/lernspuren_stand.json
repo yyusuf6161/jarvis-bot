@@ -1,7 +1,7 @@
 {
  "spuren": {
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
-   "konto": 1004.31,
+   "konto": 983.68,
    "offen": [
     {
      "coin": "SOLUSDT",
@@ -12,8 +12,8 @@
      "ziel": 60.744810938921646,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 3
+     "geprueft_bis": 1796328000000,
+     "kerzen": 4
     },
     {
      "coin": "LTCUSDT",
@@ -24,8 +24,8 @@
      "ziel": 37.1703395521352,
      "risiko_usd": 10.0,
      "eroeffnet": 1796270400000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 3
+     "geprueft_bis": 1796328000000,
+     "kerzen": 4
     },
     {
      "coin": "BNBUSDT",
@@ -36,8 +36,8 @@
      "ziel": 470.1412138432047,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 2
+     "geprueft_bis": 1796328000000,
+     "kerzen": 3
     },
     {
      "coin": "XRPUSDT",
@@ -48,32 +48,8 @@
      "ziel": 0.8014947231002121,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 2
-    },
-    {
-     "coin": "DOGEUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 0.05399,
-     "stop": 0.05741770241943546,
-     "ziel": 0.048848446370846815,
-     "risiko_usd": 10.0,
-     "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 2
-    },
-    {
-     "coin": "AVAXUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 5.988,
-     "stop": 6.37349831980496,
-     "ziel": 5.409752520292561,
-     "risiko_usd": 10.0,
-     "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 2
+     "geprueft_bis": 1796328000000,
+     "kerzen": 3
     },
     {
      "coin": "LINKUSDT",
@@ -84,8 +60,8 @@
      "ziel": 7.564850703350556,
      "risiko_usd": 10.0,
      "eroeffnet": 1796284800000,
-     "geprueft_bis": 1796313600000,
-     "kerzen": 2
+     "geprueft_bis": 1796328000000,
+     "kerzen": 3
     }
    ],
    "geschlossen": [
@@ -118,6 +94,38 @@
      "kerzen": 2,
      "ergebnis": "STOP",
      "ausstieg": 1621.0546419133523,
+     "r": -1.031,
+     "gewinn_usd": -10.31
+    },
+    {
+     "coin": "DOGEUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 0.05399,
+     "stop": 0.05741770241943546,
+     "ziel": 0.048848446370846815,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796284800000,
+     "geprueft_bis": 1796328000000,
+     "kerzen": 3,
+     "ergebnis": "STOP",
+     "ausstieg": 0.05741770241943546,
+     "r": -1.032,
+     "gewinn_usd": -10.32
+    },
+    {
+     "coin": "AVAXUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 5.988,
+     "stop": 6.37349831980496,
+     "ziel": 5.409752520292561,
+     "risiko_usd": 10.0,
+     "eroeffnet": 1796284800000,
+     "geprueft_bis": 1796328000000,
+     "kerzen": 3,
+     "ergebnis": "STOP",
+     "ausstieg": 6.37349831980496,
      "r": -1.031,
      "gewinn_usd": -10.31
     }
