@@ -1,20 +1,8 @@
 {
  "spuren": {
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
-   "konto": 1056.91,
+   "konto": 1071.68,
    "offen": [
-    {
-     "coin": "BTCUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 48786.33,
-     "stop": 53712.87787627386,
-     "ziel": 41396.50818558922,
-     "risiko_usd": 9.98,
-     "eroeffnet": 1796400000000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 4
-    },
     {
      "coin": "ETHUSDT",
      "intervall": "4h",
@@ -24,8 +12,8 @@
      "ziel": 1172.9891175013295,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     },
     {
      "coin": "ADAUSDT",
@@ -36,8 +24,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     },
     {
      "coin": "DOGEUSDT",
@@ -48,8 +36,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     },
     {
      "coin": "AVAXUSDT",
@@ -60,8 +48,8 @@
      "ziel": 4.491387115457593,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     },
     {
      "coin": "LINKUSDT",
@@ -72,8 +60,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     },
     {
      "coin": "LTCUSDT",
@@ -84,8 +72,8 @@
      "ziel": 27.908961665521502,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796457600000,
-     "kerzen": 3
+     "geprueft_bis": 1796472000000,
+     "kerzen": 4
     }
    ],
    "geschlossen": [
@@ -232,6 +220,22 @@
      "ausstieg": 7.564850703350556,
      "r": 1.468,
      "gewinn_usd": 14.68
+    },
+    {
+     "coin": "BTCUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 48786.33,
+     "stop": 53712.87787627386,
+     "ziel": 41396.50818558922,
+     "risiko_usd": 9.98,
+     "eroeffnet": 1796400000000,
+     "geprueft_bis": 1796472000000,
+     "kerzen": 5,
+     "ergebnis": "ZIEL",
+     "ausstieg": 41396.50818558922,
+     "r": 1.48,
+     "gewinn_usd": 14.77
     }
    ],
    "start": 1795974521309
