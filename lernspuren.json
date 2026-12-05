@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-04",
+ "getestet": "2026-12-05",
  "spuren": [
   {
    "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
@@ -16,11 +16,11 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 657,
+    "n": 655,
     "quote": 47,
-    "summe": 97.3,
-    "pro_trade": 0.148,
-    "guete": 3.0437026571438457
+    "summe": 94.5,
+    "pro_trade": 0.144,
+    "guete": 2.9588496085971796
    },
    "pruefung_a": {
     "n": 258,
@@ -30,11 +30,47 @@
     "guete": 0.6145314582927469
    },
    "pruefung_b": {
-    "n": 196,
-    "quote": 42,
-    "summe": 2.3,
-    "pro_trade": 0.012,
-    "guete": 0.13497473680528674
+    "n": 201,
+    "quote": 44,
+    "summe": 9.7,
+    "pro_trade": 0.048,
+    "guete": 0.5480818151203403
+   }
+  },
+  {
+   "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
+   "intervall": "4h",
+   "variante": {
+    "familie": "Momentum",
+    "p": {
+     "n": 12,
+     "schwelle": 8
+    },
+    "atr_mult": 2.5,
+    "ziel_r": 2.0,
+    "trend_ema": null,
+    "richtung": "beide"
+   },
+   "training": {
+    "n": 600,
+    "quote": 40,
+    "summe": 91.7,
+    "pro_trade": 0.153,
+    "guete": 2.5659618809847418
+   },
+   "pruefung_a": {
+    "n": 250,
+    "quote": 41,
+    "summe": 48.4,
+    "pro_trade": 0.194,
+    "guete": 2.0954410607824197
+   },
+   "pruefung_b": {
+    "n": 144,
+    "quote": 39,
+    "summe": 17.7,
+    "pro_trade": 0.123,
+    "guete": 1.0128103888036608
    }
   },
   {
@@ -52,11 +88,11 @@
     "richtung": "nur_kauf"
    },
    "training": {
-    "n": 380,
-    "quote": 42,
-    "summe": 78.3,
-    "pro_trade": 0.206,
-    "guete": 2.714347415167079
+    "n": 378,
+    "quote": 41,
+    "summe": 74.4,
+    "pro_trade": 0.197,
+    "guete": 2.5896143698066303
    },
    "pruefung_a": {
     "n": 122,
