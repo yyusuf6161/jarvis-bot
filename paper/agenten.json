@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06 22:50 UTC",
+ "erstellt": "2026-12-06 23:47 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,11 +247,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46526.47,
+   "preis": 45808.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.4,
-   "rsi": 60.3,
-   "signale": []
+   "abstand_ema200_prozent": -12.66,
+   "rsi": 53.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -265,10 +267,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1440.74,
+   "preis": 1426.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.78,
-   "rsi": 58.7,
+   "abstand_ema200_prozent": -7.63,
+   "rsi": 53.6,
    "signale": []
   },
   {
@@ -283,10 +285,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.54,
+   "preis": 60.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.13,
-   "rsi": 59.2,
+   "abstand_ema200_prozent": -7.5,
+   "rsi": 52.4,
    "signale": []
   },
   {
@@ -301,10 +303,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 461.14,
+   "preis": 455.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.28,
-   "rsi": 63.2,
+   "abstand_ema200_prozent": -9.35,
+   "rsi": 56.0,
    "signale": []
   },
   {
@@ -319,11 +321,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7732,
+   "preis": 0.7648,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.68,
-   "rsi": 57.8,
-   "signale": []
+   "abstand_ema200_prozent": -9.59,
+   "rsi": 52.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -337,10 +341,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1285,
+   "preis": 0.1274,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.66,
-   "rsi": 60.0,
+   "abstand_ema200_prozent": -6.41,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -355,10 +359,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04908,
+   "preis": 0.04848,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.17,
-   "rsi": 62.2,
+   "abstand_ema200_prozent": -8.23,
+   "rsi": 56.7,
    "signale": []
   },
   {
@@ -373,10 +377,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.673,
+   "preis": 5.632,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.17,
-   "rsi": 59.2,
+   "abstand_ema200_prozent": -6.79,
+   "rsi": 55.1,
    "signale": []
   },
   {
@@ -391,13 +395,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.555,
+   "preis": 7.479,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.17,
-   "rsi": 54.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -9.99,
+   "rsi": 49.0,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -411,11 +413,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.63,
+   "preis": 34.17,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -10.17,
-   "rsi": 63.0,
-   "signale": []
+   "abstand_ema200_prozent": -11.26,
+   "rsi": 56.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -430,9 +434,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
-   "link": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 22:00:00 +0000"
+   "titel": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 23:35:45 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 22:57:45 +0000"
   }
  ],
  "alarme": [],
@@ -530,7 +540,9 @@
   "bitcoin rebounds after ai encryption scare—with a boost from elon musk",
   "crypto sentiment just hit a record low. why that could be good news for bitcoin investors.",
   "coinbase global (coin) issued a $250 million bitcoin backed loan that draws scrutiny",
-  "why michael saylor won't back a bitcoin freeze for satoshi's coins"
+  "why michael saylor won't back a bitcoin freeze for satoshi's coins",
+  "dow jones futures rise with nvidia in focus. 23-hour trading begins tonight.",
+  "crypto market today, dec. 6: crypto rally as openai and anthropic calm crypto security fears"
  ],
  "quellen": [
   "Binance"
