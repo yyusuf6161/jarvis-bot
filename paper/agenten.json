@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06 18:54 UTC",
+ "erstellt": "2026-12-06 19:57 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,10 +247,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46458.28,
+   "preis": 46072.24,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.94,
-   "rsi": 62.4,
+   "abstand_ema200_prozent": -12.56,
+   "rsi": 58.3,
    "signale": []
   },
   {
@@ -265,10 +265,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1440.7,
+   "preis": 1444.35,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.02,
-   "rsi": 60.5,
+   "abstand_ema200_prozent": -6.72,
+   "rsi": 61.3,
    "signale": []
   },
   {
@@ -283,10 +283,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.83,
+   "preis": 61.68,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.91,
-   "rsi": 63.6,
+   "abstand_ema200_prozent": -6.08,
+   "rsi": 62.4,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.22,
+   "preis": 458.05,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.97,
-   "rsi": 63.6,
+   "abstand_ema200_prozent": -9.12,
+   "rsi": 62.2,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7724,
+   "preis": 0.7698,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.09,
-   "rsi": 59.4,
+   "abstand_ema200_prozent": -9.31,
+   "rsi": 57.7,
    "signale": []
   },
   {
@@ -337,10 +337,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1291,
+   "preis": 0.1286,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.43,
-   "rsi": 63.9,
+   "abstand_ema200_prozent": -5.74,
+   "rsi": 61.9,
    "signale": []
   },
   {
@@ -355,10 +355,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04904,
+   "preis": 0.04928,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.5,
-   "rsi": 64.1,
+   "abstand_ema200_prozent": -6.98,
+   "rsi": 65.2,
    "signale": []
   },
   {
@@ -373,10 +373,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.678,
+   "preis": 5.677,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.31,
-   "rsi": 61.7,
+   "abstand_ema200_prozent": -6.27,
+   "rsi": 61.6,
    "signale": []
   },
   {
@@ -391,13 +391,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.559,
+   "preis": 7.54,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.46,
-   "rsi": 55.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -9.6,
+   "rsi": 53.9,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -411,10 +409,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 33.79,
+   "preis": 34.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -12.74,
-   "rsi": 55.3,
+   "abstand_ema200_prozent": -11.83,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -430,27 +428,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
-   "link": "https://beincrypto.com/bitcoin-fear-index-below-ftx-crash/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 18:39:04 +0000"
+   "titel": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/could-bitcoin-go-to-zero-gemini-neon-responds-to-peter-schiff/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 19:37:20 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/bank-of-americas-new-patent-names-the-xrp-ledger-could-it-create-demand-for-xrp/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 18:31:11 +0000"
+   "titel": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
+   "link": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&amp;tlnk=yf-261206-qgh7rcmc&amp;.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 19:17:59 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
-   "link": "https://www.tikr.com/blog/forget-strategy-cleanspark-has-more-to-lose-from-bitcoins-slide-below-41000?ref=yahoofinance&amp;tlnk=yf-261206-64254fq4&amp;.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 18:05:42 +0000"
+   "titel": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk",
+   "link": "https://www.tikr.com/blog/joe-weisenthal-says-bitcoins-decentralization-is-now-its-biggest-perceived-liability-strategy-owns-the-risk?ref=yahoofinance&amp;tlnk=yf-261206-wfmqvx75&amp;.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 18:51:21 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-   "link": "https://www.tikr.com/blog/riots-cost-to-mine-a-bitcoin-was-49912-bitcoin-just-fell-into-the-40ks?ref=yahoofinance&amp;tlnk=yf-261206-2hx5f2v7&amp;.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 17:50:31 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum Foundation sends urgent warning to Tornado Cash users",
+   "link": "https://www.thestreet.com/crypto/markets/ethereum-foundation-sends-urgent-warning-to-tornado-cash-users?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 19:04:57 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Can Ripple’s XRP Still End the Year on a High?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/can-ripples-xrp-still-end-the-year-on-a-high/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 19:23:22 +0000"
   }
  ],
  "alarme": [],
@@ -536,7 +540,12 @@
   "bitcoin fear sinks below ftx crash levels: is the bottom in?",
   "bank of america’s new patent names the xrp ledger: could it create demand for xrp?",
   "forget strategy: cleanspark has more to lose from bitcoin’s slide below $41,000",
-  "riot’s cost to mine a bitcoin was $49,912. bitcoin just fell into the $40ks"
+  "riot’s cost to mine a bitcoin was $49,912. bitcoin just fell into the $40ks",
+  "could bitcoin go to zero? gemini neon responds to peter schiff",
+  "strategy has $4.5 billion to ride out bitcoin’s quantum scare. monday’s filing shows the burn rate",
+  "joe weisenthal says bitcoin’s decentralization is now its “biggest perceived liability.” strategy owns the risk",
+  "ethereum foundation sends urgent warning to tornado cash users",
+  "can ripple’s xrp still end the year on a high?"
  ],
  "quellen": [
   "Binance"
