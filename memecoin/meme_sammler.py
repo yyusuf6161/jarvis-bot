@@ -209,7 +209,8 @@ def status_schreiben(lauf_zeilen, lauf_coins, start):
                     ts = int(float(t[i_ts]))
                 except (ValueError, IndexError):
                     continue
-                stunden.add(ts // 3600)
+                if ts >= time.time() - 7 * 86400:   # wie meme_lernen.py: die letzten 7 Tage
+                    stunden.add(ts // 3600)
                 coins.add(t[i_a])
                 zeilen += 1
                 letzte = max(letzte, ts)
