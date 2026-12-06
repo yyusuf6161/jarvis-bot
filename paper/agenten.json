@@ -1,0 +1,750 @@
+{
+ "erstellt": "2026-12-06 14:37 UTC",
+ "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
+ "konten": {
+  "Haupt-Spur": 1046.63,
+  "Kauf-Spur": 1000.0,
+  "Lern-Spur Keltner": 1000.0,
+  "Lern-Spur Momentum": 1000.0
+ },
+ "trades": [
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "ETH",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 1414.43,
+   "stop": 1575.3905883324471,
+   "ziel": 1172.9891175013295,
+   "preis_jetzt": 1405.31,
+   "r_jetzt": 0.06,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 12.2,
+    "stop_zuerst_prozent": 5.1,
+    "offen_prozent": 82.7,
+    "mittel_r": 0.43,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 19,
+    "urteil": "Vorteil auf der Seite des Trades"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 0.065668,
+    "einsatz_usd": 92.88,
+    "gebuehren_usd": 0.19,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 0.006213,
+     "einsatz": 8.79
+    }
+   }
+  },
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "ADA",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 0.1216,
+   "stop": 0.1370592045280652,
+   "ziel": 0.0984111932079022,
+   "preis_jetzt": 0.1243,
+   "r_jetzt": -0.17,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 7.3,
+    "stop_zuerst_prozent": 12.8,
+    "offen_prozent": 79.9,
+    "mittel_r": 0.2,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 20,
+    "urteil": "nahe am Münzwurf"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 683.735051,
+    "einsatz_usd": 83.14,
+    "gebuehren_usd": 0.17,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 64.686381,
+     "einsatz": 7.87
+    }
+   }
+  },
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "DOGE",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 0.04704,
+   "stop": 0.053073553351680645,
+   "ziel": 0.03798966997247903,
+   "preis_jetzt": 0.04687,
+   "r_jetzt": 0.03,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 10.5,
+    "stop_zuerst_prozent": 5.0,
+    "offen_prozent": 84.4,
+    "mittel_r": 0.37,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 21,
+    "urteil": "Vorteil auf der Seite des Trades"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 1751.869816,
+    "einsatz_usd": 82.41,
+    "gebuehren_usd": 0.16,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 165.739812,
+     "einsatz": 7.8
+    }
+   }
+  },
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "AVAX",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 5.442,
+   "stop": 6.075741923028271,
+   "ziel": 4.491387115457593,
+   "preis_jetzt": 5.517,
+   "r_jetzt": -0.12,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 13.9,
+    "stop_zuerst_prozent": 16.5,
+    "offen_prozent": 69.6,
+    "mittel_r": 0.29,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 22,
+    "urteil": "Vorteil auf der Seite des Trades"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 16.678714,
+    "einsatz_usd": 90.77,
+    "gebuehren_usd": 0.18,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 1.577929,
+     "einsatz": 8.59
+    }
+   }
+  },
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "LINK",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 7.562,
+   "stop": 8.396586998852731,
+   "ziel": 6.310119501720903,
+   "preis_jetzt": 7.405,
+   "r_jetzt": 0.19,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 21.5,
+    "stop_zuerst_prozent": 7.0,
+    "offen_prozent": 71.5,
+    "mittel_r": 0.54,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 23,
+    "urteil": "Vorteil auf der Seite des Trades"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 12.664947,
+    "einsatz_usd": 95.77,
+    "gebuehren_usd": 0.19,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 1.198197,
+     "einsatz": 9.06
+    }
+   }
+  },
+  {
+   "spur": "Lern-Spur Keltner",
+   "coin": "LTC",
+   "intervall": "4h",
+   "richtung": "VERKAUF",
+   "einstieg": 33.67,
+   "stop": 37.51069222298567,
+   "ziel": 27.908961665521502,
+   "preis_jetzt": 33.01,
+   "r_jetzt": 0.17,
+   "ziel_r": 1.5,
+   "time_machine": {
+    "ziel_zuerst_prozent": 18.1,
+    "stop_zuerst_prozent": 2.8,
+    "offen_prozent": 79.1,
+    "mittel_r": 0.59,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 30,
+    "seed": 24,
+    "urteil": "Vorteil auf der Seite des Trades"
+   },
+   "risiko": {
+    "status": "WARNUNG",
+    "gruende": [
+     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
+     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
+    ]
+   },
+   "budget": {
+    "menge": 2.752108,
+    "einsatz_usd": 92.66,
+    "gebuehren_usd": 0.19,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 0.26037,
+     "einsatz": 8.77
+    }
+   }
+  }
+ ],
+ "screener": [
+  {
+   "coin": "BTC",
+   "intervall": "1h",
+   "preis": 46057.31,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -13.13,
+   "rsi": 61.3,
+   "signale": []
+  },
+  {
+   "coin": "BTC",
+   "intervall": "4h",
+   "preis": 44983.76,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -28.58,
+   "rsi": 33.6,
+   "signale": []
+  },
+  {
+   "coin": "ETH",
+   "intervall": "1h",
+   "preis": 1418.15,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -8.74,
+   "rsi": 57.3,
+   "signale": []
+  },
+  {
+   "coin": "ETH",
+   "intervall": "4h",
+   "preis": 1405.31,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -22.42,
+   "rsi": 39.9,
+   "signale": []
+  },
+  {
+   "coin": "SOL",
+   "intervall": "1h",
+   "preis": 60.74,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -7.79,
+   "rsi": 61.3,
+   "signale": []
+  },
+  {
+   "coin": "SOL",
+   "intervall": "4h",
+   "preis": 60.0,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -21.21,
+   "rsi": 42.2,
+   "signale": []
+  },
+  {
+   "coin": "BNB",
+   "intervall": "1h",
+   "preis": 450.38,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -11.06,
+   "rsi": 58.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
+  },
+  {
+   "coin": "BNB",
+   "intervall": "4h",
+   "preis": 443.08,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -24.11,
+   "rsi": 35.4,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "1h",
+   "preis": 0.7699,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -9.71,
+   "rsi": 60.7,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "4h",
+   "preis": 0.7473,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -24.58,
+   "rsi": 32.9,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "1h",
+   "preis": 0.1263,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -7.7,
+   "rsi": 58.5,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "4h",
+   "preis": 0.1243,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -21.44,
+   "rsi": 38.9,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "1h",
+   "preis": 0.04777,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -10.18,
+   "rsi": 59.2,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "4h",
+   "preis": 0.04687,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -22.95,
+   "rsi": 37.9,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "1h",
+   "preis": 5.603,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -7.78,
+   "rsi": 60.0,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "4h",
+   "preis": 5.517,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -22.59,
+   "rsi": 39.8,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "1h",
+   "preis": 7.485,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -10.68,
+   "rsi": 52.9,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "4h",
+   "preis": 7.405,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -21.66,
+   "rsi": 35.3,
+   "signale": []
+  },
+  {
+   "coin": "LTC",
+   "intervall": "1h",
+   "preis": 33.26,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -14.56,
+   "rsi": 50.3,
+   "signale": []
+  },
+  {
+   "coin": "LTC",
+   "intervall": "4h",
+   "preis": 33.01,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -26.7,
+   "rsi": 28.6,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+   "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic#utm_source=yahoo_finance&amp;utm_medium=partner&amp;utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 14:00:07 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 13:48:52 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-loss-gold-gain-peter-schiff-crypto-collapse-send-gold-prices-higher/cN5fapvR9t5?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 13:00:05 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
+   "link": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 11:55:14 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/stablecoins-hit-270b-under-4-104500944.html?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 10:45:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-warns-bitcoin-headed-for-zero-ai-threatens-encryption/cN5fPvwR9sx?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 08:44:36 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next",
+   "link": "https://www.tikr.com/blog/bitcoin-sinks-into-the-40ks-mara-freed-its-pledged-coins-just-in-time-the-2027-puts-are-next?ref=yahoofinance&amp;tlnk=yf-261206-jm252p3f&amp;.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 08:18:19 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-could-bitcoin-struggle-more-081555438.html?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 08:15:55 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+   "link": "https://www.fool.com/investing/2026/12/05/could-ethereum-be-among-the-best-bets-to-survive-the-quantum-threat/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 03:46:14 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/meme-coin-prediction-the-dogecoin-and-shiba-inu-prices-that-could-signal-a-recovery/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 17:37:50 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.",
+   "link": "https://www.ibtimes.com/bitcoin-falls-ai-quantum-crypto-security-fears-3810556?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 17:03:46 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 17:01:02 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "XRP Could Face Another Major Crash Because of Institutional Debt",
+   "link": "https://beincrypto.com/xrp-price-crash-risk-institutional-debt/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 15:51:31 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 15:01:08 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor",
+   "link": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 22:42:06 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Is Solana the Crypto to Beat in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/05/is-solana-the-crypto-to-beat-in-2027/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 03:27:34 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens",
+   "link": "https://coingape.com/block-of-fame/pulse/crypto-companies-rush-to-become-quantum-resistant-as-bitcoin-sell-off-deepens/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 08:11:41 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 22:34:09 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Sphere Labs CEO says AI might be the last invention",
+   "link": "https://www.thestreet.com/crypto/innovation/sphere-labs-ceo-says-ai-might-be-the-last-invention?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 21:54:27 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Could ETF Demand Help XRP Recover? Here’s How Much ETF Buying Could Make a Difference to XRP’s Price",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/04/could-etf-demand-help-xrp-recover-heres-how-much-etf-buying-could-make-a-difference-to-xrps-price/?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 20:57:34 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Nexpu Announces Agreement to Develop AI Knowledge Base Software for Customer",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nexpu-announces-agreement-develop-ai-103000582.html?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 10:30:00 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/beyond-bitcoin-large-cap-cryptos-053825079.html?.tsrc=rss",
+   "datum": "Thu, 03 Dec 2026 05:38:25 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/trump-backed-world-liberty-s-wlfi-crashes-52-usd-1-loses-dollar-peg-what-s-behind-the-75-m-loan/cNRPM01R9nO?.tsrc=rss",
+   "datum": "Sun, 29 Nov 2026 03:37:26 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
+   "link": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence?.tsrc=rss",
+   "datum": "Thu, 26 Nov 2026 14:26:22 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Bitcoin now counts as collateral: From the CFTC to the ECB",
+   "link": "https://finance.yahoo.com/video/bitcoin-now-counts-as-collateral-from-the-cftc-to-the-ecb-173702372.html?.tsrc=rss",
+   "datum": "Tue, 24 Nov 2026 17:37:02 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Bitcoin halts three-day win streak, slips to $60k amid hit to risk sentiment",
+   "link": "https://finance.yahoo.com/news/bitcoin-hovers-around-60k-amid-064423052.html?.tsrc=rss",
+   "datum": "Tue, 24 Nov 2026 06:44:23 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Bitcoin cuts gains sparked by AI trade rally on Wall Street, remains above $61,000",
+   "link": "https://finance.yahoo.com/news/bitcoin-rebounds-above-61-000-074318978.html?.tsrc=rss",
+   "datum": "Mon, 23 Nov 2026 07:43:18 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
+   "link": "https://beincrypto.com/top-3-altcoins-defy-crypto-market-crash/?.tsrc=rss",
+   "datum": "Sat, 21 Nov 2026 21:24:25 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap?",
+   "link": "https://www.fool.com/investing/2026/12/06/is-xrp-less-than-usd1-a-5-year-opportunity-or-a-trap/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 10:20:02 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?",
+   "link": "https://www.fool.com/investing/2026/12/05/is-xrp-s-quantum-fix-a-reason-to-buy-it/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 03:35:20 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "1,000 XRP or 16,500 Dogecoin: Which Could Be Worth More by 2031?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/1000-xrp-or-16500-dogecoin-which-could-be-worth-more-by-2031/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 19:03:35 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "XRP Is Trading Far Below Its 200-Day Average: Could History Offer Clues to a Recovery?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/xrp-is-trading-far-below-its-200-day-average-could-history-offer-clues-to-a-recovery/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 18:19:04 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "XRP Is Back Below 75 Cents: What Has Changed Since It Last Traded Here?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/xrp-is-back-below-75-cents-what-has-changed-since-it-last-traded-here/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 17:13:18 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/ai-price-prediction-grok-predicts-what-cardano-and-stellar-could-be-worth-by-2028/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 21:17:48 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "Charles Hoskinson says Satoshi's Bitcoin will be stolen",
+   "link": "https://www.thestreet.com/crypto/markets/charles-hoskinson-says-satoshis-bitcoin-will-be-stolen?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 22:00:00 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "Could Satoshi’s Bitcoin Become the Market’s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/04/could-satoshis-bitcoin-become-the-markets-biggest-supply-shock-what-happens-to-btc-if-the-estimated-1-1-million-coins-are-stolen/?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 17:59:56 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "If you invested $1,000 in 5 cryptos Trump picked for America's reserve: here's what you'd have",
+   "link": "https://www.thestreet.com/crypto/markets/if-you-invested-1000-in-5-cryptos-trump-picked-for-americas-reserve-heres-what-youd-have?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 16:45:00 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "Charles Hoskinson Says Satoshi’s Bitcoin Will Be Stolen as Developers Draw Up Quantum Defenses",
+   "link": "https://www.ccn.com/news/crypto/cardanos-charles-hoskinson-satoshis-bitcoin-stolen-quantum/?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 13:27:16 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price?",
+   "link": "https://beincrypto.com/bitcoin-price-if-satoshi-coins-stolen/?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 09:36:43 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "Bitcoin rebounds as Anthropic releases closely watched research",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-rebounds-as-anthropic-releases-closely-watched-research?.tsrc=rss",
+   "datum": "Tue, 01 Dec 2026 16:40:53 +0000"
+  }
+ ],
+ "alarme": [],
+ "alarme_gemeldet": [],
+ "news_gesehen": [
+  "ai's growing \"cry wolf\" problem strikes again as encryption fears spark $200b crypto rout",
+  "dow jones futures due with nvidia accounting in focus. 23-hour trading begins tonight.",
+  "bitcoin’s loss could be gold’s gain: peter schiff predicts crypto collapse will send gold higher",
+  "elon musk agrees bitcoin is ‘extremely safe’ from quantum and ai encryption risk",
+  "stablecoins hit $270b but are under 4% of the $7t t-bill market — analysts say crypto's selloff won't rattle treasuries",
+  "peter schiff warns bitcoin could be headed for zero as ai threatens to crack its encryption: ‘beginning of the end’",
+  "bitcoin sinks into the $40ks. mara freed its pledged coins just in time. the 2027 puts are next",
+  "why could bitcoin struggle more than ethereum with quantum-security upgrades?",
+  "could ethereum be among the best bets to survive the quantum threat?",
+  "meme coin prediction: the dogecoin and shiba inu prices that could signal a recovery",
+  "the bitcoin crash is showing no signs of abating. it is now hovering around three-year lows.",
+  "ripple ceo says 2028 'no longer soon enough' for quantum-safe xrp",
+  "xrp could face another major crash because of institutional debt",
+  "this stablecoin is now worth more than ethereum following the crypto crash",
+  "bitcoin keeps crashing after openai denies martin shkreli's quantum rumor",
+  "is solana the crypto to beat in 2027?",
+  "crypto companies rush to become quantum resistant as bitcoin sell-off deepens",
+  "crypto market today, dec. 4: bitcoin crashes below $50,000 for the first time since 2024 as quantum fears deepen crypto ",
+  "sphere labs ceo says ai might be the last invention",
+  "could etf demand help xrp recover? here’s how much etf buying could make a difference to xrp’s price",
+  "nexpu announces agreement to develop ai knowledge base software for customer",
+  "beyond bitcoin: these large-cap cryptos are at heavy discounts heading into 2027",
+  "trump-backed world liberty's wlfi crashes 52%, usd1 loses dollar peg — what's behind the $75m loan?",
+  "cournot raises $5m to build ai-native oracle for verifiable intelligence",
+  "bitcoin now counts as collateral: from the cftc to the ecb",
+  "bitcoin halts three-day win streak, slips to $60k amid hit to risk sentiment",
+  "bitcoin cuts gains sparked by ai trade rally on wall street, remains above $61,000",
+  "3 altcoins defy the market crash as bitcoin hits a two-year low",
+  "is xrp less than $1 a 5-year opportunity or a trap?",
+  "is xrp's quantum-safe upgrade plan a reason to buy it?",
+  "1,000 xrp or 16,500 dogecoin: which could be worth more by 2031?",
+  "xrp is trading far below its 200-day average: could history offer clues to a recovery?",
+  "xrp is back below 75 cents: what has changed since it last traded here?",
+  "ai price prediction: grok predicts what cardano and stellar could be worth by 2028",
+  "charles hoskinson says satoshi's bitcoin will be stolen",
+  "could satoshi’s bitcoin become the market’s biggest supply shock? what happens to btc if the estimated 1.1 million coins",
+  "if you invested $1,000 in 5 cryptos trump picked for america's reserve: here's what you'd have",
+  "charles hoskinson says satoshi’s bitcoin will be stolen as developers draw up quantum defenses",
+  "charles hoskinson says satoshi's bitcoin will be stolen. what happens to btc price?",
+  "bitcoin rebounds as anthropic releases closely watched research",
+  "mark cuban speaks out amid cryptocurrency, bitcoin price crash: ‘i was wrong’",
+  "altcoins crash as alarms raised about crypto security",
+  "better buy: dogecoin or shiba inu? the answer might surprise you.",
+  "my honest opinion of dogecoin",
+  "dogecoin price prediction: what could doge be worth by 2030?",
+  "coinbase launches crypto options for non-us users",
+  "institutions holding eth, sol or hype can now borrow up to five years at a $4 billion lender",
+  "did avalanche’s new nyse deal just make solana and xrp irrelevant?",
+  "is avalanche’s new deal with the new york stock exchange a threat to hyperliquid?",
+  "solana breakpoint: what crypto investors should watch",
+  "bitcoin gained 7% in september, but near and arbitrum reportedly surged 187% and 137%",
+  "sam altman’s chatgpt ai predicts a post new york stock exchange parabolic rally for avax",
+  "visa adds monad to stablecoin settlement options",
+  "chainlink is down 83% from its record high. could link still reach $100 by 2030?",
+  "chainlink launches 24/7 pricing feeds for tokenized assets",
+  "fidelity chainlink etf: s-1 filing makes it the third us link fund",
+  "property manager halts crypto buying as debts loom",
+  "fidelity files for spot chainlink etf on nasdaq",
+  "what xrp did after its first etf and what chainlink could do after fidelity’s",
+  "fidelity files for a spot chainlink etf, following grayscale and bitwise",
+  "fidelity wants a chainlink etf. who is actually buying one?",
+  "mark cuban admits “i was wrong. it never happened” about one potential crypto application, as bitcoin falls to its lowes",
+  "fidelity adds aave, chainlink and uniswap to its crypto trading platform",
+  "xrp holders hit back at litecoin’s latest jab with one chart",
+  "thorchain restarts most swaps after analyst said operators would expect north korea to launder",
+  "if bitcoin falls below $75,000, which drops harder: dogecoin, cardano or litecoin?",
+  "four more crypto hacks land in the days after binance",
+  "litecoin fell 21% in a month, over 4 times bitcoin’s drop. can it get back to $70?"
+ ],
+ "quellen": [
+  "Binance"
+ ],
+ "bericht_tag": "2026-12-06"
+}
