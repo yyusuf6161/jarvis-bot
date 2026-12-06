@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-06 21:52 UTC
+JARVIS-AGENTEN · 2026-12-06 22:50 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -40,27 +40,26 @@ OFFENE TRADES (6)
     Budget: 2.752108 Stück, Einsatz 92.66 $, Gebühren ca. 0.19 $
 
 SCREENER
-  BTC   1h        46,786  Trend abwärts  EMA200 -11.01 %  RSI 63.2  
+  BTC   1h        46,526  Trend abwärts  EMA200 -11.40 %  RSI 60.3  
   BTC   4h        46,690  Trend abwärts  EMA200 -25.46 %  RSI 40.9  
-  ETH   1h         1,452  Trend abwärts  EMA200  -6.11 %  RSI 63.1  
+  ETH   1h         1,441  Trend abwärts  EMA200  -6.78 %  RSI 58.7  
   ETH   4h         1,451  Trend abwärts  EMA200 -19.58 %  RSI 46.0  
-  SOL   1h         62.26  Trend abwärts  EMA200  -5.10 %  RSI 65.1  
+  SOL   1h         61.54  Trend abwärts  EMA200  -6.13 %  RSI 59.2  
   SOL   4h         61.97  Trend abwärts  EMA200 -18.32 %  RSI 47.7  
-  BNB   1h        463.08  Trend abwärts  EMA200  -7.97 %  RSI 65.8  
+  BNB   1h        461.14  Trend abwärts  EMA200  -8.28 %  RSI 63.2  
   BNB   4h        461.89  Trend abwärts  EMA200 -20.55 %  RSI 43.9  
-  XRP   1h        0.7794  Trend abwärts  EMA200  -8.03 %  RSI 62.2  
+  XRP   1h        0.7732  Trend abwärts  EMA200  -8.68 %  RSI 57.8  
   XRP   4h        0.7742  Trend abwärts  EMA200 -21.53 %  RSI 41.9  
-  ADA   1h        0.1293  Trend abwärts  EMA200  -5.13 %  RSI 63.6  
+  ADA   1h        0.1285  Trend abwärts  EMA200  -5.66 %  RSI 60.0  
   ADA   4h        0.1293  Trend abwärts  EMA200 -17.97 %  RSI 47.1  
-  DOGE  1h        0.0495  Trend abwärts  EMA200  -6.50 %  RSI 66.1  
+  DOGE  1h        0.0491  Trend abwärts  EMA200  -7.17 %  RSI 62.2  
   DOGE  4h        0.0495  Trend abwärts  EMA200 -18.38 %  RSI 46.7  
-  AVAX  1h        5.7200  Trend abwärts  EMA200  -5.45 %  RSI 64.3  
+  AVAX  1h        5.6730  Trend abwärts  EMA200  -6.17 %  RSI 59.2  
   AVAX  4h        5.7020  Trend abwärts  EMA200 -19.60 %  RSI 46.5  
-  LINK  1h        7.5960  Trend abwärts  EMA200  -8.76 %  RSI 57.0  
+  LINK  1h        7.5550  Trend abwärts  EMA200  -9.17 %  RSI 54.0  kreuzt EMA50
   LINK  4h        7.5670  Trend abwärts  EMA200 -19.59 %  RSI 40.4  
-  LTC   1h         34.70  Trend abwärts  EMA200 -10.08 %  RSI 64.0  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  LTC   1h         34.63  Trend abwärts  EMA200 -10.17 %  RSI 63.0  
   LTC   4h         34.06  Trend abwärts  EMA200 -23.98 %  RSI 36.3  
 
-NEWS (2 neu)
-  BTC: Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.
-  BTC: Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny
+NEWS (1 neu)
+  BTC: Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins

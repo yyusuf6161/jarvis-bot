@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06 21:52 UTC",
+ "erstellt": "2026-12-06 22:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,10 +247,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46786.2,
+   "preis": 46526.47,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.01,
-   "rsi": 63.2,
+   "abstand_ema200_prozent": -11.4,
+   "rsi": 60.3,
    "signale": []
   },
   {
@@ -265,10 +265,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1452.12,
+   "preis": 1440.74,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.11,
-   "rsi": 63.1,
+   "abstand_ema200_prozent": -6.78,
+   "rsi": 58.7,
    "signale": []
   },
   {
@@ -283,10 +283,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 62.26,
+   "preis": 61.54,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.1,
-   "rsi": 65.1,
+   "abstand_ema200_prozent": -6.13,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.08,
+   "preis": 461.14,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.97,
-   "rsi": 65.8,
+   "abstand_ema200_prozent": -8.28,
+   "rsi": 63.2,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7794,
+   "preis": 0.7732,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.03,
-   "rsi": 62.2,
+   "abstand_ema200_prozent": -8.68,
+   "rsi": 57.8,
    "signale": []
   },
   {
@@ -337,10 +337,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1293,
+   "preis": 0.1285,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.13,
-   "rsi": 63.6,
+   "abstand_ema200_prozent": -5.66,
+   "rsi": 60.0,
    "signale": []
   },
   {
@@ -355,10 +355,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04947,
+   "preis": 0.04908,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.5,
-   "rsi": 66.1,
+   "abstand_ema200_prozent": -7.17,
+   "rsi": 62.2,
    "signale": []
   },
   {
@@ -373,10 +373,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.72,
+   "preis": 5.673,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.45,
-   "rsi": 64.3,
+   "abstand_ema200_prozent": -6.17,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -391,11 +391,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.596,
+   "preis": 7.555,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.76,
-   "rsi": 57.0,
-   "signale": []
+   "abstand_ema200_prozent": -9.17,
+   "rsi": 54.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -409,14 +411,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.7,
+   "preis": 34.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -10.08,
-   "rsi": 64.0,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -10.17,
+   "rsi": 63.0,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -431,15 +430,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
-   "link": "https://www.fool.com/investing/2026/12/06/crypto-sentiment-just-hit-a-record-low-why-that-could-be-good-news-for-bitcoin-investors/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 21:28:26 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-issued-250-210953982.html?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 21:09:53 +0000"
+   "titel": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
+   "link": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 22:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -536,7 +529,8 @@
   "michael saylor just weighed in on bitcoin's \"quantum leap.\" here's what investors should know.",
   "bitcoin rebounds after ai encryption scare—with a boost from elon musk",
   "crypto sentiment just hit a record low. why that could be good news for bitcoin investors.",
-  "coinbase global (coin) issued a $250 million bitcoin backed loan that draws scrutiny"
+  "coinbase global (coin) issued a $250 million bitcoin backed loan that draws scrutiny",
+  "why michael saylor won't back a bitcoin freeze for satoshi's coins"
  ],
  "quellen": [
   "Binance"
