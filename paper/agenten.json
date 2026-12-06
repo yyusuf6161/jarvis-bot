@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06 17:50 UTC",
+ "erstellt": "2026-12-06 18:54 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,10 +247,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46689.86,
+   "preis": 46458.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.61,
-   "rsi": 65.0,
+   "abstand_ema200_prozent": -11.94,
+   "rsi": 62.4,
    "signale": []
   },
   {
@@ -265,10 +265,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1452.06,
+   "preis": 1440.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.36,
-   "rsi": 64.4,
+   "abstand_ema200_prozent": -7.02,
+   "rsi": 60.5,
    "signale": []
   },
   {
@@ -283,13 +283,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 62.45,
+   "preis": 61.83,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.02,
-   "rsi": 68.4,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -5.91,
+   "rsi": 63.6,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -303,10 +301,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 461.01,
+   "preis": 459.22,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.7,
-   "rsi": 65.7,
+   "abstand_ema200_prozent": -8.97,
+   "rsi": 63.6,
    "signale": []
   },
   {
@@ -321,10 +319,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7804,
+   "preis": 0.7724,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.24,
-   "rsi": 64.8,
+   "abstand_ema200_prozent": -9.09,
+   "rsi": 59.4,
    "signale": []
   },
   {
@@ -339,10 +337,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1296,
+   "preis": 0.1291,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.11,
-   "rsi": 65.9,
+   "abstand_ema200_prozent": -5.43,
+   "rsi": 63.9,
    "signale": []
   },
   {
@@ -357,10 +355,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04926,
+   "preis": 0.04904,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.15,
-   "rsi": 65.9,
+   "abstand_ema200_prozent": -7.5,
+   "rsi": 64.1,
    "signale": []
   },
   {
@@ -375,10 +373,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.734,
+   "preis": 5.678,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.45,
-   "rsi": 67.2,
+   "abstand_ema200_prozent": -6.31,
+   "rsi": 61.7,
    "signale": []
   },
   {
@@ -393,11 +391,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.629,
+   "preis": 7.559,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.71,
-   "rsi": 59.6,
-   "signale": []
+   "abstand_ema200_prozent": -9.46,
+   "rsi": 55.1,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -411,10 +411,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 33.97,
+   "preis": 33.79,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -12.38,
-   "rsi": 57.7,
+   "abstand_ema200_prozent": -12.74,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -430,33 +430,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Kevin O'Leary says Bitcoin not going to zero tomorrow",
-   "link": "https://www.thestreet.com/crypto/markets/kevin-oleary-says-bitcoin-not-going-to-zero-tomorrow?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 17:37:29 +0000"
+   "titel": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
+   "link": "https://beincrypto.com/bitcoin-fear-index-below-ftx-crash/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 18:39:04 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/standard-chartered-halved-its-bitcoin-price-target-can-btc-reach-100000-by-2027/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 17:33:16 +0000"
+   "titel": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/bank-of-americas-new-patent-names-the-xrp-ledger-could-it-create-demand-for-xrp/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 18:31:11 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "How Low Could XRP Go Before Institutional Loans Face a Margin Call?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/06/how-low-could-xrp-go-before-institutional-loans-face-a-margin-call/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 17:31:53 +0000"
+   "titel": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
+   "link": "https://www.tikr.com/blog/forget-strategy-cleanspark-has-more-to-lose-from-bitcoins-slide-below-41000?ref=yahoofinance&amp;tlnk=yf-261206-64254fq4&amp;.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 18:05:42 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "3 Cybersecurity Stocks Gaining Attention After The AI Encryption Scare",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-171239446.html?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 17:12:39 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low",
-   "link": "https://beincrypto.com/quantum-resistant-crypto-next-investment-narrative/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 16:53:59 +0000"
+   "titel": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
+   "link": "https://www.tikr.com/blog/riots-cost-to-mine-a-bitcoin-was-49912-bitcoin-just-fell-into-the-40ks?ref=yahoofinance&amp;tlnk=yf-261206-2hx5f2v7&amp;.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 17:50:31 +0000"
   }
  ],
  "alarme": [],
@@ -538,7 +532,11 @@
   "standard chartered halved its bitcoin price target: can btc reach $100,000 by 2027?",
   "how low could xrp go before institutional loans face a margin call?",
   "3 cybersecurity stocks gaining attention after the ai encryption scare",
-  "quantum-resistant narrative gains ground as bitcoin price nears a 3-year low"
+  "quantum-resistant narrative gains ground as bitcoin price nears a 3-year low",
+  "bitcoin fear sinks below ftx crash levels: is the bottom in?",
+  "bank of america’s new patent names the xrp ledger: could it create demand for xrp?",
+  "forget strategy: cleanspark has more to lose from bitcoin’s slide below $41,000",
+  "riot’s cost to mine a bitcoin was $49,912. bitcoin just fell into the $40ks"
  ],
  "quellen": [
   "Binance"
