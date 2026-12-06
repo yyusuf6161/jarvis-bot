@@ -1,0 +1,42 @@
+name: Memecoin Daten sammeln
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # alle 30 Min; ein Lauf sammelt 45 Min, der naechste wartet in der Schlange
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meme-sammler
+  cancel-in-progress: false
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: meme-daten
+          path: md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Memecoins beobachten (kauft nichts)
+        run: python memecoin/meme_sammler.py
+        env:
+          MEME_ORDNER: ${{ github.workspace }}/md
+          LAUFZEIT_MIN: "45"
+          TZ: Europe/Berlin
+      - name: Daten speichern
+        working-directory: md
+        run: |
+          git config user.name "jarvis-bot"
+          git config user.email "jarvis-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Memecoin-Daten $(date -u +%Y-%m-%d_%H%M)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -1,0 +1,39 @@
+name: Memecoin Lernen
+
+on:
+  schedule:
+    - cron: "20 3 * * *"     # jede Nacht 4:20 Uhr (Winterzeit)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  lernen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: meme-daten
+          path: md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strategien testen (nur rechnen, kauft nichts)
+        run: python memecoin/meme_lernen.py
+        env:
+          MEME_ORDNER: ${{ github.workspace }}/md
+          TZ: Europe/Berlin
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Bericht speichern
+        working-directory: md
+        run: |
+          git config user.name "jarvis-bot"
+          git config user.email "jarvis-bot@users.noreply.github.com"
+          git add lern_bericht.txt lern_regeln.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Memecoin-Lernbericht $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
