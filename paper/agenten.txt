@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-06 14:37 UTC
+JARVIS-AGENTEN · 2026-12-06 14:56 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -61,34 +61,4 @@ SCREENER
   LTC   1h         33.26  Trend abwärts  EMA200 -14.56 %  RSI 50.3  
   LTC   4h         33.01  Trend abwärts  EMA200 -26.70 %  RSI 28.6  überverkauft (RSI < 30)
 
-NEWS (68 neu)
-  BTC: AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout
-  BTC: Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.
-  BTC: Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher
-  BTC: Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk
-  BTC: Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries
-  BTC: Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’
-  BTC: Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next
-  BTC: Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?
-  ETH: Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?
-  ETH: Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery
-  ETH: The Bitcoin Crash Is Showing No Signs Of Abating. It Is Now Hovering Around Three-Year Lows.
-  ETH: Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP
-  ETH: XRP Could Face Another Major Crash Because of Institutional Debt
-  ETH: This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash
-  ETH: Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor
-  SOL: Is Solana the Crypto to Beat in 2027?
-  SOL: Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens
-  SOL: Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter
-  SOL: Sphere Labs CEO says AI might be the last invention
-  SOL: Could ETF Demand Help XRP Recover? Here’s How Much ETF Buying Could Make a Difference to XRP’s Price
-  BNB: Nexpu Announces Agreement to Develop AI Knowledge Base Software for Customer
-  BNB: Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027
-  BNB: Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?
-  BNB: Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence
-  BNB: Bitcoin now counts as collateral: From the CFTC to the ECB
-  BNB: Bitcoin halts three-day win streak, slips to $60k amid hit to risk sentiment
-  BNB: Bitcoin cuts gains sparked by AI trade rally on Wall Street, remains above $61,000
-  BNB: 3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low
-  XRP: Is XRP Less Than $1 a 5-Year Opportunity or a Trap?
-  XRP: Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?
+NEWS (0 neu)
