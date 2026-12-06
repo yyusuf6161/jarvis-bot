@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06 20:53 UTC",
+ "erstellt": "2026-12-06 21:52 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,10 +247,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46689.63,
+   "preis": 46786.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.29,
-   "rsi": 62.6,
+   "abstand_ema200_prozent": -11.01,
+   "rsi": 63.2,
    "signale": []
   },
   {
@@ -265,10 +265,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1450.72,
+   "preis": 1452.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.25,
-   "rsi": 62.7,
+   "abstand_ema200_prozent": -6.11,
+   "rsi": 63.1,
    "signale": []
   },
   {
@@ -283,10 +283,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.97,
+   "preis": 62.26,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.59,
-   "rsi": 63.8,
+   "abstand_ema200_prozent": -5.1,
+   "rsi": 65.1,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 461.89,
+   "preis": 463.08,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.28,
-   "rsi": 65.0,
+   "abstand_ema200_prozent": -7.97,
+   "rsi": 65.8,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7742,
+   "preis": 0.7794,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.72,
-   "rsi": 59.8,
+   "abstand_ema200_prozent": -8.03,
+   "rsi": 62.2,
    "signale": []
   },
   {
@@ -339,7 +339,7 @@
    "intervall": "1h",
    "preis": 0.1293,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.18,
+   "abstand_ema200_prozent": -5.13,
    "rsi": 63.6,
    "signale": []
   },
@@ -355,9 +355,9 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04946,
+   "preis": 0.04947,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.58,
+   "abstand_ema200_prozent": -6.5,
    "rsi": 66.1,
    "signale": []
   },
@@ -373,10 +373,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.702,
+   "preis": 5.72,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.8,
-   "rsi": 63.2,
+   "abstand_ema200_prozent": -5.45,
+   "rsi": 64.3,
    "signale": []
   },
   {
@@ -391,10 +391,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.567,
+   "preis": 7.596,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.19,
-   "rsi": 55.4,
+   "abstand_ema200_prozent": -8.76,
+   "rsi": 57.0,
    "signale": []
   },
   {
@@ -409,11 +409,14 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.06,
+   "preis": 34.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.83,
-   "rsi": 57.9,
-   "signale": []
+   "abstand_ema200_prozent": -10.08,
+   "rsi": 64.0,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -428,27 +431,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
-   "link": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 20:06:00 +0000"
+   "titel": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
+   "link": "https://www.fool.com/investing/2026/12/06/crypto-sentiment-just-hit-a-record-low-why-that-could-be-good-news-for-bitcoin-investors/?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 21:28:26 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-   "link": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 20:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know.",
-   "link": "https://www.fool.com/investing/2026/12/06/michael-saylor-just-weighed-in-on-bitcoin-s-quantum-leap-here-s-what-investors-should-know/?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 19:57:13 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk",
-   "link": "https://finance.yahoo.com/m/91c6f511-7f58-337d-9e21-5ba52dde2a16/bitcoin-rebounds-after-ai.html?.tsrc=rss",
-   "datum": "Sun, 06 Dec 2026 19:15:00 +0000"
+   "titel": "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-issued-250-210953982.html?.tsrc=rss",
+   "datum": "Sun, 06 Dec 2026 21:09:53 +0000"
   }
  ],
  "alarme": [],
@@ -543,7 +534,9 @@
   "tether’s safety buffer has shrunk 68%. is usdt now at risk?",
   "bitcoin climbs 8% as trump calls for a “giant” rate cut: will the fed comply?",
   "michael saylor just weighed in on bitcoin's \"quantum leap.\" here's what investors should know.",
-  "bitcoin rebounds after ai encryption scare—with a boost from elon musk"
+  "bitcoin rebounds after ai encryption scare—with a boost from elon musk",
+  "crypto sentiment just hit a record low. why that could be good news for bitcoin investors.",
+  "coinbase global (coin) issued a $250 million bitcoin backed loan that draws scrutiny"
  ],
  "quellen": [
   "Binance"
