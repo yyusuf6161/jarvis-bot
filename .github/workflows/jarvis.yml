@@ -32,6 +32,12 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Agenten pruefen (nur Analyse, handelt nicht)
+        run: python jarvis_agenten.py
+        continue-on-error: true    # Fehler hier stoppt das Tagebuch nicht
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Tagebuch speichern
         run: |
           git config user.name "jarvis-bot"
