@@ -11,6 +11,7 @@ Schulen:
   - Gegenbewegung:  RSI-Umkehr, Bollinger-Umkehr
   - Momentum:       Rate of Change, Bollinger-Ausbruch
   - Price Action:   TJR (Sweep -> Break of Structure -> Fair Value Gap)
+  - Ideen:          Korridor-Umkehr (aus ideen.json, von Yasin geschickt)
 
 Ausstieg fuer alle (ausser TJR): Stop = Einstieg -/+ ATR x Faktor,
 Ziel = Risiko x R. Einstieg zum Schlusskurs der Signal-Kerze.
@@ -192,6 +193,23 @@ def sig_momentum(k, c, p):
     return s
 
 
+def sig_korridor_umkehr(k, c, p):
+    """Idee I-001 (TikTok @stakeof): Volatilitaets-Korridor wie GARCH/ATR-Huelle.
+    Laeuft der Preis ueber den oberen Rand (EMA + mult x ATR) und schliesst wieder
+    darin, gilt die Bewegung als erschoepft -> Verkauf. Unten spiegelbildlich -> Kauf."""
+    mitte = ema(c, p["n"])
+    a = atr(k, 14)
+    oben = [m + p["mult"] * x for m, x in zip(mitte, a)]
+    unten = [m - p["mult"] * x for m, x in zip(mitte, a)]
+    s = [0] * len(k)
+    for i in range(1, len(k)):
+        if c[i - 1] > oben[i - 1] and c[i] <= oben[i]:
+            s[i] = -1
+        elif c[i - 1] < unten[i - 1] and c[i] >= unten[i]:
+            s[i] = 1
+    return s
+
+
 def sig_tjr(k, c, p):
     """TJR-Muster aus jarvis_stufe1. Gibt zusaetzlich Stop-Preise zurueck."""
     import jarvis_stufe1 as jarvis
@@ -215,6 +233,8 @@ FAMILIEN = {
     "Bollinger-Ausbruch": (sig_bollinger_ausbruch, {"n": [20, 50], "mult": [2.0]}),
     "Momentum": (sig_momentum, {"n": [12, 48], "schwelle": [3, 8]}),
     "TJR": (sig_tjr, {}),
+    # Ideen aus dem Ideen-Gedaechtnis (ideen.json)
+    "Korridor-Umkehr": (sig_korridor_umkehr, {"n": [20, 50], "mult": [2.0, 3.0]}),
 }
 
 AUSSTIEGE = {"atr_mult": [1.5, 2.5], "ziel_r": [1.5, 2.0, 3.0]}

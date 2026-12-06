@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Jarvis testet ueber 1.600 Strategien
+      - name: Jarvis testet ueber 1.800 Strategien und die Ideen
         run: python jarvis_labor_gross.py
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -30,5 +30,5 @@ jobs:
         run: |
           git config user.name "jarvis-bot"
           git config user.email "jarvis-bot@users.noreply.github.com"
-          git add lernspuren.json lernen
+          git add lernspuren.json lernen ideen.json
           git diff --cached --quiet || (git commit -m "Jarvis grosses Labor" && git pull --rebase && git push)

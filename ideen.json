@@ -1,0 +1,24 @@
+{
+ "erklaerung": "Jarvis' Ideen-Gedaechtnis. Yasin schickt Claude Bilder und Ideen, Claude macht daraus testbare Regeln und traegt sie hier ein. Das grosse Labor testet jede Idee mit 'familie' jede Nacht (Training, Pruefung A und B, mind. halbe Coins im Plus, mit Gebuehren) und schreibt das Ergebnis hier rein. Bestandene Ideen koennen Lern-Spuren werden (Spielgeld). Durchgefallene bleiben gespeichert, damit Jarvis sie nicht vergisst.",
+ "ideen": [
+  {
+   "id": "I-000",
+   "datum": "2026-12-06",
+   "quelle": "TikTok @lennyinvestiert: Day Trader Skill (github.com/Jakeschincariol/day-trader-skill, MIT)",
+   "idee": "11 Agenten fuer Day Trading: Chart-Screener, News, Time Machine, Risiko, Budget, Alarme u. a.",
+   "umsetzung": "Keine Strategie, sondern Helfer: jarvis_agenten.py schaut jede Stunde auf alle offenen Spielgeld-Trades (Screener, News, Time Machine, Risiko, Budget, Alarme).",
+   "familie": null,
+   "status": "eingebaut als Agenten"
+  },
+  {
+   "id": "I-001",
+   "datum": "2026-12-06",
+   "quelle": "TikTok @stakeof: 'Indikator mit 91 % Trefferquote' (Bilder: GARCH(1,1) + Wilder-ATR-Volatilitaets-Korridor, HOD/LOD-Umkehrzonen)",
+   "idee": "Am oberen Rand des Volatilitaets-Korridors ist die Bewegung erschoepft und dreht (Tageshoch), am unteren Rand ebenso (Tagestief).",
+   "umsetzung": "Strategie 'Korridor-Umkehr': Korridor = EMA(n) +/- mult x ATR(14). Schliesst eine Kerze wieder innerhalb, nachdem die vorige ausserhalb war: oben -> Verkauf, unten -> Kauf. Getestet mit n 20/50, mult 2/3, Stop 1,5/2,5 x ATR, Ziel 1,5/2/3 R, mit/ohne Trendfilter, beide/nur Kauf, 1h und 4h.",
+   "hinweis": "Die 91 % aus dem Video sind nicht ueberpruefbar und sagen ohne Chance-Risiko-Verhaeltnis nichts. Die anderen Begriffe im Video (Wasserstein, Fokker-Planck, Dupire/SABR) sind Deko und nicht testbar.",
+   "familie": "Korridor-Umkehr",
+   "status": "wartet auf das naechste Labor"
+  }
+ ]
+}

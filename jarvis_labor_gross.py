@@ -1,7 +1,7 @@
 """
 Jarvis GROSSES Labor (laeuft jede Nacht auf GitHub)
 ===================================================
-Probiert ueber 1.600 Strategien aus (9 Methoden x viele Einstellungen x
+Probiert ueber 1.800 Strategien aus (10 Methoden x viele Einstellungen x
 Stop/Ziel x Trendfilter x Kauf/Verkauf x 1h/4h) an 10 Coins.
 
 Damit nicht der Zufall gewinnt (bei so vielen Tests sieht immer irgendwas
@@ -28,6 +28,8 @@ from jarvis_daten import COINS, ema, kerzen_laden
 ORDNER = os.path.dirname(os.path.abspath(__file__))
 SPUREN_DATEI = os.path.join(ORDNER, "lernspuren.json")
 BERICHT = os.path.join(ORDNER, "lernen", "labor_gross.txt")
+IDEEN_DATEI = os.path.join(ORDNER, "ideen.json")
+IDEE_KANDIDATEN = 3   # pro Idee kommen ihre 3 besten Trainings-Varianten in die Pruefung
 
 ZEITRAHMEN = [("1h", 730), ("4h", 1460)]
 GRENZE_A, GRENZE_B = 0.6, 0.8
@@ -95,6 +97,19 @@ def labor(laden=kerzen_laden, zeitrahmen=ZEITRAHMEN, coins=COINS):
     return varianten, ergebnis
 
 
+def pruefen(z):
+    """Pruefung A + B und Coins fuer eine Zeile (fuellt z, gibt bestanden zurueck)."""
+    e = z["e"]
+    pa, pb = kennzahlen(e["a"]), kennzahlen(e["b"])
+    mit_trades = [c for c, rs in e["coins"].items() if rs]
+    plus_coins = [c for c in mit_trades if sum(e["coins"][c]) > 0]
+    z.update({"a": pa, "b": pb, "plus_coins": len(plus_coins), "coins_mit_trades": len(mit_trades)})
+    z["bestanden"] = (pa["n"] >= MIN_TRADES_PRUEFUNG and pb["n"] >= MIN_TRADES_PRUEFUNG
+                      and pa["summe"] > 0 and pb["summe"] > 0
+                      and len(plus_coins) >= max(1, math.ceil(len(mit_trades) / 2)))
+    return z["bestanden"]
+
+
 def auswerten(varianten, ergebnis):
     zeilen = []
     for (intervall, vi), e in ergebnis.items():
@@ -106,17 +121,61 @@ def auswerten(varianten, ergebnis):
     finalisten = im_plus[:NACH_TRAINING_WEITER]
     bestanden = []
     for z in finalisten:
-        e = z["e"]
-        pa, pb = kennzahlen(e["a"]), kennzahlen(e["b"])
-        mit_trades = [c for c, rs in e["coins"].items() if rs]
-        plus_coins = [c for c in mit_trades if sum(e["coins"][c]) > 0]
-        z.update({"a": pa, "b": pb, "plus_coins": len(plus_coins), "coins_mit_trades": len(mit_trades)})
-        z["bestanden"] = (pa["n"] >= MIN_TRADES_PRUEFUNG and pb["n"] >= MIN_TRADES_PRUEFUNG
-                          and pa["summe"] > 0 and pb["summe"] > 0
-                          and len(plus_coins) >= max(1, math.ceil(len(mit_trades) / 2)))
-        if z["bestanden"]:
+        if pruefen(z):
             bestanden.append(z)
     return getestet, im_plus, finalisten, bestanden
+
+
+def ideen_pruefen(varianten, im_plus, bestanden):
+    """Jede Idee aus ideen.json bekommt ihre eigene Pruefung, auch wenn sie nicht
+    unter die Top 30 kommt. Ergebnis wird ins Ideen-Gedaechtnis geschrieben."""
+    if not os.path.exists(IDEEN_DATEI):
+        return []
+    with open(IDEEN_DATEI, encoding="utf-8") as f:
+        daten = json.load(f)
+    heute, berichte, neu_fuer_telegram = time.strftime("%Y-%m-%d"), [], []
+    for idee in daten.get("ideen", []):
+        fam = idee.get("familie")
+        if not fam or fam not in st.FAMILIEN:
+            continue
+        kandidaten = [z for z in im_plus if varianten[z["vi"]]["familie"] == fam][:IDEE_KANDIDATEN]
+        for z in kandidaten:
+            if "bestanden" not in z:
+                pruefen(z)
+                if z["bestanden"]:
+                    bestanden.append(z)
+        beste = next((z for z in kandidaten if z["bestanden"]), kandidaten[0] if kandidaten else None)
+        if beste is None:
+            ok, warum, info = False, "Schon im Training nicht im Plus (oder zu wenig Trades).", None
+        else:
+            ok = beste["bestanden"]
+            info = {"variante": st.name(varianten[beste["vi"]], beste["intervall"]),
+                    "training": {k: beste["train"][k] for k in ("n", "quote", "summe")},
+                    "pruefung_a": {k: beste["a"][k] for k in ("n", "quote", "summe")},
+                    "pruefung_b": {k: beste["b"][k] for k in ("n", "quote", "summe")},
+                    "coins_im_plus": f"{beste['plus_coins']}/{beste['coins_mit_trades']}"}
+            if ok:
+                warum = "Im Training und in beiden Pruefungen im Plus, auf mind. der Haelfte der Coins."
+            elif beste["a"]["summe"] <= 0 or beste["b"]["summe"] <= 0:
+                warum = "Im Training gut, aber in einer Pruefung (neue Daten) im Minus."
+            elif beste["a"]["n"] < MIN_TRADES_PRUEFUNG or beste["b"]["n"] < MIN_TRADES_PRUEFUNG:
+                warum = "Zu wenig Trades in der Pruefung, um es sicher zu sagen."
+            else:
+                warum = "Nur auf wenigen Coins im Plus, eher Glueck als Regel."
+        vorher = idee.get("status")
+        idee["status"] = "bestanden" if ok else "durchgefallen"
+        idee["labor"] = {"getestet": heute, "bestanden": ok, "warum": warum, "beste": info}
+        verlauf = idee.setdefault("verlauf", [])
+        if not verlauf or verlauf[-1].get("datum") != heute:
+            verlauf.append({"datum": heute, "bestanden": ok})
+        del verlauf[:-30]
+        berichte.append(f"💡 Idee {idee['id']} ({fam}): {'✅ bestanden' if ok else '❌ durchgefallen'} – {warum}")
+        if vorher != idee["status"]:
+            neu_fuer_telegram.append(berichte[-1])
+    with open(IDEEN_DATEI, "w", encoding="utf-8") as f:
+        json.dump(daten, f, indent=1, ensure_ascii=False)
+    bestanden.sort(key=lambda z: -z["train"]["guete"])
+    return berichte, neu_fuer_telegram
 
 
 def spuren_waehlen(varianten, bestanden):
@@ -156,6 +215,7 @@ def main():
     start = time.time()
     varianten, ergebnis = labor()
     getestet, im_plus, finalisten, bestanden = auswerten(varianten, ergebnis)
+    ideen_berichte, ideen_neu = ideen_pruefen(varianten, im_plus, bestanden)
     spuren = spuren_waehlen(varianten, bestanden)
 
     alt = []
@@ -171,6 +231,8 @@ def main():
             f"bestanden: {len(bestanden)}",
             f"Dauer: {(time.time() - start) / 60:.0f} Min.", "", "FINALISTEN:"]
     text += [zeile(z, varianten) for z in finalisten]
+    if ideen_berichte:
+        text += ["", "IDEEN-GEDAECHTNIS (ideen.json):"] + ideen_berichte
     os.makedirs(os.path.dirname(BERICHT), exist_ok=True)
     with open(BERICHT, "w", encoding="utf-8") as f:
         f.write("\n".join(text) + "\n")
@@ -182,7 +244,7 @@ def main():
     alt_ids = {s["id"] for s in alt}
     neu_ids = {s["id"] for s in spuren}
     sonntag = time.gmtime().tm_wday == 6
-    if neu_ids != alt_ids or sonntag or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    if neu_ids != alt_ids or sonntag or ideen_neu or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         nachricht = [f"🧪 Jarvis grosses Labor: {getestet} Strategien getestet, {len(bestanden)} bestanden."]
         if spuren:
             nachricht.append("Lern-Spuren (Spielgeld):")
@@ -192,6 +254,7 @@ def main():
         else:
             nachricht.append("Heute hat keine Strategie alle Huerden geschafft. Lern-Spuren machen Pause "
                              "(offene Trades laufen weiter). Lieber kein Trade als ein schlechter.")
+        nachricht += ideen_berichte if (sonntag or ideen_neu) else []
         if sonntag:
             try:
                 from jarvis_lernspuren import zusammenfassung
