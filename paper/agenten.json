@@ -1,15 +1,16 @@
 {
- "erstellt": "2026-12-07 17:07 UTC",
+ "erstellt": "2026-12-07 19:12 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
   "Kauf-Spur": 1000.0,
-  "Lern-Spur Keltner": 1000.0,
-  "Lern-Spur Momentum": 1000.0
+  "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": 1071.68,
+  "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF": 1000.0,
+  "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R": 1000.0
  },
  "trades": [
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "ETH",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -30,9 +31,8 @@
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -48,7 +48,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "ADA",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -69,9 +69,8 @@
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -87,7 +86,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "DOGE",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -108,9 +107,8 @@
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -126,7 +124,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "AVAX",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -147,9 +145,8 @@
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -165,7 +162,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "LINK",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -186,9 +183,8 @@
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -204,7 +200,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Keltner",
+   "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "LTC",
    "intervall": "4h",
    "richtung": "VERKAUF",
@@ -225,9 +221,8 @@
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
-    "status": "WARNUNG",
+    "status": "OK",
     "gruende": [
-     "Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %)",
      "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
     ]
    },
@@ -243,7 +238,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "SOL",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -282,7 +277,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "ADA",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -321,7 +316,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "DOGE",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -360,7 +355,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "BTC",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -399,7 +394,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "XRP",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -438,7 +433,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "ETH",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -477,7 +472,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "BNB",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -516,7 +511,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "AVAX",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -555,7 +550,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "LINK",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -594,7 +589,7 @@
    }
   },
   {
-   "spur": "Lern-Spur Momentum",
+   "spur": "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "coin": "LTC",
    "intervall": "4h",
    "richtung": "KAUF",
@@ -637,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47466.1,
+   "preis": 47469.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.02,
-   "rsi": 55.7,
+   "abstand_ema200_prozent": -7.87,
+   "rsi": 55.5,
    "signale": []
   },
   {
@@ -655,13 +650,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1447.74,
+   "preis": 1455.75,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.5,
-   "rsi": 47.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.88,
+   "rsi": 50.1,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -675,14 +668,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.97,
+   "preis": 59.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.53,
-   "rsi": 41.4,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -7.87,
+   "rsi": 39.7,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -696,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 449.3,
+   "preis": 450.89,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.23,
-   "rsi": 43.5,
+   "abstand_ema200_prozent": -8.74,
+   "rsi": 45.7,
    "signale": []
   },
   {
@@ -714,10 +704,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7849,
+   "preis": 0.7914,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.15,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": -5.27,
+   "rsi": 54.9,
    "signale": []
   },
   {
@@ -732,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1287,
+   "preis": 0.1293,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.74,
-   "rsi": 48.8,
+   "abstand_ema200_prozent": -4.21,
+   "rsi": 51.7,
    "signale": []
   },
   {
@@ -750,10 +740,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04882,
+   "preis": 0.04889,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.63,
-   "rsi": 48.0,
+   "abstand_ema200_prozent": -6.38,
+   "rsi": 48.7,
    "signale": []
   },
   {
@@ -768,13 +758,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.613,
+   "preis": 5.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.26,
-   "rsi": 44.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.86,
+   "rsi": 46.5,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -788,10 +776,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.444,
+   "preis": 7.473,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.11,
-   "rsi": 42.8,
+   "abstand_ema200_prozent": -8.59,
+   "rsi": 45.1,
    "signale": []
   },
   {
@@ -806,10 +794,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.72,
+   "preis": 34.81,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.47,
-   "rsi": 51.3,
+   "abstand_ema200_prozent": -8.08,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -825,63 +813,93 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:46:02 +0000"
+   "titel": "156-year-old bank warns quantum isn't Bitcoin's only threat",
+   "link": "https://www.thestreet.com/crypto/markets/156-year-old-bank-warns-quantum-isnt-bitcoins-only-threat?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 19:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strive Climbs to No. 2 Among Public Bitcoin Treasury Companies After $30 Million Buy",
-   "link": "https://unchainedcrypto.com/strive-climbs-to-no-2-among-public-bitcoin-treasury-companies-after-30-million-buy/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:45:57 +0000"
+   "titel": "Sector Update: Financial Stocks Decline Monday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-monday-185701845.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:57:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
-   "link": "https://www.cryptoprowl.com/releases/musk-reassures-bitcoin-holders-as-tesla-and-spacex-end-merger-talks-8263?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:40:00 +0000"
+   "titel": "Trump Media hit with margin call on bitcoin-backed loan",
+   "link": "https://finance.yahoo.com/video/trump-media-hit-margin-call-183000046.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-   "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:25:06 +0000"
+   "titel": "BitFuFu Boosts Bitcoin Holdings 24% After Pausing Sales on Lower Prices",
+   "link": "https://www.cryptoprowl.com/releases/bitfufu-boosts-bitcoin-holdings-24-after-pausing-sales-on-lower-prices-8265?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/crypto-market-today-dec-6-crypto-rallies-as-openai-and-anthropic-calm-security-fears/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:15:02 +0000"
+   "titel": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+   "link": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:26:40 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off",
-   "link": "https://www.cryptoprowl.com/releases/strive-buys-346m-in-bitcoin-despite-ai-fears-and-market-sell-off-8262?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:08:00 +0000"
+   "titel": "TeraWulf Sinks 6% as AI Selloff Deepens and Neocloud Spending Forecast Is Cut 40%",
+   "link": "https://www.tikr.com/blog/terawulf-sinks-6-as-ai-selloff-deepens-and-neocloud-spending-forecast-is-cut-40?ref=yahoofinance&amp;tlnk=yf-261207-jx2v8xc4&amp;.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:23:52 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase Soars 7%, Circle Up 5% as Bitcoin Rebounds: Musk Sees “Plenty of Time for Bitcoin”",
-   "link": "https://www.tikr.com/blog/coinbase-soars-7-circle-up-5-as-bitcoin-rebounds-musk-sees-plenty-of-time-for-bitcoin?ref=yahoofinance&amp;tlnk=yf-261207-j4c974r9&amp;.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 16:00:02 +0000"
+   "titel": "Nestle probes possible cybersecurity incident amid ransom demand",
+   "link": "https://finance.yahoo.com/technology/articles/nestle-probes-possible-cybersecurity-incident-181956271.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:19:56 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Before the bell: Crypto has a new night owl friend",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-has-a-new-night-owl-friend?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 15:57:09 +0000"
+   "titel": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:16:03 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
-   "link": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 15:07:11 +0000"
+   "titel": "Nearly $42 Million Exits Tornado Cash as Ethereum Foundation Calls Its BN254 Cryptography ‘Insecure’",
+   "link": "https://unchainedcrypto.com/nearly-42-million-exits-tornado-cash-as-ethereum-foundation-calls-its-bn254-cryptography-insecure/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:15:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Major Ether treasury slips 2 places on the Roundtable 100",
+   "link": "https://www.thestreet.com/crypto/markets/major-ether-treasury-slips-2-places-on-the-roundtable-100?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 18:11:29 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Every bitcoin bottom signal is flashing at once: Here’s the data",
+   "link": "https://finance.yahoo.com/video/every-bitcoin-bottom-signal-is-flashing-at-once-heres-the-data-172124021.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 17:14:30 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "A Bitcoin Treasury Company Just Sold 805 BTC at a Loss. Who Could Be Next?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/a-bitcoin-treasury-company-just-sold-805-btc-at-a-loss-who-could-be-next/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 17:01:44 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Coinbase vs. Robinhood: Which Crypto Stock Has the Edge Ahead of 2027?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-vs-robinhood-crypto-stock-162900486.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 16:29:00 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "Bank of America Secures XRP Ledger Patent: Is a Blockchain Push Ahead?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bank-america-secures-xrp-ledger-142800016.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 14:28:00 +0000"
+   "titel": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/claude-ai-predicts-what-2000-xrp-could-be-worth-by-2030/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 17:17:11 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP",
+   "link": "https://www.ccn.com/news/crypto/ripple-ceo-heads-abu-dhabi-as-trader-calls-13-xrp-june/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 17:12:16 +0000"
   }
  ],
  "alarme": [],
@@ -1051,7 +1069,22 @@
   "coinbase soars 7%, circle up 5% as bitcoin rebounds: musk sees “plenty of time for bitcoin”",
   "before the bell: crypto has a new night owl friend",
   "bitcoin and banks face ai encryption threat: which assets are most at risk?",
-  "bank of america secures xrp ledger patent: is a blockchain push ahead?"
+  "bank of america secures xrp ledger patent: is a blockchain push ahead?",
+  "156-year-old bank warns quantum isn't bitcoin's only threat",
+  "sector update: financial stocks decline monday afternoon",
+  "trump media hit with margin call on bitcoin-backed loan",
+  "bitfufu boosts bitcoin holdings 24% after pausing sales on lower prices",
+  "how cz handled bitcoin's 37% crash as willy woo and kiyosaki ran for the exits",
+  "terawulf sinks 6% as ai selloff deepens and neocloud spending forecast is cut 40%",
+  "nestle probes possible cybersecurity incident amid ransom demand",
+  "tesla stock crashes as spacex merger talks end—what happens to their $1.4 billion in bitcoin?",
+  "nearly $42 million exits tornado cash as ethereum foundation calls its bn254 cryptography ‘insecure’",
+  "major ether treasury slips 2 places on the roundtable 100",
+  "every bitcoin bottom signal is flashing at once: here’s the data",
+  "a bitcoin treasury company just sold 805 btc at a loss. who could be next?",
+  "coinbase vs. robinhood: which crypto stock has the edge ahead of 2027?",
+  "claude ai predicts what 2,000 xrp could be worth by 2030",
+  "ripple ceo heads to abu dhabi as popular commentator eyes $13 xrp"
  ],
  "quellen": [
   "Binance"
