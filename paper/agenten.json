@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-07 13:23 UTC",
+ "erstellt": "2026-12-07 15:08 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -437,10 +437,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46883.28,
+   "preis": 46528.33,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.48,
-   "rsi": 50.9,
+   "abstand_ema200_prozent": -9.98,
+   "rsi": 47.6,
    "signale": []
   },
   {
@@ -455,10 +455,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1464.25,
+   "preis": 1451.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.62,
-   "rsi": 53.4,
+   "abstand_ema200_prozent": -5.33,
+   "rsi": 48.6,
    "signale": []
   },
   {
@@ -473,10 +473,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.56,
+   "preis": 60.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.32,
-   "rsi": 52.3,
+   "abstand_ema200_prozent": -6.22,
+   "rsi": 47.3,
    "signale": []
   },
   {
@@ -491,14 +491,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 449.92,
+   "preis": 448.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.44,
-   "rsi": 42.5,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -9.59,
+   "rsi": 40.9,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -512,10 +509,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7895,
+   "preis": 0.7816,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.82,
-   "rsi": 55.8,
+   "abstand_ema200_prozent": -6.64,
+   "rsi": 50.8,
    "signale": []
   },
   {
@@ -530,10 +527,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.13,
+   "preis": 0.1295,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.94,
-   "rsi": 56.0,
+   "abstand_ema200_prozent": -4.23,
+   "rsi": 53.3,
    "signale": []
   },
   {
@@ -548,10 +545,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04926,
+   "preis": 0.04892,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.03,
-   "rsi": 52.3,
+   "abstand_ema200_prozent": -6.56,
+   "rsi": 49.0,
    "signale": []
   },
   {
@@ -566,13 +563,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.643,
+   "preis": 5.608,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.99,
-   "rsi": 46.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -6.45,
+   "rsi": 43.1,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -586,13 +581,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.472,
+   "preis": 7.437,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.09,
-   "rsi": 42.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -9.35,
+   "rsi": 40.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -606,10 +599,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.8,
+   "preis": 34.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.57,
-   "rsi": 53.1,
+   "abstand_ema200_prozent": -8.99,
+   "rsi": 50.0,
    "signale": []
   },
   {
@@ -625,57 +618,81 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
-   "link": "https://beincrypto.com/microstrategy-bitcoin-lowest-price-since-2024/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 13:05:53 +0000"
+   "titel": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
+   "link": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:46:35 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Orion Digital Announces Monetization of Majority of Bitcoin ETF Holdings",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/orion-digital-announces-monetization-majority-130400100.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 13:04:00 +0000"
+   "titel": "Is the crypto crash a rare buying opportunity for Bitcoin right now?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-crash-rare-buying-opportunity-143238104.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:32:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-   "link": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:54:48 +0000"
+   "titel": "‘I Still Do Not Believe Bitcoin Is Worth Anywhere Near $40,000. Or Even $1,000,’ Says Michael Burry. Strategy Lost 55% in a Month. Here’s What’s Left of a 65-Year-Old’s $100,000",
+   "link": "https://247wallst.com/investing/2026/12/07/i-still-do-not-believe-bitcoin-is-worth-anywhere-near-40000-or-even-1000-says-michael-burry-strategy-lost-55-in-a-month-heres-whats-left-of-a-65-year-olds-100000/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:24:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Deutsche Bank explains why quantum computing isn’t Bitcoin’s only problem",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/deutsche-bank-explains-why-quantum-124822466.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:48:22 +0000"
+   "titel": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:18:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Lil Pump Sees Path to $200K Bitcoin as AI Fears Fuel Call for Quantum Upgrade",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-200k-lil-pump-quantum-upgrade-bitwise-million/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:17:16 +0000"
+   "titel": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion",
+   "link": "https://www.cryptoprowl.com/releases/strategy-buys-bitcoin-as-unrealized-losses-hit-24-billion-8255?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:12:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund",
-   "link": "https://unchainedcrypto.com/binance-puts-10-million-into-post-quantum-grants-after-okxs-call-for-an-industry-fund/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:15:58 +0000"
+   "titel": "Best AI Trading Bots for 2027: What Traders Should Know",
+   "link": "https://beincrypto.com/best-ai-trading-bots-2027/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:08:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin 'Shockwaves' Spark Cryptocurrency Implosion",
-   "link": "https://finance.yahoo.com/m/417106d2-323a-30fa-8b4f-0aa349ceba35/bitcoin-%27shockwaves%27-spark.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:12:56 +0000"
+   "titel": "Binance Moves $11 Billion Of Bitcoin To New Wallets",
+   "link": "https://www.cryptoprowl.com/releases/binance-moves-11-billion-of-bitcoin-to-new-wallets-8251?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:02:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "European stocks edge higher after falls for Asian tech",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 12:04:57 +0000"
+   "titel": "As bitcoin prices steady, could AI threaten the crypto asset's cryptography?",
+   "link": "https://finance.yahoo.com/video/as-bitcoin-prices-steady-could-ai-threaten-the-crypto-assets-cryptography-140054675.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:00:54 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "3 Reasons the Crypto Pain Isn’t Over Yet as Bitcoin Price Rises",
-   "link": "https://finance.yahoo.com/m/63ee40fe-570b-3c59-b247-a797dcc27f4f/3-reasons-the-crypto-pain.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 11:11:00 +0000"
+   "titel": "Bitmine Backs OpenZeppelin Push to Bring Bank Deposits and Money Market Funds to Ethereum",
+   "link": "https://www.cryptoprowl.com/releases/bitmine-backs-openzeppelin-push-to-bring-bank-deposits-and-money-market-funds-to-ethereum-8259?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:39:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitmine Purchases More Ethereum Despite Volatility",
+   "link": "https://www.cryptoprowl.com/releases/bitmine-purchases-more-ethereum-despite-volatility-8256?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:20:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "BNY Expands Digital Asset Capabilities: Can It Boost Revenues?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bny-expands-digital-asset-capabilities-132300136.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 13:23:00 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Bitcoin slips below $47,000 as quantum computing risk lingers",
+   "link": "https://finance.yahoo.com/markets/crypto/article/bitcoin-slips-below-47000-as-computing-risk-lingers-145643902.html?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 17:50:18 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000?",
+   "link": "https://www.ccn.com/news/sponsored/solanas-fall-2000-target-seven-european-edge-out-solana-volume/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 14:17:16 +0000"
   }
  ],
  "alarme": [],
@@ -822,7 +839,20 @@
   "binance puts $10 million into post-quantum grants after okx’s call for an industry fund",
   "bitcoin 'shockwaves' spark cryptocurrency implosion",
   "european stocks edge higher after falls for asian tech",
-  "3 reasons the crypto pain isn’t over yet as bitcoin price rises"
+  "3 reasons the crypto pain isn’t over yet as bitcoin price rises",
+  "jamie dimon warns of '10 times more errors' as companies race to counter ai threats",
+  "is the crypto crash a rare buying opportunity for bitcoin right now?",
+  "‘i still do not believe bitcoin is worth anywhere near $40,000. or even $1,000,’ says michael burry. strategy lost 55% i",
+  "exchange-traded funds, equity futures lower pre-bell monday as delayed nvidia filing adds to ai concerns",
+  "strategy buys bitcoin as unrealized losses hit $24 billion",
+  "best ai trading bots for 2027: what traders should know",
+  "binance moves $11 billion of bitcoin to new wallets",
+  "as bitcoin prices steady, could ai threaten the crypto asset's cryptography?",
+  "bitmine backs openzeppelin push to bring bank deposits and money market funds to ethereum",
+  "bitmine purchases more ethereum despite volatility",
+  "bny expands digital asset capabilities: can it boost revenues?",
+  "bitcoin slips below $47,000 as quantum computing risk lingers",
+  "solana falls 47% as seven european markets edge past us in volume — can sol still hit $2,000?"
  ],
  "quellen": [
   "Binance"

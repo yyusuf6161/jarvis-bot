@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-07 13:23 UTC
+JARVIS-AGENTEN · 2026-12-07 15:08 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -65,34 +65,38 @@ OFFENE TRADES (11)
     Budget: 139.562819 Stück, Einsatz 111.55 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,883  Trend abwärts  EMA200  -9.48 %  RSI 50.9  
+  BTC   1h        46,528  Trend abwärts  EMA200  -9.98 %  RSI 47.6  
   BTC   4h        47,599  Trend abwärts  EMA200 -23.24 %  RSI 45.5  
-  ETH   1h         1,464  Trend abwärts  EMA200  -4.62 %  RSI 53.4  
+  ETH   1h         1,452  Trend abwärts  EMA200  -5.33 %  RSI 48.6  
   ETH   4h         1,479  Trend abwärts  EMA200 -17.27 %  RSI 50.0  
-  SOL   1h         61.56  Trend abwärts  EMA200  -5.32 %  RSI 52.3  
+  SOL   1h         60.90  Trend abwärts  EMA200  -6.22 %  RSI 47.3  
   SOL   4h         62.23  Trend abwärts  EMA200 -17.17 %  RSI 49.0  
-  BNB   1h        449.92  Trend abwärts  EMA200  -9.44 %  RSI 42.5  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
+  BNB   1h        448.28  Trend abwärts  EMA200  -9.59 %  RSI 40.9  
   BNB   4h        456.83  Trend abwärts  EMA200 -20.62 %  RSI 42.5  
-  XRP   1h        0.7895  Trend abwärts  EMA200  -5.82 %  RSI 55.8  
+  XRP   1h        0.7816  Trend abwärts  EMA200  -6.64 %  RSI 50.8  
   XRP   4h        0.7993  Trend abwärts  EMA200 -18.23 %  RSI 50.1  
-  ADA   1h        0.1300  Trend abwärts  EMA200  -3.94 %  RSI 56.0  
+  ADA   1h        0.1295  Trend abwärts  EMA200  -4.23 %  RSI 53.3  
   ADA   4h        0.1308  Trend abwärts  EMA200 -16.11 %  RSI 50.0  
-  DOGE  1h        0.0493  Trend abwärts  EMA200  -6.03 %  RSI 52.3  
+  DOGE  1h        0.0489  Trend abwärts  EMA200  -6.56 %  RSI 49.0  
   DOGE  4h        0.0499  Trend abwärts  EMA200 -16.94 %  RSI 48.4  
-  AVAX  1h        5.6430  Trend abwärts  EMA200  -5.99 %  RSI 46.1  kreuzt EMA50
+  AVAX  1h        5.6080  Trend abwärts  EMA200  -6.45 %  RSI 43.1  
   AVAX  4h        5.7190  Trend abwärts  EMA200 -18.47 %  RSI 47.4  
-  LINK  1h        7.4720  Trend abwärts  EMA200  -9.09 %  RSI 42.7  kreuzt EMA50
+  LINK  1h        7.4370  Trend abwärts  EMA200  -9.35 %  RSI 40.6  
   LINK  4h        7.6090  Trend abwärts  EMA200 -18.37 %  RSI 42.1  
-  LTC   1h         34.80  Trend abwärts  EMA200  -8.57 %  RSI 53.1  
+  LTC   1h         34.58  Trend abwärts  EMA200  -8.99 %  RSI 50.0  
   LTC   4h         35.20  Trend abwärts  EMA200 -20.62 %  RSI 44.0  
 
-NEWS (9 neu)
-  BTC: MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024
-  BTC: Orion Digital Announces Monetization of Majority of Bitcoin ETF Holdings
-  BTC: 23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion
-  BTC: Deutsche Bank explains why quantum computing isn’t Bitcoin’s only problem
-  BTC: Lil Pump Sees Path to $200K Bitcoin as AI Fears Fuel Call for Quantum Upgrade
-  BTC: Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund
-  BTC: Bitcoin 'Shockwaves' Spark Cryptocurrency Implosion
-  BTC: European stocks edge higher after falls for Asian tech
-  ETH: 3 Reasons the Crypto Pain Isn’t Over Yet as Bitcoin Price Rises
+NEWS (13 neu)
+  BTC: Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats
+  BTC: Is the crypto crash a rare buying opportunity for Bitcoin right now?
+  BTC: ‘I Still Do Not Believe Bitcoin Is Worth Anywhere Near $40,000. Or Even $1,000,’ Says Michael Burry. Strategy Lost 55% in a Month. Here’s What’s Left of a 65-Year-Old’s $100,000
+  BTC: Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns
+  BTC: Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion
+  BTC: Best AI Trading Bots for 2027: What Traders Should Know
+  BTC: Binance Moves $11 Billion Of Bitcoin To New Wallets
+  BTC: As bitcoin prices steady, could AI threaten the crypto asset's cryptography?
+  ETH: Bitmine Backs OpenZeppelin Push to Bring Bank Deposits and Money Market Funds to Ethereum
+  ETH: Bitmine Purchases More Ethereum Despite Volatility
+  ETH: BNY Expands Digital Asset Capabilities: Can It Boost Revenues?
+  SOL: Bitcoin slips below $47,000 as quantum computing risk lingers
+  SOL: Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000?
