@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-07 10:22 UTC
+JARVIS-AGENTEN · 2026-12-07 12:02 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -7,78 +7,91 @@ KONTEN
   Lern-Spur Keltner              1,000.00 $
   Lern-Spur Momentum             1,000.00 $
 
-OFFENE TRADES (9)
+OFFENE TRADES (11)
   ETH 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 1,414 · Stop 1,575 · Ziel 1,173 · jetzt 1,490 (-0.47 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 3.2 % · Stop zuerst 32.3 % · offen 64.5 % · Ø -0.22 R → nahe am Münzwurf
+    Einstieg 1,414 · Stop 1,575 · Ziel 1,173 · jetzt 1,479 (-0.40 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 3.9 % · Stop zuerst 27.6 % · offen 68.6 % · Ø -0.13 R → nahe am Münzwurf
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.065668 Stück, Einsatz 92.88 $, Gebühren ca. 0.19 $
   ADA 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 0.1216 · Stop 0.1371 · Ziel 0.0984 · jetzt 0.1302 (-0.56 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 2.8 % · Stop zuerst 40.0 % · offen 57.2 % · Ø -0.30 R → eher gegen den Trade
+    Einstieg 0.1216 · Stop 0.1371 · Ziel 0.0984 · jetzt 0.1308 (-0.60 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 2.3 % · Stop zuerst 44.5 % · offen 53.2 % · Ø -0.36 R → eher gegen den Trade
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 683.735051 Stück, Einsatz 83.14 $, Gebühren ca. 0.17 $
   DOGE 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 0.0470 · Stop 0.0531 · Ziel 0.0380 · jetzt 0.0500 (-0.49 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 2.8 % · Stop zuerst 33.9 % · offen 63.3 % · Ø -0.27 R → eher gegen den Trade
+    Einstieg 0.0470 · Stop 0.0531 · Ziel 0.0380 · jetzt 0.0499 (-0.47 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 3.4 % · Stop zuerst 31.2 % · offen 65.3 % · Ø -0.23 R → nahe am Münzwurf
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 1751.869816 Stück, Einsatz 82.41 $, Gebühren ca. 0.16 $
   AVAX 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 5.4420 · Stop 6.0757 · Ziel 4.4914 · jetzt 5.7830 (-0.54 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 4.4 % · Stop zuerst 44.7 % · offen 50.9 % · Ø -0.29 R → eher gegen den Trade
+    Einstieg 5.4420 · Stop 6.0757 · Ziel 4.4914 · jetzt 5.7190 (-0.44 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 5.3 % · Stop zuerst 35.5 % · offen 59.2 % · Ø -0.15 R → nahe am Münzwurf
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 16.678714 Stück, Einsatz 90.77 $, Gebühren ca. 0.18 $
   LINK 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 7.5620 · Stop 8.3966 · Ziel 6.3101 · jetzt 7.6380 (-0.09 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 11.6 % · Stop zuerst 16.4 % · offen 72.0 % · Ø +0.20 R → nahe am Münzwurf
+    Einstieg 7.5620 · Stop 8.3966 · Ziel 6.3101 · jetzt 7.6090 (-0.06 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 12.5 % · Stop zuerst 14.8 % · offen 72.7 % · Ø +0.23 R → nahe am Münzwurf
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 12.664947 Stück, Einsatz 95.77 $, Gebühren ca. 0.19 $
   LTC 4h VERKAUF · Lern-Spur Keltner
-    Einstieg 33.67 · Stop 37.51 · Ziel 27.91 · jetzt 35.17 (-0.39 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 5.6 % · Stop zuerst 25.3 % · offen 69.1 % · Ø -0.06 R → nahe am Münzwurf
+    Einstieg 33.67 · Stop 37.51 · Ziel 27.91 · jetzt 35.20 (-0.40 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 5.3 % · Stop zuerst 25.5 % · offen 69.2 % · Ø -0.08 R → nahe am Münzwurf
     Risiko: WARNUNG – Gesamtrisiko der Spur 6.3 % (Regel: max. 6.0 %); Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 2.752108 Stück, Einsatz 92.66 $, Gebühren ca. 0.19 $
   SOL 4h KAUF · Lern-Spur Momentum
-    Einstieg 61.43 · Stop 55.08 · Ziel 74.14 · jetzt 61.70 (+0.04 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 0.8 % · Stop zuerst 37.1 % · offen 62.1 % · Ø -0.35 R → eher gegen den Trade
+    Einstieg 61.43 · Stop 55.08 · Ziel 74.14 · jetzt 62.23 (+0.13 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.1 % · Stop zuerst 32.3 % · offen 66.5 % · Ø -0.27 R → eher gegen den Trade
     Risiko: OK – alle Regeln eingehalten
     Budget: 1.57402 Stück, Einsatz 96.69 $, Gebühren ca. 0.19 $
   ADA 4h KAUF · Lern-Spur Momentum
-    Einstieg 0.1290 · Stop 0.1163 · Ziel 0.1544 · jetzt 0.1302 (+0.09 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.8 % · Stop zuerst 40.5 % · offen 57.7 % · Ø -0.31 R → eher gegen den Trade
+    Einstieg 0.1290 · Stop 0.1163 · Ziel 0.1544 · jetzt 0.1308 (+0.14 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 2.5 % · Stop zuerst 36.9 % · offen 60.7 % · Ø -0.25 R → eher gegen den Trade
     Risiko: OK – alle Regeln eingehalten
     Budget: 787.61397 Stück, Einsatz 101.60 $, Gebühren ca. 0.20 $
   DOGE 4h KAUF · Lern-Spur Momentum
-    Einstieg 0.0493 · Stop 0.0441 · Ziel 0.0599 · jetzt 0.0500 (+0.12 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.0 % · Stop zuerst 28.3 % · offen 70.7 % · Ø -0.19 R → nahe am Münzwurf
+    Einstieg 0.0493 · Stop 0.0441 · Ziel 0.0599 · jetzt 0.0499 (+0.10 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.0 % · Stop zuerst 30.6 % · offen 68.4 % · Ø -0.24 R → nahe am Münzwurf
     Risiko: OK – alle Regeln eingehalten
     Budget: 1895.167526 Stück, Einsatz 93.49 $, Gebühren ca. 0.19 $
+  BTC 4h KAUF · Lern-Spur Momentum
+    Einstieg 47,599 · Stop 42,655 · Ziel 57,488 · jetzt 47,599 (+0.00 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 0.1 % · Stop zuerst 29.8 % · offen 70.1 % · Ø -0.39 R → eher gegen den Trade
+    Risiko: OK – alle Regeln eingehalten
+    Budget: 0.002023 Stück, Einsatz 96.27 $, Gebühren ca. 0.19 $
+  XRP 4h KAUF · Lern-Spur Momentum
+    Einstieg 0.7993 · Stop 0.7276 · Ziel 0.9426 · jetzt 0.7993 (+0.00 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 0.9 % · Stop zuerst 43.3 % · offen 55.8 % · Ø -0.42 R → eher gegen den Trade
+    Risiko: OK – alle Regeln eingehalten
+    Budget: 139.562819 Stück, Einsatz 111.55 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        48,092  Trend abwärts  EMA200  -7.39 %  RSI 63.6  
-  BTC   4h        47,879  Trend abwärts  EMA200 -22.94 %  RSI 46.5  
-  ETH   1h         1,504  Trend abwärts  EMA200  -2.17 %  RSI 72.0  überkauft (RSI > 70)
-  ETH   4h         1,490  Trend abwärts  EMA200 -16.80 %  RSI 51.3  
-  SOL   1h         62.80  Trend abwärts  EMA200  -3.55 %  RSI 63.5  
-  SOL   4h         61.70  Trend abwärts  EMA200 -18.00 %  RSI 47.3  
-  BNB   1h        463.74  Trend abwärts  EMA200  -6.90 %  RSI 59.1  
-  BNB   4h        462.75  Trend abwärts  EMA200 -19.77 %  RSI 44.8  
-  XRP   1h        0.8107  Trend abwärts  EMA200  -3.44 %  RSI 71.8  überkauft (RSI > 70)
-  XRP   4h        0.7893  Trend abwärts  EMA200 -19.34 %  RSI 47.1  
-  ADA   1h        0.1317  Trend abwärts  EMA200  -2.79 %  RSI 65.3  
-  ADA   4h        0.1302  Trend abwärts  EMA200 -16.63 %  RSI 48.9  
-  DOGE  1h        0.0504  Trend abwärts  EMA200  -4.06 %  RSI 64.4  
-  DOGE  4h        0.0500  Trend abwärts  EMA200 -16.85 %  RSI 48.8  
-  AVAX  1h        5.7840  Trend abwärts  EMA200  -3.78 %  RSI 61.5  
-  AVAX  4h        5.7830  Trend abwärts  EMA200 -17.68 %  RSI 49.7  
-  LINK  1h        7.7020  Trend abwärts  EMA200  -6.52 %  RSI 60.0  
-  LINK  4h        7.6380  Trend abwärts  EMA200 -18.18 %  RSI 42.8  
-  LTC   1h         35.08  Trend abwärts  EMA200  -8.07 %  RSI 59.2  
-  LTC   4h         35.17  Trend abwärts  EMA200 -20.82 %  RSI 43.8  
+  BTC   1h        47,599  Trend abwärts  EMA200  -8.18 %  RSI 58.2  
+  BTC   4h        47,599  Trend abwärts  EMA200 -23.24 %  RSI 45.5  
+  ETH   1h         1,479  Trend abwärts  EMA200  -3.69 %  RSI 59.8  
+  ETH   4h         1,479  Trend abwärts  EMA200 -17.27 %  RSI 50.0  
+  SOL   1h         62.23  Trend abwärts  EMA200  -4.34 %  RSI 58.1  
+  SOL   4h         62.23  Trend abwärts  EMA200 -17.17 %  RSI 49.0  
+  BNB   1h        456.83  Trend abwärts  EMA200  -8.13 %  RSI 50.0  
+  BNB   4h        456.83  Trend abwärts  EMA200 -20.62 %  RSI 42.5  
+  XRP   1h        0.7993  Trend abwärts  EMA200  -4.71 %  RSI 62.7  
+  XRP   4h        0.7993  Trend abwärts  EMA200 -18.23 %  RSI 50.1  
+  ADA   1h        0.1308  Trend abwärts  EMA200  -3.39 %  RSI 60.3  
+  ADA   4h        0.1308  Trend abwärts  EMA200 -16.11 %  RSI 50.0  
+  DOGE  1h        0.0499  Trend abwärts  EMA200  -4.92 %  RSI 58.6  
+  DOGE  4h        0.0499  Trend abwärts  EMA200 -16.94 %  RSI 48.4  
+  AVAX  1h        5.7190  Trend abwärts  EMA200  -4.78 %  RSI 53.8  
+  AVAX  4h        5.7190  Trend abwärts  EMA200 -18.47 %  RSI 47.4  
+  LINK  1h        7.6090  Trend abwärts  EMA200  -7.51 %  RSI 52.1  
+  LINK  4h        7.6090  Trend abwärts  EMA200 -18.37 %  RSI 42.1  
+  LTC   1h         35.20  Trend abwärts  EMA200  -7.60 %  RSI 59.8  
+  LTC   4h         35.20  Trend abwärts  EMA200 -20.62 %  RSI 44.0  
 
-NEWS (5 neu)
-  BTC: Stock market today: Dow, S&amp;P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes
-  BTC: DDC Enterprise: 3 Key Takeaways for Long-Term Investors
-  BTC: Bitcoin’s 66% Drop Marks Its Deepest Bear Market on Record After Adjusting for Volatility
-  BTC: Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings
-  SOL: Solana: 3 Key Takeaways for Long-Term Investors
+NEWS (8 neu)
+  BTC: Stock market today: Dow, S&amp;P 500, Nasdaq futures mixed ahead of busy week, bitcoin stabilizes
+  BTC: Bitcoin Rebounds, but Its Exposed Wallets Pose a Years-Long Overhang
+  BTC: UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan
+  BTC: Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens
+  BTC: Why Did Robinhood Stock Fall?
+  BTC: Why Did Coinbase Stock Fall On Friday?
+  BTC: Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends
+  BTC: Deep Bitcoin Crashes Kept Falling 11 Of 13 Times
