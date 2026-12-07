@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-07 04:15 UTC",
+ "erstellt": "2026-12-07 06:17 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -361,11 +361,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47201.6,
+   "preis": 47833.78,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.52,
-   "rsi": 62.4,
-   "signale": []
+   "abstand_ema200_prozent": -8.15,
+   "rsi": 66.5,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "BTC",
@@ -379,11 +381,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1468.43,
+   "preis": 1485.64,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.63,
-   "rsi": 64.5,
-   "signale": []
+   "abstand_ema200_prozent": -3.44,
+   "rsi": 68.4,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ETH",
@@ -397,10 +401,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.43,
+   "preis": 61.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.93,
-   "rsi": 56.2,
+   "abstand_ema200_prozent": -5.86,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -415,10 +419,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 460.31,
+   "preis": 461.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.98,
-   "rsi": 58.8,
+   "abstand_ema200_prozent": -7.58,
+   "rsi": 59.9,
    "signale": []
   },
   {
@@ -433,10 +437,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7769,
+   "preis": 0.7831,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.77,
-   "rsi": 58.1,
+   "abstand_ema200_prozent": -6.9,
+   "rsi": 61.4,
    "signale": []
   },
   {
@@ -451,10 +455,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.129,
+   "preis": 0.1297,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.99,
-   "rsi": 58.1,
+   "abstand_ema200_prozent": -4.39,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -469,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04933,
+   "preis": 0.04972,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.31,
-   "rsi": 59.9,
+   "abstand_ema200_prozent": -5.46,
+   "rsi": 62.2,
    "signale": []
   },
   {
@@ -487,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.732,
+   "preis": 5.764,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.87,
-   "rsi": 61.1,
+   "abstand_ema200_prozent": -4.26,
+   "rsi": 62.8,
    "signale": []
   },
   {
@@ -505,10 +509,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.618,
+   "preis": 7.65,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.93,
-   "rsi": 56.6,
+   "abstand_ema200_prozent": -7.4,
+   "rsi": 58.1,
    "signale": []
   },
   {
@@ -523,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.19,
+   "preis": 35.24,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.22,
-   "rsi": 63.5,
+   "abstand_ema200_prozent": -7.94,
+   "rsi": 62.4,
    "signale": []
   },
   {
@@ -542,45 +546,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:55:27 +0000"
+   "titel": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-fears-persist-michael-saylor-sees-companies-upgrading-win-says-secure-for-now-brian-armstrong-/cN5W4QRR9tZ?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 05:49:32 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
-   "link": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:29:04 +0000"
+   "titel": "Moody's Mark Zandi Warns of a “Serious Mistake” Ahead of an Expected Fed Hike",
+   "link": "https://beincrypto.com/mark-zandi-fed-pause-bitcoin-price/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 05:37:55 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week",
-   "link": "https://beincrypto.com/us-economic-events-bitcoin-recovery-this-week/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:27:11 +0000"
+   "titel": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges",
+   "link": "https://beincrypto.com/dormant-bitcoin-waking-up-exchanges/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 05:37:33 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis",
-   "link": "https://beincrypto.com/peter-schiff-bitcoin-not-a-crisis/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:15:00 +0000"
+   "titel": "Binance Moves 340,525 BTC to Fresh Addresses as Security Measures Ramp Up Fast",
+   "link": "https://beincrypto.com/binance-moves-btc-fresh-addresses-security/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 04:28:00 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Stocks drop as traders struggle to recover from latest tech-led losses",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:12:50 +0000"
+   "coin": "SOL",
+   "titel": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail",
+   "link": "https://beincrypto.com/kyle-samani-wallets-move-solana-trading-desks/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 04:19:06 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 03:10:32 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Larry Fink Called Bitcoin an ‘Asset of Fear’ a Year Ago. A 68-Year-Old Who Bought 1,000 Shares of BlackRock’s Bitcoin ETF on Day One Just Watched $71,000 Fall Back to What He Paid",
-   "link": "https://247wallst.com/investing/2026/12/06/larry-fink-called-bitcoin-an-asset-of-fear-a-year-ago-a-68-year-old-who-bought-1000-shares-of-blackrocks-bitcoin-etf-on-day-one-just-watched-71000-fall-back-to-what-he-paid/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 02:47:00 +0000"
+   "coin": "XRP",
+   "titel": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
+   "link": "https://beincrypto.com/bank-of-america-patent-xrp-ledger/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 05:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -693,7 +691,13 @@
   "even peter schiff says bitcoin slump is not a crisis",
   "stocks drop as traders struggle to recover from latest tech-led losses",
   "chamath palihapitiya bets against crypto as ai advances — burry points to nvda jitters and says bitcoin isn’t worth $1k",
-  "larry fink called bitcoin an ‘asset of fear’ a year ago. a 68-year-old who bought 1,000 shares of blackrock’s bitcoin et"
+  "larry fink called bitcoin an ‘asset of fear’ a year ago. a 68-year-old who bought 1,000 shares of blackrock’s bitcoin et",
+  "michael saylor says bitcoin is ‘secure’ from quantum threats for now even as coinbase’s brian armstrong says companies t",
+  "moody's mark zandi warns of a “serious mistake” ahead of an expected fed hike",
+  "dormant bitcoin is waking up, but only 9.7% has reached exchanges",
+  "binance moves 340,525 btc to fresh addresses as security measures ramp up fast",
+  "forward industries chairman's “mega long” solana stance meets a $53m wallet trail",
+  "a wall street giant just wrote the xrp ledger into a formal patent claim"
  ],
  "quellen": [
   "Binance"
