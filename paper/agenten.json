@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-07 22:02 UTC",
+ "erstellt": "2026-12-07 23:09 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47688.08,
+   "preis": 47696.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.24,
-   "rsi": 57.4,
+   "abstand_ema200_prozent": -7.16,
+   "rsi": 57.5,
    "signale": []
   },
   {
@@ -650,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1451.49,
+   "preis": 1453.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.02,
-   "rsi": 48.4,
+   "abstand_ema200_prozent": -4.84,
+   "rsi": 49.3,
    "signale": []
   },
   {
@@ -668,10 +668,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.33,
+   "preis": 59.22,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.16,
-   "rsi": 37.5,
+   "abstand_ema200_prozent": -8.25,
+   "rsi": 36.7,
    "signale": []
   },
   {
@@ -686,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 451.3,
+   "preis": 450.97,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.43,
-   "rsi": 46.3,
+   "abstand_ema200_prozent": -8.42,
+   "rsi": 45.8,
    "signale": []
   },
   {
@@ -704,10 +704,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7907,
+   "preis": 0.7931,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.2,
-   "rsi": 53.9,
+   "abstand_ema200_prozent": -4.87,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -722,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1307,
+   "preis": 0.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.07,
-   "rsi": 58.3,
+   "abstand_ema200_prozent": -3.56,
+   "rsi": 54.0,
    "signale": []
   },
   {
@@ -740,10 +740,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04912,
+   "preis": 0.04896,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.77,
-   "rsi": 51.1,
+   "abstand_ema200_prozent": -6.02,
+   "rsi": 49.1,
    "signale": []
   },
   {
@@ -758,10 +758,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.646,
+   "preis": 5.631,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.43,
-   "rsi": 48.4,
+   "abstand_ema200_prozent": -5.63,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -776,10 +776,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.49,
+   "preis": 7.454,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.15,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -8.51,
+   "rsi": 43.9,
    "signale": []
   },
   {
@@ -794,10 +794,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.94,
+   "preis": 35.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.52,
-   "rsi": 54.4,
+   "abstand_ema200_prozent": -6.98,
+   "rsi": 57.0,
    "signale": []
   },
   {
@@ -813,33 +813,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push",
-   "link": "https://www.cryptoprowl.com/releases/empery-digital-sells-all-its-bitcoin-to-fund-ai-data-center-push-8267?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 21:36:00 +0000"
+   "titel": "Binance Chief Calls the Bitcoin Quantum Panic Nothing but Unfounded Rumors",
+   "link": "https://beincrypto.com/binance-richard-teng-bitcoin-quantum-rumors/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 22:56:58 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "How major US stock indexes fared Monday 12/7/2026",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 21:26:55 +0000"
+   "titel": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
+   "link": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 22:50:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Retreat Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205632437.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 20:56:32 +0000"
+   "titel": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 22:31:03 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Quantum Fears Sent BTC to Two-Year Low; Why ZCash Is ‘Best Performing’ in 2026",
-   "link": "https://finance.yahoo.com/video/quantum-fears-sent-btc-two-203920738.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 20:39:20 +0000"
+   "titel": "Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil",
+   "link": "https://beincrypto.com/robert-kiyosaki-crypto-sale-espresso-protection/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 22:14:56 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over",
-   "link": "https://finance.yahoo.com/m/63ee40fe-570b-3c59-b247-a797dcc27f4f/3-reasons-bitcoin%E2%80%99s-rise.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 18:18:00 +0000"
+   "coin": "BTC",
+   "titel": "Bitcoin leaves Wall Street's $2 trillion party early",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-leaves-wall-streets-2-trillion-party-early?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 22:00:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Binance Founder CZ Adds BTC Daily Amid Market Dip",
+   "link": "https://www.cryptoprowl.com/releases/binance-founder-cz-adds-btc-daily-amid-market-dip-8268?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 21:49:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "'ZDAY' ETF Built For This Security Moment: Hougan",
+   "link": "https://finance.yahoo.com/video/zday-etf-built-security-moment-214631382.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 21:46:31 +0000"
   }
  ],
  "alarme": [],
@@ -1040,7 +1052,14 @@
   "how major us stock indexes fared monday 12/7/2026",
   "sector update: financial stocks retreat late afternoon",
   "quantum fears sent btc to two-year low; why zcash is ‘best performing’ in 2026",
-  "3 reasons bitcoin’s rise doesn’t mean the crypto pain is over"
+  "3 reasons bitcoin’s rise doesn’t mean the crypto pain is over",
+  "binance chief calls the bitcoin quantum panic nothing but unfounded rumors",
+  "publicly listed company trims bitcoin exposure to repay coinbase",
+  "bitcoin og who called craig wright a fraud moves $714 million as dormant btc awakens",
+  "robert kiyosaki welcomes the crypto shield but sticks with gold and oil",
+  "bitcoin leaves wall street's $2 trillion party early",
+  "binance founder cz adds btc daily amid market dip",
+  "'zday' etf built for this security moment: hougan"
  ],
  "quellen": [
   "Binance"
