@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-07 01:13 UTC",
+ "erstellt": "2026-12-07 03:01 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -247,10 +247,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46201.72,
+   "preis": 47248.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.7,
-   "rsi": 55.5,
+   "abstand_ema200_prozent": -9.52,
+   "rsi": 62.9,
    "signale": []
   },
   {
@@ -265,11 +265,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1431.62,
+   "preis": 1470.38,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.16,
-   "rsi": 55.1,
-   "signale": []
+   "abstand_ema200_prozent": -4.55,
+   "rsi": 65.3,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ETH",
@@ -283,10 +285,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.79,
+   "preis": 61.72,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.08,
-   "rsi": 53.1,
+   "abstand_ema200_prozent": -5.55,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -301,10 +303,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 458.06,
+   "preis": 462.98,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.65,
-   "rsi": 58.2,
+   "abstand_ema200_prozent": -7.52,
+   "rsi": 62.5,
    "signale": []
   },
   {
@@ -319,10 +321,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7691,
+   "preis": 0.7803,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.91,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": -7.44,
+   "rsi": 60.6,
    "signale": []
   },
   {
@@ -337,10 +339,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1284,
+   "preis": 0.1299,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.57,
-   "rsi": 57.5,
+   "abstand_ema200_prozent": -4.37,
+   "rsi": 62.1,
    "signale": []
   },
   {
@@ -355,10 +357,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04889,
+   "preis": 0.0498,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.32,
-   "rsi": 58.9,
+   "abstand_ema200_prozent": -5.47,
+   "rsi": 64.5,
    "signale": []
   },
   {
@@ -373,10 +375,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.656,
+   "preis": 5.755,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.27,
-   "rsi": 56.5,
+   "abstand_ema200_prozent": -4.54,
+   "rsi": 63.7,
    "signale": []
   },
   {
@@ -391,11 +393,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.516,
+   "preis": 7.644,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.38,
-   "rsi": 51.1,
-   "signale": []
+   "abstand_ema200_prozent": -7.69,
+   "rsi": 58.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -409,10 +413,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.02,
+   "preis": 35.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.89,
-   "rsi": 64.1,
+   "abstand_ema200_prozent": -7.69,
+   "rsi": 67.1,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -430,15 +434,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
-   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 01:05:22 +0000"
+   "titel": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+   "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 02:53:42 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 00:56:35 +0000"
+   "titel": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 02:36:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next?",
+   "link": "https://beincrypto.com/bitcoin-breaks-cathie-wood-bottom-call/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 01:30:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 01:02:11 +0000"
   }
  ],
  "alarme": [],
@@ -540,7 +556,11 @@
   "dow jones futures rise with nvidia in focus. 23-hour trading begins tonight.",
   "crypto market today, dec. 6: crypto rally as openai and anthropic calm crypto security fears",
   "dow jones futures fall with nvidia in focus. 23-hour trading begins tonight.",
-  "bitcoin rises to $46.5k after encryption fears spark crypto crash"
+  "bitcoin rises to $46.5k after encryption fears spark crypto crash",
+  "dow jones futures fall as 23-hour stock market trading begins; nvidia in focus",
+  "cathie wood believes bitcoin could resume its rally, but this tesla critic warns againts buying the dip",
+  "bitcoin breaks below cathie wood's bottom call: is a $20,000 low next?",
+  "vara kept its iren bet. can the bitcoin miner’s ai cloud pivot pay off?"
  ],
  "quellen": [
   "Binance"
