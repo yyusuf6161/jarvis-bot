@@ -121,7 +121,8 @@ def offene_trades():
     quellen = [("Haupt-Spur", lesen(os.path.join(PAPER, "stand.json"), {})),
                ("Kauf-Spur", lesen(os.path.join(PAPER, "stand_kauf.json"), {}))]
     for name, stand in (lesen(os.path.join(PAPER, "lernspuren_stand.json"), {}).get("spuren") or {}).items():
-        quellen.append(("Lern-Spur " + name.split(" ")[0], stand))
+        # voller Name: zwei Spuren koennen mit demselben Wort anfangen (z. B. zweimal "Keltner")
+        quellen.append(("Lern-Spur " + name, stand))
     for spur, stand in quellen:
         if not stand:
             continue

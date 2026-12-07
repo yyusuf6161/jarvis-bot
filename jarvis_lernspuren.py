@@ -21,6 +21,18 @@ SPUREN_DATEI = os.path.join(ORDNER, "lernspuren.json")
 STAND_DATEI = os.path.join(ORDNER, "paper", "lernspuren_stand.json")
 STARTKONTO = 1000.0
 RISIKO_PROZENT = 1.0
+# Gleiche Grenzen wie der Risiko-Manager in jarvis_agenten.py (REGELN):
+MAX_OFFEN = 6                 # hoechstens so viele offene Trades pro Spur
+MAX_GESAMTRISIKO_PROZENT = 6.0  # alle offenen Trades zusammen hoechstens so viel % vom Konto
+
+
+def platz_fuer_neuen_trade(konto):
+    """True, wenn ein weiterer Trade die Grenzen der Spur nicht ueberschreitet."""
+    if len(konto["offen"]) >= MAX_OFFEN:
+        return False
+    neu = konto["konto"] * RISIKO_PROZENT / 100
+    schon = sum(t["risiko_usd"] for t in konto["offen"])
+    return (schon + neu) / konto["konto"] * 100 <= MAX_GESAMTRISIKO_PROZENT + 0.01
 
 
 def lesen(pfad, standard):
@@ -88,6 +100,8 @@ def neue_signale(konto, spur, coin, k, stand):
     v = spur["variante"]
     if len(k) < 260 or any(t["coin"] == coin for t in konto["offen"]):
         return
+    if not platz_fuer_neuen_trade(konto):
+        return  # Spur ist voll: erst wenn ein Trade zu ist, kommt ein neuer dazu
     s, tjr_stops = st.roh_signale(k, v["familie"], v["p"])
     i = len(k) - 1
     sig_id = f"{spur['id']}|{coin}|{k[i]['zeit']}"
