@@ -134,8 +134,18 @@ def marktdaten_holen(adressen):
 def rug_ok(adresse):
     """1 = RugCheck ok, 0 = Gefahr oder keine Antwort."""
     try:
+        return _rug_ok(adresse)
+    except Exception as e:  # ein komischer Coin darf nicht den ganzen Lauf abschiessen
+        print(f"RugCheck-Fehler bei {adresse}: {e}", flush=True)
+        return 0
+
+
+def _rug_ok(adresse):
+    try:
         r = hole_json(RUG_API.format(adresse))
     except Exception:
+        return 0
+    if not isinstance(r, dict):
         return 0
     lp_gesperrt = None
     for m in r.get("markets") or []:
@@ -149,8 +159,11 @@ def rug_ok(adresse):
     pool = set()
     for m in r.get("markets") or []:
         for feld in ("pubkey", "liquidityA", "liquidityB", "liquidityAAccount", "liquidityBAccount"):
-            if m.get(feld):
-                pool.add(m.get(feld))
+            wert = m.get(feld)
+            if isinstance(wert, dict):  # RugCheck liefert hier manchmal ein Objekt statt einer Adresse
+                wert = wert.get("pubkey") or wert.get("address") or wert.get("mint")
+            if isinstance(wert, str) and wert:
+                pool.add(wert)
     halter = [h for h in (r.get("topHolders") or [])
               if h.get("address") not in pool and h.get("owner") not in pool]
     if halter and sum(zahl(h.get("pct")) for h in halter[:10]) > MAX_TOP10_PROZENT:
