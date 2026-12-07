@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-07 20:59 UTC
+JARVIS-AGENTEN · 2026-12-07 22:02 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,36 +91,30 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,653  Trend abwärts  EMA200  -7.44 %  RSI 57.1  
+  BTC   1h        47,688  Trend abwärts  EMA200  -7.24 %  RSI 57.4  
   BTC   4h        47,653  Trend abwärts  EMA200 -22.82 %  RSI 45.7  
-  ETH   1h         1,455  Trend abwärts  EMA200  -4.90 %  RSI 49.8  
+  ETH   1h         1,451  Trend abwärts  EMA200  -5.02 %  RSI 48.4  
   ETH   4h         1,455  Trend abwärts  EMA200 -18.38 %  RSI 46.7  
-  SOL   1h         59.55  Trend abwärts  EMA200  -7.97 %  RSI 39.0  Bruch unter 20-Kerzen-Tief
+  SOL   1h         59.33  Trend abwärts  EMA200  -8.16 %  RSI 37.5  
   SOL   4h         59.55  Trend abwärts  EMA200 -20.47 %  RSI 41.2  
-  BNB   1h        451.38  Trend abwärts  EMA200  -8.57 %  RSI 46.4  
+  BNB   1h        451.30  Trend abwärts  EMA200  -8.43 %  RSI 46.3  
   BNB   4h        451.38  Trend abwärts  EMA200 -21.28 %  RSI 40.3  
-  XRP   1h        0.7890  Trend abwärts  EMA200  -5.50 %  RSI 53.4  
+  XRP   1h        0.7907  Trend abwärts  EMA200  -5.20 %  RSI 53.9  
   XRP   4h        0.7890  Trend abwärts  EMA200 -19.03 %  RSI 47.0  
-  ADA   1h        0.1293  Trend abwärts  EMA200  -4.17 %  RSI 51.7  
+  ADA   1h        0.1307  Trend abwärts  EMA200  -3.07 %  RSI 58.3  
   ADA   4h        0.1293  Trend abwärts  EMA200 -16.85 %  RSI 47.1  
-  DOGE  1h        0.0491  Trend abwärts  EMA200  -5.90 %  RSI 51.0  
+  DOGE  1h        0.0491  Trend abwärts  EMA200  -5.77 %  RSI 51.1  
   DOGE  4h        0.0491  Trend abwärts  EMA200 -17.96 %  RSI 45.6  
-  AVAX  1h        5.6370  Trend abwärts  EMA200  -5.69 %  RSI 47.3  
+  AVAX  1h        5.6460  Trend abwärts  EMA200  -5.43 %  RSI 48.4  
   AVAX  4h        5.6370  Trend abwärts  EMA200 -19.39 %  RSI 44.4  
-  LINK  1h        7.4710  Trend abwärts  EMA200  -8.54 %  RSI 45.0  
+  LINK  1h        7.4900  Trend abwärts  EMA200  -8.15 %  RSI 46.8  
   LINK  4h        7.4710  Trend abwärts  EMA200 -19.62 %  RSI 38.7  
-  LTC   1h         34.74  Trend abwärts  EMA200  -8.19 %  RSI 51.2  
+  LTC   1h         34.94  Trend abwärts  EMA200  -7.52 %  RSI 54.4  
   LTC   4h         34.74  Trend abwärts  EMA200 -21.38 %  RSI 41.3  
 
-NEWS (11 neu)
-  BTC: Hyperliquid Logs Its Biggest Revenue Week Ever
-  BTC: ‘Rich Dad Poor Dad’ author shares his lessons from crypto crash
-  BTC: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears
-  BTC: Why Bitcoin's Quantum Panic Could Be a Historic Buying Opportunity
-  BTC: Bitcoin's Quantum Panic Could Be a Historic Buying Opportunity: Fundstrat
-  BTC: Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year
-  BTC: Kraken takes another step closer to becoming a trust bank
-  BTC: Binance shifts Bitcoin after AI security warnings
-  ETH: Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP?
-  SOL: RoboStrategy investment principal says Solana opens his robotics fund to global investors
-  XRP: What Would XRP Be Worth Today at Its Previous Peak Market Cap?
+NEWS (5 neu)
+  BTC: Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push
+  BTC: How major US stock indexes fared Monday 12/7/2026
+  BTC: Sector Update: Financial Stocks Retreat Late Afternoon
+  BTC: Quantum Fears Sent BTC to Two-Year Low; Why ZCash Is ‘Best Performing’ in 2026
+  ETH: 3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over
