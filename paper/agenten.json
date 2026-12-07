@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-07 08:48 UTC",
+ "erstellt": "2026-12-07 10:22 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -361,10 +361,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47879.16,
+   "preis": 48091.56,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.92,
-   "rsi": 65.2,
+   "abstand_ema200_prozent": -7.39,
+   "rsi": 63.6,
    "signale": []
   },
   {
@@ -379,11 +379,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1489.59,
+   "preis": 1503.54,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.12,
-   "rsi": 69.2,
-   "signale": []
+   "abstand_ema200_prozent": -2.17,
+   "rsi": 72.0,
+   "signale": [
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "ETH",
@@ -397,10 +399,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.7,
+   "preis": 62.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.31,
-   "rsi": 57.0,
+   "abstand_ema200_prozent": -3.55,
+   "rsi": 63.5,
    "signale": []
   },
   {
@@ -415,10 +417,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 462.75,
+   "preis": 463.74,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.22,
-   "rsi": 60.3,
+   "abstand_ema200_prozent": -6.9,
+   "rsi": 59.1,
    "signale": []
   },
   {
@@ -433,11 +435,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7893,
+   "preis": 0.8107,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.06,
-   "rsi": 63.2,
-   "signale": []
+   "abstand_ema200_prozent": -3.44,
+   "rsi": 71.8,
+   "signale": [
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "XRP",
@@ -451,10 +455,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1302,
+   "preis": 0.1317,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.95,
-   "rsi": 60.8,
+   "abstand_ema200_prozent": -2.79,
+   "rsi": 65.3,
    "signale": []
   },
   {
@@ -469,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04998,
+   "preis": 0.05037,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.88,
-   "rsi": 63.3,
+   "abstand_ema200_prozent": -4.06,
+   "rsi": 64.4,
    "signale": []
   },
   {
@@ -487,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.783,
+   "preis": 5.784,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.87,
-   "rsi": 64.2,
+   "abstand_ema200_prozent": -3.78,
+   "rsi": 61.5,
    "signale": []
   },
   {
@@ -505,10 +509,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.638,
+   "preis": 7.702,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.41,
-   "rsi": 57.0,
+   "abstand_ema200_prozent": -6.52,
+   "rsi": 60.0,
    "signale": []
   },
   {
@@ -523,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.17,
+   "preis": 35.08,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.98,
-   "rsi": 61.2,
+   "abstand_ema200_prozent": -8.07,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -542,39 +546,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon",
-   "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retail-sees-10-soon/cN5WaVZR9tH?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 08:29:28 +0000"
+   "titel": "Stock market today: Dow, S&amp;P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 09:28:20 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform Warns of ‘Misinformation’",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903912/20-million-prediction-market-fight-erupts-over-satoshi-nakamoto-bitcoin-wallet-move-analytics-platform-warns-of-misinformation?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 07:35:06 +0000"
+   "titel": "DDC Enterprise: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/07/ddc-enterprise-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 09:19:52 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
-   "link": "https://stocktwits.com/news-articles/markets/equity/gold-prices-retreat-after-3-days-of-gains-on-fed-rate-hike-fears-peter-schiff-says-buy-before-prices-climb-higher/cN5Wey4R9t8?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 06:49:23 +0000"
+   "titel": "Bitcoin’s 66% Drop Marks Its Deepest Bear Market on Record After Adjusting for Volatility",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-deepest-bear-market-volatility-adjusted/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 09:15:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-eth-xrp-doge-rebound-vitalik-buterin-cryptography-survive-ai-citrini-y2k-hardware-play/cN5WeDfR9tF?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 06:47:46 +0000"
+   "titel": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
+   "link": "https://beincrypto.com/upbit-listing-starknet-sapien-price-impact/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 08:33:31 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows",
-   "link": "https://beincrypto.com/ethereum-etfs-record-outflow-streak-bitcoin/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 06:43:41 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "CleanSpark (CLSK) Stock Looks Fairly Valued After Its 64% Fall",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-stock-looks-fairly-060901400.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 06:09:01 +0000"
+   "coin": "SOL",
+   "titel": "Solana: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/07/solana-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "datum": "Mon, 07 Dec 2026 09:20:03 +0000"
   }
  ],
  "alarme": [],
@@ -699,7 +697,12 @@
   "gold prices retreat after 3 days of gains on fed rate hike fears: peter schiff says ‘buy’ before prices climb higher",
   "btc, eth, xrp, doge rebound: vitalik buterin says cryptography will survive ai — citrini eyes a y2k hardware play",
   "ethereum etfs outrun bitcoin in a record 10-week run of outflows",
-  "cleanspark (clsk) stock looks fairly valued after its 64% fall"
+  "cleanspark (clsk) stock looks fairly valued after its 64% fall",
+  "stock market today: dow, s&amp;p 500, nasdaq futures dip ahead of busy week, bitcoin stabilizes",
+  "ddc enterprise: 3 key takeaways for long-term investors",
+  "bitcoin’s 66% drop marks its deepest bear market on record after adjusting for volatility",
+  "upbit fuels quick gains in two altcoins with its latest listings",
+  "solana: 3 key takeaways for long-term investors"
  ],
  "quellen": [
   "Binance"
