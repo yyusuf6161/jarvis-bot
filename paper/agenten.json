@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 21:59 UTC",
+ "erstellt": "2026-12-08 23:02 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47505.28,
+   "preis": 47564.25,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.05,
-   "rsi": 53.4,
+   "abstand_ema200_prozent": -5.82,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -650,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1434.42,
+   "preis": 1435.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.99,
-   "rsi": 47.5,
+   "abstand_ema200_prozent": -4.86,
+   "rsi": 47.9,
    "signale": []
   },
   {
@@ -668,10 +668,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.93,
+   "preis": 60.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.74,
-   "rsi": 50.4,
+   "abstand_ema200_prozent": -5.48,
+   "rsi": 51.5,
    "signale": []
   },
   {
@@ -686,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.85,
+   "preis": 448.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.57,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -7.05,
+   "rsi": 52.0,
    "signale": []
   },
   {
@@ -704,10 +704,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7911,
+   "preis": 0.793,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.16,
-   "rsi": 49.8,
+   "abstand_ema200_prozent": -3.86,
+   "rsi": 51.6,
    "signale": []
   },
   {
@@ -722,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1294,
+   "preis": 0.1285,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.21,
-   "rsi": 51.0,
+   "abstand_ema200_prozent": -3.81,
+   "rsi": 44.2,
    "signale": []
   },
   {
@@ -740,11 +740,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04906,
+   "preis": 0.04878,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.59,
-   "rsi": 55.2,
-   "signale": []
+   "abstand_ema200_prozent": -5.04,
+   "rsi": 50.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -758,9 +760,9 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.714,
+   "preis": 5.715,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.34,
+   "abstand_ema200_prozent": -3.26,
    "rsi": 53.5,
    "signale": []
   },
@@ -776,10 +778,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.349,
+   "preis": 7.324,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.16,
-   "rsi": 42.2,
+   "abstand_ema200_prozent": -8.32,
+   "rsi": 40.3,
    "signale": []
   },
   {
@@ -794,10 +796,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.28,
+   "preis": 35.19,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.44,
-   "rsi": 48.9,
+   "abstand_ema200_prozent": -5.58,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -813,51 +815,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
-   "link": "https://www.fool.com/investing/2026/12/08/quantum-fears-are-rattling-bitcoin-is-it-a-buying-opportunity-or-a-warning-sign-heading-into-2027/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 21:50:01 +0000"
+   "titel": "Anthropic Limits Claude's Ability to Crack Cryptography",
+   "link": "https://www.cryptoprowl.com/releases/anthropic-limits-claudes-ability-to-crack-cryptography-8294?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 22:18:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Anthropic bans Claude from breaking cryptography",
-   "link": "https://www.thestreet.com/crypto/artificial-intelligence/anthropic-bans-claude-from-breaking-cryptography?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 21:36:49 +0000"
+   "titel": "Crypto founder warns an AI lab could grab Satoshi's Bitcoin first",
+   "link": "https://www.thestreet.com/crypto/markets/crypto-founder-warns-an-ai-lab-could-grab-satoshis-bitcoin-first?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 22:15:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 21:33:00 +0000"
+   "titel": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/has-bitcoin-ever-lost-money-3-years-after-a-65-crash/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 22:07:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
-   "link": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 21:15:00 +0000"
+   "titel": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
+   "link": "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:43:57 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Strive becomes the second-largest bitcoin holder",
-   "link": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 21:00:00 +0000"
+   "coin": "ETH",
+   "titel": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:54:43 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/ai-xrp-price-prediction-grok-predicts-xrps-price-if-bitcoin-reclaims-60000/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 20:53:28 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Rise Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-205129426.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 20:51:29 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 20:17:12 +0000"
+   "coin": "XRP",
+   "titel": "XRP Price Prediction: New Quantum-Resistant Signatures Could Push XRP Back to 90 Cents",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-quantum-resistant-174533462.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:45:33 +0000"
   }
  ],
  "alarme": [],
@@ -1155,7 +1145,13 @@
   "strive becomes the second-largest bitcoin holder",
   "ai xrp price prediction: grok predicts xrp’s price if bitcoin reclaims $60,000",
   "sector update: financial stocks rise late afternoon",
-  "is the market overestimating bitcoin’s quantum risk? claude ai answers anthony pompliano"
+  "is the market overestimating bitcoin’s quantum risk? claude ai answers anthony pompliano",
+  "anthropic limits claude's ability to crack cryptography",
+  "crypto founder warns an ai lab could grab satoshi's bitcoin first",
+  "has bitcoin ever lost money 3 years after a 65% crash?",
+  "nebius eyes q4 2027 breakeven, luxor estimates 25% haircut to btc hashrate, and ercot oks batch zero’s first 5 gw",
+  "eth, hype, btc, silver, nvda: most traded perps on decrypt",
+  "xrp price prediction: new quantum-resistant signatures could push xrp back to 90 cents"
  ],
  "quellen": [
   "Binance"
