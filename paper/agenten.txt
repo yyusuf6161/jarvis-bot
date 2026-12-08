@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 17:58 UTC
+JARVIS-AGENTEN · 2026-12-08 19:02 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,35 +91,33 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,286  Trend abwärts  EMA200  -8.69 %  RSI 36.3  Bruch unter 20-Kerzen-Tief
+  BTC   1h        47,630  Trend abwärts  EMA200  -5.92 %  RSI 55.3  kreuzt EMA50
   BTC   4h        46,372  Trend abwärts  EMA200 -24.03 %  RSI 40.7  
-  ETH   1h         1,409  Trend abwärts  EMA200  -6.87 %  RSI 34.1  Bruch unter 20-Kerzen-Tief
+  ETH   1h         1,440  Trend abwärts  EMA200  -4.74 %  RSI 49.6  
   ETH   4h         1,412  Trend abwärts  EMA200 -20.03 %  RSI 41.3  
-  SOL   1h         58.88  Trend abwärts  EMA200  -7.59 %  RSI 37.9  
+  SOL   1h         60.71  Trend abwärts  EMA200  -4.62 %  RSI 58.6  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
   SOL   4h         58.77  Trend abwärts  EMA200 -20.68 %  RSI 40.3  
-  BNB   1h        438.91  Trend abwärts  EMA200  -9.49 %  RSI 33.3  
+  BNB   1h        447.41  Trend abwärts  EMA200  -7.59 %  RSI 49.6  
   BNB   4h        437.35  Trend abwärts  EMA200 -22.90 %  RSI 34.2  
-  XRP   1h        0.7840  Trend abwärts  EMA200  -5.17 %  RSI 44.0  
+  XRP   1h        0.7983  Trend abwärts  EMA200  -3.37 %  RSI 56.5  
   XRP   4h        0.7849  Trend abwärts  EMA200 -18.70 %  RSI 45.9  
-  ADA   1h        0.1284  Trend abwärts  EMA200  -4.08 %  RSI 43.3  
+  ADA   1h        0.1294  Trend abwärts  EMA200  -3.28 %  RSI 51.0  
   ADA   4h        0.1285  Trend abwärts  EMA200 -16.79 %  RSI 45.6  
-  DOGE  1h        0.0481  Trend abwärts  EMA200  -6.68 %  RSI 38.9  
+  DOGE  1h        0.0490  Trend abwärts  EMA200  -4.87 %  RSI 53.8  kreuzt EMA50
   DOGE  4h        0.0480  Trend abwärts  EMA200 -19.06 %  RSI 42.1  
-  AVAX  1h        5.6410  Trend abwärts  EMA200  -4.70 %  RSI 44.6  
+  AVAX  1h        5.7310  Trend abwärts  EMA200  -3.12 %  RSI 55.9  
   AVAX  4h        5.6460  Trend abwärts  EMA200 -18.52 %  RSI 46.1  
-  LINK  1h        7.2830  Trend abwärts  EMA200  -9.28 %  RSI 33.5  Bruch unter 20-Kerzen-Tief
+  LINK  1h        7.3860  Trend abwärts  EMA200  -7.85 %  RSI 45.4  
   LINK  4h        7.3130  Trend abwärts  EMA200 -20.53 %  RSI 36.4  
-  LTC   1h         35.12  Trend abwärts  EMA200  -6.08 %  RSI 45.3  
+  LTC   1h         35.41  Trend abwärts  EMA200  -5.20 %  RSI 52.0  
   LTC   4h         35.11  Trend abwärts  EMA200 -19.75 %  RSI 44.7  
 
-NEWS (10 neu)
-  BTC: Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO
-  BTC: Bitcoin treasury companies sell holdings to repay debt and fund data centers
-  BTC: Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles
-  BTC: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense
-  BTC: Kevin O'Leary predicts Wall Street's next big crypto move
-  BTC: Some Bitcoin Investors Are Refusing to Sell Despite Massive Losses. Has Conviction Gone Too Far?
-  BTC: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal
-  BTC: Avengers of bitcoin assemble to tackle Quantum and AI Threat
-  ETH: A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem
-  XRP: SEC and CFTC to gain first Democrats in over a year
+NEWS (8 neu)
+  BTC: Sector Update: Financial Stocks Softer in Afternoon Trading
+  BTC: Wall Street Joins Race to Save Crypto From Existential AI Threat
+  BTC: Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses
+  BTC: SEC Plan Would Let Brokers Hold Non-Security Crypto, Outside SIPC’s Protection
+  BTC: Stocks Edge Higher as Tesla Continues Slide
+  BTC: SEC Proposes Tweaks for Brokers to Custody More Cryptoassets
+  BTC: CZ Says He Bought Bitcoin Daily Through the Crash. Here’s What the Investment Would Have Returned
+  ETH: BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee

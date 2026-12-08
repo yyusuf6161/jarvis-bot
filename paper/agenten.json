@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 17:58 UTC",
+ "erstellt": "2026-12-08 19:02 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,12 +632,12 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46286.42,
+   "preis": 47629.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.69,
-   "rsi": 36.3,
+   "abstand_ema200_prozent": -5.92,
+   "rsi": 55.3,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief"
+    "kreuzt EMA50"
    ]
   },
   {
@@ -652,13 +652,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1408.91,
+   "preis": 1439.68,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.87,
-   "rsi": 34.1,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -4.74,
+   "rsi": 49.6,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -672,11 +670,14 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.88,
+   "preis": 60.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.59,
-   "rsi": 37.9,
-   "signale": []
+   "abstand_ema200_prozent": -4.62,
+   "rsi": 58.6,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -690,10 +691,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 438.91,
+   "preis": 447.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.49,
-   "rsi": 33.3,
+   "abstand_ema200_prozent": -7.59,
+   "rsi": 49.6,
    "signale": []
   },
   {
@@ -708,10 +709,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.784,
+   "preis": 0.7983,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.17,
-   "rsi": 44.0,
+   "abstand_ema200_prozent": -3.37,
+   "rsi": 56.5,
    "signale": []
   },
   {
@@ -726,10 +727,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1284,
+   "preis": 0.1294,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.08,
-   "rsi": 43.3,
+   "abstand_ema200_prozent": -3.28,
+   "rsi": 51.0,
    "signale": []
   },
   {
@@ -744,11 +745,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04808,
+   "preis": 0.04896,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.68,
-   "rsi": 38.9,
-   "signale": []
+   "abstand_ema200_prozent": -4.87,
+   "rsi": 53.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -762,10 +765,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.641,
+   "preis": 5.731,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.7,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -3.12,
+   "rsi": 55.9,
    "signale": []
   },
   {
@@ -780,13 +783,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.283,
+   "preis": 7.386,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.28,
-   "rsi": 33.5,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -7.85,
+   "rsi": 45.4,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -800,10 +801,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.12,
+   "preis": 35.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.08,
-   "rsi": 45.3,
+   "abstand_ema200_prozent": -5.2,
+   "rsi": 52.0,
    "signale": []
   },
   {
@@ -819,63 +820,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO",
-   "link": "https://finance.yahoo.com/video/hacking-bitcoin-wont-even-require-quantum-computing-cloudflare-ceo-174230068.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 17:42:30 +0000"
+   "titel": "Sector Update: Financial Stocks Softer in Afternoon Trading",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-softer-afternoon-184931578.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 18:49:31 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin treasury companies sell holdings to repay debt and fund data centers",
-   "link": "https://finance.yahoo.com/video/bitcoin-treasury-companies-sell-holdings-173000476.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 17:30:00 +0000"
+   "titel": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/wall-street-joins-race-save-182420192.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 18:24:20 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles",
-   "link": "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 17:22:22 +0000"
+   "titel": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
+   "link": "https://finance.yahoo.com/markets/article/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 18:19:32 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
-   "link": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 17:01:42 +0000"
+   "titel": "SEC Plan Would Let Brokers Hold Non-Security Crypto, Outside SIPC’s Protection",
+   "link": "https://unchainedcrypto.com/sec-plan-would-let-brokers-hold-non-security-crypto-outside-sipcs-protection/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:55:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Kevin O'Leary predicts Wall Street's next big crypto move",
-   "link": "https://www.thestreet.com/crypto/markets/kevin-oleary-predicts-wall-streets-next-big-crypto-move?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 17:00:00 +0000"
+   "titel": "Stocks Edge Higher as Tesla Continues Slide",
+   "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:54:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Some Bitcoin Investors Are Refusing to Sell Despite Massive Losses. Has Conviction Gone Too Far?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-investors-refusing-sell-despite-165111373.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 16:51:11 +0000"
+   "titel": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
+   "link": "https://www.wealthmanagement.com/regulation-compliance/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:52:54 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
-   "link": "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 16:44:14 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
-   "link": "https://finance.yahoo.com/video/avengers-of-bitcoin-assemble-to-tackle-quantum-and-ai-threat-164316297.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 16:43:16 +0000"
+   "titel": "CZ Says He Bought Bitcoin Daily Through the Crash. Here’s What the Investment Would Have Returned",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/cz-says-he-bought-bitcoin-daily-through-the-crash-heres-what-the-investment-would-have-returned/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:47:11 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-   "link": "https://finance.yahoo.com/technology/ai/articles/crypto-wunderkind-raised-35m-a16z-164100991.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 16:41:00 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "SEC and CFTC to gain first Democrats in over a year",
-   "link": "http://videos.coindesk.com/previews/4SMYMCn4?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 16:23:02 +0000"
+   "titel": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bmnr-stock-hits-lowest-level-since-ethereum-treasury-pivot-retail-traders-turn-on-chairman-tom-lee/cN50UQHR9Hu?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 18:51:18 +0000"
   }
  ],
  "alarme": [],
@@ -1148,7 +1137,15 @@
   "sec opens path for broker-dealers to custody crypto with new financial rules proposal",
   "avengers of bitcoin assemble to tackle quantum and ai threat",
   "a crypto wunderkind raised $35m from a16z, thrive to solve ai’s fundamental cybersecurity problem",
-  "sec and cftc to gain first democrats in over a year"
+  "sec and cftc to gain first democrats in over a year",
+  "sector update: financial stocks softer in afternoon trading",
+  "wall street joins race to save crypto from existential ai threat",
+  "bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
+  "sec plan would let brokers hold non-security crypto, outside sipc’s protection",
+  "stocks edge higher as tesla continues slide",
+  "sec proposes tweaks for brokers to custody more cryptoassets",
+  "cz says he bought bitcoin daily through the crash. here’s what the investment would have returned",
+  "bmnr stock hits lowest level since ethereum treasury pivot: retail traders turn on chairman tom lee"
  ],
  "quellen": [
   "Binance"
