@@ -12,8 +12,8 @@
      "ziel": 1172.9891175013295,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     },
     {
      "coin": "ADAUSDT",
@@ -24,8 +24,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     },
     {
      "coin": "DOGEUSDT",
@@ -36,8 +36,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     },
     {
      "coin": "AVAXUSDT",
@@ -48,8 +48,8 @@
      "ziel": 4.491387115457593,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     },
     {
      "coin": "LINKUSDT",
@@ -60,8 +60,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     },
     {
      "coin": "LTCUSDT",
@@ -72,8 +72,8 @@
      "ziel": 27.908961665521502,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 20
+     "geprueft_bis": 1796716800000,
+     "kerzen": 21
     }
    ],
    "geschlossen": [
@@ -258,8 +258,8 @@
      "ziel": 74.13632093921188,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 7
+     "geprueft_bis": 1796716800000,
+     "kerzen": 8
     },
     {
      "coin": "ADAUSDT",
@@ -270,8 +270,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 7
+     "geprueft_bis": 1796716800000,
+     "kerzen": 8
     },
     {
      "coin": "DOGEUSDT",
@@ -282,8 +282,8 @@
      "ziel": 0.05988315676717683,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 7
+     "geprueft_bis": 1796716800000,
+     "kerzen": 8
     },
     {
      "coin": "BTCUSDT",
@@ -294,8 +294,8 @@
      "ziel": 57487.92613190406,
      "risiko_usd": 10.0,
      "eroeffnet": 1796630400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 5
+     "geprueft_bis": 1796716800000,
+     "kerzen": 6
     },
     {
      "coin": "XRPUSDT",
@@ -306,8 +306,8 @@
      "ziel": 0.9426046435071932,
      "risiko_usd": 10.0,
      "eroeffnet": 1796630400000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 5
+     "geprueft_bis": 1796716800000,
+     "kerzen": 6
     },
     {
      "coin": "ETHUSDT",
@@ -318,8 +318,8 @@
      "ziel": 1754.781737403251,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 4
+     "geprueft_bis": 1796716800000,
+     "kerzen": 5
     },
     {
      "coin": "BNBUSDT",
@@ -330,8 +330,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 4
+     "geprueft_bis": 1796716800000,
+     "kerzen": 5
     },
     {
      "coin": "AVAXUSDT",
@@ -342,8 +342,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 4
+     "geprueft_bis": 1796716800000,
+     "kerzen": 5
     },
     {
      "coin": "LINKUSDT",
@@ -354,8 +354,8 @@
      "ziel": 8.913279522068542,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 4
+     "geprueft_bis": 1796716800000,
+     "kerzen": 5
     },
     {
      "coin": "LTCUSDT",
@@ -366,8 +366,8 @@
      "ziel": 41.391321804461164,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1796702400000,
-     "kerzen": 4
+     "geprueft_bis": 1796716800000,
+     "kerzen": 5
     }
    ],
    "geschlossen": [],
