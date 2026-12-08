@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 09:10 UTC
+JARVIS-AGENTEN · 2026-12-08 11:02 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,30 +91,33 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,803  Trend abwärts  EMA200  -6.24 %  RSI 59.4  
+  BTC   1h        47,569  Trend abwärts  EMA200  -6.58 %  RSI 54.9  
   BTC   4h        47,614  Trend abwärts  EMA200 -22.36 %  RSI 46.3  
-  ETH   1h         1,447  Trend abwärts  EMA200  -4.77 %  RSI 49.2  
+  ETH   1h         1,451  Trend abwärts  EMA200  -4.43 %  RSI 51.4  kreuzt EMA50
   ETH   4h         1,442  Trend abwärts  EMA200 -18.63 %  RSI 45.2  
-  SOL   1h         59.89  Trend abwärts  EMA200  -6.51 %  RSI 48.4  
+  SOL   1h         60.06  Trend abwärts  EMA200  -6.13 %  RSI 50.6  
   SOL   4h         59.49  Trend abwärts  EMA200 -20.04 %  RSI 41.6  
-  BNB   1h        450.83  Trend abwärts  EMA200  -7.68 %  RSI 49.0  
+  BNB   1h        449.87  Trend abwärts  EMA200  -7.73 %  RSI 47.5  
   BNB   4h        449.30  Trend abwärts  EMA200 -21.13 %  RSI 39.5  
-  XRP   1h        0.7935  Trend abwärts  EMA200  -4.34 %  RSI 55.2  
+  XRP   1h        0.7962  Trend abwärts  EMA200  -3.94 %  RSI 57.5  
   XRP   4h        0.7910  Trend abwärts  EMA200 -18.34 %  RSI 47.9  
-  ADA   1h        0.1296  Trend abwärts  EMA200  -3.45 %  RSI 53.3  
+  ADA   1h        0.1297  Trend abwärts  EMA200  -3.31 %  RSI 54.0  
   ADA   4h        0.1291  Trend abwärts  EMA200 -16.59 %  RSI 46.8  
-  DOGE  1h        0.0492  Trend abwärts  EMA200  -4.93 %  RSI 56.4  kreuzt EMA50
+  DOGE  1h        0.0490  Trend abwärts  EMA200  -5.27 %  RSI 52.5  
   DOGE  4h        0.0488  Trend abwärts  EMA200 -18.07 %  RSI 44.9  
-  AVAX  1h        5.7320  Trend abwärts  EMA200  -3.43 %  RSI 61.3  Ausbruch über 20-Kerzen-Hoch
+  AVAX  1h        5.8050  Trend abwärts  EMA200  -2.15 %  RSI 68.1  Ausbruch über 20-Kerzen-Hoch
   AVAX  4h        5.6850  Trend abwärts  EMA200 -18.20 %  RSI 47.5  
-  LINK  1h        7.4750  Trend abwärts  EMA200  -7.47 %  RSI 50.8  
+  LINK  1h        7.5030  Trend abwärts  EMA200  -6.99 %  RSI 53.8  
   LINK  4h        7.4130  Trend abwärts  EMA200 -19.76 %  RSI 37.3  
-  LTC   1h         35.74  Trend abwärts  EMA200  -4.81 %  RSI 61.5  
+  LTC   1h         35.98  Trend abwärts  EMA200  -4.09 %  RSI 65.1  
   LTC   4h         35.67  Trend abwärts  EMA200 -18.79 %  RSI 48.9  
 
-NEWS (5 neu)
-  BTC: Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling
-  BTC: 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet
-  BTC: Strategy’s new money is going to STRC buybacks, not bitcoin
-  BTC: Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events
-  BTC: Can Crypto Survive the AI and Quantum Computing Threat?
+NEWS (8 neu)
+  BTC: Stock market today: Dow, S&amp;P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms
+  BTC: Strategy is more than $20 billion underwater on bitcoin: Chart of the Day
+  BTC: ‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF
+  BTC: Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.
+  BTC: Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report
+  BTC: Encryption fears: Is bitcoin facing an existential threat?
+  BTC: OKX Founder Star Xu Slams Proposal to Give Satoshi’s Bitcoin to Miners
+  BTC: Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today

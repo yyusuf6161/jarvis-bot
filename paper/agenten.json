@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 09:10 UTC",
+ "erstellt": "2026-12-08 11:02 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47803.28,
+   "preis": 47568.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.24,
-   "rsi": 59.4,
+   "abstand_ema200_prozent": -6.58,
+   "rsi": 54.9,
    "signale": []
   },
   {
@@ -650,11 +650,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1446.78,
+   "preis": 1450.72,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.77,
-   "rsi": 49.2,
-   "signale": []
+   "abstand_ema200_prozent": -4.43,
+   "rsi": 51.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -668,10 +670,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.89,
+   "preis": 60.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.51,
-   "rsi": 48.4,
+   "abstand_ema200_prozent": -6.13,
+   "rsi": 50.6,
    "signale": []
   },
   {
@@ -686,10 +688,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.83,
+   "preis": 449.87,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.68,
-   "rsi": 49.0,
+   "abstand_ema200_prozent": -7.73,
+   "rsi": 47.5,
    "signale": []
   },
   {
@@ -704,10 +706,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7935,
+   "preis": 0.7962,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.34,
-   "rsi": 55.2,
+   "abstand_ema200_prozent": -3.94,
+   "rsi": 57.5,
    "signale": []
   },
   {
@@ -722,10 +724,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1296,
+   "preis": 0.1297,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.45,
-   "rsi": 53.3,
+   "abstand_ema200_prozent": -3.31,
+   "rsi": 54.0,
    "signale": []
   },
   {
@@ -740,13 +742,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04921,
+   "preis": 0.04898,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.93,
-   "rsi": 56.4,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.27,
+   "rsi": 52.5,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -760,10 +760,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.732,
+   "preis": 5.805,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.43,
-   "rsi": 61.3,
+   "abstand_ema200_prozent": -2.15,
+   "rsi": 68.1,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -780,10 +780,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.475,
+   "preis": 7.503,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.47,
-   "rsi": 50.8,
+   "abstand_ema200_prozent": -6.99,
+   "rsi": 53.8,
    "signale": []
   },
   {
@@ -798,10 +798,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.74,
+   "preis": 35.98,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.81,
-   "rsi": 61.5,
+   "abstand_ema200_prozent": -4.09,
+   "rsi": 65.1,
    "signale": []
   },
   {
@@ -817,33 +817,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-calls-bitcoin-tokenized-nothing-at-47-k-says-investors-should-keep-selling/cN50SSyR9uC?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 08:58:00 +0000"
+   "titel": "Stock market today: Dow, S&amp;P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 09:14:31 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet",
-   "link": "https://beincrypto.com/bitcoin-bottom-three-signals-cycle/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 08:25:05 +0000"
+   "titel": "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 11:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy’s new money is going to STRC buybacks, not bitcoin",
-   "link": "https://99bitcoins.com/news/strategy-strc-buyback-500-btc/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 08:15:27 +0000"
+   "titel": "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
+   "link": "https://247wallst.com/investing/2026/12/08/at-50000-miners-would-go-bankrupt-and-be-forced-to-sell-their-btc-reserves-michael-burry-warned-in-february-bitcoin-is-now-below-that-price-heres-what-the-fall-has-cost-a-62-year-old-with/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 10:43:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-5b-selloff-record-liquidations-history/cN500DuR9uD?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 07:57:49 +0000"
+   "titel": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
+   "link": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 10:10:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Can Crypto Survive the AI and Quantum Computing Threat?",
-   "link": "https://finance.yahoo.com/video/crypto-survive-ai-quantum-computing-072243069.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 07:22:43 +0000"
+   "titel": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/deutsche-bank-calls-ai-an-existential-threat-to-bitcoin-says-quantum-fears-are-testing-its-core-promise-report/cN50mLLR9HR?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 10:08:34 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Encryption fears: Is bitcoin facing an existential threat?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/encryption-fears-bitcoin-facing-existential-100351881.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 10:03:51 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "OKX Founder Star Xu Slams Proposal to Give Satoshi’s Bitcoin to Miners",
+   "link": "https://www.ccn.com/news/crypto/okx-star-xu-satoshi-bitcoin-mining-rewards/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 09:55:47 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today",
+   "link": "https://www.fool.com/investing/2026/12/08/had-you-invested-usd10-000-bitcoin-5-years-ago-surprising-amount-today/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 09:35:01 +0000"
   }
  ],
  "alarme": [],
@@ -1070,7 +1088,15 @@
   "3 signals put bitcoin in bottom territory, but one chart says not yet",
   "strategy’s new money is going to strc buybacks, not bitcoin",
   "bitcoin's $5b long-term holder sell-off coincides with one of history's biggest liquidation events",
-  "can crypto survive the ai and quantum computing threat?"
+  "can crypto survive the ai and quantum computing threat?",
+  "stock market today: dow, s&amp;p 500, nasdaq futures creep higher as chip stocks recover, fed meeting looms",
+  "strategy is more than $20 billion underwater on bitcoin: chart of the day",
+  "‘at $50,000, miners would go bankrupt and be forced to sell their btc reserves,’ michael burry warned in february. bitco",
+  "bitcoin just fell to a 35-month low on quantum and ai security fears. here's the contrarian case for buying now.",
+  "deutsche bank calls ai an 'existential threat' to bitcoin, says quantum fears are testing its core promise: report",
+  "encryption fears: is bitcoin facing an existential threat?",
+  "okx founder star xu slams proposal to give satoshi’s bitcoin to miners",
+  "had you invested $10,000 in bitcoin 5 years ago, here's the surprising amount you'd have today"
  ],
  "quellen": [
   "Binance"
