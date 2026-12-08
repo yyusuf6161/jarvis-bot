@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 12:08 UTC
+JARVIS-AGENTEN · 2026-12-08 14:23 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,31 +91,38 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,875  Trend abwärts  EMA200  -5.92 %  RSI 59.3  
+  BTC   1h        47,633  Trend abwärts  EMA200  -6.28 %  RSI 54.8  
   BTC   4h        47,875  Trend abwärts  EMA200 -21.75 %  RSI 47.8  
-  ETH   1h         1,459  Trend abwärts  EMA200  -3.87 %  RSI 55.2  
+  ETH   1h         1,447  Trend abwärts  EMA200  -4.55 %  RSI 48.9  kreuzt EMA50
   ETH   4h         1,459  Trend abwärts  EMA200 -17.53 %  RSI 48.1  
-  SOL   1h         60.37  Trend abwärts  EMA200  -5.59 %  RSI 54.6  kreuzt EMA50
+  SOL   1h         59.84  Trend abwärts  EMA200  -6.31 %  RSI 47.4  
   SOL   4h         60.37  Trend abwärts  EMA200 -18.67 %  RSI 45.3  
-  BNB   1h        450.00  Trend abwärts  EMA200  -7.63 %  RSI 47.8  
+  BNB   1h        446.38  Trend abwärts  EMA200  -8.22 %  RSI 41.3  
   BNB   4h        450.00  Trend abwärts  EMA200 -20.84 %  RSI 40.1  
-  XRP   1h        0.8003  Trend abwärts  EMA200  -3.41 %  RSI 60.7  
+  XRP   1h        0.8016  Trend abwärts  EMA200  -3.19 %  RSI 61.5  
   XRP   4h        0.8003  Trend abwärts  EMA200 -17.24 %  RSI 51.5  
-  ADA   1h        0.1302  Trend abwärts  EMA200  -2.91 %  RSI 57.3  
+  ADA   1h        0.1304  Trend abwärts  EMA200  -2.71 %  RSI 58.6  
   ADA   4h        0.1302  Trend abwärts  EMA200 -15.72 %  RSI 49.7  
-  DOGE  1h        0.0491  Trend abwärts  EMA200  -5.03 %  RSI 54.1  
+  DOGE  1h        0.0490  Trend abwärts  EMA200  -5.09 %  RSI 52.5  
   DOGE  4h        0.0491  Trend abwärts  EMA200 -17.38 %  RSI 46.6  
-  AVAX  1h        5.7890  Trend abwärts  EMA200  -2.40 %  RSI 65.3  
+  AVAX  1h        5.7460  Trend abwärts  EMA200  -3.07 %  RSI 58.1  
   AVAX  4h        5.7890  Trend abwärts  EMA200 -16.54 %  RSI 52.1  
-  LINK  1h        7.5290  Trend abwärts  EMA200  -6.60 %  RSI 56.5  kreuzt EMA50
+  LINK  1h        7.4840  Trend abwärts  EMA200  -7.03 %  RSI 50.8  
   LINK  4h        7.5290  Trend abwärts  EMA200 -18.34 %  RSI 42.5  
-  LTC   1h         35.84  Trend abwärts  EMA200  -4.42 %  RSI 61.4  
+  LTC   1h         35.63  Trend abwärts  EMA200  -4.89 %  RSI 56.0  
   LTC   4h         35.84  Trend abwärts  EMA200 -18.23 %  RSI 50.3  
 
-NEWS (6 neu)
-  BTC: Prediction: Bitcoin Will Be Worth $2 Trillion by 2030
-  BTC: Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury
-  BTC: BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan
-  BTC: Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call
-  BTC: Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.
-  BTC: Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?
+NEWS (13 neu)
+  BTC: AI Progress Ignited Crypto Security Fears. Binance Moved $15 Billion In Bitcoin To New Wallets.
+  BTC: Bitcoin Is Now In The Longest Bear Market In Its History
+  BTC: MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US
+  BTC: Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)
+  BTC: Why Has the Market Suddenly Turned So Bearish on Bitcoin?
+  BTC: Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan
+  BTC: Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.
+  BTC: Can XRP Be Frozen? David Schwartz Explains Who Can Change the Rules
+  ETH: Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal
+  ETH: Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.
+  ETH: Tornado Cash Records $28.5M in Outflows After Ethereum Foundation Security Warning
+  ETH: Bitcoin Price Rises—What History Suggests the Crypto Will Do Next
+  XRP: XRP (Ripple) Plunged Below $1 in 2026. Here's My Prediction for 2027.

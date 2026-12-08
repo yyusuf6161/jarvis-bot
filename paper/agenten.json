@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 12:08 UTC",
+ "erstellt": "2026-12-08 14:23 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47874.96,
+   "preis": 47633.11,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.92,
-   "rsi": 59.3,
+   "abstand_ema200_prozent": -6.28,
+   "rsi": 54.8,
    "signale": []
   },
   {
@@ -650,11 +650,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1458.57,
+   "preis": 1446.92,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.87,
-   "rsi": 55.2,
-   "signale": []
+   "abstand_ema200_prozent": -4.55,
+   "rsi": 48.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -668,13 +670,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.37,
+   "preis": 59.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.59,
-   "rsi": 54.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -6.31,
+   "rsi": 47.4,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -688,10 +688,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.0,
+   "preis": 446.38,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.63,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -8.22,
+   "rsi": 41.3,
    "signale": []
   },
   {
@@ -706,10 +706,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8003,
+   "preis": 0.8016,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.41,
-   "rsi": 60.7,
+   "abstand_ema200_prozent": -3.19,
+   "rsi": 61.5,
    "signale": []
   },
   {
@@ -724,10 +724,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1302,
+   "preis": 0.1304,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.91,
-   "rsi": 57.3,
+   "abstand_ema200_prozent": -2.71,
+   "rsi": 58.6,
    "signale": []
   },
   {
@@ -742,10 +742,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04908,
+   "preis": 0.049,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.03,
-   "rsi": 54.1,
+   "abstand_ema200_prozent": -5.09,
+   "rsi": 52.5,
    "signale": []
   },
   {
@@ -760,10 +760,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.789,
+   "preis": 5.746,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.4,
-   "rsi": 65.3,
+   "abstand_ema200_prozent": -3.07,
+   "rsi": 58.1,
    "signale": []
   },
   {
@@ -778,13 +778,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.529,
+   "preis": 7.484,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.6,
-   "rsi": 56.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -7.03,
+   "rsi": 50.8,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -798,10 +796,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.84,
+   "preis": 35.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.42,
-   "rsi": 61.4,
+   "abstand_ema200_prozent": -4.89,
+   "rsi": 56.0,
    "signale": []
   },
   {
@@ -817,39 +815,81 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030",
-   "link": "https://www.fool.com/investing/2026/12/08/prediction-bitcoin-will-be-worth-usd2-trillion-by-2030/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 11:50:02 +0000"
+   "titel": "AI Progress Ignited Crypto Security Fears. Binance Moved $15 Billion In Bitcoin To New Wallets.",
+   "link": "https://www.ibtimes.com/binance-moves-bitcoin-quantum-computing-security-3810627?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 14:11:07 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury",
-   "link": "https://www.ccn.com/news/crypto/tesla-spacex-merger-created-fifth-largest-bitcoin-treasury/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 11:19:32 +0000"
+   "titel": "Bitcoin Is Now In The Longest Bear Market In Its History",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-is-now-in-the-longest-bear-market-in-its-history-8280?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 14:05:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
-   "link": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 11:15:54 +0000"
+   "titel": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 14:01:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/market-chatter-trump-media-transfers-110803345.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 11:08:03 +0000"
+   "titel": "Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-tech.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 13:54:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
-   "link": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 11:05:02 +0000"
+   "titel": "Why Has the Market Suddenly Turned So Bearish on Bitcoin?",
+   "link": "https://www.fool.com/investing/2026/12/08/why-has-the-market-suddenly-turned-so-bearish-on-bitcoin/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 13:24:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?",
-   "link": "https://beincrypto.com/why-bitcoin-miner-sold-all-its-btc/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 10:57:29 +0000"
+   "titel": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 13:18:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
+   "link": "https://www.fool.com/investing/2026/12/08/jensen-huang-s-return-to-nvidia-sparked-the-crypto-market-here-s-why-bitcoin-is-crashing/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 13:10:01 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Can XRP Be Frozen? David Schwartz Explains Who Can Change the Rules",
+   "link": "https://www.ccn.com/news/crypto/could-xrp-frozen-ripples-david-schwartz-would-agree/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 13:07:16 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal",
+   "link": "https://www.ccn.com/news/crypto/tether-overtakes-ethereum-market-cap/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 14:02:16 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.",
+   "link": "https://www.fool.com/investing/2026/12/08/bitmine-s-tom-lee-makes-the-case-for-ethereum-as-a-store-of-value-here-s-why-he-s-wrong/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 12:50:02 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Tornado Cash Records $28.5M in Outflows After Ethereum Foundation Security Warning",
+   "link": "https://www.ccn.com/news/crypto/tornado-cash-outflows-ethereum-security-warning/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 12:02:17 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitcoin Price Rises—What History Suggests the Crypto Will Do Next",
+   "link": "https://finance.yahoo.com/m/7e3e73da-6f5c-321d-987e-9615858d4b81/bitcoin-price-rises%E2%80%94what.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 11:49:00 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "XRP (Ripple) Plunged Below $1 in 2026. Here's My Prediction for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/08/xrp-ripple-plunged-below-usd1-2026-my-prediction-2027/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 12:45:02 +0000"
   }
  ],
  "alarme": [],
@@ -1090,7 +1130,20 @@
   "blackrock, coinbase and seven other firms back bitcoin developers’ post-quantum signature plan",
   "update: market chatter: trump media transfers $25 million after bitcoin-backed loan margin call",
   "anthropic's latest announcement set off a crypto panic. here's what to buy.",
-  "why did bitcoin miner ionic digital sell all its btc?"
+  "why did bitcoin miner ionic digital sell all its btc?",
+  "ai progress ignited crypto security fears. binance moved $15 billion in bitcoin to new wallets.",
+  "bitcoin is now in the longest bear market in its history",
+  "metamask wants to be where your paycheck lands—starting in brazil and the us",
+  "stock market today: tech futures bounce ahead of fed meet; tesla extends losses (live coverage)",
+  "why has the market suddenly turned so bearish on bitcoin?",
+  "morning minute: the institutions back bitcoin’s quantum defense plan",
+  "jensen huang's return to nvidia sparked the crypto market. here's why bitcoin is crashing.",
+  "can xrp be frozen? david schwartz explains who can change the rules",
+  "tether could overtake ethereum by market cap in crypto risk-off signal",
+  "bitmine's tom lee makes the case for ethereum as a store of value. here's why he's wrong.",
+  "tornado cash records $28.5m in outflows after ethereum foundation security warning",
+  "bitcoin price rises—what history suggests the crypto will do next",
+  "xrp (ripple) plunged below $1 in 2026. here's my prediction for 2027."
  ],
  "quellen": [
   "Binance"
