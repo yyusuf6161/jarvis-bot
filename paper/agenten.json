@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 16:08 UTC",
+ "erstellt": "2026-12-08 17:58 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46371.88,
+   "preis": 46286.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.61,
-   "rsi": 37.2,
+   "abstand_ema200_prozent": -8.69,
+   "rsi": 36.3,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -652,10 +652,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1411.89,
+   "preis": 1408.91,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.74,
-   "rsi": 35.0,
+   "abstand_ema200_prozent": -6.87,
+   "rsi": 34.1,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -672,10 +672,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.77,
+   "preis": 58.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.84,
-   "rsi": 36.2,
+   "abstand_ema200_prozent": -7.59,
+   "rsi": 37.9,
    "signale": []
   },
   {
@@ -690,14 +690,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 437.35,
+   "preis": 438.91,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.9,
-   "rsi": 29.6,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -9.49,
+   "rsi": 33.3,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -711,13 +708,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7849,
+   "preis": 0.784,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.11,
-   "rsi": 44.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.17,
+   "rsi": 44.0,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -731,10 +726,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1285,
+   "preis": 0.1284,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.05,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": -4.08,
+   "rsi": 43.3,
    "signale": []
   },
   {
@@ -749,10 +744,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04801,
+   "preis": 0.04808,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.88,
-   "rsi": 37.5,
+   "abstand_ema200_prozent": -6.68,
+   "rsi": 38.9,
    "signale": []
   },
   {
@@ -767,10 +762,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.646,
+   "preis": 5.641,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.66,
-   "rsi": 45.2,
+   "abstand_ema200_prozent": -4.7,
+   "rsi": 44.6,
    "signale": []
   },
   {
@@ -785,10 +780,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.313,
+   "preis": 7.283,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.99,
-   "rsi": 35.5,
+   "abstand_ema200_prozent": -9.28,
+   "rsi": 33.5,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -805,10 +800,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.11,
+   "preis": 35.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.16,
-   "rsi": 45.1,
+   "abstand_ema200_prozent": -6.08,
+   "rsi": 45.3,
    "signale": []
   },
   {
@@ -824,57 +819,63 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs",
-   "link": "https://www.cryptoprowl.com/releases/ubs-taps-galaxy-digital-to-help-wealthy-us-clients-move-bitcoin-into-etps-8288?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 15:58:00 +0000"
+   "titel": "Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO",
+   "link": "https://finance.yahoo.com/video/hacking-bitcoin-wont-even-require-quantum-computing-cloudflare-ceo-174230068.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:42:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Before the bell: Bitcoin ETFs turn green. Is there hope after all?",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-etfs-turn-green-is-there-hope-after-all?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 15:51:44 +0000"
+   "titel": "Bitcoin treasury companies sell holdings to repay debt and fund data centers",
+   "link": "https://finance.yahoo.com/video/bitcoin-treasury-companies-sell-holdings-173000476.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Unpacking The Bitcoin ETF Options Frenzy",
-   "link": "https://finance.yahoo.com/markets/options/articles/unpacking-bitcoin-etf-options-frenzy-152850125.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 15:28:50 +0000"
+   "titel": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles",
+   "link": "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:22:22 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-sold-off-151208891.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 15:12:08 +0000"
+   "titel": "BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense",
+   "link": "https://finance.yahoo.com/video/blackrock-coinbase-and-strategy-rally-behind-bitcoins-quantum-defense-170142222.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:01:42 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/does-strategy-mstr-joining-bitcoin-151202835.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 15:12:02 +0000"
+   "titel": "Kevin O'Leary predicts Wall Street's next big crypto move",
+   "link": "https://www.thestreet.com/crypto/markets/kevin-oleary-predicts-wall-streets-next-big-crypto-move?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
-   "link": "https://www.fool.com/investing/2026/12/08/bitmine-tom-lee-says-ethereum-is-as-scarce-as-bitcoin/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 14:50:02 +0000"
+   "titel": "Some Bitcoin Investors Are Refusing to Sell Despite Massive Losses. Has Conviction Gone Too Far?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-investors-refusing-sell-despite-165111373.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 16:51:11 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/etfs-poised-benefit-bitcoin-rebounds-144400212.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 14:44:00 +0000"
+   "titel": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
+   "link": "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 16:44:14 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
-   "link": "https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 14:36:22 +0000"
+   "titel": "Avengers of bitcoin assemble to tackle Quantum and AI Threat",
+   "link": "https://finance.yahoo.com/video/avengers-of-bitcoin-assemble-to-tackle-quantum-and-ai-threat-164316297.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 16:43:16 +0000"
   },
   {
-   "coin": "SOL",
-   "titel": "AEVEX Awarded $24.7M U.S. Department of Homeland Security Contract for Chaser Unmanned Surface Vessel Operations",
-   "link": "https://finance.yahoo.com/technology/articles/aevex-awarded-24-7m-u-140000904.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 14:00:00 +0000"
+   "coin": "ETH",
+   "titel": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "link": "https://finance.yahoo.com/technology/ai/articles/crypto-wunderkind-raised-35m-a16z-164100991.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 16:41:00 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "SEC and CFTC to gain first Democrats in over a year",
+   "link": "http://videos.coindesk.com/previews/4SMYMCn4?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 16:23:02 +0000"
   }
  ],
  "alarme": [],
@@ -1137,7 +1138,17 @@
   "bitmine's tom lee says ethereum is as scarce as bitcoin. here's why he's wrong.",
   "etfs poised to benefit as bitcoin rebounds from 3-year low",
   "morgan stanley sees bitcoin upside, but the firm that called its 2022 crash disagrees",
-  "aevex awarded $24.7m u.s. department of homeland security contract for chaser unmanned surface vessel operations"
+  "aevex awarded $24.7m u.s. department of homeland security contract for chaser unmanned surface vessel operations",
+  "hacking bitcoin 'won't even require' quantum computing: cloudflare ceo",
+  "bitcoin treasury companies sell holdings to repay debt and fund data centers",
+  "michael saylor’s strategy is now mostly buying back preferred stock as bitcoin tumbles",
+  "blackrock, coinbase, and strategy rally behind bitcoin's quantum defense",
+  "kevin o'leary predicts wall street's next big crypto move",
+  "some bitcoin investors are refusing to sell despite massive losses. has conviction gone too far?",
+  "sec opens path for broker-dealers to custody crypto with new financial rules proposal",
+  "avengers of bitcoin assemble to tackle quantum and ai threat",
+  "a crypto wunderkind raised $35m from a16z, thrive to solve ai’s fundamental cybersecurity problem",
+  "sec and cftc to gain first democrats in over a year"
  ],
  "quellen": [
   "Binance"

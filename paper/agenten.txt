@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 16:08 UTC
+JARVIS-AGENTEN · 2026-12-08 17:58 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,34 +91,35 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,372  Trend abwärts  EMA200  -8.61 %  RSI 37.2  Bruch unter 20-Kerzen-Tief
+  BTC   1h        46,286  Trend abwärts  EMA200  -8.69 %  RSI 36.3  Bruch unter 20-Kerzen-Tief
   BTC   4h        46,372  Trend abwärts  EMA200 -24.03 %  RSI 40.7  
-  ETH   1h         1,412  Trend abwärts  EMA200  -6.74 %  RSI 35.0  Bruch unter 20-Kerzen-Tief
+  ETH   1h         1,409  Trend abwärts  EMA200  -6.87 %  RSI 34.1  Bruch unter 20-Kerzen-Tief
   ETH   4h         1,412  Trend abwärts  EMA200 -20.03 %  RSI 41.3  
-  SOL   1h         58.77  Trend abwärts  EMA200  -7.84 %  RSI 36.2  
+  SOL   1h         58.88  Trend abwärts  EMA200  -7.59 %  RSI 37.9  
   SOL   4h         58.77  Trend abwärts  EMA200 -20.68 %  RSI 40.3  
-  BNB   1h        437.35  Trend abwärts  EMA200  -9.90 %  RSI 29.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  BNB   1h        438.91  Trend abwärts  EMA200  -9.49 %  RSI 33.3  
   BNB   4h        437.35  Trend abwärts  EMA200 -22.90 %  RSI 34.2  
-  XRP   1h        0.7849  Trend abwärts  EMA200  -5.11 %  RSI 44.7  kreuzt EMA50
+  XRP   1h        0.7840  Trend abwärts  EMA200  -5.17 %  RSI 44.0  
   XRP   4h        0.7849  Trend abwärts  EMA200 -18.70 %  RSI 45.9  
-  ADA   1h        0.1285  Trend abwärts  EMA200  -4.05 %  RSI 43.9  
+  ADA   1h        0.1284  Trend abwärts  EMA200  -4.08 %  RSI 43.3  
   ADA   4h        0.1285  Trend abwärts  EMA200 -16.79 %  RSI 45.6  
-  DOGE  1h        0.0480  Trend abwärts  EMA200  -6.88 %  RSI 37.5  
+  DOGE  1h        0.0481  Trend abwärts  EMA200  -6.68 %  RSI 38.9  
   DOGE  4h        0.0480  Trend abwärts  EMA200 -19.06 %  RSI 42.1  
-  AVAX  1h        5.6460  Trend abwärts  EMA200  -4.66 %  RSI 45.2  
+  AVAX  1h        5.6410  Trend abwärts  EMA200  -4.70 %  RSI 44.6  
   AVAX  4h        5.6460  Trend abwärts  EMA200 -18.52 %  RSI 46.1  
-  LINK  1h        7.3130  Trend abwärts  EMA200  -8.99 %  RSI 35.5  Bruch unter 20-Kerzen-Tief
+  LINK  1h        7.2830  Trend abwärts  EMA200  -9.28 %  RSI 33.5  Bruch unter 20-Kerzen-Tief
   LINK  4h        7.3130  Trend abwärts  EMA200 -20.53 %  RSI 36.4  
-  LTC   1h         35.11  Trend abwärts  EMA200  -6.16 %  RSI 45.1  
+  LTC   1h         35.12  Trend abwärts  EMA200  -6.08 %  RSI 45.3  
   LTC   4h         35.11  Trend abwärts  EMA200 -19.75 %  RSI 44.7  
 
-NEWS (9 neu)
-  BTC: UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs
-  BTC: Before the bell: Bitcoin ETFs turn green. Is there hope after all?
-  BTC: Unpacking The Bitcoin ETF Options Frenzy
-  BTC: MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?
-  BTC: What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?
-  BTC: Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.
-  BTC: ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low
-  BTC: Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees
-  SOL: AEVEX Awarded $24.7M U.S. Department of Homeland Security Contract for Chaser Unmanned Surface Vessel Operations
+NEWS (10 neu)
+  BTC: Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO
+  BTC: Bitcoin treasury companies sell holdings to repay debt and fund data centers
+  BTC: Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles
+  BTC: BlackRock, Coinbase, and Strategy rally behind bitcoin's quantum defense
+  BTC: Kevin O'Leary predicts Wall Street's next big crypto move
+  BTC: Some Bitcoin Investors Are Refusing to Sell Despite Massive Losses. Has Conviction Gone Too Far?
+  BTC: SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal
+  BTC: Avengers of bitcoin assemble to tackle Quantum and AI Threat
+  ETH: A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem
+  XRP: SEC and CFTC to gain first Democrats in over a year
