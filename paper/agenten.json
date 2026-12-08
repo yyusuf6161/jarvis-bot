@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 01:17 UTC",
+ "erstellt": "2026-12-08 02:59 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,11 +632,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46956.55,
+   "preis": 46882.99,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.45,
-   "rsi": 47.7,
-   "signale": []
+   "abstand_ema200_prozent": -8.51,
+   "rsi": 46.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -650,10 +652,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1434.8,
+   "preis": 1429.24,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.96,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": -6.27,
+   "rsi": 39.9,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -670,10 +672,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.98,
+   "preis": 59.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.47,
-   "rsi": 35.0,
+   "abstand_ema200_prozent": -8.21,
+   "rsi": 36.6,
    "signale": []
   },
   {
@@ -688,10 +690,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.87,
+   "preis": 445.33,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.09,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": -9.32,
+   "rsi": 37.9,
    "signale": []
   },
   {
@@ -706,10 +708,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7851,
+   "preis": 0.785,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.72,
-   "rsi": 49.8,
+   "abstand_ema200_prozent": -5.68,
+   "rsi": 49.7,
    "signale": []
   },
   {
@@ -724,12 +726,12 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1284,
+   "preis": 0.1278,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.66,
-   "rsi": 45.5,
+   "abstand_ema200_prozent": -5.06,
+   "rsi": 42.7,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -744,10 +746,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04833,
+   "preis": 0.0481,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.1,
-   "rsi": 42.0,
+   "abstand_ema200_prozent": -7.48,
+   "rsi": 39.6,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -764,10 +766,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.567,
+   "preis": 5.572,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.58,
-   "rsi": 39.6,
+   "abstand_ema200_prozent": -6.44,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -782,11 +784,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.379,
+   "preis": 7.342,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.27,
-   "rsi": 38.4,
-   "signale": []
+   "abstand_ema200_prozent": -9.64,
+   "rsi": 35.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "LINK",
@@ -800,10 +804,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.35,
+   "preis": 35.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.24,
-   "rsi": 60.1,
+   "abstand_ema200_prozent": -6.37,
+   "rsi": 58.7,
    "signale": []
   },
   {
@@ -819,33 +823,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
-   "link": "https://www.thestreet.com/crypto/markets/blackrock-and-fidelity-line-up-behind-bitcoins-quantum-fix?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 23:27:54 +0000"
+   "titel": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 02:33:19 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Chamath’s Top Pair Trade Is “Short Crypto.” Coinbase’s CEO Pushes Back. Who’s Right?",
-   "link": "https://www.tikr.com/blog/chamaths-top-pair-trade-is-short-crypto-coinbases-ceo-pushes-back-whos-right?ref=yahoofinance&amp;tlnk=yf-261207-cj35ph4w&amp;.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 22:44:16 +0000"
+   "titel": "Is the AI Boom Fueling the Strong Dollar Now Squeezing Markets?",
+   "link": "https://beincrypto.com/ai-boom-fueling-strong-dollar-yields/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 00:46:50 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "216 Satoshi-era Bitcoin wallets wake after 17 years, moving 10,800 BTC",
-   "link": "https://99bitcoins.com/news/satoshi-era-miner-wallets-wake-17-years/?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 22:18:43 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-xrp-could-200901071.html?.tsrc=rss",
-   "datum": "Mon, 07 Dec 2026 20:09:01 +0000"
-  },
-  {
-   "coin": "LINK",
-   "titel": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout",
-   "link": "https://www.cryptoprowl.com/releases/chainlink-makes-post-quantum-security-a-top-priority-plans-2027-rollout-8269?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 00:22:00 +0000"
+   "titel": "Robert Kiyosaki Says a Crash Worse Than 1929 Has Begun — and Nvidia Is the 'First AI Major to Fall'",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/robert-kiyosaki-says-crash-worse-003005984.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 00:30:05 +0000"
   }
  ],
  "alarme": [],
@@ -1058,7 +1050,10 @@
   "chamath’s top pair trade is “short crypto.” coinbase’s ceo pushes back. who’s right?",
   "216 satoshi-era bitcoin wallets wake after 17 years, moving 10,800 btc",
   "xrp price prediction: xrp could revisit its weekend lows if it breaks $0.75",
-  "chainlink makes post-quantum security a top priority, plans 2027 rollout"
+  "chainlink makes post-quantum security a top priority, plans 2027 rollout",
+  "bitcoin is the 'king of comebacks' after 7 major crashes – aapl, amzn also make the list, says eric balchunas",
+  "is the ai boom fueling the strong dollar now squeezing markets?",
+  "robert kiyosaki says a crash worse than 1929 has begun — and nvidia is the 'first ai major to fall'"
  ],
  "quellen": [
   "Binance"
