@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 04:08 UTC",
+ "erstellt": "2026-12-08 06:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,13 +632,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47060.99,
+   "preis": 47556.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.01,
-   "rsi": 49.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -6.91,
+   "rsi": 56.0,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -652,11 +650,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1438.72,
+   "preis": 1450.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.53,
-   "rsi": 45.0,
-   "signale": []
+   "abstand_ema200_prozent": -4.7,
+   "rsi": 50.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -670,10 +670,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.34,
+   "preis": 59.91,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.69,
-   "rsi": 40.1,
+   "abstand_ema200_prozent": -6.67,
+   "rsi": 47.8,
    "signale": []
   },
   {
@@ -688,10 +688,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 448.78,
+   "preis": 452.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.46,
-   "rsi": 44.9,
+   "abstand_ema200_prozent": -7.48,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -706,10 +706,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.788,
+   "preis": 0.7953,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.21,
-   "rsi": 52.1,
+   "abstand_ema200_prozent": -4.25,
+   "rsi": 57.4,
    "signale": []
   },
   {
@@ -724,13 +724,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1287,
+   "preis": 0.1295,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.3,
-   "rsi": 48.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.63,
+   "rsi": 52.8,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -744,10 +742,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04832,
+   "preis": 0.04871,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.92,
-   "rsi": 43.2,
+   "abstand_ema200_prozent": -6.05,
+   "rsi": 49.0,
    "signale": []
   },
   {
@@ -762,10 +760,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.607,
+   "preis": 5.689,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.74,
-   "rsi": 46.1,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 57.1,
    "signale": []
   },
   {
@@ -780,10 +778,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.422,
+   "preis": 7.438,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.49,
-   "rsi": 44.5,
+   "abstand_ema200_prozent": -8.14,
+   "rsi": 46.2,
    "signale": []
   },
   {
@@ -798,10 +796,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.34,
+   "preis": 35.92,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.09,
-   "rsi": 59.6,
+   "abstand_ema200_prozent": -4.47,
+   "rsi": 67.2,
    "signale": []
   },
   {
@@ -817,21 +815,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 03:45:22 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028?",
-   "link": "https://beincrypto.com/bitcoin-shrincs-quantum-upgrade-2028/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 03:00:00 +0000"
-  },
-  {
-   "coin": "LINK",
-   "titel": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
-   "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 03:44:00 +0000"
+   "titel": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+   "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 05:01:12 +0000"
   }
  ],
  "alarme": [],
@@ -1050,7 +1036,8 @@
   "robert kiyosaki says a crash worse than 1929 has begun — and nvidia is the 'first ai major to fall'",
   "bitcoin rebound stalls at $47k with encryption upgrades, fed in focus",
   "bitcoin had 3 major upgrades before: can shrincs tackle quantum risk in 2028?",
-  "tempo announces post-quantum alliance with stripe, coinbase and uniswap"
+  "tempo announces post-quantum alliance with stripe, coinbase and uniswap",
+  "why did bitcoin fall harder than ethereum on quantum fears? tom lee explains"
  ],
  "quellen": [
   "Binance"
