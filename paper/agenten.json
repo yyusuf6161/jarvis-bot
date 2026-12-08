@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 20:11 UTC",
+ "erstellt": "2026-12-08 21:59 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47684.17,
+   "preis": 47505.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.76,
-   "rsi": 55.9,
+   "abstand_ema200_prozent": -6.05,
+   "rsi": 53.4,
    "signale": []
   },
   {
@@ -650,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1435.09,
+   "preis": 1434.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.0,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -4.99,
+   "rsi": 47.5,
    "signale": []
   },
   {
@@ -668,13 +668,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.02,
+   "preis": 59.93,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.65,
-   "rsi": 51.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.74,
+   "rsi": 50.4,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -688,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.95,
+   "preis": 446.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.62,
-   "rsi": 48.8,
+   "abstand_ema200_prozent": -7.57,
+   "rsi": 48.7,
    "signale": []
   },
   {
@@ -706,10 +704,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7951,
+   "preis": 0.7911,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.72,
-   "rsi": 53.5,
+   "abstand_ema200_prozent": -4.16,
+   "rsi": 49.8,
    "signale": []
   },
   {
@@ -724,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1292,
+   "preis": 0.1294,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.39,
-   "rsi": 49.5,
+   "abstand_ema200_prozent": -3.21,
+   "rsi": 51.0,
    "signale": []
   },
   {
@@ -742,10 +740,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.049,
+   "preis": 0.04906,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.75,
-   "rsi": 54.3,
+   "abstand_ema200_prozent": -4.59,
+   "rsi": 55.2,
    "signale": []
   },
   {
@@ -760,10 +758,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.718,
+   "preis": 5.714,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.3,
-   "rsi": 54.1,
+   "abstand_ema200_prozent": -3.34,
+   "rsi": 53.5,
    "signale": []
   },
   {
@@ -778,10 +776,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.368,
+   "preis": 7.349,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.0,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": -8.16,
+   "rsi": 42.2,
    "signale": []
   },
   {
@@ -796,10 +794,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.3,
+   "preis": 35.28,
    "trend": "abwärts",
    "abstand_ema200_prozent": -5.44,
-   "rsi": 49.4,
+   "rsi": 48.9,
    "signale": []
   },
   {
@@ -815,57 +813,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-   "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 20:00:51 +0000"
+   "titel": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?",
+   "link": "https://www.fool.com/investing/2026/12/08/quantum-fears-are-rattling-bitcoin-is-it-a-buying-opportunity-or-a-warning-sign-heading-into-2027/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:50:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "NYSE owner wants a dollar that works when banks don't",
-   "link": "https://www.thestreet.com/crypto/markets/nyse-owner-wants-a-dollar-that-works-when-banks-dont?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 20:00:00 +0000"
+   "titel": "Anthropic bans Claude from breaking cryptography",
+   "link": "https://www.thestreet.com/crypto/artificial-intelligence/anthropic-bans-claude-from-breaking-cryptography?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:36:49 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stocks Gain as Tesla Continues Slide",
-   "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:43:00 +0000"
+   "titel": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-not-easy-buy-213300317.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:33:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/xrp-is-worth-15-billion-more-than-solana-why-is-xrp-worth-more-than-solana-with-so-little-built-on-its-ledger/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:37:18 +0000"
+   "titel": "Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin",
+   "link": "https://www.thestreet.com/crypto/markets/man-behind-bittorrent-finds-41-lighter-quantum-shield-for-bitcoin?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:15:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Nearly 9,000 email addresses from Jack Dorsey’s wallet app leaked",
-   "link": "https://www.thestreet.com/crypto/business/nearly-9000-email-addresses-from-jack-dorseys-wallet-app-leaked?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:30:00 +0000"
+   "titel": "Strive becomes the second-largest bitcoin holder",
+   "link": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 21:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Does the drop in Bitcoin mean it’s time to buy gold?",
-   "link": "https://nypost.com/2026/12/08/business/does-bitcoin-dropping-mean-its-time-to-buy-gold/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:27:46 +0000"
+   "titel": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/ai-xrp-price-prediction-grok-predicts-xrps-price-if-bitcoin-reclaims-60000/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 20:53:28 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
-   "link": "https://www.fool.com/investing/2026/12/08/not-spacex-not-nvidia-this-is-the-artificial-intelligence-ai-stock-id-buy-after-the-anthropic-ipo/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:06:01 +0000"
+   "titel": "Sector Update: Financial Stocks Rise Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-205129426.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 20:51:29 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Anthropic bans Claude usage for cracking 'widely used cryptography'",
-   "link": "https://finance.yahoo.com/markets/article/anthropic-bans-claude-from-work-on-breaking-widely-used-cryptography-190356246.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 19:03:56 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Solana Price Prediction: Losing This Key Support Could Push SOL to $25",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/solana-price-prediction-losing-key-142303665.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 14:23:03 +0000"
+   "titel": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 20:17:12 +0000"
   }
  ],
  "alarme": [],
@@ -1155,7 +1147,15 @@
   "does the drop in bitcoin mean it’s time to buy gold?",
   "not spacex. not nvidia. this is the artificial intelligence (ai) stock i'd buy after the anthropic ipo",
   "anthropic bans claude usage for cracking 'widely used cryptography'",
-  "solana price prediction: losing this key support could push sol to $25"
+  "solana price prediction: losing this key support could push sol to $25",
+  "quantum fears are rattling bitcoin. is it a buying opportunity or a warning sign heading into 2027?",
+  "anthropic bans claude from breaking cryptography",
+  "strategy (mstr) is not an easy buy after bitcoin’s latest sell-off",
+  "man behind bittorrent finds 41% lighter quantum shield for bitcoin",
+  "strive becomes the second-largest bitcoin holder",
+  "ai xrp price prediction: grok predicts xrp’s price if bitcoin reclaims $60,000",
+  "sector update: financial stocks rise late afternoon",
+  "is the market overestimating bitcoin’s quantum risk? claude ai answers anthony pompliano"
  ],
  "quellen": [
   "Binance"

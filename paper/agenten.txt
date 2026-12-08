@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 20:11 UTC
+JARVIS-AGENTEN · 2026-12-08 21:59 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,34 +91,33 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,684  Trend abwärts  EMA200  -5.76 %  RSI 55.9  
+  BTC   1h        47,505  Trend abwärts  EMA200  -6.05 %  RSI 53.4  
   BTC   4h        47,684  Trend abwärts  EMA200 -21.71 %  RSI 48.0  
-  ETH   1h         1,435  Trend abwärts  EMA200  -5.00 %  RSI 47.8  
+  ETH   1h         1,434  Trend abwärts  EMA200  -4.99 %  RSI 47.5  
   ETH   4h         1,435  Trend abwärts  EMA200 -18.56 %  RSI 45.4  
-  SOL   1h         60.02  Trend abwärts  EMA200  -5.65 %  RSI 51.3  kreuzt EMA50
+  SOL   1h         59.93  Trend abwärts  EMA200  -5.74 %  RSI 50.4  
   SOL   4h         60.02  Trend abwärts  EMA200 -18.85 %  RSI 45.4  
-  BNB   1h        446.95  Trend abwärts  EMA200  -7.62 %  RSI 48.8  
+  BNB   1h        446.85  Trend abwärts  EMA200  -7.57 %  RSI 48.7  
   BNB   4h        446.95  Trend abwärts  EMA200 -21.05 %  RSI 41.2  
-  XRP   1h        0.7951  Trend abwärts  EMA200  -3.72 %  RSI 53.5  
+  XRP   1h        0.7911  Trend abwärts  EMA200  -4.16 %  RSI 49.8  
   XRP   4h        0.7951  Trend abwärts  EMA200 -17.52 %  RSI 49.8  
-  ADA   1h        0.1292  Trend abwärts  EMA200  -3.39 %  RSI 49.5  
+  ADA   1h        0.1294  Trend abwärts  EMA200  -3.21 %  RSI 51.0  
   ADA   4h        0.1292  Trend abwärts  EMA200 -16.31 %  RSI 47.5  
-  DOGE  1h        0.0490  Trend abwärts  EMA200  -4.75 %  RSI 54.3  
+  DOGE  1h        0.0491  Trend abwärts  EMA200  -4.59 %  RSI 55.2  
   DOGE  4h        0.0490  Trend abwärts  EMA200 -17.29 %  RSI 47.1  
-  AVAX  1h        5.7180  Trend abwärts  EMA200  -3.30 %  RSI 54.1  
+  AVAX  1h        5.7140  Trend abwärts  EMA200  -3.34 %  RSI 53.5  
   AVAX  4h        5.7180  Trend abwärts  EMA200 -17.36 %  RSI 49.3  
-  LINK  1h        7.3680  Trend abwärts  EMA200  -8.00 %  RSI 43.9  
+  LINK  1h        7.3490  Trend abwärts  EMA200  -8.16 %  RSI 42.2  
   LINK  4h        7.3680  Trend abwärts  EMA200 -19.77 %  RSI 38.8  
-  LTC   1h         35.30  Trend abwärts  EMA200  -5.44 %  RSI 49.4  
+  LTC   1h         35.28  Trend abwärts  EMA200  -5.44 %  RSI 48.9  
   LTC   4h         35.30  Trend abwärts  EMA200 -19.16 %  RSI 46.4  
 
-NEWS (9 neu)
-  BTC: President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion
-  BTC: NYSE owner wants a dollar that works when banks don't
-  BTC: Stocks Gain as Tesla Continues Slide
-  BTC: XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?
-  BTC: Nearly 9,000 email addresses from Jack Dorsey’s wallet app leaked
-  BTC: Does the drop in Bitcoin mean it’s time to buy gold?
-  BTC: Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO
-  BTC: Anthropic bans Claude usage for cracking 'widely used cryptography'
-  SOL: Solana Price Prediction: Losing This Key Support Could Push SOL to $25
+NEWS (8 neu)
+  BTC: Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027?
+  BTC: Anthropic bans Claude from breaking cryptography
+  BTC: Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off
+  BTC: Man behind BitTorrent finds 41% lighter quantum shield for Bitcoin
+  BTC: Strive becomes the second-largest bitcoin holder
+  BTC: AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000
+  BTC: Sector Update: Financial Stocks Rise Late Afternoon
+  BTC: Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano
