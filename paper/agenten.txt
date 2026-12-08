@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-08 06:05 UTC
+JARVIS-AGENTEN · 2026-12-08 07:25 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,26 +91,27 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,556  Trend abwärts  EMA200  -6.91 %  RSI 56.0  
+  BTC   1h        47,606  Trend abwärts  EMA200  -6.75 %  RSI 56.7  
   BTC   4h        47,061  Trend abwärts  EMA200 -23.45 %  RSI 43.1  
-  ETH   1h         1,450  Trend abwärts  EMA200  -4.70 %  RSI 50.7  kreuzt EMA50
+  ETH   1h         1,453  Trend abwärts  EMA200  -4.45 %  RSI 52.2  
   ETH   4h         1,439  Trend abwärts  EMA200 -18.99 %  RSI 44.6  
-  SOL   1h         59.91  Trend abwärts  EMA200  -6.67 %  RSI 47.8  
+  SOL   1h         59.88  Trend abwärts  EMA200  -6.66 %  RSI 47.5  
   SOL   4h         59.34  Trend abwärts  EMA200 -20.45 %  RSI 40.9  
-  BNB   1h        452.85  Trend abwärts  EMA200  -7.48 %  RSI 52.3  
+  BNB   1h        451.31  Trend abwärts  EMA200  -7.72 %  RSI 49.6  
   BNB   4h        448.78  Trend abwärts  EMA200 -21.41 %  RSI 39.2  
-  XRP   1h        0.7953  Trend abwärts  EMA200  -4.25 %  RSI 57.4  
+  XRP   1h        0.7953  Trend abwärts  EMA200  -4.21 %  RSI 57.4  
   XRP   4h        0.7880  Trend abwärts  EMA200 -18.84 %  RSI 46.7  
-  ADA   1h        0.1295  Trend abwärts  EMA200  -3.63 %  RSI 52.8  
+  ADA   1h        0.1294  Trend abwärts  EMA200  -3.67 %  RSI 52.1  
   ADA   4h        0.1287  Trend abwärts  EMA200 -17.02 %  RSI 45.8  
-  DOGE  1h        0.0487  Trend abwärts  EMA200  -6.05 %  RSI 49.0  
+  DOGE  1h        0.0488  Trend abwärts  EMA200  -5.92 %  RSI 49.6  kreuzt EMA50
   DOGE  4h        0.0483  Trend abwärts  EMA200 -18.97 %  RSI 42.7  
-  AVAX  1h        5.6890  Trend abwärts  EMA200  -4.27 %  RSI 57.1  
+  AVAX  1h        5.7010  Trend abwärts  EMA200  -4.03 %  RSI 58.4  
   AVAX  4h        5.6070  Trend abwärts  EMA200 -19.54 %  RSI 43.7  
-  LINK  1h        7.4380  Trend abwärts  EMA200  -8.14 %  RSI 46.2  
+  LINK  1h        7.4400  Trend abwärts  EMA200  -8.05 %  RSI 46.4  
   LINK  4h        7.4220  Trend abwärts  EMA200 -19.85 %  RSI 37.5  
-  LTC   1h         35.92  Trend abwärts  EMA200  -4.47 %  RSI 67.2  
+  LTC   1h         35.96  Trend abwärts  EMA200  -4.32 %  RSI 67.7  
   LTC   4h         35.34  Trend abwärts  EMA200 -19.72 %  RSI 46.2  
 
-NEWS (1 neu)
-  BTC: Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains
+NEWS (2 neu)
+  BTC: ‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’
+  BTC: BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing

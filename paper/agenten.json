@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-08 06:05 UTC",
+ "erstellt": "2026-12-08 07:25 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47556.2,
+   "preis": 47606.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.91,
-   "rsi": 56.0,
+   "abstand_ema200_prozent": -6.75,
+   "rsi": 56.7,
    "signale": []
   },
   {
@@ -650,13 +650,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1450.03,
+   "preis": 1453.09,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.7,
-   "rsi": 50.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.45,
+   "rsi": 52.2,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -670,10 +668,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.91,
+   "preis": 59.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.67,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -6.66,
+   "rsi": 47.5,
    "signale": []
   },
   {
@@ -688,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 452.85,
+   "preis": 451.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.48,
-   "rsi": 52.3,
+   "abstand_ema200_prozent": -7.72,
+   "rsi": 49.6,
    "signale": []
   },
   {
@@ -708,7 +706,7 @@
    "intervall": "1h",
    "preis": 0.7953,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.25,
+   "abstand_ema200_prozent": -4.21,
    "rsi": 57.4,
    "signale": []
   },
@@ -724,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1295,
+   "preis": 0.1294,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.63,
-   "rsi": 52.8,
+   "abstand_ema200_prozent": -3.67,
+   "rsi": 52.1,
    "signale": []
   },
   {
@@ -742,11 +740,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04871,
+   "preis": 0.04875,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.05,
-   "rsi": 49.0,
-   "signale": []
+   "abstand_ema200_prozent": -5.92,
+   "rsi": 49.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -760,10 +760,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.689,
+   "preis": 5.701,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.27,
-   "rsi": 57.1,
+   "abstand_ema200_prozent": -4.03,
+   "rsi": 58.4,
    "signale": []
   },
   {
@@ -778,10 +778,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.438,
+   "preis": 7.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.14,
-   "rsi": 46.2,
+   "abstand_ema200_prozent": -8.05,
+   "rsi": 46.4,
    "signale": []
   },
   {
@@ -796,10 +796,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.92,
+   "preis": 35.96,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.47,
-   "rsi": 67.2,
+   "abstand_ema200_prozent": -4.32,
+   "rsi": 67.7,
    "signale": []
   },
   {
@@ -815,9 +815,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-   "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 05:01:12 +0000"
+   "titel": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942123/kevin-oleary-forecasts-a-2027-crypto-turning-point-driven-by-blockchain-utility?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 06:21:45 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/blackrock-blk-joins-bitcoin-quantum-061019038.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 06:10:19 +0000"
   }
  ],
  "alarme": [],
@@ -1037,10 +1043,12 @@
   "bitcoin rebound stalls at $47k with encryption upgrades, fed in focus",
   "bitcoin had 3 major upgrades before: can shrincs tackle quantum risk in 2028?",
   "tempo announces post-quantum alliance with stripe, coinbase and uniswap",
-  "why did bitcoin fall harder than ethereum on quantum fears? tom lee explains"
+  "why did bitcoin fall harder than ethereum on quantum fears? tom lee explains",
+  "‘the real opportunity’ goes far beyond bitcoin: kevin o’leary forecasts a 2027 crypto ‘turning point’",
+  "blackrock (blk) joins bitcoin quantum security consortium with institutional backing"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-06"
+ "bericht_tag": "2026-12-08"
 }
