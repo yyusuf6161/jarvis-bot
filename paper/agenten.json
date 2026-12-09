@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-09 00:05 UTC",
+ "erstellt": "2026-12-09 01:27 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47328.08,
+   "preis": 47370.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.23,
-   "rsi": 50.5,
+   "abstand_ema200_prozent": -6.09,
+   "rsi": 51.2,
    "signale": []
   },
   {
@@ -650,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1429.18,
+   "preis": 1428.24,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.2,
-   "rsi": 45.0,
+   "abstand_ema200_prozent": -5.21,
+   "rsi": 44.6,
    "signale": []
   },
   {
@@ -668,10 +668,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.7,
+   "preis": 59.83,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.94,
-   "rsi": 47.9,
+   "abstand_ema200_prozent": -5.68,
+   "rsi": 49.4,
    "signale": []
   },
   {
@@ -686,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.55,
+   "preis": 446.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.43,
-   "rsi": 47.9,
+   "abstand_ema200_prozent": -7.34,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -706,7 +706,7 @@
    "intervall": "1h",
    "preis": 0.7892,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.28,
+   "abstand_ema200_prozent": -4.24,
    "rsi": 47.9,
    "signale": []
   },
@@ -722,10 +722,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1277,
+   "preis": 0.128,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.37,
-   "rsi": 39.0,
+   "abstand_ema200_prozent": -4.11,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -740,13 +740,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04856,
+   "preis": 0.04857,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.41,
-   "rsi": 46.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.34,
+   "rsi": 46.8,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -760,11 +758,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.68,
+   "preis": 5.677,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.81,
-   "rsi": 48.4,
-   "signale": []
+   "abstand_ema200_prozent": -3.83,
+   "rsi": 47.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -778,10 +778,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.271,
+   "preis": 7.283,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.9,
-   "rsi": 35.9,
+   "abstand_ema200_prozent": -8.67,
+   "rsi": 37.6,
    "signale": []
   },
   {
@@ -796,14 +796,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.97,
+   "preis": 34.95,
    "trend": "abwärts",
    "abstand_ema200_prozent": -6.11,
-   "rsi": 41.5,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "kreuzt EMA50"
-   ]
+   "rsi": 41.0,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -818,45 +815,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Hackers demand millions in Bitcoin from KitKat owner",
-   "link": "https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:50:00 +0000"
+   "titel": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+   "link": "https://beincrypto.com/trump-no-rate-hike-fed-odds/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 00:54:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop Dumps Entire BTC Position",
-   "link": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:37:00 +0000"
+   "titel": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+   "link": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 00:49:42 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Roundtable 100 analyst downgrades HIVE's safety score",
-   "link": "https://www.thestreet.com/crypto/markets/roundtable-100-analyst-downgrades-hives-safety-score?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:25:45 +0000"
+   "titel": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+   "link": "https://www.fool.com/investing/2026/12/08/the-anthropic-ipo-raised-usd81-billion-that-s-more-money-than-spot-bitcoin-etfs-have-accumulated-in-nearly-3-years/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 00:09:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Top 3 AI Cloud Stocks To Watch In December 2026",
-   "link": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-cloud-stocks-232106031.html?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:21:06 +0000"
+   "titel": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+   "link": "https://247wallst.com/investing/2026/12/08/anthony-pompliano-challenges-nvidia-and-microsoft-investors-who-see-no-value-in-bitcoin/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 00:07:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:18:49 +0000"
+   "titel": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 00:04:52 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "Robinhood Markets vs. Interactive Brokers: Interactive Brokers Had Higher Revenue in Eight of Eight Quarters",
-   "link": "https://www.fool.com/coverage/charts/2026/12/08/robinhood-markets-vs-interactive-brokers-interactive-brokers-had-higher-revenue-in-eight-of-eight-quarters/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 22:58:07 +0000"
-  },
-  {
-   "coin": "DOGE",
-   "titel": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/08/when-would-you-have-had-to-buy-dogecoin-or-shiba-inu-to-still-be-in-profit/?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 23:07:16 +0000"
+   "titel": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+   "link": "https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 23:51:42 +0000"
   }
  ],
  "alarme": [],
@@ -1167,7 +1158,13 @@
   "top 3 ai cloud stocks to watch in december 2026",
   "crypto market today, dec. 8: bitcoin holds near $47,000 as sec unveils major crypto proposal",
   "robinhood markets vs. interactive brokers: interactive brokers had higher revenue in eight of eight quarters",
-  "when would you have had to buy dogecoin or shiba inu to still be in profit?"
+  "when would you have had to buy dogecoin or shiba inu to still be in profit?",
+  "trump demands no rate hike as odds hit 100% on decision day",
+  "bitcoin could lead a wider crash in gold and stocks, bloomberg analyst warns",
+  "the anthropic ipo raised $81 billion. that's more money than spot bitcoin etfs have accumulated in nearly 3 years.",
+  "anthony pompliano challenges nvidia and microsoft investors who see no value in bitcoin",
+  "gamestop exits bitcoin position with $328.7 mln sale in q3",
+  "could xrp crash again? a key liquidity gauge just hit its lowest since 2019"
  ],
  "quellen": [
   "Binance"
