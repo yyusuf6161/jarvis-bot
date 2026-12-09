@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-09 17:33 UTC
+JARVIS-AGENTEN · 2026-12-09 19:03 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,34 +91,36 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        50,687  Trend aufwärts EMA200  +1.00 %  RSI 77.5  überkauft (RSI > 70)
+  BTC   1h        50,919  Trend aufwärts EMA200  +1.44 %  RSI 78.8  überkauft (RSI > 70)
   BTC   4h        50,578  Trend abwärts  EMA200 -16.14 %  RSI 61.7  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  ETH   1h         1,508  Trend aufwärts EMA200  +0.60 %  RSI 67.2  
+  ETH   1h         1,513  Trend aufwärts EMA200  +0.95 %  RSI 67.7  
   ETH   4h         1,527  Trend abwärts  EMA200 -12.62 %  RSI 60.5  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  SOL   1h         62.04  Trend abwärts  EMA200  -1.59 %  RSI 62.3  
+  SOL   1h         62.46  Trend abwärts  EMA200  -0.89 %  RSI 64.5  
   SOL   4h         62.82  Trend abwärts  EMA200 -14.33 %  RSI 56.8  
-  BNB   1h        461.82  Trend abwärts  EMA200  -3.30 %  RSI 66.2  
+  BNB   1h        460.39  Trend abwärts  EMA200  -3.52 %  RSI 62.4  
   BNB   4h        464.69  Trend abwärts  EMA200 -17.12 %  RSI 54.0  
-  XRP   1h        0.8119  Trend abwärts  EMA200  -1.06 %  RSI 57.2  
+  XRP   1h        0.8162  Trend abwärts  EMA200  -0.52 %  RSI 59.1  
   XRP   4h        0.8254  Trend abwärts  EMA200 -13.65 %  RSI 60.6  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  ADA   1h        0.1310  Trend abwärts  EMA200  -1.36 %  RSI 57.8  
+  ADA   1h        0.1312  Trend abwärts  EMA200  -1.18 %  RSI 57.9  
   ADA   4h        0.1321  Trend abwärts  EMA200 -13.71 %  RSI 56.1  
-  DOGE  1h        0.0496  Trend abwärts  EMA200  -2.65 %  RSI 55.9  
+  DOGE  1h        0.0492  Trend abwärts  EMA200  -3.31 %  RSI 52.0  
   DOGE  4h        0.0503  Trend abwärts  EMA200 -14.38 %  RSI 54.5  
-  AVAX  1h        5.8500  Trend abwärts  EMA200  -0.45 %  RSI 62.0  
+  AVAX  1h        5.8330  Trend abwärts  EMA200  -0.73 %  RSI 59.6  
   AVAX  4h        5.9020  Trend abwärts  EMA200 -13.96 %  RSI 57.9  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  LINK  1h        7.5030  Trend abwärts  EMA200  -4.78 %  RSI 58.2  
+  LINK  1h        7.4750  Trend abwärts  EMA200  -5.03 %  RSI 55.9  
   LINK  4h        7.6080  Trend abwärts  EMA200 -16.38 %  RSI 51.4  
-  LTC   1h         36.36  Trend abwärts  EMA200  -1.57 %  RSI 67.8  
+  LTC   1h         35.89  Trend abwärts  EMA200  -2.79 %  RSI 57.1  
   LTC   4h         36.54  Trend abwärts  EMA200 -15.56 %  RSI 57.4  Ausbruch über 20-Kerzen-Hoch
 
-NEWS (9 neu)
-  BTC: Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD
-  BTC: GameStop retreats on bitcoin portfolio, video games sales drop
-  BTC: Google’s 21-second Bitcoin hack warning comes with a catch
-  BTC: Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist
-  BTC: Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin
-  BTC: Washington opens the door to crypto in retirement plans and brokerages
-  BTC: Bitcoin Reclaims $50,000 Ahead of Fed Decision
-  BTC: The Economist thinks bitcoin is dead again after latest crypto drop
-  XRP: Is XRP a Buy Right Now at a Price Below $1?
+NEWS (11 neu)
+  BTC: Here's the 1 Crypto I'd Buy if I Could Pick Only One
+  BTC: Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)
+  BTC: AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months
+  BTC: Sector Update: Financial Stocks Decline Wednesday Afternoon
+  BTC: Why 90% of Bitcoin’s Value Could Move to Quantum-Safe Addresses in Just Days
+  BTC: ‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.
+  BTC: Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time
+  BTC: Sector Update: Financial
+  ETH: How bitcoin developers are upgrading their quantum-security plans
+  ETH: Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data
+  DOGE: Musk’s favorite coin must crash for Bitcoin’s bottom, analyst warns
