@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-09 05:36 UTC",
+ "erstellt": "2026-12-09 07:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47557.98,
+   "preis": 47618.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.5,
-   "rsi": 53.1,
+   "abstand_ema200_prozent": -5.28,
+   "rsi": 53.9,
    "signale": []
   },
   {
@@ -650,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1422.84,
+   "preis": 1417.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.36,
-   "rsi": 44.1,
+   "abstand_ema200_prozent": -5.64,
+   "rsi": 41.4,
    "signale": []
   },
   {
@@ -668,10 +668,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.6,
+   "preis": 59.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.82,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -5.87,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -686,10 +686,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 445.36,
+   "preis": 445.75,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.33,
-   "rsi": 47.2,
+   "abstand_ema200_prozent": -7.11,
+   "rsi": 47.9,
    "signale": []
   },
   {
@@ -704,13 +704,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7882,
+   "preis": 0.7856,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.19,
-   "rsi": 47.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.43,
+   "rsi": 45.1,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -726,8 +724,8 @@
    "intervall": "1h",
    "preis": 0.1273,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.45,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": -4.37,
+   "rsi": 40.9,
    "signale": []
   },
   {
@@ -742,10 +740,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04837,
+   "preis": 0.04816,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.52,
-   "rsi": 45.3,
+   "abstand_ema200_prozent": -5.82,
+   "rsi": 41.9,
    "signale": []
   },
   {
@@ -760,10 +758,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.656,
+   "preis": 5.629,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.02,
-   "rsi": 46.5,
+   "abstand_ema200_prozent": -4.39,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -778,11 +776,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.181,
+   "preis": 7.159,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.6,
-   "rsi": 31.0,
-   "signale": []
+   "abstand_ema200_prozent": -9.71,
+   "rsi": 29.9,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -796,10 +796,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 34.55,
+   "preis": 34.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.92,
-   "rsi": 35.3,
+   "abstand_ema200_prozent": -6.88,
+   "rsi": 35.1,
    "signale": []
   },
   {
@@ -815,39 +815,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-   "link": "https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 04:03:00 +0000"
+   "titel": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982511/think-quantum-can-crack-bitcoin-bitgo-is-betting-4-75-million-it-cant-and-crypto-punters-see-this-outcome?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 07:20:26 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-   "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-robinhood-crypto-perpetual-futures-us-launch-bitcoin/cN5j1f4R9vB?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 03:45:39 +0000"
+   "titel": "American Bitcoin (ABTC) Stock Sees Fair Value Cut As Analysts Rework Revenue Outlook",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-abtc-stock-sees-071148165.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 07:11:48 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 03:44:37 +0000"
+   "titel": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/sec-proposes-crypto-custody-rules-bitcoin-ethereum-brokerages/cN5jVb8R9vn?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 06:41:43 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-   "link": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 03:30:00 +0000"
+   "titel": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
+   "link": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 05:12:10 +0000"
   },
   {
-   "coin": "XRP",
-   "titel": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
-   "link": "https://www.fool.com/investing/2026/12/08/xrp-has-a-quantum-plan-it-still-needs-a-better-track-record/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 04:40:51 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Bank of New York Mellon (BNY) Expands Its Digital Asset Services",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bank-york-mellon-bny-expands-031742884.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 03:17:42 +0000"
+   "coin": "BTC",
+   "titel": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
+   "link": "https://beincrypto.com/blackrock-bitcoin-etf-quantum-risk/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 05:10:00 +0000"
   }
  ],
  "alarme": [],
@@ -1175,10 +1169,15 @@
   "bitcoin steadies at $47k with fed rate hike in focus; gamestop dumps all its coins",
   "arthur hayes says ai labs stoked bitcoin panic to win a bailout",
   "xrp has a quantum plan. it still needs a better track record.",
-  "bank of new york mellon (bny) expands its digital asset services"
+  "bank of new york mellon (bny) expands its digital asset services",
+  "think quantum can crack bitcoin? bitgo is betting $4.75 million it can’t, and crypto punters see this outcome",
+  "american bitcoin (abtc) stock sees fair value cut as analysts rework revenue outlook",
+  "sec proposes new rules that could let brokerages hold bitcoin, ethereum and crypto alongside stocks",
+  "bitcoin's oldest holders stayed put while 2024-2025 buyers sold the crash",
+  "blackrock bitcoin etf filing flags quantum risk its cfo did not mention"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-08"
+ "bericht_tag": "2026-12-09"
 }
