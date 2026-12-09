@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-09 13:37 UTC",
+ "erstellt": "2026-12-09 15:42 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49619.82,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -1.11,
-   "rsi": 71.3,
+   "preis": 50576.48,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.8,
+   "rsi": 76.9,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
@@ -653,12 +653,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1472.46,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -1.74,
-   "rsi": 64.5,
+   "preis": 1522.6,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 1.6,
+   "rsi": 75.5,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -673,12 +674,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.81,
+   "preis": 62.93,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.99,
-   "rsi": 67.1,
+   "abstand_ema200_prozent": -0.19,
+   "rsi": 73.5,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -693,12 +695,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 456.92,
+   "preis": 464.61,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.45,
-   "rsi": 64.7,
+   "abstand_ema200_prozent": -2.77,
+   "rsi": 72.4,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -713,11 +716,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8099,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -1.32,
-   "rsi": 63.6,
-   "signale": []
+   "preis": 0.8299,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 1.13,
+   "rsi": 71.5,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "XRP",
@@ -731,12 +737,12 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1303,
+   "preis": 0.1328,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.93,
-   "rsi": 60.1,
+   "abstand_ema200_prozent": -0.03,
+   "rsi": 67.8,
    "signale": [
-    "kreuzt EMA50"
+    "Ausbruch über 20-Kerzen-Hoch"
    ]
   },
   {
@@ -751,13 +757,12 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04954,
+   "preis": 0.05073,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.87,
-   "rsi": 61.6,
+   "abstand_ema200_prozent": -0.5,
+   "rsi": 69.9,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
+    "Ausbruch über 20-Kerzen-Hoch"
    ]
   },
   {
@@ -772,12 +777,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.784,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -1.59,
-   "rsi": 61.8,
+   "preis": 5.917,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.69,
+   "rsi": 70.9,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -792,13 +798,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.467,
+   "preis": 7.646,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.4,
-   "rsi": 62.5,
+   "abstand_ema200_prozent": -3.04,
+   "rsi": 70.0,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -813,12 +819,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.95,
+   "preis": 36.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.75,
-   "rsi": 68.7,
+   "abstand_ema200_prozent": -1.25,
+   "rsi": 71.9,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -834,57 +841,75 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.",
-   "link": "https://www.fool.com/investing/2026/12/09/anthropics-claude-is-close-to-making-a-major-cryptography-breakthrough-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 13:28:01 +0000"
+   "titel": "Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
+   "link": "https://www.tikr.com/blog/could-coinbase-actually-climb-29-or-is-needham-totally-wrong?ref=yahoofinance&amp;tlnk=yf-261209-36jq5wr4&amp;.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:28:20 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 13:11:54 +0000"
+   "titel": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:21:59 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 13:08:54 +0000"
+   "titel": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "link": "https://247wallst.com/investing/2026/12/09/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:20:37 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/olenox-surpasses-110-btc-cumulative-130000702.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 13:00:00 +0000"
+   "titel": "Is this really the end for bitcoin?",
+   "link": "https://www.independent.co.uk/tech/is-this-the-end-for-bitcoin-b3098898.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:17:27 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
-   "link": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 13:00:00 +0000"
+   "titel": "How Collectibles Growth Will Impact GameStop Stock (GME) Investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/collectibles-growth-impact-gamestop-stock-151525578.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:15:25 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%",
-   "link": "https://beincrypto.com/cloudflare-stock-drops-fake-hack-rumors/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 12:48:05 +0000"
+   "titel": "GameStop stock rises as collectibles shine in Q3, video game sales soften",
+   "link": "https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 15:03:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-stock-sinks-dumping-entire-122815495.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 12:28:15 +0000"
+   "titel": "Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?",
+   "link": "https://www.ccn.com/news/crypto/trump-media-sell-btc-pay-loan-interest-would-need-sell/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 14:49:12 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
-   "link": "https://beincrypto.com/bitcoin-etf-comeback-tax-calendar/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 12:06:44 +0000"
+   "titel": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+   "link": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 14:42:29 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Healthcare Smart Contracts Market Forecast to Grow from $2.8 Billion (2025) to $11.3 Billion by 2032, Profiling IBM, Microsoft, burstIQ, Medicalchain, Hedera Hashgraph &amp; 5 Other Key Players",
+   "link": "https://finance.yahoo.com/healthcare/articles/healthcare-smart-contracts-market-forecast-143500744.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 14:35:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
+   "link": "https://beincrypto.com/abu-dhabi-crypto-etf-grayscale-adx/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 14:04:17 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Amadeus Protocol Raises $8M to Keep AI Agents' Trading Strategies Private",
+   "link": "https://beincrypto.com/amadeus-protocol-raises-confidential-ai-agents/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 14:13:02 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "‘World’s Smartest Man’ Says XRP Will ‘Skyrocket’ After Several Missed Calls — Community Pushes Back",
-   "link": "https://www.ccn.com/news/crypto/worlds-smartest-man-xrp-skyrocket-community-pushes-back/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 12:32:19 +0000"
+   "titel": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
+   "link": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 20:15:54 +0000"
   }
  ],
  "alarme": [],
@@ -1242,7 +1267,19 @@
   "did crypto get its revenge? cloudflare stock suddenly drops over 5%",
   "gamestop stock sinks after dumping its entire bitcoin stash",
   "bitcoin etfs win back $632m, but the tax calendar may explain the comeback",
-  "‘world’s smartest man’ says xrp will ‘skyrocket’ after several missed calls — community pushes back"
+  "‘world’s smartest man’ says xrp will ‘skyrocket’ after several missed calls — community pushes back",
+  "could coinbase actually climb 29%? or is needham totally wrong?",
+  "stock market today: nasdaq leads charge as fed decision, warsh comments loom; ai stock surges (live coverage)",
+  "bitcoin (btc-usd) today: what’s driving the cryptocurrency’s price and what investors should watch next",
+  "is this really the end for bitcoin?",
+  "how collectibles growth will impact gamestop stock (gme) investors",
+  "gamestop stock rises as collectibles shine in q3, video game sales soften",
+  "trump media says it could sell bitcoin to pay loan interest — how much would it need to sell?",
+  "bitcoin races back toward $50,000, with strategy, coinbase, and robinhood leading the stock market",
+  "healthcare smart contracts market forecast to grow from $2.8 billion (2025) to $11.3 billion by 2032, profiling ibm, mic",
+  "abu dhabi opens crypto etf market to grayscale, but investors face familiar trade-offs",
+  "amadeus protocol raises $8m to keep ai agents' trading strategies private",
+  "visa's dan roesbery on stablecoins, open usd and the future of money movement"
  ],
  "quellen": [
   "Binance"

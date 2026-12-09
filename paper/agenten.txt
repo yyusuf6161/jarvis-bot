@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-09 13:37 UTC
+JARVIS-AGENTEN · 2026-12-09 15:42 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,34 +91,37 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        49,620  Trend abwärts  EMA200  -1.11 %  RSI 71.3  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  BTC   1h        50,576  Trend aufwärts EMA200  +0.80 %  RSI 76.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   BTC   4h        48,583  Trend abwärts  EMA200 -19.58 %  RSI 53.0  
-  ETH   1h         1,472  Trend abwärts  EMA200  -1.74 %  RSI 64.5  Ausbruch über 20-Kerzen-Hoch
+  ETH   1h         1,523  Trend aufwärts EMA200  +1.60 %  RSI 75.5  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   ETH   4h         1,443  Trend abwärts  EMA200 -17.57 %  RSI 47.5  
-  SOL   1h         61.81  Trend abwärts  EMA200  -1.99 %  RSI 67.1  Ausbruch über 20-Kerzen-Hoch
+  SOL   1h         62.93  Trend abwärts  EMA200  -0.19 %  RSI 73.5  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   SOL   4h         60.71  Trend abwärts  EMA200 -17.33 %  RSI 48.8  
-  BNB   1h        456.92  Trend abwärts  EMA200  -4.45 %  RSI 64.7  Ausbruch über 20-Kerzen-Hoch
+  BNB   1h        464.61  Trend abwärts  EMA200  -2.77 %  RSI 72.4  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   BNB   4h        449.86  Trend abwärts  EMA200 -19.90 %  RSI 44.0  
-  XRP   1h        0.8099  Trend abwärts  EMA200  -1.32 %  RSI 63.6  
+  XRP   1h        0.8299  Trend aufwärts EMA200  +1.13 %  RSI 71.5  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   XRP   4h        0.7958  Trend abwärts  EMA200 -16.87 %  RSI 50.4  
-  ADA   1h        0.1303  Trend abwärts  EMA200  -1.93 %  RSI 60.1  kreuzt EMA50
+  ADA   1h        0.1328  Trend abwärts  EMA200  -0.03 %  RSI 67.8  Ausbruch über 20-Kerzen-Hoch
   ADA   4h        0.1283  Trend abwärts  EMA200 -16.36 %  RSI 46.3  
-  DOGE  1h        0.0495  Trend abwärts  EMA200  -2.87 %  RSI 61.6  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  DOGE  1h        0.0507  Trend abwärts  EMA200  -0.50 %  RSI 69.9  Ausbruch über 20-Kerzen-Hoch
   DOGE  4h        0.0487  Trend abwärts  EMA200 -17.27 %  RSI 46.2  
-  AVAX  1h        5.7840  Trend abwärts  EMA200  -1.59 %  RSI 61.8  Ausbruch über 20-Kerzen-Hoch
+  AVAX  1h        5.9170  Trend aufwärts EMA200  +0.69 %  RSI 70.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   AVAX  4h        5.6940  Trend abwärts  EMA200 -17.14 %  RSI 48.7  
-  LINK  1h        7.4670  Trend abwärts  EMA200  -5.40 %  RSI 62.5  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  LINK  1h        7.6460  Trend abwärts  EMA200  -3.04 %  RSI 70.0  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LINK  4h        7.2950  Trend abwärts  EMA200 -19.97 %  RSI 39.3  
-  LTC   1h         35.95  Trend abwärts  EMA200  -2.75 %  RSI 68.7  Ausbruch über 20-Kerzen-Hoch
+  LTC   1h         36.49  Trend abwärts  EMA200  -1.25 %  RSI 71.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LTC   4h         35.51  Trend abwärts  EMA200 -18.07 %  RSI 49.7  
 
-NEWS (9 neu)
-  BTC: Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know.
-  BTC: Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)
-  BTC: Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down
-  BTC: Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance
-  BTC: Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation
-  BTC: Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%
-  BTC: GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash
-  BTC: Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback
-  XRP: ‘World’s Smartest Man’ Says XRP Will ‘Skyrocket’ After Several Missed Calls — Community Pushes Back
+NEWS (12 neu)
+  BTC: Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?
+  BTC: Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)
+  BTC: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next
+  BTC: Is this really the end for bitcoin?
+  BTC: How Collectibles Growth Will Impact GameStop Stock (GME) Investors
+  BTC: GameStop stock rises as collectibles shine in Q3, video game sales soften
+  BTC: Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?
+  BTC: Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market
+  ETH: Healthcare Smart Contracts Market Forecast to Grow from $2.8 Billion (2025) to $11.3 Billion by 2032, Profiling IBM, Microsoft, burstIQ, Medicalchain, Hedera Hashgraph &amp; 5 Other Key Players
+  ETH: Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs
+  SOL: Amadeus Protocol Raises $8M to Keep AI Agents' Trading Strategies Private
+  XRP: Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement
