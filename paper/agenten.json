@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-09 09:57 UTC",
+ "erstellt": "2026-12-09 11:44 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48533.82,
+   "preis": 48575.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.38,
-   "rsi": 64.5,
+   "abstand_ema200_prozent": -3.23,
+   "rsi": 62.7,
    "signale": []
   },
   {
@@ -650,11 +650,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1444.41,
+   "preis": 1447.77,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.74,
-   "rsi": 55.8,
-   "signale": []
+   "abstand_ema200_prozent": -3.44,
+   "rsi": 56.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -668,10 +670,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.55,
+   "preis": 60.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.12,
-   "rsi": 58.0,
+   "abstand_ema200_prozent": -4.01,
+   "rsi": 57.2,
    "signale": []
   },
   {
@@ -686,11 +688,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.11,
+   "preis": 450.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.09,
-   "rsi": 55.8,
-   "signale": []
+   "abstand_ema200_prozent": -5.93,
+   "rsi": 55.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -704,10 +708,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8003,
+   "preis": 0.8007,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.58,
-   "rsi": 59.5,
+   "abstand_ema200_prozent": -2.48,
+   "rsi": 58.7,
    "signale": []
   },
   {
@@ -722,10 +726,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1288,
+   "preis": 0.1289,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.18,
-   "rsi": 52.9,
+   "abstand_ema200_prozent": -3.04,
+   "rsi": 53.3,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -742,11 +746,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04884,
+   "preis": 0.04888,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.4,
+   "abstand_ema200_prozent": -4.23,
    "rsi": 54.3,
-   "signale": []
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -760,11 +766,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.707,
+   "preis": 5.714,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.01,
-   "rsi": 54.6,
-   "signale": []
+   "abstand_ema200_prozent": -2.83,
+   "rsi": 54.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -778,10 +786,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.3,
+   "preis": 7.308,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.78,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -7.53,
+   "rsi": 50.0,
    "signale": []
   },
   {
@@ -796,13 +804,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.03,
+   "preis": 35.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.39,
-   "rsi": 50.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.25,
+   "rsi": 59.7,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -817,57 +823,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/robert-kiyosaki-once-a-big-bitcoin-bull-says-dollar-is-fake-money-again-but-cash-is-king-for-now/cN5jqAUR9wT?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 09:38:57 +0000"
+   "titel": "80-year-old Kansas woman lost nearly $700K in 19 days — appeals court rules her banks may share the blame",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/80-old-kansas-woman-lost-113000792.html?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 11:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 09:31:55 +0000"
+   "titel": "Be Greedy When Others Are Fearful? The Crypto Fear &amp; Greed Index Is Now Flashing Extreme Fear.",
+   "link": "https://www.fool.com/investing/2026/12/09/be-greedy-when-others-are-fearful-the-crypto-fear-greed-index-is-now-flashing-extreme-fear/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 11:05:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop Quietly Sold Its Bitcoin Before the Crash, Filing Reveals",
-   "link": "https://beincrypto.com/gamestop-exits-bitcoin-q3/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 09:26:56 +0000"
+   "titel": "GameStop Reveals Complete Bitcoin Exit as Famed 'Bottom Predictor' Eyes Further Downside",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-gamestop-reveals-exit-clem-chambers-further-downside/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 10:38:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock market today: Dow, S&amp;P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 09:17:41 +0000"
+   "titel": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&amp;P, Nasdaq, Wall Street",
+   "link": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 10:17:54 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Arthur Hayes Is Quietly Buying Zcash, Calls It ‘High Beta Bitcoin’ And Plans To ‘Fire The Bazooka’ After Fed Signal",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-is-quietly-buying-zcash-calls-it-high-beta-bitcoin-and-plans-to-fire-the-bazooka-after-fed-signal/cN5jYfxR9vy?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 08:45:56 +0000"
+   "titel": "GameStop Sold Off Its Bitcoin Last Quarter, 10-Q Shows",
+   "link": "https://unchainedcrypto.com/gamestop-sold-off-its-bitcoin-last-quarter-10-q-shows/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 10:15:33 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/metaplanet-tse-3350-makes-bitcoin-081443574.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 08:14:43 +0000"
+   "titel": "Suze Orman Just Called Bitcoin ‘a Big Gamble’ and Told Holders Who Can’t Stomach It, ‘Maybe This Is Where You Take Your Loss.’ A 67-Year-Old Who Put In $50,000 in January Has Lost Almost Half",
+   "link": "https://247wallst.com/investing/2026/12/09/suze-orman-just-called-bitcoin-a-big-gamble-and-told-holders-who-cant-stomach-it-maybe-this-is-where-you-take-your-loss-a-67-year-old-who-put-in-50000-in-january-has-lost-almost-half/?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 10:12:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is BlackRock (BLK) Worth More After Its Recent Expansion Moves?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-worth-more-recent-081407935.html?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 08:14:07 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
-   "link": "https://stocktwits.com/news-articles/markets/equity/gamestop-dumps-entire-bitcoin-treasury-sells-329m-in-btc-retail-investors-ask-why/cN5jF62R9vM?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 07:55:15 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-   "link": "https://beincrypto.com/ethena-monero-rally-falling-crypto-market/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 07:20:51 +0000"
+   "titel": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m?.tsrc=rss",
+   "datum": "Wed, 09 Dec 2026 09:49:02 +0000"
   }
  ],
  "alarme": [],
@@ -1209,7 +1203,14 @@
   "metaplanet (tse:3350) makes bitcoin its top reserve asset, is the premium already too high?",
   "is blackrock (blk) worth more after its recent expansion moves?",
   "gamestop dumps its entire bitcoin treasury, sells $329m in btc nearly 20% below purchase price — retail investors ask wh",
-  "ethena vs monero: which rally still has buyers when the hype fades?"
+  "ethena vs monero: which rally still has buyers when the hype fades?",
+  "80-year-old kansas woman lost nearly $700k in 19 days — appeals court rules her banks may share the blame",
+  "be greedy when others are fearful? the crypto fear &amp; greed index is now flashing extreme fear.",
+  "gamestop reveals complete bitcoin exit as famed 'bottom predictor' eyes further downside",
+  "us stock futures decline ahead of nvidia filing deadline, broadcom earnings and federal reserve decision: dow jones, s&a",
+  "gamestop sold off its bitcoin last quarter, 10-q shows",
+  "suze orman just called bitcoin ‘a big gamble’ and told holders who can’t stomach it, ‘maybe this is where you take your ",
+  "gamestop sells $329m in bitcoin, exiting the treasury it built for $500m"
  ],
  "quellen": [
   "Binance"
