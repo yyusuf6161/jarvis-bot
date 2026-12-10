@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-10 21:18 UTC
+JARVIS-AGENTEN · 2026-12-10 23:26 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -10,8 +10,8 @@ KONTEN
 
 OFFENE TRADES (17)
   LINK 1h VERKAUF · Haupt-Spur
-    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.2550 (+0.40 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 56.5 % · Stop zuerst 39.3 % · offen 4.2 % · Ø +0.69 R → Vorteil auf der Seite des Trades
+    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.2130 (+0.62 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 63.5 % · Stop zuerst 32.6 % · offen 3.9 % · Ø +0.89 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 53.418367 Stück, Einsatz 391.77 $, Gebühren ca. 0.78 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -96,36 +96,32 @@ OFFENE TRADES (17)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,337  Trend abwärts  EMA200  -4.96 %  RSI 36.6  
+  BTC   1h        46,972  Trend abwärts  EMA200  -5.59 %  RSI 32.8  Bruch unter 20-Kerzen-Tief
   BTC   4h        47,495  Trend abwärts  EMA200 -20.23 %  RSI 45.4  
-  ETH   1h         1,464  Trend abwärts  EMA200  -2.02 %  RSI 46.5  kreuzt EMA50
+  ETH   1h         1,450  Trend abwärts  EMA200  -2.91 %  RSI 40.7  
   ETH   4h         1,472  Trend abwärts  EMA200 -14.93 %  RSI 50.7  
-  SOL   1h         58.87  Trend abwärts  EMA200  -5.67 %  RSI 35.9  Bruch unter 20-Kerzen-Tief
+  SOL   1h         58.20  Trend abwärts  EMA200  -6.63 %  RSI 30.8  Bruch unter 20-Kerzen-Tief
   SOL   4h         59.32  Trend abwärts  EMA200 -18.18 %  RSI 43.5  
-  BNB   1h        443.32  Trend abwärts  EMA200  -5.80 %  RSI 41.9  
+  BNB   1h        440.32  Trend abwärts  EMA200  -6.33 %  RSI 37.4  Bruch unter 20-Kerzen-Tief
   BNB   4h        443.87  Trend abwärts  EMA200 -19.76 %  RSI 42.0  
-  XRP   1h        0.7894  Trend abwärts  EMA200  -3.36 %  RSI 38.6  Bruch unter 20-Kerzen-Tief
+  XRP   1h        0.7823  Trend abwärts  EMA200  -4.16 %  RSI 33.9  Bruch unter 20-Kerzen-Tief
   XRP   4h        0.7957  Trend abwärts  EMA200 -15.88 %  RSI 48.0  
-  ADA   1h        0.1262  Trend abwärts  EMA200  -4.35 %  RSI 35.3  Bruch unter 20-Kerzen-Tief
+  ADA   1h        0.1244  Trend abwärts  EMA200  -5.62 %  RSI 29.1  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   ADA   4h        0.1274  Trend abwärts  EMA200 -15.92 %  RSI 44.2  
-  DOGE  1h        0.0475  Trend abwärts  EMA200  -5.61 %  RSI 37.6  Bruch unter 20-Kerzen-Tief
+  DOGE  1h        0.0471  Trend abwärts  EMA200  -6.43 %  RSI 33.4  Bruch unter 20-Kerzen-Tief
   DOGE  4h        0.0479  Trend abwärts  EMA200 -17.43 %  RSI 44.2  
-  AVAX  1h        5.6710  Trend abwärts  EMA200  -2.89 %  RSI 44.8  kreuzt EMA50
+  AVAX  1h        5.5960  Trend abwärts  EMA200  -4.10 %  RSI 37.4  Bruch unter 20-Kerzen-Tief
   AVAX  4h        5.7230  Trend abwärts  EMA200 -15.81 %  RSI 49.6  
-  LINK  1h        7.2550  Trend abwärts  EMA200  -6.53 %  RSI 40.3  
+  LINK  1h        7.2130  Trend abwärts  EMA200  -6.94 %  RSI 37.4  
   LINK  4h        7.3150  Trend abwärts  EMA200 -18.66 %  RSI 43.7  
-  LTC   1h         36.12  Trend abwärts  EMA200  -1.44 %  RSI 58.8  
+  LTC   1h         35.92  Trend abwärts  EMA200  -1.95 %  RSI 52.9  
   LTC   4h         35.97  Trend abwärts  EMA200 -15.95 %  RSI 52.4  
 
-NEWS (11 neu)
-  BTC: Coinbase sets Jan 19th deadline for quantum readiness
-  BTC: Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”
-  BTC: Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed
-  BTC: Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?
-  BTC: Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next?
-  BTC: What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill
-  BTC: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold
-  ETH: Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?
-  ETH: ‘I May Change My Investment’: ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Says He’d Buy Crypto Again ‘if the Facts Change’
-  XRP: Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January
-  XRP: XRP Price Prediction: XRP Faces Limited Upside as Weekly Net Outflows Surge to 11-Month High
+NEWS (7 neu)
+  BTC: 'Rich Dad Poor Dad' author recommends crypto after selling entire portfolio
+  BTC: Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto
+  BTC: GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone
+  BTC: What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash?
+  BTC: Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise
+  BTC: New Bitcoin fund sinks 8.5% in first 30 minutes
+  SOL: Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off
