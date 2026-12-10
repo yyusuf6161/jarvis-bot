@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10 04:51 UTC",
+ "erstellt": "2026-12-10 06:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48896.06,
+   "preis": 48662.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.51,
-   "rsi": 46.3,
+   "abstand_ema200_prozent": -2.92,
+   "rsi": 43.7,
    "signale": []
   },
   {
@@ -652,10 +652,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1481.08,
+   "preis": 1477.65,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.18,
-   "rsi": 51.3,
+   "abstand_ema200_prozent": -1.38,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -672,10 +672,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.82,
+   "preis": 60.77,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.3,
-   "rsi": 46.9,
+   "abstand_ema200_prozent": -3.32,
+   "rsi": 46.6,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -692,10 +692,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 451.58,
+   "preis": 448.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.96,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -5.59,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -710,10 +710,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8107,
+   "preis": 0.8125,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.08,
-   "rsi": 53.4,
+   "abstand_ema200_prozent": -0.85,
+   "rsi": 54.2,
    "signale": []
   },
   {
@@ -728,13 +728,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1296,
+   "preis": 0.1299,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.19,
-   "rsi": 50.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.93,
+   "rsi": 51.5,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -748,10 +746,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04865,
+   "preis": 0.04862,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.13,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -4.12,
+   "rsi": 46.5,
    "signale": []
   },
   {
@@ -766,13 +764,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.734,
+   "preis": 5.736,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.22,
-   "rsi": 49.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.14,
+   "rsi": 49.4,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -786,10 +782,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.44,
+   "preis": 7.431,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.04,
-   "rsi": 51.4,
+   "abstand_ema200_prozent": -5.06,
+   "rsi": 50.7,
    "signale": []
   },
   {
@@ -804,10 +800,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.49,
+   "preis": 35.94,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.58,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -2.31,
+   "rsi": 56.2,
    "signale": []
   },
   {
@@ -823,27 +819,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
-   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 04:29:27 +0000"
+   "titel": "Bitcoin technical outlook after short-lived bounce above $50k",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-technical-outlook-short-lived-051128787.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 05:11:28 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-   "link": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 04:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin falls back below $50k as post-Fed rebound stalls",
+   "titel": "Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
    "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss",
    "datum": "Thu, 10 Dec 2026 03:52:50 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-   "link": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 03:12:07 +0000"
   }
  ],
  "alarme": [],
@@ -1275,7 +1259,9 @@
   "core scientific stock turns to ai data centers with $1.125b bridge loan",
   "trump says fed is killing economy after rate hike while bitcoin holds near $50,000",
   "bitcoin falls back below $50k as post-fed rebound stalls",
-  "coinbase global calls quantum security ‘code red’ as it plans for 2027 growth"
+  "coinbase global calls quantum security ‘code red’ as it plans for 2027 growth",
+  "bitcoin technical outlook after short-lived bounce above $50k",
+  "bitcoin falls back below $50k as post-fed rebound stalls; cpi data in focus"
  ],
  "quellen": [
   "Binance"
