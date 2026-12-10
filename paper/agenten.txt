@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-10 13:49 UTC
+JARVIS-AGENTEN · 2026-12-10 15:46 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -91,36 +91,37 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        48,242  Trend abwärts  EMA200  -3.50 %  RSI 43.3  
+  BTC   1h        47,881  Trend abwärts  EMA200  -4.15 %  RSI 39.3  
   BTC   4h        48,240  Trend abwärts  EMA200 -19.31 %  RSI 48.6  
-  ETH   1h         1,474  Trend abwärts  EMA200  -1.51 %  RSI 49.5  
+  ETH   1h         1,463  Trend abwärts  EMA200  -2.18 %  RSI 45.0  kreuzt EMA50
   ETH   4h         1,473  Trend abwärts  EMA200 -15.15 %  RSI 50.7  
-  SOL   1h         60.00  Trend abwärts  EMA200  -4.26 %  RSI 42.3  
+  SOL   1h         59.63  Trend abwärts  EMA200  -4.76 %  RSI 39.6  
   SOL   4h         59.99  Trend abwärts  EMA200 -17.55 %  RSI 45.5  
-  BNB   1h        448.08  Trend abwärts  EMA200  -5.23 %  RSI 46.5  
+  BNB   1h        446.57  Trend abwärts  EMA200  -5.45 %  RSI 44.4  
   BNB   4h        447.14  Trend abwärts  EMA200 -19.50 %  RSI 43.4  
-  XRP   1h        0.7999  Trend abwärts  EMA200  -2.27 %  RSI 45.6  kreuzt EMA50
+  XRP   1h        0.8020  Trend abwärts  EMA200  -1.98 %  RSI 47.4  kreuzt EMA50
   XRP   4h        0.8035  Trend abwärts  EMA200 -15.33 %  RSI 51.0  
-  ADA   1h        0.1292  Trend abwärts  EMA200  -2.32 %  RSI 47.6  kreuzt EMA50
+  ADA   1h        0.1284  Trend abwärts  EMA200  -2.88 %  RSI 43.7  
   ADA   4h        0.1299  Trend abwärts  EMA200 -14.59 %  RSI 50.0  
-  DOGE  1h        0.0483  Trend abwärts  EMA200  -4.36 %  RSI 45.2  
+  DOGE  1h        0.0481  Trend abwärts  EMA200  -4.67 %  RSI 43.0  
   DOGE  4h        0.0484  Trend abwärts  EMA200 -16.94 %  RSI 45.7  
-  AVAX  1h        5.7110  Trend abwärts  EMA200  -2.42 %  RSI 47.1  
+  AVAX  1h        5.6720  Trend abwärts  EMA200  -3.03 %  RSI 42.7  kreuzt EMA50
   AVAX  4h        5.7220  Trend abwärts  EMA200 -16.10 %  RSI 49.2  
-  LINK  1h        7.4100  Trend abwärts  EMA200  -4.98 %  RSI 49.9  
+  LINK  1h        7.3290  Trend abwärts  EMA200  -5.92 %  RSI 43.8  kreuzt EMA50
   LINK  4h        7.3690  Trend abwärts  EMA200 -18.36 %  RSI 44.8  
-  LTC   1h         35.54  Trend abwärts  EMA200  -3.21 %  RSI 48.2  kreuzt EMA50
+  LTC   1h         35.62  Trend abwärts  EMA200  -2.94 %  RSI 49.6  
   LTC   4h         35.51  Trend abwärts  EMA200 -17.28 %  RSI 48.9  
 
-NEWS (11 neu)
-  BTC: Bitcoin and Gold Jump on US Inflation Data, But Gave It All Back in Minutes
-  BTC: OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC
-  BTC: Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)
-  BTC: Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump
-  BTC: XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide
-  BTC: What Is The Biggest Risk To Cipher Digital Stock?
-  BTC: Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy
-  BTC: Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break
-  ETH: How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking
-  SOL: Artelo Biosciences to Present New Data Showing ART27.13 Combined with Semaglutide Doubled Weight Loss and Produced the Largest Improvements in Muscle Function Relative to Body Weight in a Nonclinical Obesity Model
-  XRP: Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots
+NEWS (12 neu)
+  BTC: How to navigate crypto market turmoil: A guide for investors
+  BTC: Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)
+  BTC: Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027
+  BTC: Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally
+  BTC: Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)?
+  BTC: Peter Schiff Warns of 'Bitcoin Collapse' as Price Rebounds Above Crash Trigger
+  BTC: What Is Behind The Move In Cipher Digital Stock?
+  BTC: PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle
+  ETH: Optimism Laid Off About Half Its Staff, Engineer Says, as Zero-Knowledge Upgrade Waits
+  ETH: Ethereum Flashes ‘Bottom Signal’ As Price Declines
+  ETH: Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?
+  XRP: Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart

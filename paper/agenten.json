@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10 13:49 UTC",
+ "erstellt": "2026-12-10 15:46 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48242.28,
+   "preis": 47881.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.5,
-   "rsi": 43.3,
+   "abstand_ema200_prozent": -4.15,
+   "rsi": 39.3,
    "signale": []
   },
   {
@@ -650,11 +650,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1474.01,
+   "preis": 1463.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.51,
-   "rsi": 49.5,
-   "signale": []
+   "abstand_ema200_prozent": -2.18,
+   "rsi": 45.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -668,10 +670,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.0,
+   "preis": 59.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.26,
-   "rsi": 42.3,
+   "abstand_ema200_prozent": -4.76,
+   "rsi": 39.6,
    "signale": []
   },
   {
@@ -686,10 +688,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 448.08,
+   "preis": 446.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.23,
-   "rsi": 46.5,
+   "abstand_ema200_prozent": -5.45,
+   "rsi": 44.4,
    "signale": []
   },
   {
@@ -704,10 +706,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7999,
+   "preis": 0.802,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.27,
-   "rsi": 45.6,
+   "abstand_ema200_prozent": -1.98,
+   "rsi": 47.4,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -724,13 +726,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1292,
+   "preis": 0.1284,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.32,
-   "rsi": 47.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.88,
+   "rsi": 43.7,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -744,10 +744,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04835,
+   "preis": 0.04815,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.36,
-   "rsi": 45.2,
+   "abstand_ema200_prozent": -4.67,
+   "rsi": 43.0,
    "signale": []
   },
   {
@@ -762,11 +762,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.711,
+   "preis": 5.672,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.42,
-   "rsi": 47.1,
-   "signale": []
+   "abstand_ema200_prozent": -3.03,
+   "rsi": 42.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -780,11 +782,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.41,
+   "preis": 7.329,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.98,
-   "rsi": 49.9,
-   "signale": []
+   "abstand_ema200_prozent": -5.92,
+   "rsi": 43.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -798,13 +802,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.54,
+   "preis": 35.62,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.21,
-   "rsi": 48.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.94,
+   "rsi": 49.6,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -819,69 +821,75 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin and Gold Jump on US Inflation Data, But Gave It All Back in Minutes",
-   "link": "https://beincrypto.com/us-inflation-bitcoin-gold-reverse/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:37:00 +0000"
+   "titel": "How to navigate crypto market turmoil: A guide for investors",
+   "link": "https://finance.yahoo.com/personal-finance/investing/article/how-to-navigate-crypto-market-turmoil-a-guide-for-investors-154209405.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:42:09 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-   "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:34:20 +0000"
+   "titel": "Stock Market Today: Dow Drops 1,000 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:32:46 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:10:12 +0000"
+   "titel": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
+   "link": "https://www.cryptoprowl.com/releases/coinbase-to-make-bitcoin-holdings-quantum-resistant-by-january-2027-8334?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:29:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-futures-net-longs-near-record-12-percent-open-interest/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:07:16 +0000"
+   "titel": "Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally",
+   "link": "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:19:41 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide",
-   "link": "https://beincrypto.com/xrp-etfs-worst-month-record-outflows/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:05:46 +0000"
+   "titel": "Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-sales-policy-change-bull-151435057.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:14:35 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "What Is The Biggest Risk To Cipher Digital Stock?",
-   "link": "https://www.trefis.com/stock/cifr/articles/633549/what-is-the-biggest-risk-to-cipher-digital-stock/2026-12-10?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 12:37:00 +0000"
+   "titel": "Peter Schiff Warns of 'Bitcoin Collapse' as Price Rebounds Above Crash Trigger",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-zero-btc-reclaims-50k-breaking-peter-schiffs-crash-level/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:12:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
-   "link": "https://www.tikr.com/blog/since-blackrocks-bitcoin-etf-launched-bitcoin-is-flat-gold-is-up-89-bad-news-for-strategy?ref=yahoofinance&amp;tlnk=yf-261210-9pp77qhf&amp;.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 12:35:31 +0000"
+   "titel": "What Is Behind The Move In Cipher Digital Stock?",
+   "link": "https://www.trefis.com/stock/cifr/articles/633661/what-is-behind-the-move-in-cipher-digital-stock-2/2026-12-10?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:05:08 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
-   "link": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 12:15:58 +0000"
+   "titel": "PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle",
+   "link": "https://www.cryptoprowl.com/releases/powercompute-boosts-bitcoin-production-39-but-nasdaq-listing-faces-a-hurdle-8332?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 14:59:00 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "How a Government-Owned Swiss Bank Overtook HSBC and BNY in Crypto Banking",
-   "link": "https://beincrypto.com/swiss-bank-overtakes-hsbc-bny-crypto-banking/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 12:00:00 +0000"
+   "titel": "Optimism Laid Off About Half Its Staff, Engineer Says, as Zero-Knowledge Upgrade Waits",
+   "link": "https://unchainedcrypto.com/optimism-laid-off-about-half-its-staff-engineer-says-as-zero-knowledge-upgrade-waits/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 14:30:18 +0000"
   },
   {
-   "coin": "SOL",
-   "titel": "Artelo Biosciences to Present New Data Showing ART27.13 Combined with Semaglutide Doubled Weight Loss and Produced the Largest Improvements in Muscle Function Relative to Body Weight in a Nonclinical Obesity Model",
-   "link": "https://finance.yahoo.com/healthcare/articles/artelo-biosciences-present-data-showing-132500398.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 13:25:00 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum Flashes ‘Bottom Signal’ As Price Declines",
+   "link": "https://www.cryptoprowl.com/releases/ethereum-flashes-bottom-signal-as-price-declines-8325?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 14:22:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/robinhood-launches-crypto-perpetual-futures-140900635.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 14:09:00 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "Bitcoin to $1M or Zero? Famed XRP Lawyer John Deaton's AI Test Divides Chatbots",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-1m-zero-xrp-lawyer-john-deatons-ai-test-split/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 12:07:19 +0000"
+   "titel": "Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart",
+   "link": "https://www.ccn.com/news/crypto/ripple-china-payments-under-fire-commentator-333-xrp/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 14:07:16 +0000"
   }
  ],
  "alarme": [],
@@ -1334,7 +1342,19 @@
   "strategy faces a $5.9b debt cliff while riot unlocks $9.8b in ai deals in early 2027—one balance sheet is built to break",
   "how a government-owned swiss bank overtook hsbc and bny in crypto banking",
   "artelo biosciences to present new data showing art27.13 combined with semaglutide doubled weight loss and produced the l",
-  "bitcoin to $1m or zero? famed xrp lawyer john deaton's ai test divides chatbots"
+  "bitcoin to $1m or zero? famed xrp lawyer john deaton's ai test divides chatbots",
+  "how to navigate crypto market turmoil: a guide for investors",
+  "stock market today: dow drops 1,000 points on inflation data; broadcom, nvidia are key movers (live coverage)",
+  "coinbase to make bitcoin holdings quantum-resistant by january 2027",
+  "bitcoin falls below $48,000 as hawkish fed, persistent inflation trims recent rally",
+  "bitcoin sales policy change the bull case for metaplanet stock (tse:3350)?",
+  "peter schiff warns of 'bitcoin collapse' as price rebounds above crash trigger",
+  "what is behind the move in cipher digital stock?",
+  "powercompute boosts bitcoin production 39%, but nasdaq listing faces a hurdle",
+  "optimism laid off about half its staff, engineer says, as zero-knowledge upgrade waits",
+  "ethereum flashes ‘bottom signal’ as price declines",
+  "robinhood launches crypto perpetual futures: can revenues rebound?",
+  "ripple restores china payments as under fire commentator shares viral $333 xrp chart"
  ],
  "quellen": [
   "Binance"
