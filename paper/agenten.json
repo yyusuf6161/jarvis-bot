@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10 00:08 UTC",
+ "erstellt": "2026-12-10 02:57 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,10 +632,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 50433.05,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.47,
-   "rsi": 65.4,
+   "preis": 48863.8,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.62,
+   "rsi": 45.9,
    "signale": []
   },
   {
@@ -652,10 +652,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1510.15,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.72,
-   "rsi": 63.6,
+   "preis": 1473.7,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -1.7,
+   "rsi": 48.7,
    "signale": []
   },
   {
@@ -672,11 +672,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 62.36,
+   "preis": 60.43,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.98,
-   "rsi": 60.9,
-   "signale": []
+   "abstand_ema200_prozent": -3.98,
+   "rsi": 43.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -690,10 +692,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 457.89,
+   "preis": 447.43,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.84,
-   "rsi": 56.6,
+   "abstand_ema200_prozent": -5.93,
+   "rsi": 41.5,
    "signale": []
   },
   {
@@ -708,10 +710,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8153,
+   "preis": 0.8015,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.59,
-   "rsi": 57.0,
+   "abstand_ema200_prozent": -2.23,
+   "rsi": 47.4,
    "signale": []
   },
   {
@@ -726,11 +728,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1307,
+   "preis": 0.1279,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.47,
-   "rsi": 55.3,
-   "signale": []
+   "abstand_ema200_prozent": -3.52,
+   "rsi": 42.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -744,10 +748,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04937,
+   "preis": 0.04821,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.89,
-   "rsi": 53.6,
+   "abstand_ema200_prozent": -5.08,
+   "rsi": 41.6,
    "signale": []
   },
   {
@@ -762,10 +766,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.778,
+   "preis": 5.656,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.57,
-   "rsi": 53.2,
+   "abstand_ema200_prozent": -3.59,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -780,11 +784,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.556,
+   "preis": 7.375,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.76,
-   "rsi": 60.0,
-   "signale": []
+   "abstand_ema200_prozent": -5.97,
+   "rsi": 47.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -798,11 +804,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.9,
+   "preis": 35.3,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.61,
-   "rsi": 56.8,
-   "signale": []
+   "abstand_ema200_prozent": -4.16,
+   "rsi": 45.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -817,51 +825,69 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin holds No. 53 spot on the Roundtable 100",
-   "link": "https://www.thestreet.com/crypto/markets/bitcoin-holds-no-53-spot-on-the-roundtable-100?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 23:57:00 +0000"
+   "titel": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
+   "link": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 02:28:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Bitcoin Is Gaining Again",
-   "link": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 23:28:02 +0000"
+   "titel": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-looks-021215599.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 02:12:15 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:53:06 +0000"
+   "titel": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
+   "link": "https://beincrypto.com/zcash-etf-inflows-market-cap-share/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 01:52:55 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/09/can-xrp-still-reach-10-after-falling-more-than-75-from-its-peak/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:49:44 +0000"
+   "titel": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crisis-confidence-could-become-013006646.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 01:30:06 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/09/bitcoin-is-down-more-than-40-this-year-is-this-a-good-time-to-start-dollar-cost-averaging/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:31:05 +0000"
+   "titel": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 01:26:52 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin is down 45% since Ray Dalio's quantum warning",
-   "link": "https://www.thestreet.com/crypto/markets/bitcoin-is-down-45-since-ray-dalios-quantum-warning?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:30:00 +0000"
+   "titel": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 01:17:45 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-slips-below-50000-after-fed-raises-rates-by-a-quarter-point-8319?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:27:00 +0000"
+   "titel": "What Is Galaxy Digital (GLXY) Gaining From This New Crypto Wealth Partnership?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-glxy-gaining-crypto-011741627.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 01:17:41 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/09/interactive-brokers-group-vs-upstart-which-stock-is-a-better-buy/?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 22:23:53 +0000"
+   "titel": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
+   "link": "https://beincrypto.com/bitcoin-40k-investor-three-year-outlook/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 00:37:44 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday",
+   "link": "https://www.fool.com/investing/2026/12/09/why-ishares-ethereum-trust-etf-was-a-winner-on-wednesday/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 00:50:58 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Hyperliquid (PURR) Roars Back. Here’s What Fueled Optimism",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hyperliquid-purr-roars-back-fueled-003234312.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 00:32:34 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 00:31:19 +0000"
   }
  ],
  "alarme": [],
@@ -1278,7 +1304,18 @@
   "bitcoin is down more than 40% this year. is this a good time to start dollar-cost averaging?",
   "bitcoin is down 45% since ray dalio's quantum warning",
   "bitcoin slips below $50,000 after fed raises rates by a quarter point",
-  "interactive brokers group vs. upstart: which stock is a better buy?"
+  "interactive brokers group vs. upstart: which stock is a better buy?",
+  "as bitcoin cracks $50,000 long positions approach record highs",
+  "core scientific (corz) stock looks overvalued following its 32% slide",
+  "while crypto etfs bleed, one fund just absorbed 1.66% of its asset's market cap",
+  "how bitcoin’s ‘crisis of confidence’ could become eth’s ‘huge opportunity’",
+  "btc, coin, mstr, asst, hood jump: google research says bitcoin quantum threat requires 13 machines yet to be developed",
+  "core scientific (corz) names brittany miller coo for ai data center push",
+  "what is galaxy digital (glxy) gaining from this new crypto wealth partnership?",
+  "crypto analyst that called bitcoin's drop to $40,000 a year early gives his roadmap to $160,000",
+  "why ishares ethereum trust etf was a winner on wednesday",
+  "hyperliquid (purr) roars back. here’s what fueled optimism",
+  "coinbase (coin) is winning big. here’s what propelled the rally"
  ],
  "quellen": [
   "Binance"
