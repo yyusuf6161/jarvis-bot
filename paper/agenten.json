@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10 09:14 UTC",
+ "erstellt": "2026-12-10 11:47 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -632,13 +632,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47625.01,
+   "preis": 47917.95,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.89,
-   "rsi": 34.4,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -4.22,
+   "rsi": 38.7,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -652,10 +650,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1454.82,
+   "preis": 1467.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.86,
-   "rsi": 41.4,
+   "abstand_ema200_prozent": -1.95,
+   "rsi": 46.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -672,13 +670,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.64,
+   "preis": 59.77,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.0,
-   "rsi": 38.1,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -4.71,
+   "rsi": 39.6,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -692,13 +688,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 443.57,
+   "preis": 445.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.4,
-   "rsi": 39.0,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -5.91,
+   "rsi": 41.9,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -712,13 +706,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7986,
+   "preis": 0.799,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.51,
-   "rsi": 44.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.42,
+   "rsi": 44.5,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -732,10 +724,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1291,
+   "preis": 0.1295,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.49,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -2.14,
+   "rsi": 49.1,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -752,13 +744,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04812,
+   "preis": 0.04809,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.99,
-   "rsi": 41.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.96,
+   "rsi": 41.4,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -772,13 +762,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.69,
+   "preis": 5.706,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.87,
-   "rsi": 44.4,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.55,
+   "rsi": 46.4,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -792,13 +780,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.362,
+   "preis": 7.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.81,
-   "rsi": 45.4,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -5.98,
+   "rsi": 44.1,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -812,10 +798,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.69,
+   "preis": 35.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.94,
-   "rsi": 49.9,
+   "abstand_ema200_prozent": -3.65,
+   "rsi": 45.6,
    "signale": []
   },
   {
@@ -831,15 +817,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Fed Dot Plot Flips From Pause to Two More Hikes in 2027",
-   "link": "https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 08:00:00 +0000"
+   "titel": "Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
+   "link": "https://beincrypto.com/is-bitcoin-price-bottom-in/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 11:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 07:12:32 +0000"
+   "titel": "Who's Buying Bitcoin and Who's Dumping It? The Corporate Scorecard",
+   "link": "https://beincrypto.com/remixpoint-bitcoin-purchase-surplus-cash/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 10:37:11 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
+   "link": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 10:00:31 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record?",
+   "link": "https://247wallst.com/investing/2026/12/10/trading-turds-charlie-munger-was-never-shy-about-bashing-bitcoin-calling-it-noxious-poison-will-the-latest-fed-hike-prove-munger-right-with-btc-already-about-60-below-its-record/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 09:57:09 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin’s Quantum Risk: 35% of BTC Supply Has Exposed Public Keys",
+   "link": "https://www.ccn.com/news/crypto/bitcoins-quantum-risk-35-percent-btc-supply-exposed-public-keys/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 09:56:44 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-50-000-falters-063947905.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 06:39:47 +0000"
   }
  ],
  "alarme": [],
@@ -1275,7 +1285,13 @@
   "bitcoin technical outlook after short-lived bounce above $50k",
   "bitcoin falls back below $50k as post-fed rebound stalls; cpi data in focus",
   "fed dot plot flips from pause to two more hikes in 2027",
-  "bitcoin fails to hold $50,000: speculative long positioning in btc futures near record high despite crypto downturn"
+  "bitcoin fails to hold $50,000: speculative long positioning in btc futures near record high despite crypto downturn",
+  "is the bitcoin price bottom in? 4 risks to watch before march",
+  "who's buying bitcoin and who's dumping it? the corporate scorecard",
+  "bitcoin drops under $50,000 again after fed hike and nscale data center pause",
+  "“trading turds”: charlie munger was never shy about bashing bitcoin, calling it “noxious poison.” will the latest fed hi",
+  "bitcoin’s quantum risk: 35% of btc supply has exposed public keys",
+  "bitcoin’s rebound to $50,000 falters as fed signals more hikes"
  ],
  "quellen": [
   "Binance"
