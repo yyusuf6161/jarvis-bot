@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-10 17:38 UTC
+JARVIS-AGENTEN · 2026-12-10 19:27 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -10,8 +10,8 @@ KONTEN
 
 OFFENE TRADES (17)
   LINK 1h VERKAUF · Haupt-Spur
-    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.3480 (-0.07 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 40.1 % · Stop zuerst 56.4 % · offen 3.4 % · Ø +0.18 R → nahe am Münzwurf
+    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.3080 (+0.13 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 46.7 % · Stop zuerst 49.4 % · offen 3.9 % · Ø +0.39 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 53.418367 Stück, Einsatz 391.77 $, Gebühren ca. 0.78 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -96,38 +96,37 @@ OFFENE TRADES (17)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,586  Trend abwärts  EMA200  -4.64 %  RSI 38.7  
+  BTC   1h        47,431  Trend abwärts  EMA200  -4.86 %  RSI 37.2  
   BTC   4h        47,240  Trend abwärts  EMA200 -20.82 %  RSI 44.0  
-  ETH   1h         1,473  Trend abwärts  EMA200  -1.52 %  RSI 49.9  kreuzt EMA50
+  ETH   1h         1,464  Trend abwärts  EMA200  -2.07 %  RSI 46.1  kreuzt EMA50
   ETH   4h         1,457  Trend abwärts  EMA200 -15.92 %  RSI 48.1  
-  SOL   1h         59.29  Trend abwärts  EMA200  -5.20 %  RSI 38.3  
+  SOL   1h         59.10  Trend abwärts  EMA200  -5.41 %  RSI 36.7  
   SOL   4h         59.04  Trend abwärts  EMA200 -18.71 %  RSI 42.1  
-  BNB   1h        445.11  Trend abwärts  EMA200  -5.64 %  RSI 43.9  
+  BNB   1h        443.29  Trend abwärts  EMA200  -5.92 %  RSI 41.6  
   BNB   4h        441.94  Trend abwärts  EMA200 -20.28 %  RSI 40.5  
-  XRP   1h        0.7988  Trend abwärts  EMA200  -2.32 %  RSI 45.5  
+  XRP   1h        0.7958  Trend abwärts  EMA200  -2.64 %  RSI 43.3  
   XRP   4h        0.7970  Trend abwärts  EMA200 -15.88 %  RSI 48.5  
-  ADA   1h        0.1285  Trend abwärts  EMA200  -2.74 %  RSI 45.5  
+  ADA   1h        0.1279  Trend abwärts  EMA200  -3.14 %  RSI 42.7  
   ADA   4h        0.1276  Trend abwärts  EMA200 -15.95 %  RSI 44.6  
-  DOGE  1h        0.0480  Trend abwärts  EMA200  -4.85 %  RSI 43.3  
+  DOGE  1h        0.0480  Trend abwärts  EMA200  -4.78 %  RSI 43.2  
   DOGE  4h        0.0476  Trend abwärts  EMA200 -18.14 %  RSI 42.3  Bruch unter 20-Kerzen-Tief
-  AVAX  1h        5.6880  Trend abwärts  EMA200  -2.70 %  RSI 46.3  
+  AVAX  1h        5.6910  Trend abwärts  EMA200  -2.59 %  RSI 46.7  
   AVAX  4h        5.6300  Trend abwärts  EMA200 -17.33 %  RSI 44.9  
-  LINK  1h        7.3480  Trend abwärts  EMA200  -5.56 %  RSI 46.6  
+  LINK  1h        7.3080  Trend abwärts  EMA200  -5.96 %  RSI 43.9  
   LINK  4h        7.2670  Trend abwärts  EMA200 -19.34 %  RSI 41.9  
-  LTC   1h         35.79  Trend abwärts  EMA200  -2.42 %  RSI 53.0  
+  LTC   1h         35.76  Trend abwärts  EMA200  -2.45 %  RSI 52.3  
   LTC   4h         35.60  Trend abwärts  EMA200 -16.92 %  RSI 49.6  
 
-NEWS (13 neu)
-  BTC: QUANTUM THREATS PUT BITCOIN SECURITY IN THE SPOTLIGHT
-  BTC: Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says
-  BTC: Bitcoin holders see first paper losses in nearly 4 years
-  BTC: Nvidia cuts Jensen Huang's pay to $1
-  BTC: Bitcoin's bottom is 'very close,' but $60K is the real test
-  BTC: Why Bitcoin's Security Scare Is Overblown: BitGo CEO
-  BTC: The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana
-  BTC: Europe strikes a deal on a digital euro pilot expected in 2027
-  ETH: Tom Lee’s BitMine Nears 5% of Ethereum Supply as Popular Analyst Eyes $2,800 Rebound
-  SOL: KBRA Assigns Preliminary Ratings to BMO 2026-5C17
-  XRP: BNY's Laide Majiyagbe on Tokenization, 24/7 Trading and the Future of Collateral
-  DOGE: Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning
-  AVAX: NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal
+NEWS (12 neu)
+  BTC: Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000
+  BTC: The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat
+  BTC: Sector Update: Financial Stocks Decline Thursday Afternoon
+  BTC: Coinbase Sets Crucial January Deadline for Bitcoin Security
+  BTC: Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?
+  BTC: Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It “Would Go to Zero”
+  BTC: What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?
+  BTC: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets
+  SOL: Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board
+  XRP: The Court Case Under Robinhood’s Perps
+  XRP: Ripple veteran denies being Satoshi but his response raises eyebrows
+  LINK: Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster
