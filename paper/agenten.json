@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10 02:57 UTC",
+ "erstellt": "2026-12-10 04:51 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -17,18 +17,18 @@
    "einstieg": 1414.43,
    "stop": 1575.3905883324471,
    "ziel": 1172.9891175013295,
-   "preis_jetzt": 1510.15,
-   "r_jetzt": -0.59,
+   "preis_jetzt": 1481.08,
+   "r_jetzt": -0.41,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.3,
-    "stop_zuerst_prozent": 45.4,
-    "offen_prozent": 52.3,
-    "mittel_r": -0.37,
+    "ziel_zuerst_prozent": 3.8,
+    "stop_zuerst_prozent": 29.3,
+    "offen_prozent": 66.9,
+    "mittel_r": -0.14,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 19,
-    "urteil": "eher gegen den Trade"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -55,18 +55,18 @@
    "einstieg": 0.1216,
    "stop": 0.1370592045280652,
    "ziel": 0.0984111932079022,
-   "preis_jetzt": 0.1307,
-   "r_jetzt": -0.59,
+   "preis_jetzt": 0.1296,
+   "r_jetzt": -0.52,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.3,
-    "stop_zuerst_prozent": 41.1,
-    "offen_prozent": 56.6,
-    "mittel_r": -0.32,
+    "ziel_zuerst_prozent": 3.2,
+    "stop_zuerst_prozent": 33.9,
+    "offen_prozent": 62.9,
+    "mittel_r": -0.21,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 20,
-    "urteil": "eher gegen den Trade"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -93,14 +93,14 @@
    "einstieg": 0.04704,
    "stop": 0.053073553351680645,
    "ziel": 0.03798966997247903,
-   "preis_jetzt": 0.04937,
-   "r_jetzt": -0.39,
+   "preis_jetzt": 0.04865,
+   "r_jetzt": -0.27,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.2,
-    "stop_zuerst_prozent": 25.0,
-    "offen_prozent": 70.7,
-    "mittel_r": -0.11,
+    "ziel_zuerst_prozent": 5.1,
+    "stop_zuerst_prozent": 17.0,
+    "offen_prozent": 77.8,
+    "mittel_r": 0.03,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 21,
@@ -131,18 +131,18 @@
    "einstieg": 5.442,
    "stop": 6.075741923028271,
    "ziel": 4.491387115457593,
-   "preis_jetzt": 5.778,
-   "r_jetzt": -0.53,
+   "preis_jetzt": 5.734,
+   "r_jetzt": -0.46,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.8,
-    "stop_zuerst_prozent": 43.9,
-    "offen_prozent": 51.3,
-    "mittel_r": -0.26,
+    "ziel_zuerst_prozent": 5.5,
+    "stop_zuerst_prozent": 37.4,
+    "offen_prozent": 57.1,
+    "mittel_r": -0.17,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 22,
-    "urteil": "eher gegen den Trade"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -169,14 +169,14 @@
    "einstieg": 7.562,
    "stop": 8.396586998852731,
    "ziel": 6.310119501720903,
-   "preis_jetzt": 7.556,
-   "r_jetzt": 0.01,
+   "preis_jetzt": 7.44,
+   "r_jetzt": 0.15,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 15.7,
-    "stop_zuerst_prozent": 12.8,
-    "offen_prozent": 71.5,
-    "mittel_r": 0.33,
+    "ziel_zuerst_prozent": 20.4,
+    "stop_zuerst_prozent": 8.6,
+    "offen_prozent": 71.0,
+    "mittel_r": 0.48,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 23,
@@ -207,18 +207,18 @@
    "einstieg": 33.67,
    "stop": 37.51069222298567,
    "ziel": 27.908961665521502,
-   "preis_jetzt": 35.9,
-   "r_jetzt": -0.58,
+   "preis_jetzt": 35.49,
+   "r_jetzt": -0.47,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 3.5,
-    "stop_zuerst_prozent": 41.7,
-    "offen_prozent": 54.8,
-    "mittel_r": -0.31,
+    "ziel_zuerst_prozent": 4.6,
+    "stop_zuerst_prozent": 31.6,
+    "offen_prozent": 63.8,
+    "mittel_r": -0.17,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 24,
-    "urteil": "eher gegen den Trade"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -245,14 +245,14 @@
    "einstieg": 61.43,
    "stop": 55.07683953039406,
    "ziel": 74.13632093921188,
-   "preis_jetzt": 62.36,
-   "r_jetzt": 0.15,
+   "preis_jetzt": 60.82,
+   "r_jetzt": -0.1,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 1.3,
-    "stop_zuerst_prozent": 32.9,
-    "offen_prozent": 65.8,
-    "mittel_r": -0.27,
+    "ziel_zuerst_prozent": 0.4,
+    "stop_zuerst_prozent": 46.7,
+    "offen_prozent": 52.9,
+    "mittel_r": -0.48,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 25,
@@ -284,14 +284,14 @@
    "einstieg": 0.129,
    "stop": 0.11630342479288222,
    "ziel": 0.15439315041423557,
-   "preis_jetzt": 0.1307,
-   "r_jetzt": 0.13,
+   "preis_jetzt": 0.1296,
+   "r_jetzt": 0.05,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.1,
-    "stop_zuerst_prozent": 39.9,
-    "offen_prozent": 58.1,
-    "mittel_r": -0.32,
+    "ziel_zuerst_prozent": 1.3,
+    "stop_zuerst_prozent": 45.0,
+    "offen_prozent": 53.7,
+    "mittel_r": -0.4,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 26,
@@ -323,14 +323,14 @@
    "einstieg": 0.04933,
    "stop": 0.044053421616411584,
    "ziel": 0.05988315676717683,
-   "preis_jetzt": 0.04937,
-   "r_jetzt": 0.01,
+   "preis_jetzt": 0.04865,
+   "r_jetzt": -0.13,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.6,
-    "stop_zuerst_prozent": 36.3,
-    "offen_prozent": 63.1,
-    "mittel_r": -0.34,
+    "ziel_zuerst_prozent": 0.4,
+    "stop_zuerst_prozent": 44.1,
+    "offen_prozent": 55.4,
+    "mittel_r": -0.46,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 27,
@@ -362,14 +362,14 @@
    "einstieg": 47599.32,
    "stop": 42655.01693404797,
    "ziel": 57487.92613190406,
-   "preis_jetzt": 50433.05,
-   "r_jetzt": 0.57,
+   "preis_jetzt": 48896.06,
+   "r_jetzt": 0.26,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 1.6,
-    "stop_zuerst_prozent": 9.7,
-    "offen_prozent": 88.7,
-    "mittel_r": 0.16,
+    "ziel_zuerst_prozent": 0.3,
+    "stop_zuerst_prozent": 20.3,
+    "offen_prozent": 79.3,
+    "mittel_r": -0.16,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 28,
@@ -401,18 +401,18 @@
    "einstieg": 0.7993,
    "stop": 0.7276476782464034,
    "ziel": 0.9426046435071932,
-   "preis_jetzt": 0.8153,
-   "r_jetzt": 0.22,
+   "preis_jetzt": 0.8107,
+   "r_jetzt": 0.16,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.2,
-    "stop_zuerst_prozent": 34.0,
-    "offen_prozent": 63.8,
-    "mittel_r": -0.24,
+    "ziel_zuerst_prozent": 1.9,
+    "stop_zuerst_prozent": 37.2,
+    "offen_prozent": 60.9,
+    "mittel_r": -0.29,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 29,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "WARNUNG",
@@ -440,18 +440,18 @@
    "einstieg": 1473.1,
    "stop": 1332.2591312983743,
    "ziel": 1754.781737403251,
-   "preis_jetzt": 1510.15,
-   "r_jetzt": 0.26,
+   "preis_jetzt": 1481.08,
+   "r_jetzt": 0.06,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.5,
-    "stop_zuerst_prozent": 27.6,
-    "offen_prozent": 69.9,
-    "mittel_r": -0.12,
+    "ziel_zuerst_prozent": 1.2,
+    "stop_zuerst_prozent": 38.6,
+    "offen_prozent": 60.2,
+    "mittel_r": -0.34,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 30,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "WARNUNG",
@@ -479,14 +479,14 @@
    "einstieg": 453.8,
    "stop": 414.03155519770115,
    "ziel": 533.3368896045977,
-   "preis_jetzt": 457.89,
-   "r_jetzt": 0.1,
+   "preis_jetzt": 451.58,
+   "r_jetzt": -0.06,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.7,
-    "stop_zuerst_prozent": 31.6,
-    "offen_prozent": 67.8,
-    "mittel_r": -0.28,
+    "ziel_zuerst_prozent": 0.2,
+    "stop_zuerst_prozent": 39.7,
+    "offen_prozent": 60.1,
+    "mittel_r": -0.43,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 31,
@@ -518,18 +518,18 @@
    "einstieg": 5.677,
    "stop": 5.175488348361955,
    "ziel": 6.680023303276089,
-   "preis_jetzt": 5.778,
-   "r_jetzt": 0.2,
+   "preis_jetzt": 5.734,
+   "r_jetzt": 0.11,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.6,
-    "stop_zuerst_prozent": 44.1,
-    "offen_prozent": 49.3,
-    "mittel_r": -0.22,
+    "ziel_zuerst_prozent": 5.6,
+    "stop_zuerst_prozent": 48.1,
+    "offen_prozent": 46.3,
+    "mittel_r": -0.3,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 32,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "WARNUNG",
@@ -557,14 +557,14 @@
    "einstieg": 7.534,
    "stop": 6.844360238965729,
    "ziel": 8.913279522068542,
-   "preis_jetzt": 7.556,
-   "r_jetzt": 0.03,
+   "preis_jetzt": 7.44,
+   "r_jetzt": -0.14,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.3,
-    "stop_zuerst_prozent": 45.3,
-    "offen_prozent": 52.4,
-    "mittel_r": -0.33,
+    "ziel_zuerst_prozent": 1.5,
+    "stop_zuerst_prozent": 54.6,
+    "offen_prozent": 43.9,
+    "mittel_r": -0.48,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 33,
@@ -596,18 +596,18 @@
    "einstieg": 35.11,
    "stop": 31.969339097769417,
    "ziel": 41.391321804461164,
-   "preis_jetzt": 35.9,
-   "r_jetzt": 0.25,
+   "preis_jetzt": 35.49,
+   "r_jetzt": 0.12,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.7,
-    "stop_zuerst_prozent": 33.3,
-    "offen_prozent": 64.0,
-    "mittel_r": -0.19,
+    "ziel_zuerst_prozent": 1.7,
+    "stop_zuerst_prozent": 39.5,
+    "offen_prozent": 58.9,
+    "mittel_r": -0.31,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 34,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "WARNUNG",
@@ -632,19 +632,19 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48863.8,
+   "preis": 48896.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.62,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": -2.51,
+   "rsi": 46.3,
    "signale": []
   },
   {
    "coin": "BTC",
    "intervall": "4h",
-   "preis": 50433.05,
+   "preis": 48896.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -16.1,
-   "rsi": 60.0,
+   "abstand_ema200_prozent": -18.51,
+   "rsi": 51.8,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -652,19 +652,19 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1473.7,
+   "preis": 1481.08,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.7,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -1.18,
+   "rsi": 51.3,
    "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "4h",
-   "preis": 1510.15,
+   "preis": 1481.08,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -13.33,
-   "rsi": 56.9,
+   "abstand_ema200_prozent": -14.88,
+   "rsi": 52.1,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -672,10 +672,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.43,
+   "preis": 60.82,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.98,
-   "rsi": 43.4,
+   "abstand_ema200_prozent": -3.3,
+   "rsi": 46.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -683,211 +683,167 @@
   {
    "coin": "SOL",
    "intervall": "4h",
-   "preis": 62.36,
+   "preis": 60.82,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -14.67,
-   "rsi": 54.5,
+   "abstand_ema200_prozent": -16.65,
+   "rsi": 48.5,
    "signale": []
   },
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 447.43,
+   "preis": 451.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.93,
-   "rsi": 41.5,
+   "abstand_ema200_prozent": -4.96,
+   "rsi": 47.8,
    "signale": []
   },
   {
    "coin": "BNB",
    "intervall": "4h",
-   "preis": 457.89,
+   "preis": 451.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -18.02,
+   "abstand_ema200_prozent": -19.0,
+   "rsi": 46.0,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "1h",
+   "preis": 0.8107,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -1.08,
+   "rsi": 53.4,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "4h",
+   "preis": 0.8107,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -14.79,
+   "rsi": 54.0,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "1h",
+   "preis": 0.1296,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.19,
+   "rsi": 50.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
+  },
+  {
+   "coin": "ADA",
+   "intervall": "4h",
+   "preis": 0.1296,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -14.93,
+   "rsi": 49.5,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "1h",
+   "preis": 0.04865,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -4.13,
+   "rsi": 46.8,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "4h",
+   "preis": 0.04865,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -16.73,
+   "rsi": 46.8,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "1h",
+   "preis": 5.734,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.22,
+   "rsi": 49.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "4h",
+   "preis": 5.734,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -16.02,
    "rsi": 49.8,
    "signale": []
   },
   {
-   "coin": "XRP",
+   "coin": "LINK",
    "intervall": "1h",
-   "preis": 0.8015,
+   "preis": 7.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.23,
-   "rsi": 47.4,
-   "signale": []
-  },
-  {
-   "coin": "XRP",
-   "intervall": "4h",
-   "preis": 0.8153,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -14.43,
-   "rsi": 55.8,
-   "signale": []
-  },
-  {
-   "coin": "ADA",
-   "intervall": "1h",
-   "preis": 0.1279,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -3.52,
-   "rsi": 42.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
-  },
-  {
-   "coin": "ADA",
-   "intervall": "4h",
-   "preis": 0.1307,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -14.35,
-   "rsi": 52.3,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "1h",
-   "preis": 0.04821,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -5.08,
-   "rsi": 41.6,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "4h",
-   "preis": 0.04937,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -15.63,
-   "rsi": 50.1,
-   "signale": []
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "1h",
-   "preis": 5.656,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -3.59,
-   "rsi": 40.4,
-   "signale": []
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "4h",
-   "preis": 5.778,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -15.48,
-   "rsi": 51.9,
+   "abstand_ema200_prozent": -5.04,
+   "rsi": 51.4,
    "signale": []
   },
   {
    "coin": "LINK",
-   "intervall": "1h",
-   "preis": 7.375,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -5.97,
-   "rsi": 47.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
-  },
-  {
-   "coin": "LINK",
    "intervall": "4h",
-   "preis": 7.556,
+   "preis": 7.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -16.62,
-   "rsi": 50.1,
+   "abstand_ema200_prozent": -17.76,
+   "rsi": 46.7,
    "signale": []
   },
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 35.3,
+   "preis": 35.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.16,
-   "rsi": 45.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.58,
+   "rsi": 48.7,
+   "signale": []
   },
   {
    "coin": "LTC",
    "intervall": "4h",
-   "preis": 35.9,
+   "preis": 35.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -16.74,
-   "rsi": 52.0,
+   "abstand_ema200_prozent": -17.53,
+   "rsi": 48.9,
    "signale": []
   }
  ],
  "news": [
   {
    "coin": "BTC",
-   "titel": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-   "link": "https://beincrypto.com/bitcoin-long-positions-record-high-futures/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 02:28:00 +0000"
+   "titel": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-stock-turns-ai-042927535.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 04:29:27 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-corz-stock-looks-021215599.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 02:12:15 +0000"
+   "titel": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
+   "link": "https://beincrypto.com/trump-fed-killing-economy-rate-hike/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 04:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
-   "link": "https://beincrypto.com/zcash-etf-inflows-market-cap-share/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 01:52:55 +0000"
+   "titel": "Bitcoin falls back below $50k as post-Fed rebound stalls",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-back-below-50k-035250210.html?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 03:52:50 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crisis-confidence-could-become-013006646.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 01:30:06 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 01:26:52 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-   "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 01:17:45 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "What Is Galaxy Digital (GLXY) Gaining From This New Crypto Wealth Partnership?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-glxy-gaining-crypto-011741627.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 01:17:41 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000",
-   "link": "https://beincrypto.com/bitcoin-40k-investor-three-year-outlook/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 00:37:44 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday",
-   "link": "https://www.fool.com/investing/2026/12/09/why-ishares-ethereum-trust-etf-was-a-winner-on-wednesday/?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 00:50:58 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Hyperliquid (PURR) Roars Back. Here’s What Fueled Optimism",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/hyperliquid-purr-roars-back-fueled-003234312.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 00:32:34 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Coinbase (COIN) is Winning Big. Here’s What Propelled the Rally",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html?.tsrc=rss",
-   "datum": "Thu, 10 Dec 2026 00:31:19 +0000"
+   "titel": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
+   "link": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 03:12:07 +0000"
   }
  ],
  "alarme": [],
@@ -1315,7 +1271,11 @@
   "crypto analyst that called bitcoin's drop to $40,000 a year early gives his roadmap to $160,000",
   "why ishares ethereum trust etf was a winner on wednesday",
   "hyperliquid (purr) roars back. here’s what fueled optimism",
-  "coinbase (coin) is winning big. here’s what propelled the rally"
+  "coinbase (coin) is winning big. here’s what propelled the rally",
+  "core scientific stock turns to ai data centers with $1.125b bridge loan",
+  "trump says fed is killing economy after rate hike while bitcoin holds near $50,000",
+  "bitcoin falls back below $50k as post-fed rebound stalls",
+  "coinbase global calls quantum security ‘code red’ as it plans for 2027 growth"
  ],
  "quellen": [
   "Binance"
