@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11 17:33 UTC",
+ "erstellt": "2026-12-11 19:23 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1066.79,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46743.4,
+   "preis": 46811.36,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.1,
-   "rsi": 46.2,
+   "abstand_ema200_prozent": -4.87,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1442.29,
+   "preis": 1446.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.93,
-   "rsi": 46.1,
+   "abstand_ema200_prozent": -2.62,
+   "rsi": 47.8,
    "signale": []
   },
   {
@@ -631,10 +631,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.86,
+   "preis": 56.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.58,
-   "rsi": 38.4,
+   "abstand_ema200_prozent": -7.88,
+   "rsi": 36.5,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 442.64,
+   "preis": 445.01,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.86,
-   "rsi": 50.3,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 53.8,
    "signale": []
   },
   {
@@ -667,10 +667,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7675,
+   "preis": 0.7697,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.22,
-   "rsi": 37.3,
+   "abstand_ema200_prozent": -4.86,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -687,10 +687,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1247,
+   "preis": 0.1257,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.55,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": -3.71,
+   "rsi": 50.1,
    "signale": []
   },
   {
@@ -705,10 +705,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04666,
+   "preis": 0.04729,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.24,
-   "rsi": 41.5,
+   "abstand_ema200_prozent": -4.87,
+   "rsi": 49.8,
    "signale": []
   },
   {
@@ -723,10 +723,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.624,
+   "preis": 5.683,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.0,
-   "rsi": 49.1,
+   "abstand_ema200_prozent": -1.94,
+   "rsi": 55.0,
    "signale": []
   },
   {
@@ -741,11 +741,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.107,
+   "preis": 7.227,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.01,
-   "rsi": 46.8,
-   "signale": []
+   "abstand_ema200_prozent": -5.33,
+   "rsi": 55.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -759,10 +761,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.0,
+   "preis": 40.46,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.36,
-   "rsi": 73.8,
+   "abstand_ema200_prozent": 10.12,
+   "rsi": 79.9,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
@@ -784,69 +786,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin is flashing historic stress signals: What to know",
-   "link": "https://finance.yahoo.com/video/bitcoin-is-flashing-historic-stress-signals-what-to-know-171020636.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 17:10:20 +0000"
+   "titel": "Sector Update: Financial Stocks Mixed in Afternoon Trading",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-afternoon-185102030.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 18:51:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise",
-   "link": "https://www.fool.com/investing/2026/12/11/this-billionaire-says-bitcoin-goes-to-zero-but-its-past-says-otherwise/?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 17:08:02 +0000"
+   "titel": "Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
+   "link": "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 18:43:15 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
-   "link": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:44:36 +0000"
+   "titel": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/11/the-nsa-issued-a-big-quantum-warning-here-s-what-it-means-for-bitcoin-in-2027/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 18:31:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin flashes historic bottom signals",
-   "link": "https://finance.yahoo.com/video/bitcoin-flashes-historic-bottom-signals-165858567.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:58:58 +0000"
+   "titel": "Shark Tank investor says crypto must fix one major problem by 2027",
+   "link": "https://www.thestreet.com/crypto/markets/shark-tank-investor-says-crypto-must-fix-one-major-problem-by-2027?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 18:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls",
-   "link": "https://finance.yahoo.com/video/bitcoin-developer-sets-march-deadline-163500410.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:35:00 +0000"
+   "titel": "Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst",
+   "link": "https://247wallst.com/investing/2026/12/11/strategys-valuation-premium-could-become-its-biggest-stock-catalyst/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 18:03:44 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed",
-   "link": "https://www.tikr.com/blog/mara-sinks-7-as-bitcoin-extends-slide-after-hawkish-fed?ref=yahoofinance&amp;tlnk=yf-261211-67p62whf&amp;.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:32:55 +0000"
+   "titel": "Goldman Sachs scraps its Bitcoin ETF before launch",
+   "link": "http://videos.coindesk.com/previews/lk2CNrPN?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 17:52:22 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy",
-   "link": "https://finance.yahoo.com/video/ledger-hardware-wallet-flaw-could-expose-1211-bitcoin-galaxy-162204670.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:22:04 +0000"
+   "titel": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/texas-10-million-bitcoin-reserve-has-lost-about-half-its-value-what-now/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 17:49:12 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop Falls 15.6% After New Share Filing",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/gamestop-falls-15-6-share-160359290.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:03:59 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Coinbase wins Washington state staking case as judge sets aside $4M fine",
-   "link": "https://finance.yahoo.com/video/coinbase-wins-washington-state-staking-case-as-judge-sets-aside-4m-fine-160650880.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 16:06:50 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/ripple-partner-sbi-is-down-111-million-on-an-xrp-stock-what-went-wrong/?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 15:47:02 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/could-hedera-and-sui-become-quantum-resistant-before-bitcoin-and-ethereum/?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 15:34:53 +0000"
+   "titel": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/are-investors-starting-to-pull-their-money-out-of-bitcoin-and-xrp-etfs/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 17:43:33 +0000"
   }
  ],
  "alarme": [],
@@ -1398,7 +1382,15 @@
   "gamestop falls 15.6% after new share filing",
   "coinbase wins washington state staking case as judge sets aside $4m fine",
   "ripple partner sbi is down $111 million on an xrp stock. what went wrong?",
-  "could hedera and sui become quantum-resistant before bitcoin and ethereum?"
+  "could hedera and sui become quantum-resistant before bitcoin and ethereum?",
+  "sector update: financial stocks mixed in afternoon trading",
+  "lunchtime news: gamestop dilutes, principal locks out savers, and oil crashes below $85",
+  "the nsa issued a big quantum warning. here's what it means for bitcoin in 2027.",
+  "shark tank investor says crypto must fix one major problem by 2027",
+  "strategy’s valuation premium could become its biggest stock catalyst",
+  "goldman sachs scraps its bitcoin etf before launch",
+  "texas’ $10 million bitcoin reserve has lost about half its value. what now?",
+  "are investors starting to pull their money out of bitcoin and xrp etfs?"
  ],
  "quellen": [
   "Binance"

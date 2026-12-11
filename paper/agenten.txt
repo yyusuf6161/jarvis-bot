@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-11 17:33 UTC
+JARVIS-AGENTEN · 2026-12-11 19:23 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -87,36 +87,33 @@ OFFENE TRADES (15)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,743  Trend abwärts  EMA200  -5.10 %  RSI 46.2  
+  BTC   1h        46,811  Trend abwärts  EMA200  -4.87 %  RSI 47.2  
   BTC   4h        46,708  Trend abwärts  EMA200 -20.65 %  RSI 43.0  
-  ETH   1h         1,442  Trend abwärts  EMA200  -2.93 %  RSI 46.1  
+  ETH   1h         1,446  Trend abwärts  EMA200  -2.62 %  RSI 47.8  
   ETH   4h         1,440  Trend abwärts  EMA200 -16.00 %  RSI 45.8  
-  SOL   1h         56.86  Trend abwärts  EMA200  -7.58 %  RSI 38.4  
+  SOL   1h         56.59  Trend abwärts  EMA200  -7.88 %  RSI 36.5  
   SOL   4h         56.87  Trend abwärts  EMA200 -20.58 %  RSI 37.1  
-  BNB   1h        442.64  Trend abwärts  EMA200  -4.86 %  RSI 50.3  
+  BNB   1h        445.01  Trend abwärts  EMA200  -4.27 %  RSI 53.8  
   BNB   4h        440.91  Trend abwärts  EMA200 -19.42 %  RSI 42.1  
-  XRP   1h        0.7675  Trend abwärts  EMA200  -5.22 %  RSI 37.3  
+  XRP   1h        0.7697  Trend abwärts  EMA200  -4.86 %  RSI 39.7  
   XRP   4h        0.7705  Trend abwärts  EMA200 -17.67 %  RSI 39.8  Bruch unter 20-Kerzen-Tief
-  ADA   1h        0.1247  Trend abwärts  EMA200  -4.55 %  RSI 45.4  
+  ADA   1h        0.1257  Trend abwärts  EMA200  -3.71 %  RSI 50.1  
   ADA   4h        0.1246  Trend abwärts  EMA200 -16.78 %  RSI 40.7  
-  DOGE  1h        0.0467  Trend abwärts  EMA200  -6.24 %  RSI 41.5  
+  DOGE  1h        0.0473  Trend abwärts  EMA200  -4.87 %  RSI 49.8  
   DOGE  4h        0.0467  Trend abwärts  EMA200 -18.58 %  RSI 40.6  
-  AVAX  1h        5.6240  Trend abwärts  EMA200  -3.00 %  RSI 49.1  
+  AVAX  1h        5.6830  Trend abwärts  EMA200  -1.94 %  RSI 55.0  
   AVAX  4h        5.6470  Trend abwärts  EMA200 -15.95 %  RSI 47.6  
-  LINK  1h        7.1070  Trend abwärts  EMA200  -7.01 %  RSI 46.8  
+  LINK  1h        7.2270  Trend abwärts  EMA200  -5.33 %  RSI 55.2  kreuzt EMA50
   LINK  4h        7.0560  Trend abwärts  EMA200 -20.54 %  RSI 38.7  
-  LTC   1h         39.00  Trend aufwärts EMA200  +6.36 %  RSI 73.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  LTC   1h         40.46  Trend aufwärts EMA200 +10.12 %  RSI 79.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LTC   4h         38.27  Trend abwärts  EMA200  -9.72 %  RSI 66.7  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
 
-NEWS (11 neu)
-  BTC: Bitcoin is flashing historic stress signals: What to know
-  BTC: This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise
-  BTC: GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.
-  BTC: Bitcoin flashes historic bottom signals
-  BTC: Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls
-  BTC: MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed
-  BTC: Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy
-  BTC: GameStop Falls 15.6% After New Share Filing
-  ETH: Coinbase wins Washington state staking case as judge sets aside $4M fine
-  ETH: Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?
-  ETH: Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?
+NEWS (8 neu)
+  BTC: Sector Update: Financial Stocks Mixed in Afternoon Trading
+  BTC: Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85
+  BTC: The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027.
+  BTC: Shark Tank investor says crypto must fix one major problem by 2027
+  BTC: Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst
+  BTC: Goldman Sachs scraps its Bitcoin ETF before launch
+  BTC: Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?
+  BTC: Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?
