@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11 05:42 UTC",
+ "erstellt": "2026-12-11 07:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -18,14 +18,14 @@
    "einstieg": 7.334,
    "stop": 7.53,
    "ziel": 6.941999999999998,
-   "preis_jetzt": 7.112,
-   "r_jetzt": 1.13,
+   "preis_jetzt": 7.024,
+   "r_jetzt": 1.58,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 79.0,
-    "stop_zuerst_prozent": 18.3,
-    "offen_prozent": 2.8,
-    "mittel_r": 1.34,
+    "ziel_zuerst_prozent": 91.0,
+    "stop_zuerst_prozent": 7.8,
+    "offen_prozent": 1.3,
+    "mittel_r": 1.67,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -671,10 +671,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46692.68,
+   "preis": 46849.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.84,
-   "rsi": 33.9,
+   "abstand_ema200_prozent": -5.42,
+   "rsi": 38.2,
    "signale": []
   },
   {
@@ -689,10 +689,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1451.89,
+   "preis": 1448.78,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.63,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": -2.78,
+   "rsi": 43.1,
    "signale": []
   },
   {
@@ -707,10 +707,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.87,
+   "preis": 57.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.79,
-   "rsi": 33.3,
+   "abstand_ema200_prozent": -7.0,
+   "rsi": 32.9,
    "signale": []
   },
   {
@@ -725,10 +725,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 442.18,
+   "preis": 439.76,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.6,
-   "rsi": 44.0,
+   "abstand_ema200_prozent": -6.01,
+   "rsi": 40.0,
    "signale": []
   },
   {
@@ -743,10 +743,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7839,
+   "preis": 0.7827,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.72,
-   "rsi": 40.9,
+   "abstand_ema200_prozent": -3.79,
+   "rsi": 40.8,
    "signale": []
   },
   {
@@ -761,10 +761,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1253,
+   "preis": 0.1251,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.64,
-   "rsi": 40.2,
+   "abstand_ema200_prozent": -4.7,
+   "rsi": 39.6,
    "signale": []
   },
   {
@@ -779,10 +779,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04739,
+   "preis": 0.04718,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.44,
-   "rsi": 42.5,
+   "abstand_ema200_prozent": -5.75,
+   "rsi": 40.0,
    "signale": []
   },
   {
@@ -797,10 +797,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.62,
+   "preis": 5.586,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.48,
-   "rsi": 43.1,
+   "abstand_ema200_prozent": -3.99,
+   "rsi": 39.9,
    "signale": []
   },
   {
@@ -815,11 +815,14 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.112,
+   "preis": 7.024,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.85,
-   "rsi": 34.7,
-   "signale": []
+   "abstand_ema200_prozent": -8.83,
+   "rsi": 29.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -835,10 +838,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 36.51,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.3,
-   "rsi": 59.6,
+   "preis": 36.63,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.03,
+   "rsi": 61.2,
    "signale": []
   },
   {
@@ -854,9 +857,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.",
-   "link": "https://www.fool.com/investing/2026/12/10/rich-dad-poor-dad-author-robert-kiyosaki-just-sold-all-his-bitcoin-here-s-why-that-s-a-misguided-move/?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 04:39:29 +0000"
+   "titel": "Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
+   "link": "https://beincrypto.com/cramer-margin-warning-bitcoin-leverage/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 06:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -1371,10 +1374,11 @@
   "bitcoin dips below $47k, but set for first positive week in 10",
   "cloudflare ceo doubles down on bitcoin warning without proof",
   "goldman sachs 2027 outlook ties selloff to ai worries, not the fed",
-  "\"rich dad poor dad\" author robert kiyosaki just sold all his bitcoin. here's why that's a misguided move."
+  "\"rich dad poor dad\" author robert kiyosaki just sold all his bitcoin. here's why that's a misguided move.",
+  "cramer's margin warning extends to bitcoin as leverage meets a hiking fed"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-09"
+ "bericht_tag": "2026-12-11"
 }

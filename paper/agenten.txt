@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-11 05:42 UTC
+JARVIS-AGENTEN · 2026-12-11 07:50 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (17)
   LINK 1h VERKAUF · Haupt-Spur
-    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.1120 (+1.13 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 79.0 % · Stop zuerst 18.3 % · offen 2.8 % · Ø +1.34 R → Vorteil auf der Seite des Trades
+    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.0240 (+1.58 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 91.0 % · Stop zuerst 7.8 % · offen 1.3 % · Ø +1.67 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 53.418367 Stück, Einsatz 391.77 $, Gebühren ca. 0.78 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -97,26 +97,26 @@ OFFENE TRADES (17)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,693  Trend abwärts  EMA200  -5.84 %  RSI 33.9  
+  BTC   1h        46,849  Trend abwärts  EMA200  -5.42 %  RSI 38.2  
   BTC   4h        46,646  Trend abwärts  EMA200 -21.31 %  RSI 41.6  
-  ETH   1h         1,452  Trend abwärts  EMA200  -2.63 %  RSI 43.7  
+  ETH   1h         1,449  Trend abwärts  EMA200  -2.78 %  RSI 43.1  
   ETH   4h         1,449  Trend abwärts  EMA200 -16.00 %  RSI 46.8  
-  SOL   1h         57.87  Trend abwärts  EMA200  -6.79 %  RSI 33.3  
+  SOL   1h         57.66  Trend abwärts  EMA200  -7.00 %  RSI 32.9  
   SOL   4h         57.98  Trend abwärts  EMA200 -19.69 %  RSI 38.9  
-  BNB   1h        442.18  Trend abwärts  EMA200  -5.60 %  RSI 44.0  
+  BNB   1h        439.76  Trend abwärts  EMA200  -6.01 %  RSI 40.0  
   BNB   4h        440.80  Trend abwärts  EMA200 -19.99 %  RSI 40.3  
-  XRP   1h        0.7839  Trend abwärts  EMA200  -3.72 %  RSI 40.9  
+  XRP   1h        0.7827  Trend abwärts  EMA200  -3.79 %  RSI 40.8  
   XRP   4h        0.7801  Trend abwärts  EMA200 -17.22 %  RSI 42.4  
-  ADA   1h        0.1253  Trend abwärts  EMA200  -4.64 %  RSI 40.2  
+  ADA   1h        0.1251  Trend abwärts  EMA200  -4.70 %  RSI 39.6  
   ADA   4h        0.1246  Trend abwärts  EMA200 -17.47 %  RSI 38.8  
-  DOGE  1h        0.0474  Trend abwärts  EMA200  -5.44 %  RSI 42.5  
+  DOGE  1h        0.0472  Trend abwärts  EMA200  -5.75 %  RSI 40.0  
   DOGE  4h        0.0473  Trend abwärts  EMA200 -18.27 %  RSI 41.9  
-  AVAX  1h        5.6200  Trend abwärts  EMA200  -3.48 %  RSI 43.1  
+  AVAX  1h        5.5860  Trend abwärts  EMA200  -3.99 %  RSI 39.9  
   AVAX  4h        5.6190  Trend abwärts  EMA200 -17.08 %  RSI 45.4  
-  LINK  1h        7.1120  Trend abwärts  EMA200  -7.85 %  RSI 34.7  
+  LINK  1h        7.0240  Trend abwärts  EMA200  -8.83 %  RSI 29.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   LINK  4h        7.0990  Trend abwärts  EMA200 -20.73 %  RSI 37.9  Bruch unter 20-Kerzen-Tief
-  LTC   1h         36.51  Trend abwärts  EMA200  -0.30 %  RSI 59.6  
+  LTC   1h         36.63  Trend aufwärts EMA200  +0.03 %  RSI 61.2  
   LTC   4h         36.49  Trend abwärts  EMA200 -14.45 %  RSI 56.3  
 
 NEWS (1 neu)
-  BTC: "Rich Dad Poor Dad" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.
+  BTC: Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed
