@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11 21:12 UTC",
+ "erstellt": "2026-12-11 23:12 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1066.79,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46523.07,
+   "preis": 46778.48,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.35,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": -4.74,
+   "rsi": 47.6,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1436.74,
+   "preis": 1445.47,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.2,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": -2.56,
+   "rsi": 48.3,
    "signale": []
   },
   {
@@ -631,10 +631,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.05,
+   "preis": 57.14,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.6,
-   "rsi": 32.4,
+   "abstand_ema200_prozent": -6.69,
+   "rsi": 46.4,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 443.47,
+   "preis": 444.11,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.52,
-   "rsi": 51.1,
+   "abstand_ema200_prozent": -4.29,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -667,10 +667,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7692,
+   "preis": 0.7733,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.82,
-   "rsi": 40.2,
+   "abstand_ema200_prozent": -4.23,
+   "rsi": 45.0,
    "signale": []
   },
   {
@@ -685,10 +685,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1251,
+   "preis": 0.1249,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.09,
-   "rsi": 47.7,
+   "abstand_ema200_prozent": -4.16,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -703,10 +703,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04699,
+   "preis": 0.0472,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.38,
-   "rsi": 46.2,
+   "abstand_ema200_prozent": -4.86,
+   "rsi": 49.1,
    "signale": []
   },
   {
@@ -721,10 +721,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.654,
+   "preis": 5.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.39,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": -2.25,
+   "rsi": 52.0,
    "signale": []
   },
   {
@@ -739,10 +739,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.147,
+   "preis": 7.19,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.26,
-   "rsi": 49.3,
+   "abstand_ema200_prozent": -5.59,
+   "rsi": 52.5,
    "signale": []
   },
   {
@@ -757,10 +757,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.82,
+   "preis": 38.92,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.52,
-   "rsi": 61.1,
+   "abstand_ema200_prozent": 5.67,
+   "rsi": 61.6,
    "signale": []
   },
   {
@@ -779,56 +779,48 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Decline Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-210005612.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 21:00:05 +0000"
+   "titel": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
+   "link": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 22:42:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
-   "link": "https://www.cryptoprowl.com/releases/td-cowen-trims-bitcoin-ether-forecasts-after-quantum-selloff-cuts-crypto-treasury-targets-8357?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 20:52:00 +0000"
+   "titel": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
+   "link": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&amp;tlnk=yf-261211-wx633qx8&amp;.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 22:28:44 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "TD Cowen’s $180 Target Says Strategy’s Selloff Went Too Far",
-   "link": "https://www.tikr.com/blog/td-cowens-180-target-says-strategys-selloff-went-too-far?ref=yahoofinance&amp;tlnk=yf-261211-9rf33q8p&amp;.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 20:47:52 +0000"
+   "titel": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 22:17:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Ledger urges Bitcoin holders to act quickly over app flaw",
-   "link": "https://www.thestreet.com/crypto/markets/ledger-urges-bitcoin-holders-to-act-quickly-over-app-flaw?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 20:42:36 +0000"
+   "titel": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
+   "link": "https://www.coinage.media/2026/has-bitcoin-finally-bottomed-three-market-signals-to-watch?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 21:18:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call",
-   "link": "https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 20:00:00 +0000"
+   "titel": "Has Bitcoin Finally Bottomed? Three Market Signals to Watch",
+   "link": "https://www.coinage.media/2026/has-bitcoin-finally-bottomed-three-market-signals-to-watch?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 21:18:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why the Cryptocurrency XRP Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/11/why-the-cryptocurrency-xrp-is-down-today/?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 19:50:01 +0000"
+   "titel": "Could Robinhood Actually Climb 101%? Or Is BTIG Totally Wrong?",
+   "link": "https://www.tikr.com/blog/could-robinhood-actually-climb-101-or-is-btig-totally-wrong?ref=yahoofinance&amp;tlnk=yf-261211-7fxf7w5h&amp;.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 21:08:34 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bill Gates warns Bitcoin's security is at risk",
-   "link": "https://www.thestreet.com/crypto/markets/bill-gates-warns-bitcoins-security-is-at-risk?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 19:32:41 +0000"
-  },
-  {
-   "coin": "BNB",
-   "titel": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto",
-   "link": "https://beincrypto.com/blackrock-tokenization-319-trillion-crypto-tokens/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 19:42:01 +0000"
+   "titel": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
+   "link": "https://www.fool.com/investing/2026/12/11/another-billionaire-investor-just-warned-that-bitcoin-could-go-to-zero-here-s-why-that-s-unlikely/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 21:06:53 +0000"
   }
  ],
- "alarme": [
-  "⚠️ SOL KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 56.17 $, Stop 55.08 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
@@ -1394,7 +1386,14 @@
   "inverse cramer strikes again? bitcoin traders fear the worst after his buy call",
   "why the cryptocurrency xrp is down today",
   "bill gates warns bitcoin's security is at risk",
-  "blackrock sees a $319 trillion opportunity coming to crypto"
+  "blackrock sees a $319 trillion opportunity coming to crypto",
+  "bill gates just said ai broke bitcoin’s algorithm. here’s why that’s wrong",
+  "strategy sinks 6% as bitcoin extends slide after hawkish fed: saylor says “worry about everything else”",
+  "weekly wrap: bitcoin’s struggles continue as stock market sinks",
+  "bitcoin has bottomed, says morgan creek ceo mark yusko",
+  "has bitcoin finally bottomed? three market signals to watch",
+  "could robinhood actually climb 101%? or is btig totally wrong?",
+  "another billionaire investor just warned that bitcoin could go to zero. here's why that's unlikely."
  ],
  "quellen": [
   "Binance"
