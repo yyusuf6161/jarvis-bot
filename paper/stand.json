@@ -1,21 +1,7 @@
 {
  "start": 1795123533945,
- "konto": 1046.63,
- "offen": [
-  {
-   "coin": "LINKUSDT",
-   "intervall": "1h",
-   "strategie": "TJR 1h Ziel 2R + Trendfilter",
-   "richtung": "VERKAUF",
-   "einstieg": 7.334,
-   "stop": 7.53,
-   "ziel": 6.941999999999998,
-   "risiko_usd": 10.47,
-   "eroeffnet": 1796918400000,
-   "geprueft_bis": 1796990400000,
-   "kerzen": 21
-  }
- ],
+ "konto": 1066.79,
+ "offen": [],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -88,6 +74,24 @@
    "r": -1.101,
    "gewinn_usd": -11.65,
    "geschlossen": 1796274000000
+  },
+  {
+   "coin": "LINKUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "VERKAUF",
+   "einstieg": 7.334,
+   "stop": 7.53,
+   "ziel": 6.941999999999998,
+   "risiko_usd": 10.47,
+   "eroeffnet": 1796918400000,
+   "geprueft_bis": 1796997600000,
+   "kerzen": 23,
+   "ergebnis": "ZIEL",
+   "ausstieg": 6.941999999999998,
+   "r": 1.925,
+   "gewinn_usd": 20.16,
+   "geschlossen": 1796997600000
   }
  ],
  "gemeldet": [

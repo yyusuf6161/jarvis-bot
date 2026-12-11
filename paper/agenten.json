@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-11 13:39 UTC",
+ "erstellt": "2026-12-11 15:39 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
-  "Haupt-Spur": 1046.63,
+  "Haupt-Spur": 1066.79,
   "Kauf-Spur": 1000.0,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": 1071.68,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF": 1000.0,
@@ -10,44 +10,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200": 1000.0
  },
  "trades": [
-  {
-   "spur": "Haupt-Spur",
-   "coin": "LINK",
-   "intervall": "1h",
-   "richtung": "VERKAUF",
-   "einstieg": 7.334,
-   "stop": 7.53,
-   "ziel": 6.941999999999998,
-   "preis_jetzt": 7.08,
-   "r_jetzt": 1.3,
-   "ziel_r": 2.0,
-   "time_machine": {
-    "ziel_zuerst_prozent": 83.2,
-    "stop_zuerst_prozent": 14.5,
-    "offen_prozent": 2.3,
-    "mittel_r": 1.46,
-    "wiederholungen": 10000,
-    "kerzen_voraus": 72,
-    "seed": 19,
-    "urteil": "Vorteil auf der Seite des Trades"
-   },
-   "risiko": {
-    "status": "OK",
-    "gruende": [
-     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
-    ]
-   },
-   "budget": {
-    "menge": 53.418367,
-    "einsatz_usd": 391.77,
-    "gebuehren_usd": 0.78,
-    "beispiel_100_konto": {
-     "risiko": 1.0,
-     "menge": 5.102041,
-     "einsatz": 37.42
-    }
-   }
-  },
   {
    "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "ETH",
@@ -61,12 +23,12 @@
    "ziel_r": 1.5,
    "time_machine": {
     "ziel_zuerst_prozent": 5.9,
-    "stop_zuerst_prozent": 19.7,
-    "offen_prozent": 74.4,
+    "stop_zuerst_prozent": 20.0,
+    "offen_prozent": 74.1,
     "mittel_r": 0.04,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 20,
+    "seed": 19,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -98,13 +60,13 @@
    "r_jetzt": -0.27,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.9,
-    "stop_zuerst_prozent": 16.9,
-    "offen_prozent": 77.2,
+    "ziel_zuerst_prozent": 5.4,
+    "stop_zuerst_prozent": 16.5,
+    "offen_prozent": 78.1,
     "mittel_r": 0.09,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 21,
+    "seed": 20,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -136,13 +98,13 @@
    "r_jetzt": -0.06,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 9.0,
-    "stop_zuerst_prozent": 8.5,
-    "offen_prozent": 82.5,
-    "mittel_r": 0.26,
+    "ziel_zuerst_prozent": 9.2,
+    "stop_zuerst_prozent": 8.4,
+    "offen_prozent": 82.4,
+    "mittel_r": 0.27,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 22,
+    "seed": 21,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -174,13 +136,13 @@
    "r_jetzt": -0.31,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 7.9,
-    "stop_zuerst_prozent": 26.0,
-    "offen_prozent": 66.2,
+    "ziel_zuerst_prozent": 7.7,
+    "stop_zuerst_prozent": 25.6,
+    "offen_prozent": 66.7,
     "mittel_r": 0.03,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 23,
+    "seed": 22,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -212,13 +174,13 @@
    "r_jetzt": 0.54,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 37.3,
-    "stop_zuerst_prozent": 2.0,
-    "offen_prozent": 60.7,
-    "mittel_r": 0.86,
+    "ziel_zuerst_prozent": 37.2,
+    "stop_zuerst_prozent": 2.4,
+    "offen_prozent": 60.4,
+    "mittel_r": 0.85,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 24,
+    "seed": 23,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -250,13 +212,13 @@
    "r_jetzt": -0.74,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 1.9,
-    "stop_zuerst_prozent": 59.2,
-    "offen_prozent": 38.9,
-    "mittel_r": -0.54,
+    "ziel_zuerst_prozent": 1.8,
+    "stop_zuerst_prozent": 60.1,
+    "offen_prozent": 38.0,
+    "mittel_r": -0.55,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 25,
+    "seed": 24,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -288,13 +250,13 @@
    "r_jetzt": -0.62,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.1,
+    "ziel_zuerst_prozent": 0.0,
     "stop_zuerst_prozent": 80.9,
-    "offen_prozent": 19.1,
+    "offen_prozent": 19.0,
     "mittel_r": -0.86,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 26,
+    "seed": 25,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -328,12 +290,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.5,
-    "stop_zuerst_prozent": 60.8,
-    "offen_prozent": 38.8,
-    "mittel_r": -0.62,
+    "stop_zuerst_prozent": 61.8,
+    "offen_prozent": 37.7,
+    "mittel_r": -0.63,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 27,
+    "seed": 26,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -366,13 +328,13 @@
    "r_jetzt": -0.37,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.2,
+    "ziel_zuerst_prozent": 0.1,
     "stop_zuerst_prozent": 58.7,
-    "offen_prozent": 41.1,
+    "offen_prozent": 41.2,
     "mittel_r": -0.64,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 28,
+    "seed": 27,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -406,12 +368,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 40.1,
-    "offen_prozent": 59.8,
+    "stop_zuerst_prozent": 40.0,
+    "offen_prozent": 60.0,
     "mittel_r": -0.51,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 29,
+    "seed": 28,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -445,12 +407,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.4,
-    "stop_zuerst_prozent": 59.8,
-    "offen_prozent": 39.9,
+    "stop_zuerst_prozent": 59.9,
+    "offen_prozent": 39.7,
     "mittel_r": -0.63,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 30,
+    "seed": 29,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -483,13 +445,13 @@
    "r_jetzt": -0.1,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.7,
-    "stop_zuerst_prozent": 46.9,
-    "offen_prozent": 52.4,
-    "mittel_r": -0.47,
+    "ziel_zuerst_prozent": 0.8,
+    "stop_zuerst_prozent": 47.0,
+    "offen_prozent": 52.2,
+    "mittel_r": -0.46,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 31,
+    "seed": 30,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -523,12 +485,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 52.0,
-    "offen_prozent": 47.9,
+    "stop_zuerst_prozent": 52.5,
+    "offen_prozent": 47.4,
     "mittel_r": -0.6,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 32,
+    "seed": 31,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -561,13 +523,13 @@
    "r_jetzt": -0.07,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 3.7,
+    "ziel_zuerst_prozent": 3.4,
     "stop_zuerst_prozent": 57.4,
-    "offen_prozent": 39.0,
+    "offen_prozent": 39.1,
     "mittel_r": -0.47,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 33,
+    "seed": 32,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -600,13 +562,13 @@
    "r_jetzt": -0.62,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.2,
-    "stop_zuerst_prozent": 82.7,
-    "offen_prozent": 17.0,
-    "mittel_r": -0.85,
+    "ziel_zuerst_prozent": 0.3,
+    "stop_zuerst_prozent": 82.1,
+    "offen_prozent": 17.6,
+    "mittel_r": -0.83,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 34,
+    "seed": 33,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -640,12 +602,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 4.7,
-    "stop_zuerst_prozent": 25.1,
-    "offen_prozent": 70.2,
-    "mittel_r": 0.02,
+    "stop_zuerst_prozent": 26.5,
+    "offen_prozent": 68.9,
+    "mittel_r": -0.02,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 35,
+    "seed": 34,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -671,11 +633,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46755.92,
+   "preis": 45721.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.29,
-   "rsi": 41.6,
-   "signale": []
+   "abstand_ema200_prozent": -7.27,
+   "rsi": 30.0,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "BTC",
@@ -689,11 +653,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1453.07,
+   "preis": 1414.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.34,
-   "rsi": 47.6,
-   "signale": []
+   "abstand_ema200_prozent": -4.84,
+   "rsi": 33.3,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "ETH",
@@ -707,11 +673,14 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.36,
+   "preis": 56.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.06,
-   "rsi": 37.1,
-   "signale": []
+   "abstand_ema200_prozent": -9.05,
+   "rsi": 27.3,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "SOL",
@@ -725,11 +694,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 440.95,
+   "preis": 433.93,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.44,
-   "rsi": 45.1,
-   "signale": []
+   "abstand_ema200_prozent": -6.83,
+   "rsi": 34.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "BNB",
@@ -743,11 +714,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7766,
+   "preis": 0.7616,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.31,
-   "rsi": 38.8,
-   "signale": []
+   "abstand_ema200_prozent": -6.05,
+   "rsi": 29.1,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -761,11 +735,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.125,
+   "preis": 0.1226,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.51,
-   "rsi": 43.4,
-   "signale": []
+   "abstand_ema200_prozent": -6.24,
+   "rsi": 33.7,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "ADA",
@@ -779,11 +755,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04719,
+   "preis": 0.04606,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.42,
-   "rsi": 43.8,
-   "signale": []
+   "abstand_ema200_prozent": -7.56,
+   "rsi": 31.8,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "DOGE",
@@ -797,10 +775,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.645,
+   "preis": 5.531,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.77,
-   "rsi": 50.6,
+   "abstand_ema200_prozent": -4.66,
+   "rsi": 37.2,
    "signale": []
   },
   {
@@ -815,11 +793,14 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.08,
+   "preis": 6.925,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.66,
-   "rsi": 39.1,
-   "signale": []
+   "abstand_ema200_prozent": -9.52,
+   "rsi": 29.3,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -833,13 +814,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 37.15,
+   "preis": 36.89,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.45,
-   "rsi": 63.0,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 0.71,
+   "rsi": 57.2,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -854,39 +833,63 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Tether backs Ethena's digital dollar expansion",
-   "link": "https://finance.yahoo.com/video/tether-backs-ethenas-digital-dollar-expansion-132959791.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 13:29:59 +0000"
+   "titel": "Bitcoin to Hit New All-Time High in 2027: 21shares",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-to-hit-new-all-time-high-in-2027-21shares-8355?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 15:33:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
+   "titel": "GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/gamestop-sold-all-its-bitcoin-at-a-loss-how-much-worse-could-it-have-been/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 15:13:40 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 15:03:37 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "You Can Now Borrow Against Your XRP. What Happens if XRP’s Price Falls?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/you-can-now-borrow-against-your-xrp-what-happens-if-xrps-price-falls/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 14:56:11 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Stock Market Today: Nasdaq Flat After Market Sell-Off As Oil Prices Plunge; Anthropic Moves Up (Live Coverage)",
    "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 13:12:17 +0000"
+   "datum": "Fri, 11 Dec 2026 14:51:11 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "An Unlikely Hero Halts the Brutal Stock Market Selloff",
-   "link": "https://finance.yahoo.com/m/29b1b505-ac05-3786-9df0-05cf4cc3be2d/an-unlikely-hero-halts-the.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 12:39:00 +0000"
+   "titel": "Bitcoin Heads For Record Losing Streak",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-heads-for-record-losing-streak-8346?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 14:14:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "GameStop Stock Sinks as Planned Offering Threatens Dilution",
-   "link": "https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-stock-sinks-as.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 12:39:00 +0000"
+   "titel": "Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
+   "link": "https://www.cryptoprowl.com/releases/goldman-sachs-cancels-bitcoin-income-etf-before-it-launches-8345?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 14:12:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank",
-   "link": "https://thewolfden.substack.com/p/europe-wants-to-cap-your-digital?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 12:02:28 +0000"
+   "titel": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-equity-140613996.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 14:06:13 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 11:35:15 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum’s Glamsterdam Upgrade Set For Jan 26",
+   "link": "https://www.cryptoprowl.com/releases/ethereums-glamsterdam-upgrade-set-for-jan-26-8347?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 14:27:00 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Evernorth, the XRP Company Ripple Helped Launch, Started Trading at $16.91 in October. $10,000 on Day One Is Worth $4,222, and XRP Itself Fell Less",
+   "link": "https://247wallst.com/investing/2026/12/11/evernorth-the-xrp-company-ripple-helped-launch-started-trading-at-16-91-in-october-10000-on-day-one-is-worth-4222-and-xrp-itself-fell-less/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 13:51:00 +0000"
   }
  ],
  "alarme": [],
@@ -1417,7 +1420,17 @@
   "an unlikely hero halts the brutal stock market selloff",
   "gamestop stock sinks as planned offering threatens dilution",
   "europe's digital euro will automatically send excess money back to your bank",
-  "baltimore sues two bitcoin atm firms as crypto kiosk crackdown spreads"
+  "baltimore sues two bitcoin atm firms as crypto kiosk crackdown spreads",
+  "bitcoin to hit new all-time high in 2027: 21shares",
+  "gamestop sold all its bitcoin at a loss. how much worse could it have been?",
+  "bitcoin slides under $46k as dollar strength and fed rate hikes weigh on crypto",
+  "you can now borrow against your xrp. what happens if xrp’s price falls?",
+  "stock market today: nasdaq flat after market sell-off as oil prices plunge; anthropic moves up (live coverage)",
+  "bitcoin heads for record losing streak",
+  "goldman sachs cancels bitcoin income etf before it launches",
+  "exchange-traded funds mixed, equity futures higher pre-bell friday as oil prices fall",
+  "ethereum’s glamsterdam upgrade set for jan 26",
+  "evernorth, the xrp company ripple helped launch, started trading at $16.91 in october. $10,000 on day one is worth $4,22"
  ],
  "quellen": [
   "Binance"
