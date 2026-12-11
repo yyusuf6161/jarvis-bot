@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11 01:38 UTC",
+ "erstellt": "2026-12-11 03:42 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -17,14 +17,14 @@
    "einstieg": 7.334,
    "stop": 7.53,
    "ziel": 6.941999999999998,
-   "preis_jetzt": 7.255,
-   "r_jetzt": 0.4,
+   "preis_jetzt": 7.187,
+   "r_jetzt": 0.75,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 57.6,
-    "stop_zuerst_prozent": 38.7,
-    "offen_prozent": 3.7,
-    "mittel_r": 0.71,
+    "ziel_zuerst_prozent": 67.2,
+    "stop_zuerst_prozent": 28.9,
+    "offen_prozent": 4.0,
+    "mittel_r": 1.0,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -670,10 +670,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47352.51,
+   "preis": 46755.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.73,
-   "rsi": 40.8,
+   "abstand_ema200_prozent": -5.83,
+   "rsi": 34.0,
    "signale": []
   },
   {
@@ -688,10 +688,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1463.72,
+   "preis": 1448.37,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.94,
-   "rsi": 48.2,
+   "abstand_ema200_prozent": -2.92,
+   "rsi": 41.7,
    "signale": []
   },
   {
@@ -706,10 +706,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.66,
+   "preis": 57.93,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.77,
-   "rsi": 39.1,
+   "abstand_ema200_prozent": -6.82,
+   "rsi": 33.4,
    "signale": []
   },
   {
@@ -726,10 +726,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 444.7,
+   "preis": 440.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.28,
-   "rsi": 47.0,
+   "abstand_ema200_prozent": -6.07,
+   "rsi": 40.2,
    "signale": []
   },
   {
@@ -744,10 +744,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.785,
+   "preis": 0.7771,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.75,
-   "rsi": 38.0,
+   "abstand_ema200_prozent": -4.63,
+   "rsi": 32.7,
    "signale": []
   },
   {
@@ -762,10 +762,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1253,
+   "preis": 0.124,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.83,
-   "rsi": 36.0,
+   "abstand_ema200_prozent": -5.72,
+   "rsi": 31.2,
    "signale": []
   },
   {
@@ -782,10 +782,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04744,
+   "preis": 0.04709,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.56,
-   "rsi": 41.1,
+   "abstand_ema200_prozent": -6.15,
+   "rsi": 37.4,
    "signale": []
   },
   {
@@ -802,10 +802,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.654,
+   "preis": 5.602,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.04,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": -3.86,
+   "rsi": 40.6,
    "signale": []
   },
   {
@@ -820,10 +820,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.255,
+   "preis": 7.187,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.27,
-   "rsi": 43.3,
+   "abstand_ema200_prozent": -7.03,
+   "rsi": 38.5,
    "signale": []
   },
   {
@@ -838,10 +838,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 36.46,
+   "preis": 36.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.46,
-   "rsi": 61.3,
+   "abstand_ema200_prozent": -1.37,
+   "rsi": 53.9,
    "signale": []
   },
   {
@@ -857,15 +857,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Analyst sees Bitcoin crashing to $27K",
-   "link": "https://www.thestreet.com/crypto/markets/analyst-sees-bitcoin-crashing-to-27k?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 00:45:00 +0000"
+   "titel": "Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 03:13:51 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Riot Platforms Stock Has The Bull Case Changed After Activist Pressure?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-stock-bull-case-001736072.html?.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 00:17:36 +0000"
+   "titel": "Bitcoin dips below $47k, but set for first positive week in 10",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-below-47k-set-024452951.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 02:44:52 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Cloudflare CEO doubles down on Bitcoin warning without proof",
+   "link": "https://www.thestreet.com/investing/cloudflare-ceo-bitcoin-warning-without-proof-cybersecurity-cyber-threat?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 02:17:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
+   "link": "https://beincrypto.com/goldman-sachs-2027-outlook-ai-risk/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 01:03:00 +0000"
   }
  ],
  "alarme": [],
@@ -1375,7 +1387,11 @@
   "new bitcoin fund sinks 8.5% in first 30 minutes",
   "solana price prediction: sol could drop by 12% as rate hike triggers another sell-off",
   "analyst sees bitcoin crashing to $27k",
-  "riot platforms stock has the bull case changed after activist pressure?"
+  "riot platforms stock has the bull case changed after activist pressure?",
+  "strive inc. (asst) investors head for the exits. what’s happening?",
+  "bitcoin dips below $47k, but set for first positive week in 10",
+  "cloudflare ceo doubles down on bitcoin warning without proof",
+  "goldman sachs 2027 outlook ties selloff to ai worries, not the fed"
  ],
  "quellen": [
   "Binance"
