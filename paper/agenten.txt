@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-11 09:53 UTC
+JARVIS-AGENTEN · 2026-12-11 11:36 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (17)
   LINK 1h VERKAUF · Haupt-Spur
-    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.0190 (+1.61 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 91.5 % · Stop zuerst 7.3 % · offen 1.1 % · Ø +1.69 R → Vorteil auf der Seite des Trades
+    Einstieg 7.3340 · Stop 7.5300 · Ziel 6.9420 · jetzt 7.1030 (+1.18 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 80.7 % · Stop zuerst 17.0 % · offen 2.4 % · Ø +1.38 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 53.418367 Stück, Einsatz 391.77 $, Gebühren ca. 0.78 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -97,26 +97,31 @@ OFFENE TRADES (17)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,515  Trend abwärts  EMA200  -5.97 %  RSI 36.3  
+  BTC   1h        46,843  Trend abwärts  EMA200  -5.21 %  RSI 42.4  
   BTC   4h        46,305  Trend abwärts  EMA200 -21.69 %  RSI 40.0  
-  ETH   1h         1,439  Trend abwärts  EMA200  -3.40 %  RSI 39.8  
+  ETH   1h         1,461  Trend abwärts  EMA200  -1.85 %  RSI 51.6  kreuzt EMA50
   ETH   4h         1,434  Trend abwärts  EMA200 -16.72 %  RSI 44.2  
-  SOL   1h         56.82  Trend abwärts  EMA200  -8.20 %  RSI 28.6  überverkauft (RSI < 30)
+  SOL   1h         57.37  Trend abwärts  EMA200  -7.18 %  RSI 36.6  
   SOL   4h         56.67  Trend abwärts  EMA200 -21.27 %  RSI 34.8  Bruch unter 20-Kerzen-Tief
-  BNB   1h        438.98  Trend abwärts  EMA200  -6.05 %  RSI 40.4  
+  BNB   1h        444.17  Trend abwärts  EMA200  -4.85 %  RSI 51.3  
   BNB   4h        437.28  Trend abwärts  EMA200 -20.45 %  RSI 38.1  
-  XRP   1h        0.7770  Trend abwärts  EMA200  -4.41 %  RSI 37.6  
+  XRP   1h        0.7805  Trend abwärts  EMA200  -3.90 %  RSI 42.1  
   XRP   4h        0.7748  Trend abwärts  EMA200 -17.59 %  RSI 40.5  
-  ADA   1h        0.1242  Trend abwärts  EMA200  -5.28 %  RSI 37.0  
+  ADA   1h        0.1262  Trend abwärts  EMA200  -3.68 %  RSI 49.4  
   ADA   4h        0.1238  Trend abwärts  EMA200 -17.74 %  RSI 37.3  
-  DOGE  1h        0.0469  Trend abwärts  EMA200  -6.13 %  RSI 38.4  
+  DOGE  1h        0.0476  Trend abwärts  EMA200  -4.76 %  RSI 49.1  
   DOGE  4h        0.0468  Trend abwärts  EMA200 -18.94 %  RSI 39.7  
-  AVAX  1h        5.5620  Trend abwärts  EMA200  -4.32 %  RSI 38.5  
+  AVAX  1h        5.6260  Trend abwärts  EMA200  -3.15 %  RSI 48.0  
   AVAX  4h        5.5470  Trend abwärts  EMA200 -17.89 %  RSI 42.3  
-  LINK  1h        7.0190  Trend abwärts  EMA200  -8.73 %  RSI 31.4  
+  LINK  1h        7.1030  Trend abwärts  EMA200  -7.50 %  RSI 40.7  
   LINK  4h        6.9950  Trend abwärts  EMA200 -21.65 %  RSI 35.4  Bruch unter 20-Kerzen-Tief
-  LTC   1h         36.35  Trend abwärts  EMA200  -0.72 %  RSI 54.8  
+  LTC   1h         36.96  Trend aufwärts EMA200  +0.94 %  RSI 63.9  
   LTC   4h         36.25  Trend abwärts  EMA200 -14.79 %  RSI 54.1  
 
-NEWS (1 neu)
-  BTC: Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?
+NEWS (6 neu)
+  BTC: Treasury Yields Extend Gains as Equities, Oil and Gold Decline, Commerzbank Says
+  BTC: XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists
+  BTC: Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling
+  BTC: Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.
+  BTC: Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand
+  BTC: Matt Corallo says 18 million BTC can migrate by end-2027; peers doubt half can move

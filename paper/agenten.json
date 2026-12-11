@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11 09:53 UTC",
+ "erstellt": "2026-12-11 11:36 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1046.63,
@@ -18,14 +18,14 @@
    "einstieg": 7.334,
    "stop": 7.53,
    "ziel": 6.941999999999998,
-   "preis_jetzt": 7.019,
-   "r_jetzt": 1.61,
+   "preis_jetzt": 7.103,
+   "r_jetzt": 1.18,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 91.5,
-    "stop_zuerst_prozent": 7.3,
-    "offen_prozent": 1.1,
-    "mittel_r": 1.69,
+    "ziel_zuerst_prozent": 80.7,
+    "stop_zuerst_prozent": 17.0,
+    "offen_prozent": 2.4,
+    "mittel_r": 1.38,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -671,10 +671,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46515.2,
+   "preis": 46843.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.97,
-   "rsi": 36.3,
+   "abstand_ema200_prozent": -5.21,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -689,11 +689,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1438.62,
+   "preis": 1461.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.4,
-   "rsi": 39.8,
-   "signale": []
+   "abstand_ema200_prozent": -1.85,
+   "rsi": 51.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -707,13 +709,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.82,
+   "preis": 57.37,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.2,
-   "rsi": 28.6,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -7.18,
+   "rsi": 36.6,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -729,10 +729,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 438.98,
+   "preis": 444.17,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.05,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": -4.85,
+   "rsi": 51.3,
    "signale": []
   },
   {
@@ -747,10 +747,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.777,
+   "preis": 0.7805,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.41,
-   "rsi": 37.6,
+   "abstand_ema200_prozent": -3.9,
+   "rsi": 42.1,
    "signale": []
   },
   {
@@ -765,10 +765,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1242,
+   "preis": 0.1262,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.28,
-   "rsi": 37.0,
+   "abstand_ema200_prozent": -3.68,
+   "rsi": 49.4,
    "signale": []
   },
   {
@@ -783,10 +783,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04693,
+   "preis": 0.04757,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.13,
-   "rsi": 38.4,
+   "abstand_ema200_prozent": -4.76,
+   "rsi": 49.1,
    "signale": []
   },
   {
@@ -801,10 +801,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.562,
+   "preis": 5.626,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.32,
-   "rsi": 38.5,
+   "abstand_ema200_prozent": -3.15,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -819,10 +819,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.019,
+   "preis": 7.103,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.73,
-   "rsi": 31.4,
+   "abstand_ema200_prozent": -7.5,
+   "rsi": 40.7,
    "signale": []
   },
   {
@@ -839,10 +839,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 36.35,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.72,
-   "rsi": 54.8,
+   "preis": 36.96,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.94,
+   "rsi": 63.9,
    "signale": []
   },
   {
@@ -858,14 +858,42 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?",
-   "link": "https://www.tikr.com/blog/strategy-is-down-58-in-2026-and-trades-below-its-bitcoin-dead-money-or-due-for-a-bounce?ref=yahoofinance&amp;tlnk=yf-261211-4xm34jr2&amp;.tsrc=rss",
-   "datum": "Fri, 11 Dec 2026 04:35:08 +0000"
+   "titel": "Treasury Yields Extend Gains as Equities, Oil and Gold Decline, Commerzbank Says",
+   "link": "https://finance.yahoo.com/economy/policy/articles/treasury-yields-extend-gains-equities-112425540.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 11:24:25 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists",
+   "link": "https://www.ccn.com/news/crypto/xrp-ethereum-famed-analyst-maps-worst-case-extreme-fear/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 11:12:34 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 11:11:11 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
+   "link": "https://www.fool.com/investing/2026/12/11/bitcoin-fell-below-usd50-000-for-the-first-time-since-2024-here-s-what-history-says-happens-next/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 10:06:01 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand",
+   "link": "https://unchainedcrypto.com/nestle-says-it-was-breached-amid-80-million-bitcoin-demand/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 10:00:07 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Matt Corallo says 18 million BTC can migrate by end-2027; peers doubt half can move",
+   "link": "https://99bitcoins.com/news/corallo-18m-btc-migration-timeline-doubted/?.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 08:07:34 +0000"
   }
  ],
- "alarme": [
-  "⚠️ LINK KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 6.9950 $, Stop 6.8444 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop"
  ],
@@ -1381,7 +1409,13 @@
   "goldman sachs 2027 outlook ties selloff to ai worries, not the fed",
   "\"rich dad poor dad\" author robert kiyosaki just sold all his bitcoin. here's why that's a misguided move.",
   "cramer's margin warning extends to bitcoin as leverage meets a hiking fed",
-  "strategy is down 58% in 2026 and trades below its bitcoin: dead money, or due for a bounce?"
+  "strategy is down 58% in 2026 and trades below its bitcoin: dead money, or due for a bounce?",
+  "treasury yields extend gains as equities, oil and gold decline, commerzbank says",
+  "xrp to $0.16, ethereum to $250? famed analyst maps ‘worst case’ as ‘extreme fear’ persists",
+  "bitcoin drops 4% as fed warning sends crypto stocks tumbling",
+  "bitcoin fell below $50,000 for the first time since 2024. here's what history says happens next.",
+  "nestlé says it was breached amid $80 million bitcoin demand",
+  "matt corallo says 18 million btc can migrate by end-2027; peers doubt half can move"
  ],
  "quellen": [
   "Binance"
