@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12 17:11 UTC",
+ "erstellt": "2026-12-12 19:12 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47987.65,
+   "preis": 47673.33,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.79,
-   "rsi": 63.2,
+   "abstand_ema200_prozent": -2.39,
+   "rsi": 53.6,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1466.39,
+   "preis": 1458.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.91,
-   "rsi": 56.6,
+   "abstand_ema200_prozent": -1.41,
+   "rsi": 48.6,
    "signale": []
   },
   {
@@ -631,10 +631,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.9,
+   "preis": 57.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.57,
-   "rsi": 53.3,
+   "abstand_ema200_prozent": -5.29,
+   "rsi": 42.6,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 451.17,
+   "preis": 448.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.26,
-   "rsi": 62.2,
+   "abstand_ema200_prozent": -2.72,
+   "rsi": 52.0,
    "signale": []
   },
   {
@@ -667,11 +667,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7862,
+   "preis": 0.7789,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.1,
-   "rsi": 62.6,
-   "signale": []
+   "abstand_ema200_prozent": -2.96,
+   "rsi": 46.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -685,11 +687,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1255,
+   "preis": 0.1238,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.11,
-   "rsi": 50.2,
-   "signale": []
+   "abstand_ema200_prozent": -4.34,
+   "rsi": 36.7,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "ADA",
@@ -703,11 +707,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04794,
+   "preis": 0.04752,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.76,
-   "rsi": 58.7,
-   "signale": []
+   "abstand_ema200_prozent": -3.55,
+   "rsi": 47.1,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -721,11 +727,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.779,
+   "preis": 5.716,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.25,
-   "rsi": 51.3,
-   "signale": []
+   "abstand_ema200_prozent": -1.32,
+   "rsi": 43.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -739,12 +747,12 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.204,
+   "preis": 7.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.61,
-   "rsi": 49.1,
+   "abstand_ema200_prozent": -5.62,
+   "rsi": 39.3,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -759,10 +767,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.6,
+   "preis": 39.69,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.63,
-   "rsi": 66.2,
+   "abstand_ema200_prozent": 6.72,
+   "rsi": 64.4,
    "signale": []
   },
   {
@@ -778,27 +786,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "What Happened to XRP? How It Went From $3.65 to 78 Cents",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/12/what-happened-to-xrp-how-it-went-from-3-65-to-78-cents/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 16:49:39 +0000"
+   "titel": "Bitcoin in the AI age: How real is the attack vector?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-ai-age-real-attack-185153677.html?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 18:51:53 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 16:31:03 +0000"
+   "titel": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/12/xrps-support-at-0-73-what-could-break-it-and-what-is-sustaining-it/?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 18:31:55 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-next-reckoning-artificial-intelligence-130000232.html?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 13:00:00 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "What Is Mastercard (MA) Doing To Prepare Payments For The Quantum Era?",
-   "link": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-doing-prepare-payments-151351807.html?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 15:13:51 +0000"
+   "titel": "How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
+   "link": "https://unchainedcrypto.com/how-ai-labs-like-anthropic-and-openai-may-have-moved-up-bitcoins-q-day/?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 18:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -1403,7 +1405,10 @@
   "what happened to xrp? how it went from $3.65 to 78 cents",
   "bill gates says ai can break bitcoin’s encryption. is he right?",
   "crypto’s next reckoning: artificial intelligence, quantum computing, and washington",
-  "what is mastercard (ma) doing to prepare payments for the quantum era?"
+  "what is mastercard (ma) doing to prepare payments for the quantum era?",
+  "bitcoin in the ai age: how real is the attack vector?",
+  "xrp’s support at $0.73: what could break it and what is sustaining it?",
+  "how ai labs like anthropic and openai may have moved up bitcoin’s q-day"
  ],
  "quellen": [
   "Binance"
