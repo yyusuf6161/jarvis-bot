@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-12 05:30 UTC
+JARVIS-AGENTEN · 2026-12-12 07:35 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (16)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,455 · Stop 1,467 · Ziel 1,429 · jetzt 1,460 (-0.41 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 23.0 % · Stop zuerst 77.0 % · offen -0.0 % · Ø -0.54 R → eher gegen den Trade
+    Einstieg 1,455 · Stop 1,467 · Ziel 1,429 · jetzt 1,462 (-0.59 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 16.9 % · Stop zuerst 83.1 % · offen 0.0 % · Ø -0.72 R → eher gegen den Trade
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.836207 Stück, Einsatz 1,216.41 $, Gebühren ca. 2.43 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -92,26 +92,28 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,582  Trend abwärts  EMA200  -2.91 %  RSI 59.0  
+  BTC   1h        47,583  Trend abwärts  EMA200  -2.84 %  RSI 58.5  
   BTC   4h        47,468  Trend abwärts  EMA200 -18.94 %  RSI 48.5  
-  ETH   1h         1,460  Trend abwärts  EMA200  -1.48 %  RSI 55.6  
+  ETH   1h         1,462  Trend abwärts  EMA200  -1.29 %  RSI 56.9  
   ETH   4h         1,458  Trend abwärts  EMA200 -14.64 %  RSI 49.7  
-  SOL   1h         57.94  Trend abwärts  EMA200  -5.06 %  RSI 55.5  Ausbruch über 20-Kerzen-Hoch
+  SOL   1h         57.91  Trend abwärts  EMA200  -5.01 %  RSI 54.9  
   SOL   4h         57.71  Trend abwärts  EMA200 -18.93 %  RSI 43.0  
-  BNB   1h        448.38  Trend abwärts  EMA200  -3.17 %  RSI 59.9  
+  BNB   1h        448.90  Trend abwärts  EMA200  -3.00 %  RSI 60.9  
   BNB   4h        447.98  Trend abwärts  EMA200 -17.71 %  RSI 48.7  
-  XRP   1h        0.7813  Trend abwärts  EMA200  -3.03 %  RSI 54.9  
+  XRP   1h        0.7795  Trend abwärts  EMA200  -3.20 %  RSI 52.3  
   XRP   4h        0.7786  Trend abwärts  EMA200 -16.42 %  RSI 44.7  
-  ADA   1h        0.1263  Trend abwärts  EMA200  -2.87 %  RSI 55.7  kreuzt EMA50
+  ADA   1h        0.1257  Trend abwärts  EMA200  -3.27 %  RSI 51.4  
   ADA   4h        0.1258  Trend abwärts  EMA200 -15.57 %  RSI 44.7  
-  DOGE  1h        0.0478  Trend abwärts  EMA200  -3.32 %  RSI 58.9  Ausbruch über 20-Kerzen-Hoch
+  DOGE  1h        0.0478  Trend abwärts  EMA200  -3.39 %  RSI 57.3  
   DOGE  4h        0.0478  Trend abwärts  EMA200 -16.43 %  RSI 47.2  
-  AVAX  1h        5.9720  Trend aufwärts EMA200  +3.16 %  RSI 76.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  AVAX  1h        5.9100  Trend aufwärts EMA200  +2.05 %  RSI 67.1  
   AVAX  4h        5.7940  Trend abwärts  EMA200 -13.41 %  RSI 55.4  kreuzt EMA50
-  LINK  1h        7.2770  Trend abwärts  EMA200  -4.17 %  RSI 59.1  Ausbruch über 20-Kerzen-Hoch
+  LINK  1h        7.2780  Trend abwärts  EMA200  -4.07 %  RSI 58.6  
   LINK  4h        7.2450  Trend abwärts  EMA200 -18.01 %  RSI 46.4  
-  LTC   1h         38.37  Trend aufwärts EMA200  +3.94 %  RSI 54.9  
+  LTC   1h         38.55  Trend aufwärts EMA200  +4.34 %  RSI 56.6  
   LTC   4h         37.86  Trend abwärts  EMA200 -10.43 %  RSI 58.8  
 
-NEWS (1 neu)
-  BTC: Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis
+NEWS (3 neu)
+  BTC: Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In
+  BTC: Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security
+  BTC: Bitcoin rebounds above $47k as miner distress and capital outflows weigh

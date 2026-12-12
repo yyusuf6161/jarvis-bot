@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12 05:30 UTC",
+ "erstellt": "2026-12-12 07:35 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1066.79,
@@ -18,14 +18,14 @@
    "einstieg": 1454.68,
    "stop": 1467.44,
    "ziel": 1429.16,
-   "preis_jetzt": 1459.85,
-   "r_jetzt": -0.41,
+   "preis_jetzt": 1462.17,
+   "r_jetzt": -0.59,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 23.0,
-    "stop_zuerst_prozent": 77.0,
-    "offen_prozent": -0.0,
-    "mittel_r": -0.54,
+    "ziel_zuerst_prozent": 16.9,
+    "stop_zuerst_prozent": 83.1,
+    "offen_prozent": 0.0,
+    "mittel_r": -0.72,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -633,10 +633,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47581.56,
+   "preis": 47582.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.91,
-   "rsi": 59.0,
+   "abstand_ema200_prozent": -2.84,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -651,10 +651,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1459.85,
+   "preis": 1462.17,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.48,
-   "rsi": 55.6,
+   "abstand_ema200_prozent": -1.29,
+   "rsi": 56.9,
    "signale": []
   },
   {
@@ -669,13 +669,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.94,
+   "preis": 57.91,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.06,
-   "rsi": 55.5,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -5.01,
+   "rsi": 54.9,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -689,10 +687,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 448.38,
+   "preis": 448.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.17,
-   "rsi": 59.9,
+   "abstand_ema200_prozent": -3.0,
+   "rsi": 60.9,
    "signale": []
   },
   {
@@ -707,10 +705,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7813,
+   "preis": 0.7795,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.03,
-   "rsi": 54.9,
+   "abstand_ema200_prozent": -3.2,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -725,13 +723,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1263,
+   "preis": 0.1257,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.87,
-   "rsi": 55.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.27,
+   "rsi": 51.4,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -745,13 +741,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04785,
+   "preis": 0.04778,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.32,
-   "rsi": 58.9,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -3.39,
+   "rsi": 57.3,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -765,14 +759,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.972,
+   "preis": 5.91,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.16,
-   "rsi": 76.8,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 2.05,
+   "rsi": 67.1,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -788,13 +779,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.277,
+   "preis": 7.278,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.17,
-   "rsi": 59.1,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -4.07,
+   "rsi": 58.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -808,10 +797,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.37,
+   "preis": 38.55,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.94,
-   "rsi": 54.9,
+   "abstand_ema200_prozent": 4.34,
+   "rsi": 56.6,
    "signale": []
   },
   {
@@ -827,9 +816,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-could-be-the-currency-of-ai-coinbase-ceo/cN5qPKUR9zd?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 04:11:51 +0000"
+   "titel": "Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In",
+   "link": "https://beincrypto.com/goldman-sachs-scraps-bitcoin-premium-income-etf/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 06:45:19 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-says-very-confident-on-bitcoin-bets-crypto-will-beat-banks-to-quantum/cN5q4CQR9ze?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 06:22:57 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 06:15:07 +0000"
   }
  ],
  "alarme": [],
@@ -1412,10 +1413,13 @@
   "xrp price prediction: macroeconomic woes could push down xrp back to $0.65",
   "breaking bitcoin requires computing power that doesn’t exist yet",
   "bitcoin and crypto ‘belong’ to their users: cynthia lummis introduces new bill to protect etf investors in case of block",
-  "coinbase ceo brian armstrong says bitcoin could become ai's preferred currency — echoes elon musk's energy thesis"
+  "coinbase ceo brian armstrong says bitcoin could become ai's preferred currency — echoes elon musk's energy thesis",
+  "why did goldman kill its “boomer candy” bitcoin fund? a bloomberg analyst weighs in",
+  "tom lee says he's 'very confident' on bitcoin, bets crypto will beat banks to quantum-proof security",
+  "bitcoin rebounds above $47k as miner distress and capital outflows weigh"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-11"
+ "bericht_tag": "2026-12-12"
 }
