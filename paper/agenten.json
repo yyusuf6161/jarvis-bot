@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-12 09:26 UTC",
+ "erstellt": "2026-12-12 11:07 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
-  "Haupt-Spur": 1066.79,
+  "Haupt-Spur": 1053.69,
   "Kauf-Spur": 1000.0,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": 1060.92,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF": 1000.0,
@@ -10,44 +10,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200": 1000.0
  },
  "trades": [
-  {
-   "spur": "Haupt-Spur",
-   "coin": "ETH",
-   "intervall": "1h",
-   "richtung": "VERKAUF",
-   "einstieg": 1454.68,
-   "stop": 1467.44,
-   "ziel": 1429.16,
-   "preis_jetzt": 1463.81,
-   "r_jetzt": -0.72,
-   "ziel_r": 2.0,
-   "time_machine": {
-    "ziel_zuerst_prozent": 11.9,
-    "stop_zuerst_prozent": 88.0,
-    "offen_prozent": 0.0,
-    "mittel_r": -0.87,
-    "wiederholungen": 10000,
-    "kerzen_voraus": 72,
-    "seed": 19,
-    "urteil": "eher gegen den Trade"
-   },
-   "risiko": {
-    "status": "OK",
-    "gruende": [
-     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
-    ]
-   },
-   "budget": {
-    "menge": 0.836207,
-    "einsatz_usd": 1216.41,
-    "gebuehren_usd": 2.43,
-    "beispiel_100_konto": {
-     "risiko": 1.0,
-     "menge": 0.07837,
-     "einsatz": 114.0
-    }
-   }
-  },
   {
    "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "ETH",
@@ -60,13 +22,13 @@
    "r_jetzt": -0.28,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.0,
-    "stop_zuerst_prozent": 19.6,
-    "offen_prozent": 74.4,
+    "ziel_zuerst_prozent": 5.6,
+    "stop_zuerst_prozent": 19.8,
+    "offen_prozent": 74.7,
     "mittel_r": 0.04,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 20,
+    "seed": 19,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -98,13 +60,13 @@
    "r_jetzt": -0.27,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.3,
-    "stop_zuerst_prozent": 16.8,
+    "ziel_zuerst_prozent": 5.5,
+    "stop_zuerst_prozent": 16.7,
     "offen_prozent": 77.9,
-    "mittel_r": 0.07,
+    "mittel_r": 0.08,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 21,
+    "seed": 20,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -136,13 +98,13 @@
    "r_jetzt": -0.11,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 7.7,
-    "stop_zuerst_prozent": 10.1,
-    "offen_prozent": 82.2,
-    "mittel_r": 0.19,
+    "ziel_zuerst_prozent": 8.0,
+    "stop_zuerst_prozent": 9.4,
+    "offen_prozent": 82.6,
+    "mittel_r": 0.21,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 22,
+    "seed": 21,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -174,13 +136,13 @@
    "r_jetzt": -0.64,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.9,
-    "stop_zuerst_prozent": 52.6,
-    "offen_prozent": 44.4,
+    "ziel_zuerst_prozent": 3.0,
+    "stop_zuerst_prozent": 52.3,
+    "offen_prozent": 44.8,
     "mittel_r": -0.41,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 23,
+    "seed": 22,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -215,10 +177,10 @@
     "ziel_zuerst_prozent": 28.1,
     "stop_zuerst_prozent": 4.2,
     "offen_prozent": 67.7,
-    "mittel_r": 0.68,
+    "mittel_r": 0.69,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 24,
+    "seed": 23,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -251,12 +213,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 75.5,
-    "offen_prozent": 24.4,
+    "stop_zuerst_prozent": 76.2,
+    "offen_prozent": 23.8,
     "mittel_r": -0.81,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 25,
+    "seed": 24,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -289,13 +251,13 @@
    "r_jetzt": -0.26,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.4,
-    "stop_zuerst_prozent": 59.7,
-    "offen_prozent": 39.8,
-    "mittel_r": -0.61,
+    "ziel_zuerst_prozent": 0.5,
+    "stop_zuerst_prozent": 59.0,
+    "offen_prozent": 40.6,
+    "mittel_r": -0.6,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 26,
+    "seed": 25,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -328,13 +290,13 @@
    "r_jetzt": -0.31,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 54.6,
-    "offen_prozent": 45.2,
-    "mittel_r": -0.6,
+    "ziel_zuerst_prozent": 0.2,
+    "stop_zuerst_prozent": 54.9,
+    "offen_prozent": 44.9,
+    "mittel_r": -0.61,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 27,
+    "seed": 26,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -368,12 +330,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 33.2,
-    "offen_prozent": 66.7,
-    "mittel_r": -0.41,
+    "stop_zuerst_prozent": 34.2,
+    "offen_prozent": 65.8,
+    "mittel_r": -0.43,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 28,
+    "seed": 27,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -406,13 +368,13 @@
    "r_jetzt": -0.29,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.3,
+    "ziel_zuerst_prozent": 0.4,
     "stop_zuerst_prozent": 61.1,
     "offen_prozent": 38.5,
-    "mittel_r": -0.65,
+    "mittel_r": -0.64,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 29,
+    "seed": 28,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -445,13 +407,13 @@
    "r_jetzt": -0.1,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.6,
-    "stop_zuerst_prozent": 46.5,
-    "offen_prozent": 52.9,
+    "ziel_zuerst_prozent": 0.7,
+    "stop_zuerst_prozent": 46.4,
+    "offen_prozent": 53.0,
     "mittel_r": -0.47,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 30,
+    "seed": 29,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -484,13 +446,13 @@
    "r_jetzt": -0.13,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.1,
+    "ziel_zuerst_prozent": 0.2,
     "stop_zuerst_prozent": 43.7,
-    "offen_prozent": 56.2,
-    "mittel_r": -0.49,
+    "offen_prozent": 56.1,
+    "mittel_r": -0.5,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 31,
+    "seed": 30,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -523,13 +485,13 @@
    "r_jetzt": 0.34,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 8.4,
-    "stop_zuerst_prozent": 36.8,
-    "offen_prozent": 54.8,
-    "mittel_r": -0.1,
+    "ziel_zuerst_prozent": 8.0,
+    "stop_zuerst_prozent": 37.9,
+    "offen_prozent": 54.0,
+    "mittel_r": -0.11,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 32,
+    "seed": 31,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -568,7 +530,7 @@
     "mittel_r": -0.68,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 33,
+    "seed": 32,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -601,13 +563,13 @@
    "r_jetzt": 1.04,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 23.3,
-    "stop_zuerst_prozent": 11.5,
-    "offen_prozent": 65.1,
-    "mittel_r": 0.66,
+    "ziel_zuerst_prozent": 23.7,
+    "stop_zuerst_prozent": 11.3,
+    "offen_prozent": 65.0,
+    "mittel_r": 0.67,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 34,
+    "seed": 33,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -633,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47571.04,
+   "preis": 47717.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.81,
-   "rsi": 57.9,
+   "abstand_ema200_prozent": -2.46,
+   "rsi": 60.4,
    "signale": []
   },
   {
@@ -651,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1463.81,
+   "preis": 1463.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.16,
-   "rsi": 57.5,
+   "abstand_ema200_prozent": -1.15,
+   "rsi": 57.2,
    "signale": []
   },
   {
@@ -669,10 +631,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.76,
+   "preis": 58.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.16,
-   "rsi": 52.5,
+   "abstand_ema200_prozent": -4.67,
+   "rsi": 56.1,
    "signale": []
   },
   {
@@ -687,10 +649,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 449.44,
+   "preis": 450.41,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.82,
-   "rsi": 61.8,
+   "abstand_ema200_prozent": -2.56,
+   "rsi": 64.2,
    "signale": []
   },
   {
@@ -705,10 +667,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7791,
+   "preis": 0.7813,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.18,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": -2.85,
+   "rsi": 55.1,
    "signale": []
   },
   {
@@ -725,8 +687,8 @@
    "intervall": "1h",
    "preis": 0.1254,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.44,
-   "rsi": 49.1,
+   "abstand_ema200_prozent": -3.37,
+   "rsi": 49.4,
    "signale": []
   },
   {
@@ -741,10 +703,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0478,
+   "preis": 0.04773,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.29,
-   "rsi": 57.2,
+   "abstand_ema200_prozent": -3.36,
+   "rsi": 55.2,
    "signale": []
   },
   {
@@ -759,10 +721,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.851,
+   "preis": 5.832,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.01,
-   "rsi": 60.5,
+   "abstand_ema200_prozent": 0.67,
+   "rsi": 58.2,
    "signale": []
   },
   {
@@ -777,10 +739,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.252,
+   "preis": 7.222,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.33,
-   "rsi": 55.4,
+   "abstand_ema200_prozent": -4.64,
+   "rsi": 51.7,
    "signale": []
   },
   {
@@ -795,10 +757,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.5,
+   "preis": 38.82,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.12,
-   "rsi": 55.7,
+   "abstand_ema200_prozent": 4.89,
+   "rsi": 59.1,
    "signale": []
   },
   {
@@ -814,15 +776,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data",
-   "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 08:16:15 +0000"
+   "titel": "Elon Musk Says Fears and Concerns Over Cryptography Could Be Overhyped. Here's Why He's Right.",
+   "link": "https://www.fool.com/investing/2026/12/12/elon-musk-says-fears-and-concerns-over-cryptography-could-be-overhyped-here-s-why-he-s-right/?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 10:45:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/goldman-sachs-abandons-bitcoin-premium-income-etf/cN5q7CtR9z9?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 07:38:17 +0000"
+   "titel": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 10:13:16 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+   "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 08:16:15 +0000"
   }
  ],
  "alarme": [],
@@ -1410,7 +1378,10 @@
   "tom lee says he's 'very confident' on bitcoin, bets crypto will beat banks to quantum-proof security",
   "bitcoin rebounds above $47k as miner distress and capital outflows weigh",
   "will ai agents ever pay in bitcoin? brian armstrong's case vs. coinbase's data",
-  "goldman sachs abandons its bitcoin premium income etf, says ‘no plans to proceed’ — btc on track to post second worst mo"
+  "goldman sachs abandons its bitcoin premium income etf, says ‘no plans to proceed’ — btc on track to post second worst mo",
+  "elon musk says fears and concerns over cryptography could be overhyped. here's why he's right.",
+  "bitcoin drop has the bull case changed for strategy stock (mstr)?",
+  "will ai agents ever pay in crypto? brian armstrong's case vs. coinbase's data"
  ],
  "quellen": [
   "Binance"
