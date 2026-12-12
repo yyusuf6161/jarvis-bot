@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12 13:20 UTC",
+ "erstellt": "2026-12-12 15:07 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,11 +595,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47749.01,
+   "preis": 48018.18,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.35,
-   "rsi": 60.6,
-   "signale": []
+   "abstand_ema200_prozent": -1.76,
+   "rsi": 65.5,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "BTC",
@@ -613,10 +615,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1466.17,
+   "preis": 1471.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.95,
-   "rsi": 59.2,
+   "abstand_ema200_prozent": -0.57,
+   "rsi": 63.3,
    "signale": []
   },
   {
@@ -631,10 +633,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.93,
+   "preis": 58.01,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.7,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": -4.48,
+   "rsi": 55.9,
    "signale": []
   },
   {
@@ -649,10 +651,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.83,
+   "preis": 452.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.42,
-   "rsi": 64.3,
+   "abstand_ema200_prozent": -2.11,
+   "rsi": 66.9,
    "signale": []
   },
   {
@@ -667,14 +669,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7841,
+   "preis": 0.7843,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.45,
-   "rsi": 59.5,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.38,
+   "rsi": 59.7,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -688,10 +687,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1252,
+   "preis": 0.1259,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.46,
-   "rsi": 47.7,
+   "abstand_ema200_prozent": -2.86,
+   "rsi": 54.3,
    "signale": []
   },
   {
@@ -706,13 +705,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0477,
+   "preis": 0.04797,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.36,
-   "rsi": 54.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.75,
+   "rsi": 59.9,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -726,10 +723,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.82,
+   "preis": 5.802,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.46,
-   "rsi": 56.4,
+   "abstand_ema200_prozent": 0.14,
+   "rsi": 54.3,
    "signale": []
   },
   {
@@ -744,10 +741,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.224,
+   "preis": 7.208,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.52,
-   "rsi": 52.0,
+   "abstand_ema200_prozent": -4.64,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -762,10 +759,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.92,
+   "preis": 39.56,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.06,
-   "rsi": 60.2,
+   "abstand_ema200_prozent": 6.66,
+   "rsi": 66.9,
    "signale": []
   },
   {
@@ -781,51 +778,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Is the Bitcoin Crash a Buying Opportunity?",
-   "link": "https://www.fool.com/investing/2026/12/12/is-the-bitcoin-crash-a-buying-opportunity/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 13:00:01 +0000"
+   "titel": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
+   "link": "https://finance.yahoo.com/m/bc7e8720-3c38-3bdf-92d2-7b017b209f5b/trump-media-bet-the-house-on.html?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 13:18:39 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
-   "link": "https://www.fool.com/investing/2026/12/12/bitcoin-at-usd50-000-is-ai-a-real-threat-to-its-encryption/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 12:07:02 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Why Freezing Satoshi’s 1.1M BTC Is the Wrong Fix, Says David Nage",
-   "link": "https://unchainedcrypto.com/why-freezing-satoshis-1-1m-btc-is-the-wrong-fix-says-david-nage/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 12:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/citi-bitcoin-crash-mirrors-past-bear-markets-warning-four-year-cycle/cN5qhuPR9zi?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 11:55:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
-   "link": "https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 11:50:51 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-   "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 11:18:01 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-looks-like-a-nothing-burger-says-analyst-after-btc-etf-inflows-end-six-week-outflow-streak/cN5qWV5R9zh?.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 11:08:51 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Riot Platforms Keeps Sliding: Why Clear Street Sees 131% Upside",
-   "link": "https://www.tikr.com/blog/riot-platforms-keeps-sliding-why-clear-street-sees-118-upside?ref=yahoofinance&amp;tlnk=yf-261212-f3jvrrqm&amp;.tsrc=rss",
-   "datum": "Sat, 12 Dec 2026 11:06:09 +0000"
+   "titel": "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
+   "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?.tsrc=rss",
+   "datum": "Sat, 12 Dec 2026 13:17:00 +0000"
   }
  ],
  "alarme": [],
@@ -1424,7 +1385,9 @@
   "investors poured $769 million into fidelity's bitcoin etf. then the fed hiked",
   "not bitcoin. not ethereum. this will be the top cryptocurrency of 2027.",
   "bitcoin looks like a 'nothing burger,' says analyst after btc etf inflows end six-week outflow streak",
-  "riot platforms keeps sliding: why clear street sees 131% upside"
+  "riot platforms keeps sliding: why clear street sees 131% upside",
+  "trump media bet the house on bitcoin just before 'holy grail' nuke merger closes",
+  "19 stocks that were up at least 5% as the s&amp;p 500 sank this week"
  ],
  "quellen": [
   "Binance"
