@@ -44,8 +44,9 @@ TAGE_AUFHEBEN = 14         # aeltere Daten-Dateien werden geloescht
 MIN_STUNDEN_DATEN = 48     # vorher wird nur gesammelt, nicht entschieden
 ANZAHL_REGELN = 1500       # Einstiegs-Regeln pro Nacht (x 27 Ausstiege)
 TRAINING_ANTEIL = 0.7
-MIN_TRADES_TRAINING = 15
-MIN_TRADES_PRUEFUNG = 8
+MIN_TRADES_TRAINING = 30    # vorher 15
+MIN_TRADES_PRUEFUNG = 20    # vorher 8: bei ~40.000 getesteten Strategien besteht mit 8 Trades fast
+                            # immer irgendeine aus purem Glueck. Lieber "keine bestanden" als Zufall.
 KANDIDATEN_PRUEFEN = 20    # nur so viele duerfen in die Pruefung (gegen Zufall)
 PAUSE_PRO_COIN_MIN = 120   # gleicher Coin hoechstens alle 2 Std. kaufen
 LUECKE_MIN = 10            # Datenluecke (Bot war aus) = Verlauf endet dort

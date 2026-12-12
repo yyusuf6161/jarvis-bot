@@ -178,8 +178,17 @@ def ideen_pruefen(varianten, im_plus, bestanden):
     return berichte, neu_fuer_telegram
 
 
-def spuren_waehlen(varianten, bestanden):
-    """Bis zu 4 Spuren: die besten aus verschiedenen Methoden + die beste NUR-KAUF."""
+def spuren_waehlen(varianten, bestanden, alt_ids=()):
+    """Bis zu 4 Spuren: die besten aus verschiedenen Methoden + die beste NUR-KAUF.
+
+    Spuren-Treue: Eine Spur, die schon laeuft und heute WIEDER bestanden hat,
+    bleibt drin, auch wenn eine fast gleiche Schwester-Variante im Training
+    knapp besser war. Sonst wird jede Nacht gewechselt, jede neue Spur faengt
+    bei 0 Trades an und keine sammelt je genug echte Spielgeld-Trades.
+    Wer durchfaellt, fliegt weiterhin raus."""
+    alt_ids = set(alt_ids)
+    # stabile Sortierung: laufende Spuren zuerst, sonst bleibt die Reihenfolge (beste zuerst)
+    bestanden = sorted(bestanden, key=lambda z: st.name(varianten[z["vi"]], z["intervall"]) not in alt_ids)
     gewaehlt, familien = [], set()
     for z in bestanden:
         v = varianten[z["vi"]]
@@ -216,12 +225,11 @@ def main():
     varianten, ergebnis = labor()
     getestet, im_plus, finalisten, bestanden = auswerten(varianten, ergebnis)
     ideen_berichte, ideen_neu = ideen_pruefen(varianten, im_plus, bestanden)
-    spuren = spuren_waehlen(varianten, bestanden)
-
     alt = []
     if os.path.exists(SPUREN_DATEI):
         with open(SPUREN_DATEI, encoding="utf-8") as f:
             alt = json.load(f).get("spuren", [])
+    spuren = spuren_waehlen(varianten, bestanden, {s["id"] for s in alt})
     with open(SPUREN_DATEI, "w", encoding="utf-8") as f:
         json.dump({"getestet": time.strftime("%Y-%m-%d"), "spuren": spuren}, f, indent=1, ensure_ascii=False)
 

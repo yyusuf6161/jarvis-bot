@@ -2,7 +2,7 @@
  "getestet": "2026-12-12",
  "spuren": [
   {
-   "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200",
+   "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "intervall": "4h",
    "variante": {
     "familie": "Keltner",
@@ -11,31 +11,27 @@
      "mult": 2.5
     },
     "atr_mult": 2.5,
-    "ziel_r": 2.0,
+    "ziel_r": 1.5,
     "trend_ema": 200,
     "richtung": "beide"
    },
    "training": {
-    "n": 584,
-    "quote": 40,
-    "summe": 88.0,
-    "pro_trade": 0.151,
-    "guete": 2.4843274991896376
+    "n": 642,
+    "quote": 46,
+    "summe": 78.2,
+    "pro_trade": 0.122
    },
    "pruefung_a": {
-    "n": 239,
-    "quote": 38,
-    "summe": 20.6,
-    "pro_trade": 0.086,
-    "guete": 0.9199460320256722
+    "n": 264,
+    "summe": 3.5,
+    "pro_trade": 0.013
    },
    "pruefung_b": {
-    "n": 173,
-    "quote": 43,
-    "summe": 43.8,
-    "pro_trade": 0.253,
-    "guete": 2.234122514518041
-   }
+    "n": 195,
+    "summe": 18.4,
+    "pro_trade": 0.094
+   },
+   "notiz": "Von Hand zurueckgeholt am 12.12.: hat im Labor am 12.12. bestanden und hatte schon 11 Spielgeld-Trades."
   },
   {
    "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
