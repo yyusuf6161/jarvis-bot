@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-12 01:36 UTC
+JARVIS-AGENTEN · 2026-12-12 03:30 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (16)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,455 · Stop 1,467 · Ziel 1,429 · jetzt 1,452 (+0.18 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 43.8 % · Stop zuerst 56.2 % · offen 0.0 % · Ø +0.08 R → nahe am Münzwurf
+    Einstieg 1,455 · Stop 1,467 · Ziel 1,429 · jetzt 1,455 (-0.04 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 36.5 % · Stop zuerst 63.5 % · offen -0.0 % · Ø -0.13 R → nahe am Münzwurf
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.836207 Stück, Einsatz 1,216.41 $, Gebühren ca. 2.43 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -92,29 +92,27 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,184  Trend abwärts  EMA200  -3.84 %  RSI 53.8  Ausbruch über 20-Kerzen-Hoch
+  BTC   1h        47,406  Trend abwärts  EMA200  -3.32 %  RSI 56.5  
   BTC   4h        46,963  Trend abwärts  EMA200 -19.97 %  RSI 45.0  
-  ETH   1h         1,452  Trend abwärts  EMA200  -2.05 %  RSI 51.8  
+  ETH   1h         1,455  Trend abwärts  EMA200  -1.82 %  RSI 53.1  
   ETH   4h         1,450  Trend abwärts  EMA200 -15.27 %  RSI 47.9  
-  SOL   1h         57.54  Trend abwärts  EMA200  -5.92 %  RSI 50.8  
+  SOL   1h         57.52  Trend abwärts  EMA200  -5.85 %  RSI 50.5  
   SOL   4h         57.33  Trend abwärts  EMA200 -19.69 %  RSI 41.1  
-  BNB   1h        447.32  Trend abwärts  EMA200  -3.53 %  RSI 58.1  Ausbruch über 20-Kerzen-Hoch
+  BNB   1h        447.25  Trend abwärts  EMA200  -3.48 %  RSI 57.7  
   BNB   4h        445.79  Trend abwärts  EMA200 -18.28 %  RSI 46.6  
-  XRP   1h        0.7741  Trend abwärts  EMA200  -4.06 %  RSI 46.0  
+  XRP   1h        0.7783  Trend abwärts  EMA200  -3.47 %  RSI 51.1  
   XRP   4h        0.7747  Trend abwärts  EMA200 -17.02 %  RSI 42.7  
-  ADA   1h        0.1250  Trend abwärts  EMA200  -4.01 %  RSI 47.3  
+  ADA   1h        0.1250  Trend abwärts  EMA200  -3.93 %  RSI 47.4  
   ADA   4h        0.1251  Trend abwärts  EMA200 -16.26 %  RSI 42.4  
-  DOGE  1h        0.0474  Trend abwärts  EMA200  -4.33 %  RSI 52.4  
+  DOGE  1h        0.0476  Trend abwärts  EMA200  -3.81 %  RSI 55.7  kreuzt EMA50
   DOGE  4h        0.0473  Trend abwärts  EMA200 -17.35 %  RSI 44.5  
-  AVAX  1h        5.7090  Trend abwärts  EMA200  -1.37 %  RSI 57.5  Ausbruch über 20-Kerzen-Hoch
+  AVAX  1h        5.7450  Trend abwärts  EMA200  -0.73 %  RSI 61.2  
   AVAX  4h        5.6840  Trend abwärts  EMA200 -15.25 %  RSI 49.7  
-  LINK  1h        7.2080  Trend abwärts  EMA200  -5.25 %  RSI 53.5  kreuzt EMA50
+  LINK  1h        7.2210  Trend abwärts  EMA200  -4.99 %  RSI 54.5  
   LINK  4h        7.2310  Trend abwärts  EMA200 -18.37 %  RSI 45.8  
-  LTC   1h         38.25  Trend aufwärts EMA200  +3.76 %  RSI 54.5  
+  LTC   1h         38.12  Trend aufwärts EMA200  +3.33 %  RSI 52.8  
   LTC   4h         38.67  Trend abwärts  EMA200  -8.71 %  RSI 65.3  
 
-NEWS (4 neu)
-  BTC: Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls
-  BTC: Elon Musk says U.S. debt crisis is "already here." Bitcoin miners feel the heat
-  ETH: Anvil enters Mastercard's crypto program alongside Circle and PayPal
-  XRP: XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65
+NEWS (2 neu)
+  BTC: Breaking Bitcoin requires computing power that doesn’t exist yet
+  BTC: Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks
