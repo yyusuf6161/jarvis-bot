@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13 12:07 UTC",
+ "erstellt": "2026-12-13 14:30 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47682.11,
+   "preis": 47883.74,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.11,
-   "rsi": 45.3,
+   "abstand_ema200_prozent": -1.67,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1474.76,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.27,
-   "rsi": 52.4,
+   "preis": 1480.91,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.15,
+   "rsi": 56.5,
    "signale": []
   },
   {
@@ -633,10 +633,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.48,
+   "preis": 57.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.45,
-   "rsi": 45.3,
+   "abstand_ema200_prozent": -4.43,
+   "rsi": 44.7,
    "signale": []
   },
   {
@@ -651,10 +651,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.61,
+   "preis": 451.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.05,
-   "rsi": 46.4,
+   "abstand_ema200_prozent": -1.87,
+   "rsi": 49.0,
    "signale": []
   },
   {
@@ -669,11 +669,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7821,
+   "preis": 0.7848,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.21,
-   "rsi": 47.5,
-   "signale": []
+   "abstand_ema200_prozent": -1.83,
+   "rsi": 52.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -687,10 +689,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1237,
+   "preis": 0.1242,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.84,
-   "rsi": 41.5,
+   "abstand_ema200_prozent": -3.38,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -705,11 +707,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04809,
+   "preis": 0.04795,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.05,
-   "rsi": 49.8,
-   "signale": []
+   "abstand_ema200_prozent": -2.29,
+   "rsi": 47.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -725,10 +729,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.835,
+   "preis": 5.822,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.73,
-   "rsi": 57.5,
+   "abstand_ema200_prozent": 0.5,
+   "rsi": 54.6,
    "signale": []
   },
   {
@@ -743,11 +747,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.217,
+   "preis": 7.237,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.67,
-   "rsi": 50.2,
-   "signale": []
+   "abstand_ema200_prozent": -3.34,
+   "rsi": 52.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -761,10 +767,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.17,
+   "preis": 39.69,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.7,
-   "rsi": 57.4,
+   "abstand_ema200_prozent": 5.29,
+   "rsi": 48.4,
    "signale": []
   },
   {
@@ -780,33 +786,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-   "link": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 11:48:14 +0000"
+   "titel": "‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/always-comes-back-bitcoin-crash-140000225.html?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 14:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying.",
-   "link": "https://www.fool.com/investing/2026/12/13/unprecedented-fear-is-gripping-the-crypto-market-here-s-what-i-m-buying/?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 11:26:02 +0000"
+   "titel": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
+   "link": "https://www.fool.com/investing/2026/12/13/crypto-s-quantum-crash-could-set-up-big-gains-for-these-3-cryptocurrencies-in-2027/?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 13:27:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-streets-bitcoin-etf-record-december-selloff-coinshares-report/cN5tmEAR9zx?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 10:47:50 +0000"
+   "titel": "Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
+   "link": "https://www.coinspeaker.com/coinbase-raises-crypto-borrowing-limits-15m-bitcoin/?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 10:31:20 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Ethereum Targets Post-Quantum Security by Q1. Why Arca’s David Nage Says Speed Matters",
-   "link": "https://unchainedcrypto.com/ethereum-targets-post-quantum-security-by-q1-why-arcas-david-nage-says-speed-matters/?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 12:00:00 +0000"
+   "coin": "BTC",
+   "titel": "Coinbase to shield 85% of stored crypto from quantum risk by end of February",
+   "link": "https://99bitcoins.com/news/coinbase-quantum-85-percent-february/?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 09:18:44 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now",
-   "link": "https://www.fool.com/investing/2026/12/13/prediction-3-cryptocurrencies-that-will-be-worth-more-than-ethereum-5-years-from-now/?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 10:25:01 +0000"
+   "coin": "BNB",
+   "titel": "Nexpu Announces Agreement to Develop AI Knowledge Base Software for Customer",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nexpu-announces-agreement-develop-ai-103000582.html?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 10:30:00 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/beyond-bitcoin-large-cap-cryptos-053825079.html?.tsrc=rss",
+   "datum": "Thu, 03 Dec 2026 05:38:25 +0000"
   }
  ],
  "alarme": [],
@@ -815,12 +827,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "trump-backed world liberty's wlfi crashes 52%, usd1 loses dollar peg — what's behind the $75m loan?",
-  "cournot raises $5m to build ai-native oracle for verifiable intelligence",
-  "bitcoin now counts as collateral: from the cftc to the ecb",
-  "bitcoin halts three-day win streak, slips to $60k amid hit to risk sentiment",
-  "bitcoin cuts gains sparked by ai trade rally on wall street, remains above $61,000",
-  "3 altcoins defy the market crash as bitcoin hits a two-year low",
   "is xrp less than $1 a 5-year opportunity or a trap?",
   "is xrp's quantum-safe upgrade plan a reason to buy it?",
   "1,000 xrp or 16,500 dogecoin: which could be worth more by 2031?",
@@ -1414,7 +1420,13 @@
   "unprecedented fear is gripping the crypto market. here's what i'm buying.",
   "wall street’s bitcoin etf holdings hit record high before december’s brutal selloff: report",
   "ethereum targets post-quantum security by q1. why arca’s david nage says speed matters",
-  "prediction: 3 cryptocurrencies that will be worth more than ethereum 5 years from now"
+  "prediction: 3 cryptocurrencies that will be worth more than ethereum 5 years from now",
+  "‘it always comes back’: bitcoin’s crash wiped out one investor's $425,000 savings. the brutal reality of leverage",
+  "crypto’s quantum crash could set up big gains for these 3 cryptocurrencies in 2027",
+  "coinbase lifts crypto borrowing caps to $15 million against bitcoin",
+  "coinbase to shield 85% of stored crypto from quantum risk by end of february",
+  "nexpu announces agreement to develop ai knowledge base software for customer",
+  "beyond bitcoin: these large-cap cryptos are at heavy discounts heading into 2027"
  ],
  "quellen": [
   "Binance"
