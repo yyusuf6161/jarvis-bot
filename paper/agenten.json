@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13 09:01 UTC",
+ "erstellt": "2026-12-13 10:31 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48241.74,
+   "preis": 48210.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.02,
-   "rsi": 57.5,
+   "abstand_ema200_prozent": -1.07,
+   "rsi": 56.7,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1484.98,
+   "preis": 1486.82,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.42,
-   "rsi": 62.2,
+   "abstand_ema200_prozent": 0.54,
+   "rsi": 63.3,
    "signale": []
   },
   {
@@ -633,10 +633,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.85,
+   "preis": 58.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.95,
-   "rsi": 52.3,
+   "abstand_ema200_prozent": -3.64,
+   "rsi": 55.4,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -653,10 +653,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 453.78,
+   "preis": 453.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.42,
-   "rsi": 57.0,
+   "abstand_ema200_prozent": -1.56,
+   "rsi": 54.4,
    "signale": []
   },
   {
@@ -671,10 +671,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7879,
+   "preis": 0.7874,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.54,
-   "rsi": 57.1,
+   "abstand_ema200_prozent": -1.59,
+   "rsi": 56.1,
    "signale": []
   },
   {
@@ -691,11 +691,9 @@
    "intervall": "1h",
    "preis": 0.1251,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.85,
+   "abstand_ema200_prozent": -2.83,
    "rsi": 52.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -709,10 +707,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0488,
+   "preis": 0.04866,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.65,
-   "rsi": 65.4,
+   "abstand_ema200_prozent": -0.93,
+   "rsi": 61.9,
    "signale": []
   },
   {
@@ -727,10 +725,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.837,
+   "preis": 5.857,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.79,
-   "rsi": 59.7,
+   "abstand_ema200_prozent": 1.13,
+   "rsi": 62.4,
    "signale": []
   },
   {
@@ -745,10 +743,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.249,
+   "preis": 7.272,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.34,
-   "rsi": 55.3,
+   "abstand_ema200_prozent": -3.01,
+   "rsi": 57.9,
    "signale": []
   },
   {
@@ -763,10 +761,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.46,
+   "preis": 40.68,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 7.71,
-   "rsi": 66.2,
+   "abstand_ema200_prozent": 8.21,
+   "rsi": 68.7,
    "signale": []
   },
   {
@@ -782,27 +780,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "ZachXBT Calls This Altcoin a “Pump and Dump.” It Rose 20% Anyway",
-   "link": "https://beincrypto.com/btw-token-rises-zachxbt-pump-and-dump/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 07:56:16 +0000"
+   "titel": "What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/could-block-xyz-quantum-security-100522613.html?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 10:05:22 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/mike-mc-glone-sounds-alarm-on-bitcoin-warns-of-a-silver-style-crash-could-btc-fall-back-below-2021-price-levels/cN5tiIvR9zr?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 07:41:29 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
-   "link": "https://beincrypto.com/bamboo-crypto-app-freezes-customer-investments/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 06:27:22 +0000"
-  },
-  {
-   "coin": "DOGE",
-   "titel": "Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/05/meme-coin-prediction-the-dogecoin-and-shiba-inu-prices-that-could-signal-a-recovery/?.tsrc=rss",
-   "datum": "Sat, 05 Dec 2026 17:37:50 +0000"
+   "coin": "ADA",
+   "titel": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor",
+   "link": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html?.tsrc=rss",
+   "datum": "Fri, 04 Dec 2026 22:42:06 +0000"
   }
  ],
  "alarme": [],
@@ -811,8 +797,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "is solana the crypto to beat in 2027?",
-  "crypto companies rush to become quantum resistant as bitcoin sell-off deepens",
   "crypto market today, dec. 4: bitcoin crashes below $50,000 for the first time since 2024 as quantum fears deepen crypto ",
   "sphere labs ceo says ai might be the last invention",
   "could etf demand help xrp recover? here’s how much etf buying could make a difference to xrp’s price",
@@ -1410,7 +1394,9 @@
   "zachxbt calls this altcoin a “pump and dump.” it rose 20% anyway",
   "mike mcglone sounds alarm on bitcoin, warns of a silver-style crash: could btc fall back below 2021 price levels?",
   "a company holding $18.5 million of customer investments suddenly has a liquidity crisis",
-  "meme coin prediction: the dogecoin and shiba inu prices that could signal a recovery"
+  "meme coin prediction: the dogecoin and shiba inu prices that could signal a recovery",
+  "what could block (xyz) quantum security push mean for bitcoin and payments?",
+  "bitcoin keeps crashing after openai denies martin shkreli's quantum rumor"
  ],
  "quellen": [
   "Binance"
