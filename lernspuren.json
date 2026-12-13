@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-12",
+ "getestet": "2026-12-13",
  "spuren": [
   {
    "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
@@ -16,22 +16,26 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 642,
-    "quote": 46,
-    "summe": 78.2,
-    "pro_trade": 0.122
+    "n": 644,
+    "quote": 47,
+    "summe": 81.1,
+    "pro_trade": 0.126,
+    "guete": 2.5635579697879267
    },
    "pruefung_a": {
-    "n": 264,
-    "summe": 3.5,
-    "pro_trade": 0.013
+    "n": 262,
+    "quote": 42,
+    "summe": 0.6,
+    "pro_trade": 0.002,
+    "guete": 0.028635008072596984
    },
    "pruefung_b": {
     "n": 195,
+    "quote": 46,
     "summe": 18.4,
-    "pro_trade": 0.094
-   },
-   "notiz": "Von Hand zurueckgeholt am 12.12.: hat im Labor am 12.12. bestanden und hatte schon 11 Spielgeld-Trades."
+    "pro_trade": 0.095,
+    "guete": 1.0576777007577718
+   }
   },
   {
    "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
@@ -48,25 +52,25 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 589,
+    "n": 591,
     "quote": 39,
-    "summe": 85.1,
-    "pro_trade": 0.144,
-    "guete": 2.405876496131716
+    "summe": 89.0,
+    "pro_trade": 0.151,
+    "guete": 2.510504325930052
    },
    "pruefung_a": {
     "n": 250,
-    "quote": 42,
-    "summe": 50.2,
-    "pro_trade": 0.201,
-    "guete": 2.1756770051976373
+    "quote": 41,
+    "summe": 44.2,
+    "pro_trade": 0.177,
+    "guete": 1.9216947154277129
    },
    "pruefung_b": {
-    "n": 143,
-    "quote": 38,
-    "summe": 16.9,
-    "pro_trade": 0.119,
-    "guete": 0.9696514521598246
+    "n": 141,
+    "quote": 39,
+    "summe": 19.0,
+    "pro_trade": 0.135,
+    "guete": 1.0928227948337148
    }
   }
  ]
