@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-13 16:09 UTC
+JARVIS-AGENTEN · 2026-12-13 18:07 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -87,28 +87,28 @@ OFFENE TRADES (15)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,861  Trend abwärts  EMA200  -1.68 %  RSI 49.3  
+  BTC   1h        48,005  Trend abwärts  EMA200  -1.35 %  RSI 52.7  kreuzt EMA50
   BTC   4h        47,861  Trend abwärts  EMA200 -16.89 %  RSI 50.6  
-  ETH   1h         1,481  Trend aufwärts EMA200  +0.19 %  RSI 56.9  
+  ETH   1h         1,479  Trend abwärts  EMA200  -0.01 %  RSI 53.5  
   ETH   4h         1,481  Trend abwärts  EMA200 -12.08 %  RSI 54.4  kreuzt EMA50
-  SOL   1h         57.69  Trend abwärts  EMA200  -3.94 %  RSI 50.1  
+  SOL   1h         57.90  Trend abwärts  EMA200  -3.51 %  RSI 54.3  kreuzt EMA50
   SOL   4h         57.69  Trend abwärts  EMA200 -17.55 %  RSI 45.0  
-  BNB   1h        451.36  Trend abwärts  EMA200  -1.81 %  RSI 49.3  
+  BNB   1h        451.05  Trend abwärts  EMA200  -1.84 %  RSI 49.0  kreuzt EMA50
   BNB   4h        451.36  Trend abwärts  EMA200 -15.81 %  RSI 51.0  
-  XRP   1h        0.7835  Trend abwärts  EMA200  -1.96 %  RSI 49.6  kreuzt EMA50
+  XRP   1h        0.7889  Trend abwärts  EMA200  -1.25 %  RSI 58.5  kreuzt EMA50
   XRP   4h        0.7835  Trend abwärts  EMA200 -14.65 %  RSI 48.3  
-  ADA   1h        0.1239  Trend abwärts  EMA200  -3.55 %  RSI 44.6  
+  ADA   1h        0.1240  Trend abwärts  EMA200  -3.40 %  RSI 46.6  
   ADA   4h        0.1239  Trend abwärts  EMA200 -15.61 %  RSI 42.4  
-  DOGE  1h        0.0481  Trend abwärts  EMA200  -1.87 %  RSI 51.4  
+  DOGE  1h        0.0481  Trend abwärts  EMA200  -1.91 %  RSI 50.7  kreuzt EMA50
   DOGE  4h        0.0481  Trend abwärts  EMA200 -14.49 %  RSI 50.2  
-  AVAX  1h        5.8070  Trend aufwärts EMA200  +0.24 %  RSI 51.7  
+  AVAX  1h        5.7940  Trend aufwärts EMA200  +0.02 %  RSI 49.7  kreuzt EMA50
   AVAX  4h        5.8070  Trend abwärts  EMA200 -12.13 %  RSI 54.1  
-  LINK  1h        7.2330  Trend abwärts  EMA200  -3.33 %  RSI 52.1  
+  LINK  1h        7.2520  Trend abwärts  EMA200  -3.01 %  RSI 54.5  kreuzt EMA50
   LINK  4h        7.2330  Trend abwärts  EMA200 -16.73 %  RSI 47.6  
-  LTC   1h         39.77  Trend aufwärts EMA200  +5.39 %  RSI 49.9  
+  LTC   1h         39.83  Trend aufwärts EMA200  +5.44 %  RSI 51.0  
   LTC   4h         39.77  Trend abwärts  EMA200  -5.30 %  RSI 65.1  
 
 NEWS (3 neu)
-  BNB: Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?
-  BNB: Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence
-  BNB: Bitcoin now counts as collateral: From the CFTC to the ECB
+  BTC: GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M
+  ETH: Ethereum Co-Founder Buterin Stakes Personal Net Worth On Ethereum Survival In AI 'Cybersecurity Apocalypse'
+  DOGE: 1,000 XRP or 16,500 Dogecoin: Which Could Be Worth More by 2031?
