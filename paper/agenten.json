@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13 04:53 UTC",
+ "erstellt": "2026-12-13 07:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47964.49,
+   "preis": 48364.11,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.63,
-   "rsi": 57.6,
+   "abstand_ema200_prozent": -0.78,
+   "rsi": 64.6,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1471.09,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.49,
-   "rsi": 58.0,
+   "preis": 1486.48,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.54,
+   "rsi": 67.5,
    "signale": []
   },
   {
@@ -631,10 +631,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.56,
+   "preis": 58.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.62,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -3.74,
+   "rsi": 57.2,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 453.4,
+   "preis": 455.75,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.55,
-   "rsi": 62.7,
+   "abstand_ema200_prozent": -1.01,
+   "rsi": 67.4,
    "signale": []
   },
   {
@@ -667,13 +667,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7823,
+   "preis": 0.7906,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.31,
-   "rsi": 52.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.23,
+   "rsi": 65.2,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -687,10 +685,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1236,
+   "preis": 0.1252,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.16,
-   "rsi": 39.8,
+   "abstand_ema200_prozent": -2.83,
+   "rsi": 53.8,
    "signale": []
   },
   {
@@ -705,10 +703,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04798,
+   "preis": 0.04878,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.37,
-   "rsi": 56.2,
+   "abstand_ema200_prozent": -0.7,
+   "rsi": 69.6,
    "signale": []
   },
   {
@@ -723,10 +721,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.796,
+   "preis": 5.828,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.12,
-   "rsi": 55.6,
+   "abstand_ema200_prozent": 0.66,
+   "rsi": 60.1,
    "signale": []
   },
   {
@@ -743,10 +741,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.178,
+   "preis": 7.249,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.45,
-   "rsi": 48.5,
+   "abstand_ema200_prozent": -3.4,
+   "rsi": 56.5,
    "signale": []
   },
   {
@@ -761,10 +759,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.85,
+   "preis": 40.21,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.47,
-   "rsi": 58.9,
+   "abstand_ema200_prozent": 7.2,
+   "rsi": 63.4,
    "signale": []
   },
   {
@@ -780,9 +778,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/michael-saylor-fires-back-at-bitcoin-quantum-alarmists-panic-will-make-btc-stronger/cN5taxpR9zm?.tsrc=rss",
-   "datum": "Sun, 13 Dec 2026 04:22:52 +0000"
+   "titel": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-48k-30bn-062943074.html?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 06:29:43 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Jordi Visser Says AI Uncertainty Has Turned The S&amp;P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/jordi-visser-ai-uncertainty-s-p-500-meme-coin-sees-bitcoin-as-the-future/cN5tgp1R9z8?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 06:07:14 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+   "link": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
+   "datum": "Sun, 13 Dec 2026 05:20:02 +0000"
   }
  ],
  "alarme": [],
@@ -791,9 +801,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "could ethereum be among the best bets to survive the quantum threat?",
-  "meme coin prediction: the dogecoin and shiba inu prices that could signal a recovery",
-  "the bitcoin crash is showing no signs of abating. it is now hovering around three-year lows.",
   "ripple ceo says 2028 'no longer soon enough' for quantum-safe xrp",
   "xrp could face another major crash because of institutional debt",
   "this stablecoin is now worth more than ethereum following the crypto crash",
@@ -1390,10 +1397,13 @@
   "how much xrp would you need to become a millionaire?",
   "bitcoin's bear market could bottom between $18,930 and $31,550 if history repeats",
   "is ibit ‘a lazy way’ to own bitcoin? arca’s david nage on its identity issue",
-  "michael saylor fires back at bitcoin quantum alarmists: ‘panic’ will make btc stronger"
+  "michael saylor fires back at bitcoin quantum alarmists: ‘panic’ will make btc stronger",
+  "bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+  "jordi visser says ai uncertainty has turned the s&amp;p 500 into a 'meme coin' — sees bitcoin as the future",
+  "an nsa warning just rattled crypto. 2 cybersecurity stocks poised to profit from the fear heading into 2027"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-12"
+ "bericht_tag": "2026-12-13"
 }
