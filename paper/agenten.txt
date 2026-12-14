@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-14 08:22 UTC
+JARVIS-AGENTEN · 2026-12-14 10:56 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -87,35 +87,42 @@ OFFENE TRADES (15)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,338  Trend abwärts  EMA200  -2.45 %  RSI 42.5  
+  BTC   1h        46,855  Trend abwärts  EMA200  -3.38 %  RSI 34.8  
   BTC   4h        47,338  Trend abwärts  EMA200 -17.27 %  RSI 46.3  
-  ETH   1h         1,486  Trend aufwärts EMA200  +0.55 %  RSI 57.0  
+  ETH   1h         1,462  Trend abwärts  EMA200  -1.11 %  RSI 42.8  kreuzt EMA50
   ETH   4h         1,486  Trend abwärts  EMA200 -11.39 %  RSI 55.7  kreuzt EMA50
-  SOL   1h         57.83  Trend abwärts  EMA200  -3.15 %  RSI 52.3  
+  SOL   1h         57.32  Trend abwärts  EMA200  -3.93 %  RSI 43.4  
   SOL   4h         57.83  Trend abwärts  EMA200 -16.84 %  RSI 46.6  
-  BNB   1h        447.38  Trend abwärts  EMA200  -2.34 %  RSI 44.4  
+  BNB   1h        444.71  Trend abwärts  EMA200  -2.86 %  RSI 38.3  
   BNB   4h        447.38  Trend abwärts  EMA200 -16.03 %  RSI 46.6  
-  XRP   1h        0.7833  Trend abwärts  EMA200  -1.75 %  RSI 46.8  kreuzt EMA50
+  XRP   1h        0.7760  Trend abwärts  EMA200  -2.62 %  RSI 38.1  Bruch unter 20-Kerzen-Tief
   XRP   4h        0.7833  Trend abwärts  EMA200 -14.21 %  RSI 48.1  
-  ADA   1h        0.1252  Trend abwärts  EMA200  -2.10 %  RSI 54.9  
+  ADA   1h        0.1241  Trend abwärts  EMA200  -2.90 %  RSI 45.5  
   ADA   4h        0.1252  Trend abwärts  EMA200 -14.23 %  RSI 48.1  
-  DOGE  1h        0.0479  Trend abwärts  EMA200  -2.03 %  RSI 46.8  kreuzt EMA50
+  DOGE  1h        0.0474  Trend abwärts  EMA200  -3.02 %  RSI 38.0  Bruch unter 20-Kerzen-Tief
   DOGE  4h        0.0479  Trend abwärts  EMA200 -14.39 %  RSI 48.4  
-  AVAX  1h        5.7610  Trend abwärts  EMA200  -0.49 %  RSI 47.9  kreuzt EMA50
+  AVAX  1h        5.7150  Trend abwärts  EMA200  -1.26 %  RSI 41.7  
   AVAX  4h        5.7610  Trend abwärts  EMA200 -12.38 %  RSI 50.8  
-  LINK  1h        7.2960  Trend abwärts  EMA200  -2.03 %  RSI 56.5  
+  LINK  1h        7.2160  Trend abwärts  EMA200  -3.05 %  RSI 47.1  
   LINK  4h        7.2960  Trend abwärts  EMA200 -15.49 %  RSI 51.6  
-  LTC   1h         39.30  Trend aufwärts EMA200  +3.26 %  RSI 39.8  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
+  LTC   1h         39.42  Trend aufwärts EMA200  +3.50 %  RSI 43.0  
   LTC   4h         39.30  Trend abwärts  EMA200  -6.33 %  RSI 56.6  
 
-NEWS (10 neu)
-  BTC: Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana
-  BTC: Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?
-  BTC: VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat
-  BTC: Why This Week Matters for the Dollar's Seven-Week Winning Streak
-  BTC: Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally
-  BTC: Bitcoin stalls at $47.5k as rates, security jitters persist
-  ETH: Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns
-  AVAX: Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137%
-  LINK: Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030?
-  LINK: Chainlink launches 24/7 pricing feeds for tokenized assets
+NEWS (17 neu)
+  BTC: Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M
+  BTC: “Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”
+  BTC: Cango: 3 Key Takeaways for Long-Term Investors
+  BTC: Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?
+  BTC: Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December
+  BTC: A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.
+  BTC: ‘Bitcoin Needs Allies In Congress’: Lummis Says Lawmakers Still Confuse Bitcoin With Other Cryptocurrencies
+  BTC: TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets
+  ETH: Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure
+  SOL: Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit
+  XRP: AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel
+  LINK: Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund
+  LINK: Property manager halts crypto buying as debts loom
+  LTC: Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024
+  LTC: Fidelity Adds Aave, Chainlink and Uniswap to Its Crypto Trading Platform
+  LTC: XRP Holders Hit Back at Litecoin’s Latest Jab With One Chart
+  LTC: THORChain Restarts Most Swaps After Analyst Said Operators Would Expect North Korea to Launder

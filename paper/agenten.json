@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-14 08:22 UTC",
+ "erstellt": "2026-12-14 10:56 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47338.09,
+   "preis": 46855.3,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.45,
-   "rsi": 42.5,
+   "abstand_ema200_prozent": -3.38,
+   "rsi": 34.8,
    "signale": []
   },
   {
@@ -613,11 +613,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1486.39,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.55,
-   "rsi": 57.0,
-   "signale": []
+   "preis": 1461.68,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -1.11,
+   "rsi": 42.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -633,10 +635,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.83,
+   "preis": 57.32,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.15,
-   "rsi": 52.3,
+   "abstand_ema200_prozent": -3.93,
+   "rsi": 43.4,
    "signale": []
   },
   {
@@ -651,10 +653,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 447.38,
+   "preis": 444.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.34,
-   "rsi": 44.4,
+   "abstand_ema200_prozent": -2.86,
+   "rsi": 38.3,
    "signale": []
   },
   {
@@ -669,12 +671,12 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7833,
+   "preis": 0.776,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.75,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -2.62,
+   "rsi": 38.1,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -689,10 +691,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1252,
+   "preis": 0.1241,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.1,
-   "rsi": 54.9,
+   "abstand_ema200_prozent": -2.9,
+   "rsi": 45.5,
    "signale": []
   },
   {
@@ -707,12 +709,12 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04791,
+   "preis": 0.0474,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.03,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -3.02,
+   "rsi": 38.0,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -727,13 +729,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.761,
+   "preis": 5.715,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.49,
-   "rsi": 47.9,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.26,
+   "rsi": 41.7,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -747,10 +747,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.296,
+   "preis": 7.216,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.03,
-   "rsi": 56.5,
+   "abstand_ema200_prozent": -3.05,
+   "rsi": 47.1,
    "signale": []
   },
   {
@@ -765,14 +765,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.3,
+   "preis": 39.42,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.26,
-   "rsi": 39.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 3.5,
+   "rsi": 43.0,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -787,63 +784,105 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitwise-aims-expand-retail-access-080500261.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 08:05:00 +0000"
+   "titel": "Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-snaps-9-week-losing-streak-etf-inflows/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 10:30:34 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
-   "link": "https://www.fool.com/investing/2026/12/14/meme-stock-gamestop-just-sold-all-its-bitcoin-is-this-the-end-of-the-bitcoin-treasury-model/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 07:50:02 +0000"
+   "titel": "“Cash Will Be King.” Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: “I Anticipate The World Economy To Crash”",
+   "link": "https://247wallst.com/investing/2026/12/14/cash-will-be-king-robert-kiyosaki-is-raising-cash-as-he-makes-grim-prediction-i-anticipate-the-world-economy-to-crash/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 10:22:43 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/vaneck-ceo-60k-bitcoin-call-michael-saylor-coinbase-blackrock-quantum-threat/cN5vn5cR9Cn?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 07:32:10 +0000"
+   "titel": "Cango: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.fool.com/earnings/takeaways/2026/12/14/cango-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 10:08:47 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why This Week Matters for the Dollar's Seven-Week Winning Streak",
-   "link": "https://beincrypto.com/dollar-streak-ecb-boj-rate-hikes/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 06:58:13 +0000"
+   "titel": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-buyers-step-in-etf-inflows-return-after-6-week-drought-is-the-worst-over/cN5vpSdR9Cv?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 09:39:22 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Arthur Hayes Says ‘Bank Of Jensen Is Finished’ — Warns Bitcoin Must Endure More Pain Before Next Rally",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-bank-of-jensen-is-finished-warns-bitcoin-more-pain-rally/cN5vZYKR9Cj?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 06:39:35 +0000"
+   "titel": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
+   "link": "https://beincrypto.com/bitcoin-gold-december-fed-rate-hike/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 09:11:17 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin stalls at $47.5k as rates, security jitters persist",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-stalls-47k-rates-security-033441083.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 03:34:41 +0000"
+   "titel": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.",
+   "link": "https://www.fool.com/investing/2026/12/14/a-new-rule-opens-401-k-s-to-crypto-bitcoin-fits-best/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 08:34:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "‘Bitcoin Needs Allies In Congress’: Lummis Says Lawmakers Still Confuse Bitcoin With Other Cryptocurrencies",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-needs-allies-in-congress-lummis-says-lawmakers-still-confuse-bitcoin-with-other-cryptocurrencies/cN5v88dR9Cr?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 08:30:10 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets",
+   "link": "https://99bitcoins.com/news/td-cowen-cuts-2027-bitcoin-forecast-104k/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 08:09:30 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-7-picks-2027-ai-demand-shock-coreweave-oracle-funding-concerns/cN5vNdZR9Ck?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 06:56:16 +0000"
+   "titel": "Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure",
+   "link": "https://beincrypto.com/ethereum-price-binance-inflows-etf-outflows/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 08:16:07 +0000"
   },
   {
-   "coin": "AVAX",
-   "titel": "Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137%",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/11/12/bitcoin-gained-7-in-september-but-near-and-arbitrum-reportedly-surged-187-and-137/?.tsrc=rss",
-   "datum": "Thu, 12 Nov 2026 14:19:21 +0000"
+   "coin": "SOL",
+   "titel": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit",
+   "link": "https://cryptonews.com/news/accretion-admits-hylo-audit-downgrade/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 08:09:10 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel",
+   "link": "https://www.ccn.com/news/crypto/aws-executive-highlights-xrp-ledger-analyst-draws-amazon-parallel/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 09:46:21 +0000"
   },
   {
    "coin": "LINK",
-   "titel": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/chainlink-down-83-record-high-213008670.html?.tsrc=rss",
-   "datum": "Thu, 03 Dec 2026 21:30:08 +0000"
+   "titel": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
+   "link": "https://cryptonews.com/news/fidelity-chainlink-etf-flnk-third-link-fund/?.tsrc=rss",
+   "datum": "Sat, 28 Nov 2026 23:20:35 +0000"
   },
   {
    "coin": "LINK",
-   "titel": "Chainlink launches 24/7 pricing feeds for tokenized assets",
-   "link": "https://www.coinspeaker.com/chainlink-24-7-tokenized-pricing-weekends/?.tsrc=rss",
-   "datum": "Sat, 28 Nov 2026 23:21:14 +0000"
+   "titel": "Property manager halts crypto buying as debts loom",
+   "link": "https://www.thestreet.com/crypto/markets/property-manager-halts-crypto-buying-as-debts-loom?.tsrc=rss",
+   "datum": "Sat, 28 Nov 2026 00:42:04 +0000"
+  },
+  {
+   "coin": "LTC",
+   "titel": "Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024",
+   "link": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/?.tsrc=rss",
+   "datum": "Sat, 05 Dec 2026 11:42:05 +0000"
+  },
+  {
+   "coin": "LTC",
+   "titel": "Fidelity Adds Aave, Chainlink and Uniswap to Its Crypto Trading Platform",
+   "link": "https://www.cryptoprowl.com/releases/fidelity-adds-aave-chainlink-and-uniswap-to-its-crypto-trading-platform-8054?.tsrc=rss",
+   "datum": "Tue, 24 Nov 2026 16:11:00 +0000"
+  },
+  {
+   "coin": "LTC",
+   "titel": "XRP Holders Hit Back at Litecoin’s Latest Jab With One Chart",
+   "link": "https://beincrypto.com/litecoin-xrp-feud-ltc-trails/?.tsrc=rss",
+   "datum": "Fri, 06 Nov 2026 11:53:52 +0000"
+  },
+  {
+   "coin": "LTC",
+   "titel": "THORChain Restarts Most Swaps After Analyst Said Operators Would Expect North Korea to Launder",
+   "link": "https://unchainedcrypto.com/thorchain-restarts-most-swaps-after-analyst-said-operators-would-expect-north-korea-to-launder/?.tsrc=rss",
+   "datum": "Tue, 03 Nov 2026 22:10:43 +0000"
   }
  ],
  "alarme": [],
@@ -852,23 +891,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "if bitcoin falls below $75,000, which drops harder: dogecoin, cardano or litecoin?",
-  "four more crypto hacks land in the days after binance",
-  "litecoin fell 21% in a month, over 4 times bitcoin’s drop. can it get back to $70?",
-  "cryptography fears mount, but openai and anthropic see no immediate threat",
-  "strategy trades at a 37% discount to its bitcoin. saylor says it “could do nothing for three years”",
-  "bitcoin steadies after reassurances over ai encryption threats",
-  "mark cuban admits “i was wrong” on crypto. that’s a problem for coinbase’s growth beyond trading",
-  "kevin o'leary says bitcoin not going to zero tomorrow",
-  "standard chartered halved its bitcoin price target: can btc reach $100,000 by 2027?",
-  "how low could xrp go before institutional loans face a margin call?",
-  "3 cybersecurity stocks gaining attention after the ai encryption scare",
-  "quantum-resistant narrative gains ground as bitcoin price nears a 3-year low",
-  "bitcoin fear sinks below ftx crash levels: is the bottom in?",
-  "bank of america’s new patent names the xrp ledger: could it create demand for xrp?",
-  "forget strategy: cleanspark has more to lose from bitcoin’s slide below $41,000",
-  "riot’s cost to mine a bitcoin was $49,912. bitcoin just fell into the $40ks",
-  "could bitcoin go to zero? gemini neon responds to peter schiff",
   "strategy has $4.5 billion to ride out bitcoin’s quantum scare. monday’s filing shows the burn rate",
   "joe weisenthal says bitcoin’s decentralization is now its “biggest perceived liability.” strategy owns the risk",
   "ethereum foundation sends urgent warning to tornado cash users",
@@ -1451,7 +1473,24 @@
   "tom lee reveals 7 picks for 2027 — sees an ai ‘demand shock ahead’ amid coreweave and oracle funding concerns",
   "bitcoin gained 7% in september, but near and arbitrum reportedly surged 187% and 137%",
   "chainlink is down 83% from its record high. could link still reach $100 by 2030?",
-  "chainlink launches 24/7 pricing feeds for tokenized assets"
+  "chainlink launches 24/7 pricing feeds for tokenized assets",
+  "bitcoin snaps 9-week losing streak as etfs pull in $571m",
+  "“cash will be king.” robert kiyosaki is raising cash as he makes grim prediction: “i anticipate the world economy to cra",
+  "cango: 3 key takeaways for long-term investors",
+  "bitcoin buyers step in, etf inflows return after 6-week drought: is the worst over?",
+  "bitcoin and gold took the same fed hit, but only gold is up for december",
+  "a new rule opens 401(k)s to crypto. bitcoin fits best.",
+  "‘bitcoin needs allies in congress’: lummis says lawmakers still confuse bitcoin with other cryptocurrencies",
+  "td cowen cuts 2027 bitcoin forecast to $104,038, slashes strategy and strive targets",
+  "ethereum climbs off its lows, yet 3 signals point to lingering pressure",
+  "accretion admits its hylo audit flagged the flaw behind the $9.86m exploit",
+  "aws executive highlights xrp ledger as analyst draws amazon parallel",
+  "fidelity chainlink etf: s-1 filing makes it the third us link fund",
+  "property manager halts crypto buying as debts loom",
+  "mark cuban admits “i was wrong. it never happened” about one potential crypto application, as bitcoin falls to its lowes",
+  "fidelity adds aave, chainlink and uniswap to its crypto trading platform",
+  "xrp holders hit back at litecoin’s latest jab with one chart",
+  "thorchain restarts most swaps after analyst said operators would expect north korea to launder"
  ],
  "quellen": [
   "Binance"
