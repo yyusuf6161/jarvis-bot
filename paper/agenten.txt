@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-14 12:46 UTC
+JARVIS-AGENTEN · 2026-12-14 14:58 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -87,37 +87,35 @@ OFFENE TRADES (15)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,893  Trend abwärts  EMA200  -3.24 %  RSI 35.8  
+  BTC   1h        46,888  Trend abwärts  EMA200  -3.19 %  RSI 36.7  
   BTC   4h        46,893  Trend abwärts  EMA200 -17.90 %  RSI 42.7  
-  ETH   1h         1,453  Trend abwärts  EMA200  -1.66 %  RSI 38.9  Bruch unter 20-Kerzen-Tief
+  ETH   1h         1,453  Trend abwärts  EMA200  -1.65 %  RSI 39.4  
   ETH   4h         1,453  Trend abwärts  EMA200 -13.28 %  RSI 46.0  kreuzt EMA50
-  SOL   1h         57.19  Trend abwärts  EMA200  -4.07 %  RSI 41.2  
+  SOL   1h         57.60  Trend abwärts  EMA200  -3.31 %  RSI 50.4  
   SOL   4h         57.19  Trend abwärts  EMA200 -17.62 %  RSI 42.6  
-  BNB   1h        446.20  Trend abwärts  EMA200  -2.49 %  RSI 43.5  
+  BNB   1h        447.55  Trend abwärts  EMA200  -2.15 %  RSI 48.0  
   BNB   4h        446.20  Trend abwärts  EMA200 -16.11 %  RSI 45.2  
-  XRP   1h        0.7760  Trend abwärts  EMA200  -2.57 %  RSI 38.1  
+  XRP   1h        0.7763  Trend abwärts  EMA200  -2.48 %  RSI 39.3  
   XRP   4h        0.7760  Trend abwärts  EMA200 -14.90 %  RSI 43.7  
-  ADA   1h        0.1235  Trend abwärts  EMA200  -3.31 %  RSI 41.0  
+  ADA   1h        0.1240  Trend abwärts  EMA200  -2.85 %  RSI 46.8  
   ADA   4h        0.1235  Trend abwärts  EMA200 -15.27 %  RSI 42.4  
-  DOGE  1h        0.0473  Trend abwärts  EMA200  -3.17 %  RSI 36.4  
+  DOGE  1h        0.0476  Trend abwärts  EMA200  -2.46 %  RSI 44.9  
   DOGE  4h        0.0473  Trend abwärts  EMA200 -15.35 %  RSI 43.6  
-  AVAX  1h        5.6890  Trend abwärts  EMA200  -1.68 %  RSI 38.3  Bruch unter 20-Kerzen-Tief
+  AVAX  1h        5.7180  Trend abwärts  EMA200  -1.15 %  RSI 44.3  
   AVAX  4h        5.6890  Trend abwärts  EMA200 -13.39 %  RSI 45.6  
-  LINK  1h        7.1670  Trend abwärts  EMA200  -3.64 %  RSI 41.9  
+  LINK  1h        7.2230  Trend abwärts  EMA200  -2.82 %  RSI 49.3  
   LINK  4h        7.1670  Trend abwärts  EMA200 -16.84 %  RSI 44.5  
-  LTC   1h         39.24  Trend aufwärts EMA200  +2.97 %  RSI 41.7  
+  LTC   1h         39.66  Trend aufwärts EMA200  +4.00 %  RSI 49.7  kreuzt EMA50
   LTC   4h         39.24  Trend abwärts  EMA200  -6.41 %  RSI 56.0  
 
-NEWS (12 neu)
-  BTC: Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You.
-  BTC: US Futures Advance Premarket Monday as AI Stocks Stabilize, Investors Brace for Central Bank Decisions
-  BTC: Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin
-  BTC: AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week
-  BTC: MSTR Stock Down 60% to $60: Why Strategy Isn’t A Bitcoin Discount
-  BTC: A Bitcoin Holder Lost $1.1 Million With One Bad Transfer
-  BTC: Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend
-  BTC: $183 Million in Bitcoin Leaves Address Idle Since 2020
-  XRP: South Korea’s K Bank Taps Japan’s SBI for Yen Stablecoin Transfer Tests
-  ADA: Health In Tech Completes HitChain's Core Blockchain Infrastructure, Advancing Privacy-Preserving Healthcare Claims and Payment Solutions Platform Toward Commercialization
-  LTC: If Bitcoin Falls Below $75,000, Which Drops Harder: Dogecoin, Cardano or Litecoin?
-  LTC: Four More Crypto Hacks Land in the Days After Binance
+NEWS (10 neu)
+  BTC: Stock Market Today: Dow Wavers; Anthropic Falls Ahead Of IPO Lockup Expiration (Live Coverage)
+  BTC: Michael Saylor’s Strategy Raises Preferred Buyback Cap To $5B, Its Fourth $1B Increase Since September
+  BTC: Cathie Wood's Bold Bitcoin Call Hits Major Roadblock
+  BTC: Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash
+  BTC: Crypto App Bamboo Suspends Customer Withdrawals
+  BTC: Strategy Buys Another 500 Bitcoin As Price Crumbles
+  BTC: Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks
+  ETH: Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing?
+  SOL: Oxbridge’s SurancePlus HCI Re Series A Token on Track for Targeted 228% Annual Return
+  XRP: Ripple’s David Schwartz Tells Critics to ‘Accept Reality’ After Bitcoin Creator Claims

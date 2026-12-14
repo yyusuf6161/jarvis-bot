@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-14 12:46 UTC",
+ "erstellt": "2026-12-14 14:58 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46892.9,
+   "preis": 46888.01,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.24,
-   "rsi": 35.8,
+   "abstand_ema200_prozent": -3.19,
+   "rsi": 36.7,
    "signale": []
   },
   {
@@ -613,13 +613,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1453.0,
+   "preis": 1452.75,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.66,
-   "rsi": 38.9,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -1.65,
+   "rsi": 39.4,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -635,10 +633,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.19,
+   "preis": 57.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.07,
-   "rsi": 41.2,
+   "abstand_ema200_prozent": -3.31,
+   "rsi": 50.4,
    "signale": []
   },
   {
@@ -653,10 +651,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.2,
+   "preis": 447.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.49,
-   "rsi": 43.5,
+   "abstand_ema200_prozent": -2.15,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -671,10 +669,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.776,
+   "preis": 0.7763,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.57,
-   "rsi": 38.1,
+   "abstand_ema200_prozent": -2.48,
+   "rsi": 39.3,
    "signale": []
   },
   {
@@ -689,10 +687,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1235,
+   "preis": 0.124,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.31,
-   "rsi": 41.0,
+   "abstand_ema200_prozent": -2.85,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -707,10 +705,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0473,
+   "preis": 0.04762,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.17,
-   "rsi": 36.4,
+   "abstand_ema200_prozent": -2.46,
+   "rsi": 44.9,
    "signale": []
   },
   {
@@ -725,13 +723,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.689,
+   "preis": 5.718,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.68,
-   "rsi": 38.3,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -1.15,
+   "rsi": 44.3,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -745,10 +741,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.167,
+   "preis": 7.223,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.64,
-   "rsi": 41.9,
+   "abstand_ema200_prozent": -2.82,
+   "rsi": 49.3,
    "signale": []
   },
   {
@@ -763,11 +759,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.24,
+   "preis": 39.66,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.97,
-   "rsi": 41.7,
-   "signale": []
+   "abstand_ema200_prozent": 4.0,
+   "rsi": 49.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -782,75 +780,63 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You.",
-   "link": "https://www.fool.com/investing/2026/12/14/can-this-cryptocurrency-hit-a-price-of-usd1-in-2027-the-answer-might-shock-you/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:26:01 +0000"
+   "titel": "Stock Market Today: Dow Wavers; Anthropic Falls Ahead Of IPO Lockup Expiration (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:46:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "US Futures Advance Premarket Monday as AI Stocks Stabilize, Investors Brace for Central Bank Decisions",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-futures-advance-premarket-monday-121909404.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:19:09 +0000"
+   "titel": "Michael Saylor’s Strategy Raises Preferred Buyback Cap To $5B, Its Fourth $1B Increase Since September",
+   "link": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-strategy-raises-preferred-buyback-cap-to-5-b-its-fourth-1-b-increase-since-september/cN5vU5IR96f?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:24:10 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
-   "link": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:17:45 +0000"
+   "titel": "Cathie Wood's Bold Bitcoin Call Hits Major Roadblock",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-bold-bitcoin-call-142220344.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:22:20 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303-m-share-unlock-3-charts-to-watch-this-week/cN5vukDR96b?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:10:01 +0000"
+   "titel": "Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
+   "link": "https://247wallst.com/investing/2026/12/14/heres-what-happened-the-last-time-cathie-wood-bought-the-crypto-crash/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:08:45 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "MSTR Stock Down 60% to $60: Why Strategy Isn’t A Bitcoin Discount",
-   "link": "https://www.trefis.com/stock/mstr/articles/614378/mstr-stock-down-60-to-60-why-strategy-isnt-a-bitcoin-discount/2026-12-14?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:09:43 +0000"
+   "titel": "Crypto App Bamboo Suspends Customer Withdrawals",
+   "link": "https://www.cryptoprowl.com/releases/crypto-app-bamboo-suspends-customer-withdrawals-8361?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "A Bitcoin Holder Lost $1.1 Million With One Bad Transfer",
-   "link": "https://thewolfden.substack.com/p/a-bitcoin-holder-lost-11-million?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:02:15 +0000"
+   "titel": "Strategy Buys Another 500 Bitcoin As Price Crumbles",
+   "link": "https://www.cryptoprowl.com/releases/strategy-buys-another-500-bitcoin-as-price-crumbles-8360?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 13:45:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend",
-   "link": "https://unchainedcrypto.com/bitcoin-miner-takes-about-1-1-million-in-btc-sent-to-addresses-anyone-could-spend/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:00:23 +0000"
+   "titel": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 13:30:33 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "$183 Million in Bitcoin Leaves Address Idle Since 2020",
-   "link": "https://unchainedcrypto.com/183-million-in-bitcoin-leaves-address-idle-since-2020/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 11:45:00 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing?",
+   "link": "https://www.ccn.com/news/crypto/ethereums-2-1b-staking-exodus-is-another-crypto-crash-brewing/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 14:27:17 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Oxbridge’s SurancePlus HCI Re Series A Token on Track for Targeted 228% Annual Return",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/oxbridge-suranceplus-hci-series-token-130000051.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 13:00:00 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "South Korea’s K Bank Taps Japan’s SBI for Yen Stablecoin Transfer Tests",
-   "link": "https://unchainedcrypto.com/south-koreas-k-bank-taps-japans-sbi-for-yen-stablecoin-transfer-tests/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 11:30:00 +0000"
-  },
-  {
-   "coin": "ADA",
-   "titel": "Health In Tech Completes HitChain's Core Blockchain Infrastructure, Advancing Privacy-Preserving Healthcare Claims and Payment Solutions Platform Toward Commercialization",
-   "link": "https://finance.yahoo.com/healthcare/articles/health-tech-completes-hitchains-core-123000812.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:30:00 +0000"
-  },
-  {
-   "coin": "LTC",
-   "titel": "If Bitcoin Falls Below $75,000, Which Drops Harder: Dogecoin, Cardano or Litecoin?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/11/03/if-bitcoin-falls-below-75000-which-drops-harder-dogecoin-cardano-or-litecoin/?.tsrc=rss",
-   "datum": "Tue, 03 Nov 2026 20:09:48 +0000"
-  },
-  {
-   "coin": "LTC",
-   "titel": "Four More Crypto Hacks Land in the Days After Binance",
-   "link": "https://www.bankless.com/read/news/four-more-crypto-hacks-land-days-after-binance?.tsrc=rss",
-   "datum": "Mon, 02 Nov 2026 18:30:07 +0000"
+   "titel": "Ripple’s David Schwartz Tells Critics to ‘Accept Reality’ After Bitcoin Creator Claims",
+   "link": "https://www.ccn.com/news/crypto/ripples-david-schwartz-critics-accept-reality-bitcoin-creator/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 12:32:16 +0000"
   }
  ],
  "alarme": [],
@@ -859,16 +845,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "crypto market today, dec. 6: crypto rally as openai and anthropic calm crypto security fears",
-  "dow jones futures fall with nvidia in focus. 23-hour trading begins tonight.",
-  "bitcoin rises to $46.5k after encryption fears spark crypto crash",
-  "dow jones futures fall as 23-hour stock market trading begins; nvidia in focus",
-  "cathie wood believes bitcoin could resume its rally, but this tesla critic warns againts buying the dip",
-  "bitcoin breaks below cathie wood's bottom call: is a $20,000 low next?",
-  "vara kept its iren bet. can the bitcoin miner’s ai cloud pivot pay off?",
-  "dow jones futures fall as 23-hour stock trading begins; nvidia in focus",
-  "harvard dropped the ai bomb in november, and bitcoin just paid the price",
-  "3 us economic events that could make or break bitcoin's bounce this week",
   "even peter schiff says bitcoin slump is not a crisis",
   "stocks drop as traders struggle to recover from latest tech-led losses",
   "chamath palihapitiya bets against crypto as ai advances — burry points to nvda jitters and says bitcoin isn’t worth $1k",
@@ -1458,7 +1434,17 @@
   "south korea’s k bank taps japan’s sbi for yen stablecoin transfer tests",
   "health in tech completes hitchain's core blockchain infrastructure, advancing privacy-preserving healthcare claims and p",
   "if bitcoin falls below $75,000, which drops harder: dogecoin, cardano or litecoin?",
-  "four more crypto hacks land in the days after binance"
+  "four more crypto hacks land in the days after binance",
+  "stock market today: dow wavers; anthropic falls ahead of ipo lockup expiration (live coverage)",
+  "michael saylor’s strategy raises preferred buyback cap to $5b, its fourth $1b increase since september",
+  "cathie wood's bold bitcoin call hits major roadblock",
+  "here’s what happened the last time cathie wood bought the crypto crash",
+  "crypto app bamboo suspends customer withdrawals",
+  "strategy buys another 500 bitcoin as price crumbles",
+  "exchange-traded funds higher, equity futures mixed pre-bell monday amid recovery in global stocks",
+  "ethereum’s $2.1b staking exodus — is another crypto crash brewing?",
+  "oxbridge’s suranceplus hci re series a token on track for targeted 228% annual return",
+  "ripple’s david schwartz tells critics to ‘accept reality’ after bitcoin creator claims"
  ],
  "quellen": [
   "Binance"
