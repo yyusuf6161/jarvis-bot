@@ -1,42 +1,6 @@
 {
- "getestet": "2026-12-13",
+ "getestet": "2026-12-14",
  "spuren": [
-  {
-   "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
-   "intervall": "4h",
-   "variante": {
-    "familie": "Keltner",
-    "p": {
-     "n": 20,
-     "mult": 2.5
-    },
-    "atr_mult": 2.5,
-    "ziel_r": 1.5,
-    "trend_ema": 200,
-    "richtung": "beide"
-   },
-   "training": {
-    "n": 644,
-    "quote": 47,
-    "summe": 81.1,
-    "pro_trade": 0.126,
-    "guete": 2.5635579697879267
-   },
-   "pruefung_a": {
-    "n": 262,
-    "quote": 42,
-    "summe": 0.6,
-    "pro_trade": 0.002,
-    "guete": 0.028635008072596984
-   },
-   "pruefung_b": {
-    "n": 195,
-    "quote": 46,
-    "summe": 18.4,
-    "pro_trade": 0.095,
-    "guete": 1.0576777007577718
-   }
-  },
   {
    "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
    "intervall": "4h",
@@ -52,18 +16,18 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 591,
-    "quote": 39,
-    "summe": 89.0,
-    "pro_trade": 0.151,
-    "guete": 2.510504325930052
+    "n": 597,
+    "quote": 40,
+    "summe": 100.7,
+    "pro_trade": 0.169,
+    "guete": 2.8205250061490164
    },
    "pruefung_a": {
-    "n": 250,
-    "quote": 41,
-    "summe": 44.2,
-    "pro_trade": 0.177,
-    "guete": 1.9216947154277129
+    "n": 244,
+    "quote": 39,
+    "summe": 32.5,
+    "pro_trade": 0.133,
+    "guete": 1.437464323728217
    },
    "pruefung_b": {
     "n": 141,
@@ -71,6 +35,42 @@
     "summe": 19.0,
     "pro_trade": 0.135,
     "guete": 1.0928227948337148
+   }
+  },
+  {
+   "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200",
+   "intervall": "4h",
+   "variante": {
+    "familie": "Keltner",
+    "p": {
+     "n": 20,
+     "mult": 2.5
+    },
+    "atr_mult": 2.5,
+    "ziel_r": 2.0,
+    "trend_ema": 200,
+    "richtung": "beide"
+   },
+   "training": {
+    "n": 592,
+    "quote": 40,
+    "summe": 100.6,
+    "pro_trade": 0.17,
+    "guete": 2.8135149629587137
+   },
+   "pruefung_a": {
+    "n": 231,
+    "quote": 36,
+    "summe": 5.0,
+    "pro_trade": 0.022,
+    "guete": 0.22998286872303084
+   },
+   "pruefung_b": {
+    "n": 173,
+    "quote": 43,
+    "summe": 43.8,
+    "pro_trade": 0.253,
+    "guete": 2.234122514518041
    }
   }
  ]
