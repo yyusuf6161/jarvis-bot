@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-14 01:43 UTC",
+ "erstellt": "2026-12-14 03:41 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -595,10 +595,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47719.93,
+   "preis": 47688.38,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.83,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": -1.84,
+   "rsi": 47.7,
    "signale": []
   },
   {
@@ -613,10 +613,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1475.89,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.17,
-   "rsi": 51.3,
+   "preis": 1481.78,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.24,
+   "rsi": 54.7,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -633,11 +633,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.56,
+   "preis": 57.76,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.83,
-   "rsi": 46.9,
-   "signale": []
+   "abstand_ema200_prozent": -3.42,
+   "rsi": 51.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -651,10 +653,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 450.53,
+   "preis": 450.32,
    "trend": "abwärts",
    "abstand_ema200_prozent": -1.82,
-   "rsi": 48.5,
+   "rsi": 49.4,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -671,11 +673,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7884,
+   "preis": 0.7885,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.23,
-   "rsi": 55.3,
-   "signale": []
+   "abstand_ema200_prozent": -1.18,
+   "rsi": 54.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -689,11 +693,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1239,
+   "preis": 0.1258,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.26,
-   "rsi": 46.2,
-   "signale": []
+   "abstand_ema200_prozent": -1.73,
+   "rsi": 62.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -707,10 +713,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04806,
+   "preis": 0.04829,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.85,
-   "rsi": 50.4,
+   "abstand_ema200_prozent": -1.34,
+   "rsi": 55.0,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -727,10 +733,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.759,
+   "preis": 5.749,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.57,
-   "rsi": 44.1,
+   "abstand_ema200_prozent": -0.72,
+   "rsi": 45.4,
    "signale": []
   },
   {
@@ -747,10 +753,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.24,
+   "preis": 7.285,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.95,
-   "rsi": 52.7,
+   "abstand_ema200_prozent": -2.29,
+   "rsi": 57.2,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -767,10 +773,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.91,
+   "preis": 40.29,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.21,
-   "rsi": 50.0,
+   "abstand_ema200_prozent": 6.09,
+   "rsi": 56.8,
    "signale": []
   },
   {
@@ -785,10 +791,22 @@
  ],
  "news": [
   {
+   "coin": "BTC",
+   "titel": "Bitcoin stalls at $47k as rates, security jitters persist",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-stalls-47k-rates-security-033441083.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 03:34:41 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly'",
+   "link": "https://beincrypto.com/david-schwartz-bitcoin-blockchain-debate/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 03:00:00 +0000"
+  },
+  {
    "coin": "AVAX",
-   "titel": "Coinbase Launches Crypto Options for Non-US Users",
-   "link": "https://www.cryptoprowl.com/releases/coinbase-launches-crypto-options-for-non-us-users-8007?.tsrc=rss",
-   "datum": "Fri, 20 Nov 2026 16:59:00 +0000"
+   "titel": "Institutions Holding ETH, SOL or HYPE Can Now Borrow Up to Five Years at a $4 Billion Lender",
+   "link": "https://unchainedcrypto.com/institutions-holding-eth-sol-or-hype-can-now-borrow-up-to-five-years-at-a-4-billion-lender/?.tsrc=rss",
+   "datum": "Thu, 19 Nov 2026 11:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -797,9 +815,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "did avalanche’s new nyse deal just make solana and xrp irrelevant?",
-  "is avalanche’s new deal with the new york stock exchange a threat to hyperliquid?",
-  "solana breakpoint: what crypto investors should watch",
   "bitcoin gained 7% in september, but near and arbitrum reportedly surged 187% and 137%",
   "sam altman’s chatgpt ai predicts a post new york stock exchange parabolic rally for avax",
   "visa adds monad to stablecoin settlement options",
@@ -1396,7 +1411,10 @@
   "crypto market today, dec. 13: bitcoin hovers near $48,000 as historic 10-week losing streak looms",
   "vitalik could lose 90% in an ai ‘apocalypse,' but takes a hard stance like michael saylor",
   "how much would xrp need to gain to recover its 2026 losses?",
-  "coinbase launches crypto options for non-us users"
+  "coinbase launches crypto options for non-us users",
+  "bitcoin stalls at $47k as rates, security jitters persist",
+  "no blockchain can beat bitcoin? former ripple cto calls that old idea ‘silly'",
+  "institutions holding eth, sol or hype can now borrow up to five years at a $4 billion lender"
  ],
  "quellen": [
   "Binance"
