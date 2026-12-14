@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-14 16:42 UTC",
+ "erstellt": "2026-12-14 18:22 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1053.69,
@@ -18,14 +18,14 @@
    "einstieg": 1464.3,
    "stop": 1490.31,
    "ziel": 1412.28,
-   "preis_jetzt": 1458.97,
-   "r_jetzt": 0.2,
+   "preis_jetzt": 1437.7,
+   "r_jetzt": 1.02,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 49.8,
-    "stop_zuerst_prozent": 49.7,
-    "offen_prozent": 0.5,
-    "mittel_r": 0.39,
+    "ziel_zuerst_prozent": 75.2,
+    "stop_zuerst_prozent": 24.6,
+    "offen_prozent": 0.2,
+    "mittel_r": 1.15,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -633,10 +633,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47001.45,
+   "preis": 46545.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.89,
-   "rsi": 42.6,
+   "abstand_ema200_prozent": -3.76,
+   "rsi": 34.8,
    "signale": []
   },
   {
@@ -651,10 +651,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1458.97,
+   "preis": 1437.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.2,
-   "rsi": 44.2,
+   "abstand_ema200_prozent": -2.6,
+   "rsi": 33.8,
    "signale": []
   },
   {
@@ -669,10 +669,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.62,
+   "preis": 56.69,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.21,
-   "rsi": 50.8,
+   "abstand_ema200_prozent": -4.69,
+   "rsi": 34.8,
    "signale": []
   },
   {
@@ -687,10 +687,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 447.51,
+   "preis": 442.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.11,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": -3.1,
+   "rsi": 37.7,
    "signale": []
   },
   {
@@ -705,11 +705,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7741,
+   "preis": 0.7624,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.7,
-   "rsi": 36.3,
-   "signale": []
+   "abstand_ema200_prozent": -4.1,
+   "rsi": 24.6,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -723,11 +725,14 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.123,
+   "preis": 0.1207,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.57,
-   "rsi": 39.1,
-   "signale": []
+   "abstand_ema200_prozent": -5.28,
+   "rsi": 27.3,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "ADA",
@@ -741,11 +746,14 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04737,
+   "preis": 0.0467,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.92,
-   "rsi": 40.0,
-   "signale": []
+   "abstand_ema200_prozent": -4.21,
+   "rsi": 29.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "DOGE",
@@ -759,10 +767,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.735,
+   "preis": 5.671,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.84,
-   "rsi": 47.5,
+   "abstand_ema200_prozent": -1.91,
+   "rsi": 37.6,
    "signale": []
   },
   {
@@ -777,10 +785,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.191,
+   "preis": 7.064,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.2,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": -4.82,
+   "rsi": 33.6,
    "signale": []
   },
   {
@@ -795,10 +803,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.96,
+   "preis": 39.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.68,
-   "rsi": 54.4,
+   "abstand_ema200_prozent": 3.92,
+   "rsi": 49.8,
    "signale": []
   },
   {
@@ -814,69 +822,63 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "How bitcoin finally broke its 9-week losing streak",
-   "link": "https://finance.yahoo.com/video/how-bitcoin-finally-broke-its-9-week-losing-streak-163155142.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 16:31:55 +0000"
+   "titel": "Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats",
+   "link": "https://finance.yahoo.com/video/chainalysis-30b-bitcoin-leaves-addresses-180000546.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 18:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC",
-   "link": "https://finance.yahoo.com/video/saylors-strategy-adds-500-bitcoin-while-buying-back-23-billion-of-strc-162522066.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 16:25:22 +0000"
+   "titel": "Applied Digital, Core Scientific, Hut 8's Business Model Transition Creating More Value Than Market Ascribes, KeyBanc Says",
+   "link": "https://finance.yahoo.com/technology/ai/articles/applied-digital-core-scientific-hut-173732025.html?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:37:32 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 16:23:12 +0000"
+   "titel": "Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'",
+   "link": "https://www.thestreet.com/crypto/markets/ex-lehman-brothers-trader-keeps-bitcoin-out-of-his-awesome-portfolio?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:37:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC",
-   "link": "https://finance.yahoo.com/video/bitcoin-ends-9-week-slide-as-strategy-spends-big-on-strc-161701325.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 16:17:01 +0000"
+   "titel": "IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?",
+   "link": "https://247wallst.com/investing/2026/12/14/iren-has-a-20-3-billion-backlog-could-its-stock-have-more-room-to-run/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:17:03 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week",
-   "link": "https://unchainedcrypto.com/strategy-keeps-up-its-weekly-bitcoin-buying-adding-500-btc-for-a-second-straight-week/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 16:00:34 +0000"
+   "titel": "Hive becomes a Russell 2000 company for the first time",
+   "link": "https://www.thestreet.com/crypto/innovation/hive-becomes-a-russell-2000-company-for-the-first-time?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:08:13 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Before the bell: Bitcoin slips as the dollar flexes",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-slips-as-the-dollar-flexes?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 15:59:39 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Strive Adds Another 100 BTC to Its Growing Bitcoin Stash",
-   "link": "https://www.cryptoprowl.com/releases/strive-adds-another-100-btc-to-its-growing-bitcoin-stash-8379?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 15:59:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion",
-   "link": "https://247wallst.com/investing/2026/12/14/bitcoins-elliptic-curve-encryption-is-secure-says-michael-saylor-strategy-just-rose-3-after-raising-its-preferred-buyback-cap-to-5-billion/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 15:52:23 +0000"
+   "titel": "TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?",
+   "link": "https://247wallst.com/investing/2026/12/14/terawulf-is-down-32-in-a-month-despite-its-pivot-from-bitcoin-mining-to-ai-data-centers-can-wulf-stock-hit-keybancs-14-target-by-2028/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 16:55:19 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch",
+   "titel": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+   "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:21:18 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitmine’s Tom Lee Says Risk Selloff Is ‘Largely Behind Us’ as It Closes in on 5% ETH Goal",
+   "link": "https://unchainedcrypto.com/bitmines-tom-lee-says-risk-selloff-is-largely-behind-us-as-it-closes-in-on-5-eth-goal/?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 17:00:47 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Tom Lee Says Crypto Selloff ‘Largely Behind Us’ But Industry Still In ‘War-Time’ Mode Against AI-Driven Cyber, Quantum Threats",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-says-crypto-selloff-largely-behind-us-but-industry-still-in-war-time-mode-against-ai-driven-cyber-quantum-threats/cN5wb3OR96o?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 16:56:05 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Targets January Launch",
    "link": "https://www.ccn.com/news/crypto/xrp-bitcoin-ethereum-reach-2-8-million-italian-crypto-bitwise-january/?.tsrc=rss",
    "datum": "Mon, 14 Dec 2026 15:27:16 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Abstract Gives Users Until Noon ET Tuesday to Bridge Funds Off",
-   "link": "https://www.bankless.com/read/news/abstract-gives-users-until-noon-et-tuesday-to-bridge-funds-off?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 15:16:22 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns?",
-   "link": "https://beincrypto.com/hyperliquid-etf-inflows-second-week/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 15:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -885,16 +887,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "$20 million prediction market fight erupts over satoshi nakamoto bitcoin wallet move; analytics platform warns of ‘misin",
-  "gold prices retreat after 3 days of gains on fed rate hike fears: peter schiff says ‘buy’ before prices climb higher",
-  "btc, eth, xrp, doge rebound: vitalik buterin says cryptography will survive ai — citrini eyes a y2k hardware play",
-  "ethereum etfs outrun bitcoin in a record 10-week run of outflows",
-  "cleanspark (clsk) stock looks fairly valued after its 64% fall",
-  "stock market today: dow, s&amp;p 500, nasdaq futures dip ahead of busy week, bitcoin stabilizes",
-  "ddc enterprise: 3 key takeaways for long-term investors",
-  "bitcoin’s 66% drop marks its deepest bear market on record after adjusting for volatility",
-  "upbit fuels quick gains in two altcoins with its latest listings",
-  "solana: 3 key takeaways for long-term investors",
   "stock market today: dow, s&amp;p 500, nasdaq futures mixed ahead of busy week, bitcoin stabilizes",
   "bitcoin rebounds, but its exposed wallets pose a years-long overhang",
   "uk's smarter web company sells over a quarter of its bitcoin to repay coinbase loan",
@@ -1484,7 +1476,17 @@
   "‘bitcoin’s elliptic curve encryption is secure,’ says michael saylor. strategy just rose 3% after raising its preferred ",
   "bitcoin, xrp and ethereum eye 2.8m italian crypto investors as bitwise eyes january launch",
   "abstract gives users until noon et tuesday to bridge funds off",
-  "why is hyperliquid (hype) price flat while etf money returns?"
+  "why is hyperliquid (hype) price flat while etf money returns?",
+  "chainalysis: $30b in bitcoin leaves addresses vulnerable to quantum threats",
+  "applied digital, core scientific, hut 8's business model transition creating more value than market ascribes, keybanc sa",
+  "ex-lehman brothers trader keeps bitcoin out of his 'awesome portfolio'",
+  "iren has a $20.3 billion backlog. could its stock have more room to run?",
+  "hive becomes a russell 2000 company for the first time",
+  "terawulf is down 32% in a month despite its pivot from bitcoin mining to ai data centers. can wulf stock hit keybanc’s $",
+  "joe lubin says you'll soon be 'talking to your metamask' as ai becomes crypto's ui",
+  "bitmine’s tom lee says risk selloff is ‘largely behind us’ as it closes in on 5% eth goal",
+  "tom lee says crypto selloff ‘largely behind us’ but industry still in ‘war-time’ mode against ai-driven cyber, quantum t",
+  "bitcoin, xrp and ethereum eye 2.8m italian crypto investors as bitwise targets january launch"
  ],
  "quellen": [
   "Binance"

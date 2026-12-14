@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-14 16:42 UTC
+JARVIS-AGENTEN · 2026-12-14 18:22 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (16)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,464 · Stop 1,490 · Ziel 1,412 · jetzt 1,459 (+0.20 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 49.8 % · Stop zuerst 49.7 % · offen 0.5 % · Ø +0.39 R → Vorteil auf der Seite des Trades
+    Einstieg 1,464 · Stop 1,490 · Ziel 1,412 · jetzt 1,438 (+1.02 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 75.2 % · Stop zuerst 24.6 % · offen 0.2 % · Ø +1.15 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.405229 Stück, Einsatz 593.38 $, Gebühren ca. 1.19 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -92,36 +92,35 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        47,001  Trend abwärts  EMA200  -2.89 %  RSI 42.6  
+  BTC   1h        46,545  Trend abwärts  EMA200  -3.76 %  RSI 34.8  
   BTC   4h        47,001  Trend abwärts  EMA200 -17.56 %  RSI 43.8  
-  ETH   1h         1,459  Trend abwärts  EMA200  -1.20 %  RSI 44.2  
+  ETH   1h         1,438  Trend abwärts  EMA200  -2.60 %  RSI 33.8  
   ETH   4h         1,459  Trend abwärts  EMA200 -12.80 %  RSI 47.7  
-  SOL   1h         57.62  Trend abwärts  EMA200  -3.21 %  RSI 50.8  
+  SOL   1h         56.69  Trend abwärts  EMA200  -4.69 %  RSI 34.8  
   SOL   4h         57.62  Trend abwärts  EMA200 -16.84 %  RSI 45.9  
-  BNB   1h        447.51  Trend abwärts  EMA200  -2.11 %  RSI 48.7  
+  BNB   1h        442.71  Trend abwärts  EMA200  -3.10 %  RSI 37.7  
   BNB   4h        447.51  Trend abwärts  EMA200 -15.72 %  RSI 47.2  
-  XRP   1h        0.7741  Trend abwärts  EMA200  -2.70 %  RSI 36.3  
+  XRP   1h        0.7624  Trend abwärts  EMA200  -4.10 %  RSI 24.6  überverkauft (RSI < 30)
   XRP   4h        0.7741  Trend abwärts  EMA200 -14.95 %  RSI 42.6  
-  ADA   1h        0.1230  Trend abwärts  EMA200  -3.57 %  RSI 39.1  
+  ADA   1h        0.1207  Trend abwärts  EMA200  -5.28 %  RSI 27.3  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   ADA   4h        0.1230  Trend abwärts  EMA200 -15.47 %  RSI 40.8  
-  DOGE  1h        0.0474  Trend abwärts  EMA200  -2.92 %  RSI 40.0  
+  DOGE  1h        0.0467  Trend abwärts  EMA200  -4.21 %  RSI 29.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   DOGE  4h        0.0474  Trend abwärts  EMA200 -15.09 %  RSI 44.3  
-  AVAX  1h        5.7350  Trend abwärts  EMA200  -0.84 %  RSI 47.5  
+  AVAX  1h        5.6710  Trend abwärts  EMA200  -1.91 %  RSI 37.6  
   AVAX  4h        5.7350  Trend abwärts  EMA200 -12.57 %  RSI 49.2  
-  LINK  1h        7.1910  Trend abwärts  EMA200  -3.20 %  RSI 45.4  
+  LINK  1h        7.0640  Trend abwärts  EMA200  -4.82 %  RSI 33.6  
   LINK  4h        7.1910  Trend abwärts  EMA200 -16.40 %  RSI 46.0  
-  LTC   1h         39.96  Trend aufwärts EMA200  +4.68 %  RSI 54.4  
+  LTC   1h         39.70  Trend aufwärts EMA200  +3.92 %  RSI 49.8  
   LTC   4h         39.96  Trend abwärts  EMA200  -4.68 %  RSI 61.2  
 
-NEWS (11 neu)
-  BTC: How bitcoin finally broke its 9-week losing streak
-  BTC: Saylor's Strategy adds 500 bitcoin while buying back $2.3 billion of STRC
-  BTC: Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up
-  BTC: Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC
-  BTC: Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week
-  BTC: Before the bell: Bitcoin slips as the dollar flexes
-  BTC: Strive Adds Another 100 BTC to Its Growing Bitcoin Stash
-  BTC: ‘Bitcoin’s Elliptic Curve Encryption Is Secure,’ Says Michael Saylor. Strategy Just Rose 3% After Raising Its Preferred Buyback Cap to $5 Billion
-  ETH: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch
-  ETH: Abstract Gives Users Until Noon ET Tuesday to Bridge Funds Off
-  ETH: Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns?
+NEWS (10 neu)
+  BTC: Chainalysis: $30B in bitcoin leaves addresses vulnerable to quantum threats
+  BTC: Applied Digital, Core Scientific, Hut 8's Business Model Transition Creating More Value Than Market Ascribes, KeyBanc Says
+  BTC: Ex-Lehman Brothers trader keeps Bitcoin out of his 'awesome portfolio'
+  BTC: IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?
+  BTC: Hive becomes a Russell 2000 company for the first time
+  BTC: TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc’s $14 Target by 2028?
+  ETH: Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI
+  ETH: Bitmine’s Tom Lee Says Risk Selloff Is ‘Largely Behind Us’ as It Closes in on 5% ETH Goal
+  ETH: Tom Lee Says Crypto Selloff ‘Largely Behind Us’ But Industry Still In ‘War-Time’ Mode Against AI-Driven Cyber, Quantum Threats
+  ETH: Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Targets January Launch
