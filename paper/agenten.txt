@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-14 20:25 UTC
+JARVIS-AGENTEN · 2026-12-14 22:07 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (16)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,464 · Stop 1,490 · Ziel 1,412 · jetzt 1,447 (+0.65 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 64.1 % · Stop zuerst 35.5 % · offen 0.4 % · Ø +0.82 R → Vorteil auf der Seite des Trades
+    Einstieg 1,464 · Stop 1,490 · Ziel 1,412 · jetzt 1,425 (+1.52 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 88.5 % · Stop zuerst 11.3 % · offen 0.2 % · Ø +1.54 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.405229 Stück, Einsatz 593.38 $, Gebühren ca. 1.19 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -92,34 +92,32 @@ OFFENE TRADES (16)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        46,808  Trend abwärts  EMA200  -3.16 %  RSI 41.7  
+  BTC   1h        46,397  Trend abwärts  EMA200  -3.93 %  RSI 35.0  Bruch unter 20-Kerzen-Tief
   BTC   4h        46,808  Trend abwärts  EMA200 -17.74 %  RSI 42.2  
-  ETH   1h         1,447  Trend abwärts  EMA200  -1.90 %  RSI 40.9  
+  ETH   1h         1,425  Trend abwärts  EMA200  -3.37 %  RSI 31.6  Bruch unter 20-Kerzen-Tief
   ETH   4h         1,447  Trend abwärts  EMA200 -13.37 %  RSI 44.7  
-  SOL   1h         57.10  Trend abwärts  EMA200  -3.93 %  RSI 43.7  
+  SOL   1h         56.60  Trend abwärts  EMA200  -4.68 %  RSI 38.1  
   SOL   4h         57.10  Trend abwärts  EMA200 -17.44 %  RSI 42.7  
-  BNB   1h        444.25  Trend abwärts  EMA200  -2.71 %  RSI 42.4  
+  BNB   1h        440.45  Trend abwärts  EMA200  -3.48 %  RSI 35.9  
   BNB   4h        444.25  Trend abwärts  EMA200 -16.19 %  RSI 43.1  
-  XRP   1h        0.7679  Trend abwärts  EMA200  -3.34 %  RSI 35.6  
+  XRP   1h        0.7601  Trend abwärts  EMA200  -4.24 %  RSI 28.7  überverkauft (RSI < 30)
   XRP   4h        0.7679  Trend abwärts  EMA200 -15.50 %  RSI 39.2  
-  ADA   1h        0.1205  Trend abwärts  EMA200  -5.34 %  RSI 26.5  überverkauft (RSI < 30)
+  ADA   1h        0.1193  Trend abwärts  EMA200  -6.17 %  RSI 22.1  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   ADA   4h        0.1205  Trend abwärts  EMA200 -17.03 %  RSI 34.1  Bruch unter 20-Kerzen-Tief
-  DOGE  1h        0.0470  Trend abwärts  EMA200  -3.49 %  RSI 38.4  
+  DOGE  1h        0.0465  Trend abwärts  EMA200  -4.43 %  RSI 31.6  
   DOGE  4h        0.0470  Trend abwärts  EMA200 -15.60 %  RSI 41.6  
-  AVAX  1h        5.6700  Trend abwärts  EMA200  -1.89 %  RSI 39.1  
+  AVAX  1h        5.6220  Trend abwärts  EMA200  -2.67 %  RSI 33.6  
   AVAX  4h        5.6700  Trend abwärts  EMA200 -13.45 %  RSI 44.7  
-  LINK  1h        7.1200  Trend abwärts  EMA200  -3.99 %  RSI 41.2  
+  LINK  1h        7.0150  Trend abwärts  EMA200  -5.30 %  RSI 33.0  
   LINK  4h        7.1200  Trend abwärts  EMA200 -17.07 %  RSI 42.4  
-  LTC   1h         40.55  Trend aufwärts EMA200  +6.02 %  RSI 61.1  
+  LTC   1h         40.30  Trend aufwärts EMA200  +5.26 %  RSI 56.1  
   LTC   4h         40.55  Trend abwärts  EMA200  -3.24 %  RSI 64.8  
 
-NEWS (9 neu)
-  BTC: Cathie Wood sounds alarm over Bitcoin’s unequal access
-  BTC: Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak
-  BTC: “Fire, Ready, Aim”: Bitmine Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?
-  BTC: Outgoing senator has a blunt farewell message
-  BTC: BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End
-  BTC: Sector Update: Financial Stocks Softer Monday Afternoon
-  BTC: Galaxy Digital Dropped 38% in a Month. Its CEO Is Buying More, Saying the Market Is “Significantly Undervaluing” It
-  BTC: Trump Media Holders OK Nuclear Fusion Merger Worth Far Less Than Promised
-  DOGE: BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play
+NEWS (7 neu)
+  BTC: Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture
+  BTC: Here's what buying $1,000 of Bitcoin can cost you, and why you never see the fee
+  BTC: Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE
+  BTC: Sector Update: Financial Stocks Fall Monday
+  BTC: Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target
+  ETH: Hackers breach Etherscan servers using Microsoft flaws
+  LINK: Will the banks break first? Sergey Nazarov on race to post-quantum
