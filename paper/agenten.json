@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 12:34 UTC",
+ "erstellt": "2026-12-15 14:54 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -631,10 +631,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45349.48,
+   "preis": 45808.68,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.26,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": -4.22,
+   "rsi": 51.2,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1387.07,
+   "preis": 1398.36,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.12,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -667,10 +667,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.7,
+   "preis": 56.3,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.37,
-   "rsi": 44.0,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -685,10 +685,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 429.45,
+   "preis": 437.06,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.14,
-   "rsi": 41.6,
+   "abstand_ema200_prozent": -3.39,
+   "rsi": 53.8,
    "signale": []
   },
   {
@@ -703,10 +703,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7493,
+   "preis": 0.7566,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.81,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": -3.81,
+   "rsi": 52.4,
    "signale": []
   },
   {
@@ -721,10 +721,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1198,
+   "preis": 0.1225,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.9,
-   "rsi": 48.8,
+   "abstand_ema200_prozent": -2.7,
+   "rsi": 64.1,
    "signale": []
   },
   {
@@ -739,10 +739,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04499,
+   "preis": 0.04573,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.68,
-   "rsi": 34.5,
+   "abstand_ema200_prozent": -5.05,
+   "rsi": 47.9,
    "signale": []
   },
   {
@@ -757,10 +757,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.512,
+   "preis": 5.588,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.0,
-   "rsi": 39.4,
+   "abstand_ema200_prozent": -2.62,
+   "rsi": 50.9,
    "signale": []
   },
   {
@@ -775,10 +775,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.909,
+   "preis": 6.992,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.81,
-   "rsi": 44.5,
+   "abstand_ema200_prozent": -4.59,
+   "rsi": 52.3,
    "signale": []
   },
   {
@@ -793,10 +793,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.57,
+   "preis": 39.71,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.42,
-   "rsi": 36.1,
+   "abstand_ema200_prozent": 3.32,
+   "rsi": 54.2,
    "signale": []
   },
   {
@@ -812,57 +812,81 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data",
-   "link": "https://finance.yahoo.com/economy/articles/wall-street-futures-rise-pre-121216532.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 12:12:16 +0000"
+   "titel": "Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:43:23 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Signature Bank’s Co-Founder Says AI Is an Existential Threat to Big Banks",
-   "link": "https://thewolfden.substack.com/p/signature-banks-co-founder-says-ai?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 12:02:43 +0000"
+   "titel": "Circle Sets March 31, 2027 Target for Post-Quantum Keys Behind USDC Minting and Custody",
+   "link": "https://unchainedcrypto.com/circle-sets-march-31-2027-target-for-post-quantum-keys-behind-usdc-minting-and-custody/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:30:40 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Faces Major Reality Check After Brutal 65% Plunge",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-major-reality-check-115000377.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 11:50:00 +0000"
+   "titel": "Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’",
+   "link": "https://www.cryptoprowl.com/releases/strategys-michael-saylor-says-bitcoin-is-on-sale-8396?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:24:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?",
-   "link": "https://www.fool.com/investing/2026/12/15/is-zcash-zec-the-best-cryptocurrency-to-buy-before-2027/?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 11:20:02 +0000"
+   "titel": "US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First",
+   "link": "https://beincrypto.com/us-ppi-november-bitcoin-gold/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 13:43:53 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-   "link": "https://www.cnn.com/2026/12/15/investing/bitcoin-price-falling-explained?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 11:00:21 +0000"
+   "titel": "5 Things Investors Need to Know About Tuesday’s Markets",
+   "link": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 13:37:13 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
-   "link": "https://www.fool.com/investing/2026/12/15/buy-bitcoin-after-a-fed-rate-hike-history-says-look-beyond-the-fed/?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 10:50:02 +0000"
+   "titel": "Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-says-100-crypto-131500095.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 13:15:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 10:40:27 +0000"
+   "titel": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
+   "link": "https://www.fool.com/investing/2026/12/15/contrarian-case-for-bitcoin-regardless-of-fed-rate-hikes/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 13:04:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
+   "link": "https://www.fool.com/investing/2026/12/15/microsoft-just-warned-that-ai-could-break-encryption-before-quantum-computers-will-new-ai-safety-rules-really-save-crypto/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 12:45:02 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know.",
-   "link": "https://www.fool.com/investing/2026/12/15/cathie-wood-of-ark-invest-is-buying-anthropic-and-selling-crypto-etfs-heres-what-crypto-investors-need-to-know/?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 11:11:02 +0000"
+   "titel": "Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...'",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/anthony-scaramucci-says-bitcoin-ethereum-123006596.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 12:30:06 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 11:08:55 +0000"
+   "titel": "Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound",
+   "link": "https://finance.yahoo.com/m/cb9d0d5c-c7da-39e8-ae35-2055b608b6ac/why-bitcoin-and-crypto-stocks.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 11:43:00 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "TYTL Announces Quantum-Resilient Real Estate Tokenization Infrastructure and Upgrade to Solana Token-2022",
+   "link": "https://finance.yahoo.com/real-estate/articles/tytl-announces-quantum-resilient-real-140000420.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "AEVEX Announces Defense-Backed Manufacturing Initiative with Mississippi State University",
+   "link": "https://finance.yahoo.com/technology/articles/aevex-announces-defense-backed-manufacturing-140000234.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Ripple’s David Schwartz Pushes Back After $15 XRP Bull Tells Investors to Quit Their Jobs",
+   "link": "https://www.ccn.com/news/crypto/ripples-david-schwartz-15-xrp-bull-investors-quit-jobs/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 14:32:16 +0000"
   }
  ],
  "alarme": [],
@@ -876,19 +900,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BNBUSDT|4h|1796644800000|Stop"
  ],
  "news_gesehen": [
-  "‘rich dad poor dad’ author shares his lessons from crypto crash",
-  "binance moves $15 billion in bitcoin to new wallets amid ai, quantum security fears",
-  "why bitcoin's quantum panic could be a historic buying opportunity",
-  "bitcoin's quantum panic could be a historic buying opportunity: fundstrat",
-  "trump media reportedly had to cover a $25 million bitcoin margin call. the stock is sinking 12% and has lost 74% this ye",
-  "kraken takes another step closer to becoming a trust bank",
-  "binance shifts bitcoin after ai security warnings",
-  "could ripple challenge swift without banks needing to hold xrp?",
-  "robostrategy investment principal says solana opens his robotics fund to global investors",
-  "what would xrp be worth today at its previous peak market cap?",
-  "empery digital sells all its bitcoin to fund ai data center push",
-  "how major us stock indexes fared monday 12/7/2026",
-  "sector update: financial stocks retreat late afternoon",
   "quantum fears sent btc to two-year low; why zcash is ‘best performing’ in 2026",
   "3 reasons bitcoin’s rise doesn’t mean the crypto pain is over",
   "binance chief calls the bitcoin quantum panic nothing but unfounded rumors",
@@ -1475,7 +1486,20 @@
   "buy bitcoin after a fed rate hike? history says look beyond the fed.",
   "bitcoin dips to $44k as strong dollar and central bank week weigh on crypto",
   "cathie wood of ark invest is buying anthropic and selling crypto etfs. here's what crypto investors need to know.",
-  "bitmine immersion technologies (bmnr) ties ethereum push to institutional tokenization tools"
+  "bitmine immersion technologies (bmnr) ties ethereum push to institutional tokenization tools",
+  "stock market today: dow wavers after surprise inflation data; oracle, tesla rally (live coverage)",
+  "circle sets march 31, 2027 target for post-quantum keys behind usdc minting and custody",
+  "strategy’s michael saylor says ‘bitcoin is on sale’",
+  "us ppi cools to 5.7% on biggest goods drop since june, bitcoin and gold react first",
+  "5 things investors need to know about tuesday’s markets",
+  "robert kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. here’s what he’s betting on instead",
+  "the contrarian case for investing in bitcoin, regardless of further fed rate hikes",
+  "microsoft just warned that ai could break encryption before quantum computers. will new ai safety rules really save cryp",
+  "anthony scaramucci says bitcoin, ethereum could become safer than 'legacy' banking after quantum transition: 'greatest c",
+  "why bitcoin and crypto stocks are missing out on the tech rebound",
+  "tytl announces quantum-resilient real estate tokenization infrastructure and upgrade to solana token-2022",
+  "aevex announces defense-backed manufacturing initiative with mississippi state university",
+  "ripple’s david schwartz pushes back after $15 xrp bull tells investors to quit their jobs"
  ],
  "quellen": [
   "Binance"

@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-15 12:34 UTC
+JARVIS-AGENTEN · 2026-12-15 14:54 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -92,34 +92,38 @@ OFFENE TRADES (16)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        45,349  Trend abwärts  EMA200  -5.26 %  RSI 45.4  
+  BTC   1h        45,809  Trend abwärts  EMA200  -4.22 %  RSI 51.2  
   BTC   4h        45,349  Trend abwärts  EMA200 -19.63 %  RSI 38.5  
-  ETH   1h         1,387  Trend abwärts  EMA200  -5.12 %  RSI 40.4  
+  ETH   1h         1,398  Trend abwärts  EMA200  -4.27 %  RSI 46.7  
   ETH   4h         1,387  Trend abwärts  EMA200 -16.37 %  RSI 36.6  
-  SOL   1h         55.70  Trend abwärts  EMA200  -5.37 %  RSI 44.0  
+  SOL   1h         56.30  Trend abwärts  EMA200  -4.27 %  RSI 52.3  
   SOL   4h         55.70  Trend abwärts  EMA200 -18.78 %  RSI 37.8  
-  BNB   1h        429.45  Trend abwärts  EMA200  -5.14 %  RSI 41.6  
+  BNB   1h        437.06  Trend abwärts  EMA200  -3.39 %  RSI 53.8  
   BNB   4h        429.45  Trend abwärts  EMA200 -18.34 %  RSI 36.2  
-  XRP   1h        0.7493  Trend abwärts  EMA200  -4.81 %  RSI 43.9  
+  XRP   1h        0.7566  Trend abwärts  EMA200  -3.81 %  RSI 52.4  
   XRP   4h        0.7493  Trend abwärts  EMA200 -16.86 %  RSI 36.7  
-  ADA   1h        0.1198  Trend abwärts  EMA200  -4.90 %  RSI 48.8  
+  ADA   1h        0.1225  Trend abwärts  EMA200  -2.70 %  RSI 64.1  
   ADA   4h        0.1198  Trend abwärts  EMA200 -16.83 %  RSI 38.6  
-  DOGE  1h        0.0450  Trend abwärts  EMA200  -6.68 %  RSI 34.5  
+  DOGE  1h        0.0457  Trend abwärts  EMA200  -5.05 %  RSI 47.9  
   DOGE  4h        0.0450  Trend abwärts  EMA200 -18.58 %  RSI 33.0  
-  AVAX  1h        5.5120  Trend abwärts  EMA200  -4.00 %  RSI 39.4  
+  AVAX  1h        5.5880  Trend abwärts  EMA200  -2.62 %  RSI 50.9  
   AVAX  4h        5.5120  Trend abwärts  EMA200 -15.32 %  RSI 37.5  
-  LINK  1h        6.9090  Trend abwärts  EMA200  -5.81 %  RSI 44.5  
+  LINK  1h        6.9920  Trend abwärts  EMA200  -4.59 %  RSI 52.3  
   LINK  4h        6.9090  Trend abwärts  EMA200 -18.86 %  RSI 37.7  
-  LTC   1h         38.57  Trend aufwärts EMA200  +0.42 %  RSI 36.1  
+  LTC   1h         39.71  Trend aufwärts EMA200  +3.32 %  RSI 54.2  
   LTC   4h         38.57  Trend abwärts  EMA200  -7.65 %  RSI 47.3  
 
-NEWS (9 neu)
-  BTC: Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data
-  BTC: Signature Bank’s Co-Founder Says AI Is an Existential Threat to Big Banks
-  BTC: Bitcoin Faces Major Reality Check After Brutal 65% Plunge
-  BTC: Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?
-  BTC: Breaking bitcoin: Why the original cryptocurrency lost half its value in a year
-  BTC: Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.
-  BTC: Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
-  ETH: Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know.
-  ETH: Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools
+NEWS (13 neu)
+  BTC: Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)
+  BTC: Circle Sets March 31, 2027 Target for Post-Quantum Keys Behind USDC Minting and Custody
+  BTC: Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’
+  BTC: US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First
+  BTC: 5 Things Investors Need to Know About Tuesday’s Markets
+  BTC: Robert Kiyosaki says he’s ‘100% out of crypto’ with a ‘massive crash’ to come. Here’s what he’s betting on instead
+  BTC: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes
+  BTC: Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?
+  ETH: Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...'
+  ETH: Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound
+  SOL: TYTL Announces Quantum-Resilient Real Estate Tokenization Infrastructure and Upgrade to Solana Token-2022
+  SOL: AEVEX Announces Defense-Backed Manufacturing Initiative with Mississippi State University
+  XRP: Ripple’s David Schwartz Pushes Back After $15 XRP Bull Tells Investors to Quit Their Jobs
