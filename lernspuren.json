@@ -1,42 +1,6 @@
 {
- "getestet": "2026-12-14",
+ "getestet": "2026-12-15",
  "spuren": [
-  {
-   "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
-   "intervall": "4h",
-   "variante": {
-    "familie": "Momentum",
-    "p": {
-     "n": 12,
-     "schwelle": 8
-    },
-    "atr_mult": 2.5,
-    "ziel_r": 2.0,
-    "trend_ema": null,
-    "richtung": "beide"
-   },
-   "training": {
-    "n": 597,
-    "quote": 40,
-    "summe": 100.7,
-    "pro_trade": 0.169,
-    "guete": 2.8205250061490164
-   },
-   "pruefung_a": {
-    "n": 244,
-    "quote": 39,
-    "summe": 32.5,
-    "pro_trade": 0.133,
-    "guete": 1.437464323728217
-   },
-   "pruefung_b": {
-    "n": 141,
-    "quote": 39,
-    "summe": 19.0,
-    "pro_trade": 0.135,
-    "guete": 1.0928227948337148
-   }
-  },
   {
    "id": "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200",
    "intervall": "4h",
@@ -56,14 +20,14 @@
     "quote": 40,
     "summe": 100.6,
     "pro_trade": 0.17,
-    "guete": 2.8135149629587137
+    "guete": 2.813613790908128
    },
    "pruefung_a": {
-    "n": 231,
+    "n": 230,
     "quote": 36,
-    "summe": 5.0,
-    "pro_trade": 0.022,
-    "guete": 0.22998286872303084
+    "summe": 6.0,
+    "pro_trade": 0.026,
+    "guete": 0.27769111014972175
    },
    "pruefung_b": {
     "n": 173,
@@ -71,6 +35,42 @@
     "summe": 43.8,
     "pro_trade": 0.253,
     "guete": 2.234122514518041
+   }
+  },
+  {
+   "id": "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R",
+   "intervall": "4h",
+   "variante": {
+    "familie": "Momentum",
+    "p": {
+     "n": 12,
+     "schwelle": 8
+    },
+    "atr_mult": 2.5,
+    "ziel_r": 2.0,
+    "trend_ema": null,
+    "richtung": "beide"
+   },
+   "training": {
+    "n": 598,
+    "quote": 40,
+    "summe": 99.7,
+    "pro_trade": 0.167,
+    "guete": 2.7892756577512676
+   },
+   "pruefung_a": {
+    "n": 245,
+    "quote": 39,
+    "summe": 31.5,
+    "pro_trade": 0.128,
+    "guete": 1.3911760466825722
+   },
+   "pruefung_b": {
+    "n": 141,
+    "quote": 39,
+    "summe": 19.0,
+    "pro_trade": 0.135,
+    "guete": 1.0941920417346407
    }
   }
  ]
