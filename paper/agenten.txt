@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-15 09:03 UTC
+JARVIS-AGENTEN · 2026-12-15 10:50 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -92,28 +92,34 @@ OFFENE TRADES (16)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        44,577  Trend abwärts  EMA200  -7.03 %  RSI 34.2  
+  BTC   1h        44,931  Trend abwärts  EMA200  -6.23 %  RSI 39.7  
   BTC   4h        44,134  Trend abwärts  EMA200 -21.93 %  RSI 26.4  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  ETH   1h         1,369  Trend abwärts  EMA200  -6.53 %  RSI 29.2  überverkauft (RSI < 30)
+  ETH   1h         1,374  Trend abwärts  EMA200  -6.09 %  RSI 32.8  
   ETH   4h         1,365  Trend abwärts  EMA200 -17.85 %  RSI 29.8  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  SOL   1h         55.48  Trend abwärts  EMA200  -5.90 %  RSI 40.5  
+  SOL   1h         55.56  Trend abwärts  EMA200  -5.71 %  RSI 41.7  
   SOL   4h         55.12  Trend abwärts  EMA200 -19.78 %  RSI 32.7  
-  BNB   1h        423.55  Trend abwärts  EMA200  -6.60 %  RSI 29.8  überverkauft (RSI < 30)
+  BNB   1h        425.70  Trend abwärts  EMA200  -6.07 %  RSI 34.3  
   BNB   4h        420.77  Trend abwärts  EMA200 -20.15 %  RSI 24.8  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  XRP   1h        0.7385  Trend abwärts  EMA200  -6.33 %  RSI 27.8  überverkauft (RSI < 30)
+  XRP   1h        0.7425  Trend abwärts  EMA200  -5.77 %  RSI 34.4  
   XRP   4h        0.7365  Trend abwärts  EMA200 -18.45 %  RSI 27.0  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  ADA   1h        0.1185  Trend abwärts  EMA200  -6.07 %  RSI 38.4  
+  ADA   1h        0.1198  Trend abwärts  EMA200  -4.99 %  RSI 48.8  
   ADA   4h        0.1176  Trend abwärts  EMA200 -18.49 %  RSI 29.1  überverkauft (RSI < 30)
-  DOGE  1h        0.0446  Trend abwärts  EMA200  -7.67 %  RSI 26.4  überverkauft (RSI < 30)
+  DOGE  1h        0.0447  Trend abwärts  EMA200  -7.31 %  RSI 29.4  überverkauft (RSI < 30)
   DOGE  4h        0.0444  Trend abwärts  EMA200 -19.76 %  RSI 27.3  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  AVAX  1h        5.4650  Trend abwärts  EMA200  -4.93 %  RSI 29.7  überverkauft (RSI < 30)
+  AVAX  1h        5.5130  Trend abwärts  EMA200  -4.05 %  RSI 38.8  
   AVAX  4h        5.4720  Trend abwärts  EMA200 -16.09 %  RSI 33.9  Bruch unter 20-Kerzen-Tief
-  LINK  1h        6.8360  Trend abwärts  EMA200  -6.97 %  RSI 36.6  
+  LINK  1h        6.8580  Trend abwärts  EMA200  -6.61 %  RSI 39.1  
   LINK  4h        6.8000  Trend abwärts  EMA200 -20.30 %  RSI 30.4  
-  LTC   1h         38.72  Trend aufwärts EMA200  +0.83 %  RSI 35.3  Bruch unter 20-Kerzen-Tief
+  LTC   1h         38.59  Trend aufwärts EMA200  +0.49 %  RSI 33.8  
   LTC   4h         38.87  Trend abwärts  EMA200  -7.01 %  RSI 49.6  
 
-NEWS (3 neu)
-  BTC: Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year
-  BTC: Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K
-  BTC: Bitcoin backers get burnt as AI crushes crypto
+NEWS (9 neu)
+  BTC: Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure
+  BTC: US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&amp;P, Nasdaq, Wall Street
+  BTC: Stock market today: Dow, S&amp;P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops
+  BTC: Why Is Litecoin Holding Up Better Than Bitcoin in December?
+  BTC: Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets
+  BTC: Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds
+  BTC: Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.
+  BTC: Quantum-resistant token crashes despite analyst's 370% upside call
+  XRP: Ripple Joins G20 Stablecoin Debate as Questions Mount Over XRP’s Future

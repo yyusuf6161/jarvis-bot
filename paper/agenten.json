@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 09:03 UTC",
+ "erstellt": "2026-12-15 10:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -631,10 +631,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44577.49,
+   "preis": 44931.47,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.03,
-   "rsi": 34.2,
+   "abstand_ema200_prozent": -6.23,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -652,13 +652,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1368.74,
+   "preis": 1374.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.53,
-   "rsi": 29.2,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.09,
+   "rsi": 32.8,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -675,10 +673,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.48,
+   "preis": 55.56,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.9,
-   "rsi": 40.5,
+   "abstand_ema200_prozent": -5.71,
+   "rsi": 41.7,
    "signale": []
   },
   {
@@ -693,13 +691,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 423.55,
+   "preis": 425.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.6,
-   "rsi": 29.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.07,
+   "rsi": 34.3,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -716,13 +712,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7385,
+   "preis": 0.7425,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.33,
-   "rsi": 27.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.77,
+   "rsi": 34.4,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -739,10 +733,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1185,
+   "preis": 0.1198,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.07,
-   "rsi": 38.4,
+   "abstand_ema200_prozent": -4.99,
+   "rsi": 48.8,
    "signale": []
   },
   {
@@ -759,10 +753,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04461,
+   "preis": 0.04475,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.67,
-   "rsi": 26.4,
+   "abstand_ema200_prozent": -7.31,
+   "rsi": 29.4,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -782,13 +776,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.465,
+   "preis": 5.513,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.93,
-   "rsi": 29.7,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -4.05,
+   "rsi": 38.8,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -804,10 +796,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.836,
+   "preis": 6.858,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.97,
-   "rsi": 36.6,
+   "abstand_ema200_prozent": -6.61,
+   "rsi": 39.1,
    "signale": []
   },
   {
@@ -822,13 +814,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.72,
+   "preis": 38.59,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.83,
-   "rsi": 35.3,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": 0.49,
+   "rsi": 33.8,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -843,28 +833,60 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-warns-bitcoin-could-fall-30k-losing-year/cN5UvurRaGo?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 08:31:09 +0000"
+   "titel": "Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 05:06:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/zcash-slides-to-4-month-low-but-arthur-hayes-sees-377-upside-bitcoin-hits-70-k/cN5UuOJRaGV?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 07:34:05 +0000"
+   "titel": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&amp;P, Nasdaq, Wall Street",
+   "link": "https://investorshub.advfn.com/market-news/article/41836/us-stock-futures-rise-after-oracle-earnings-beat-as-investors-await-inflation-data-and-bitcoin-falls-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 10:02:15 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin backers get burnt as AI crushes crypto",
-   "link": "https://uk.finance.yahoo.com/news/bitcoin-backers-burnt-ai-crushes-070000232.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 07:00:00 +0000"
+   "titel": "Stock market today: Dow, S&amp;P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:30:33 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Why Is Litecoin Holding Up Better Than Bitcoin in December?",
+   "link": "https://beincrypto.com/litecoin-sharks-etf-futures-rally/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:57:25 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:32:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-lands-at-bottom-of-3-month-asset-rankings-as-bonds-rally-fidelity-s-timmer-sees-liquidity-headwinds/cN5UxW9RaGr?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:29:37 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
+   "link": "https://www.fool.com/investing/2026/12/15/googles-quantum-ai-researchers-just-outlined-a-new-attack-scenario-for-bitcoin-heres-what-theyre-not-telling-you/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:20:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Quantum-resistant token crashes despite analyst's 370% upside call",
+   "link": "https://www.thestreet.com/crypto/markets/quantum-resistant-token-crashes-despite-analysts-370-upside-call-?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:08:03 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Ripple Joins G20 Stablecoin Debate as Questions Mount Over XRP’s Future",
+   "link": "https://www.ccn.com/news/crypto/ripple-joins-g20-stablecoin-debate-as-questions-mount-over-xrps-future/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 09:47:16 +0000"
   }
  ],
- "alarme": [
-  "⚠️ DOGE KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 0.0444 $, Stop 0.0441 $",
-  "⚠️ ETH KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 1,365 $, Stop 1,332 $",
-  "⚠️ BNB KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 420.77 $, Stop 414.03 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
@@ -875,15 +897,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BNBUSDT|4h|1796644800000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin and banks face ai encryption threat: which assets are most at risk?",
-  "bank of america secures xrp ledger patent: is a blockchain push ahead?",
-  "156-year-old bank warns quantum isn't bitcoin's only threat",
-  "sector update: financial stocks decline monday afternoon",
-  "trump media hit with margin call on bitcoin-backed loan",
-  "bitfufu boosts bitcoin holdings 24% after pausing sales on lower prices",
-  "how cz handled bitcoin's 37% crash as willy woo and kiyosaki ran for the exits",
-  "terawulf sinks 6% as ai selloff deepens and neocloud spending forecast is cut 40%",
-  "nestle probes possible cybersecurity incident amid ransom demand",
   "tesla stock crashes as spacex merger talks end—what happens to their $1.4 billion in bitcoin?",
   "nearly $42 million exits tornado cash as ethereum foundation calls its bn254 cryptography ‘insecure’",
   "major ether treasury slips 2 places on the roundtable 100",
@@ -1474,7 +1487,16 @@
   "bitcoin sinks to $44k as ai, rate jitters batter crypto appetite",
   "peter schiff warns bitcoin could fall another 35% toward $30k — says 2027 may bring third straight losing year",
   "zcash slides to 4-month low, but arthur hayes sees 377% upside if bitcoin hits $70k",
-  "bitcoin backers get burnt as ai crushes crypto"
+  "bitcoin backers get burnt as ai crushes crypto",
+  "bitcoin falls below $45,000 as macro headwinds add to pressure",
+  "us stock futures rise after oracle earnings beat as investors await inflation data and bitcoin falls: dow jones, s&amp;p",
+  "stock market today: dow, s&amp;p 500, nasdaq futures gain as oracle stock rises, bitcoin drops",
+  "why is litecoin holding up better than bitcoin in december?",
+  "oracle cloud sales jump; ppi ahead; bitcoin drops - what’s moving markets",
+  "bitcoin lands at bottom of 3-month asset rankings as bonds rally — fidelity’s timmer sees liquidity headwinds",
+  "google's quantum ai researchers just outlined a new attack scenario for bitcoin. here's what they're not telling you.",
+  "quantum-resistant token crashes despite analyst's 370% upside call",
+  "ripple joins g20 stablecoin debate as questions mount over xrp’s future"
  ],
  "quellen": [
   "Binance"
