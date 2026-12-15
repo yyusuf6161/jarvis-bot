@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-15 04:39 UTC
+JARVIS-AGENTEN · 2026-12-15 06:40 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -77,30 +77,29 @@ OFFENE TRADES (13)
     Budget: 3.184043 Stück, Einsatz 111.79 $, Gebühren ca. 0.22 $
 
 SCREENER
-  BTC   1h        45,191  Trend abwärts  EMA200  -6.11 %  RSI 27.4  überverkauft (RSI < 30)
+  BTC   1h        44,458  Trend abwärts  EMA200  -7.50 %  RSI 21.7  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BTC   4h        45,191  Trend abwärts  EMA200 -20.29 %  RSI 31.4  
-  ETH   1h         1,381  Trend abwärts  EMA200  -6.00 %  RSI 26.5  überverkauft (RSI < 30)
+  ETH   1h         1,375  Trend abwärts  EMA200  -6.29 %  RSI 25.0  überverkauft (RSI < 30)
   ETH   4h         1,381  Trend abwärts  EMA200 -17.11 %  RSI 32.1  
-  SOL   1h         55.29  Trend abwärts  EMA200  -6.53 %  RSI 31.5  
+  SOL   1h         55.09  Trend abwärts  EMA200  -6.75 %  RSI 31.6  
   SOL   4h         55.29  Trend abwärts  EMA200 -19.78 %  RSI 33.5  
-  BNB   1h        433.70  Trend abwärts  EMA200  -4.69 %  RSI 31.9  
+  BNB   1h        425.36  Trend abwärts  EMA200  -6.41 %  RSI 22.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BNB   4h        433.70  Trend abwärts  EMA200 -17.90 %  RSI 33.0  
-  XRP   1h        0.7425  Trend abwärts  EMA200  -6.13 %  RSI 24.3  überverkauft (RSI < 30)
+  XRP   1h        0.7379  Trend abwärts  EMA200  -6.60 %  RSI 21.8  überverkauft (RSI < 30)
   XRP   4h        0.7425  Trend abwärts  EMA200 -18.03 %  RSI 28.9  überverkauft (RSI < 30)
-  ADA   1h        0.1180  Trend abwärts  EMA200  -6.79 %  RSI 25.2  überverkauft (RSI < 30)
+  ADA   1h        0.1175  Trend abwärts  EMA200  -7.05 %  RSI 23.9  überverkauft (RSI < 30)
   ADA   4h        0.1180  Trend abwärts  EMA200 -18.48 %  RSI 29.8  überverkauft (RSI < 30)
-  DOGE  1h        0.0456  Trend abwärts  EMA200  -6.00 %  RSI 29.1  überverkauft (RSI < 30)
+  DOGE  1h        0.0449  Trend abwärts  EMA200  -7.33 %  RSI 23.2  überverkauft (RSI < 30)
   DOGE  4h        0.0456  Trend abwärts  EMA200 -17.91 %  RSI 32.7  
-  AVAX  1h        5.5210  Trend abwärts  EMA200  -4.18 %  RSI 32.1  
+  AVAX  1h        5.4930  Trend abwärts  EMA200  -4.58 %  RSI 29.7  überverkauft (RSI < 30)
   AVAX  4h        5.5210  Trend abwärts  EMA200 -15.55 %  RSI 36.2  
-  LINK  1h        6.8660  Trend abwärts  EMA200  -6.91 %  RSI 32.3  
+  LINK  1h        6.8210  Trend abwärts  EMA200  -7.39 %  RSI 29.7  überverkauft (RSI < 30)
   LINK  4h        6.8660  Trend abwärts  EMA200 -19.79 %  RSI 32.6  
-  LTC   1h         39.53  Trend aufwärts EMA200  +3.03 %  RSI 45.8  
+  LTC   1h         39.24  Trend aufwärts EMA200  +2.22 %  RSI 41.8  
   LTC   4h         39.53  Trend abwärts  EMA200  -5.58 %  RSI 55.1  
 
-NEWS (5 neu)
-  BTC: Bitcoin’s performance during past rate-hike cycles analysed
-  BTC: Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite
-  BTC: Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right.
-  BTC: Upbit Finally Lists BNB, Yet 2 Smaller Altcoins Take the Gains
-  BTC: Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership
+NEWS (4 neu)
+  BTC: Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally
+  BTC: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data
+  BTC: Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone
+  BTC: Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite

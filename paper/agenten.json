@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 04:39 UTC",
+ "erstellt": "2026-12-15 06:40 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -517,11 +517,12 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45191.16,
+   "preis": 44458.47,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.11,
-   "rsi": 27.4,
+   "abstand_ema200_prozent": -7.5,
+   "rsi": 21.7,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -537,10 +538,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1381.12,
+   "preis": 1375.08,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.0,
-   "rsi": 26.5,
+   "abstand_ema200_prozent": -6.29,
+   "rsi": 25.0,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -557,10 +558,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.29,
+   "preis": 55.09,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.53,
-   "rsi": 31.5,
+   "abstand_ema200_prozent": -6.75,
+   "rsi": 31.6,
    "signale": []
   },
   {
@@ -575,11 +576,14 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 433.7,
+   "preis": 425.36,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.69,
-   "rsi": 31.9,
-   "signale": []
+   "abstand_ema200_prozent": -6.41,
+   "rsi": 22.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "BNB",
@@ -593,10 +597,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7425,
+   "preis": 0.7379,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.13,
-   "rsi": 24.3,
+   "abstand_ema200_prozent": -6.6,
+   "rsi": 21.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -615,10 +619,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.118,
+   "preis": 0.1175,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.79,
-   "rsi": 25.2,
+   "abstand_ema200_prozent": -7.05,
+   "rsi": 23.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -637,10 +641,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04559,
+   "preis": 0.04488,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.0,
-   "rsi": 29.1,
+   "abstand_ema200_prozent": -7.33,
+   "rsi": 23.2,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -657,11 +661,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.521,
+   "preis": 5.493,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.18,
-   "rsi": 32.1,
-   "signale": []
+   "abstand_ema200_prozent": -4.58,
+   "rsi": 29.7,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "AVAX",
@@ -675,11 +681,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.866,
+   "preis": 6.821,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.91,
-   "rsi": 32.3,
-   "signale": []
+   "abstand_ema200_prozent": -7.39,
+   "rsi": 29.7,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -693,10 +701,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.53,
+   "preis": 39.24,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.03,
-   "rsi": 45.8,
+   "abstand_ema200_prozent": 2.22,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -712,38 +720,30 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin’s performance during past rate-hike cycles analysed",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-performance-during-past-rate-041225212.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 04:12:25 +0000"
+   "titel": "Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64149242/bitcoin-at-90000-crypto-punters-weigh-chances-of-a-pre-2027-rally?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 06:20:48 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite",
+   "titel": "Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data",
+   "link": "https://beincrypto.com/bitcoin-below-45000-crypto-liquidations/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 05:10:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-price-strategy-mstr-stop-loss-selling-glassnode/cN5UpdLRaGf?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 04:58:26 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite",
    "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-sinks-45-5k-ai-033540698.html?.tsrc=rss",
    "datum": "Tue, 15 Dec 2026 03:35:40 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right.",
-   "link": "https://www.fool.com/investing/2026/12/14/billionaire-mark-cuban-says-crypto-has-failed-to-deliver-on-its-original-promise-here-s-why-he-s-right/?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 03:20:02 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Upbit Finally Lists BNB, Yet 2 Smaller Altcoins Take the Gains",
-   "link": "https://beincrypto.com/upbit-bnb-listing-bank-zest/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 03:10:18 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership",
-   "link": "https://beincrypto.com/freezing-satoshi-coins-bitcoin-ownership/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 03:06:00 +0000"
   }
  ],
- "alarme": [
-  "⚠️ XRP KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 0.7425 $, Stop 0.7276 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
@@ -751,10 +751,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|XRPUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "strive climbs to no. 2 among public bitcoin treasury companies after $30 million buy",
-  "musk reassures bitcoin holders as tesla and spacex end merger talks",
-  "'fire, ready, aim': tom lee buys the ethereum dip through the quantum crash",
-  "crypto market today, dec. 6: crypto rallies as openai and anthropic calm security fears",
   "strive buys $34.6m in bitcoin despite ai fears and market sell-off",
   "coinbase soars 7%, circle up 5% as bitcoin rebounds: musk sees “plenty of time for bitcoin”",
   "before the bell: crypto has a new night owl friend",
@@ -1350,7 +1346,11 @@
   "bitcoin sinks to $45.5k as ai, rate jitters subdue crypto appetite",
   "billionaire mark cuban says crypto has failed to deliver on its original promise. here's why he's right.",
   "upbit finally lists bnb, yet 2 smaller altcoins take the gains",
-  "benjamin cowen warns freezing satoshi's coins could change bitcoin ownership"
+  "benjamin cowen warns freezing satoshi's coins could change bitcoin ownership",
+  "bitcoin at $90,000? crypto punters weigh chances of a pre-2027 rally",
+  "why is bitcoin below $45,000 again? start with the liquidation data",
+  "bitcoin could be headed for another selloff: 3 warning signs from glassnode and mike mcglone",
+  "bitcoin sinks to $44k as ai, rate jitters batter crypto appetite"
  ],
  "quellen": [
   "Binance"
