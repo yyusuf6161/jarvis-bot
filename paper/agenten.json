@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 16:40 UTC",
+ "erstellt": "2026-12-15 18:22 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -631,10 +631,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45062.89,
+   "preis": 45023.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.67,
-   "rsi": 42.8,
+   "abstand_ema200_prozent": -5.64,
+   "rsi": 42.5,
    "signale": []
   },
   {
@@ -649,10 +649,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1385.22,
+   "preis": 1391.79,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.07,
-   "rsi": 41.1,
+   "abstand_ema200_prozent": -4.53,
+   "rsi": 45.1,
    "signale": []
   },
   {
@@ -669,8 +669,8 @@
    "intervall": "1h",
    "preis": 55.35,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.78,
-   "rsi": 40.9,
+   "abstand_ema200_prozent": -5.68,
+   "rsi": 41.3,
    "signale": []
   },
   {
@@ -685,10 +685,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 431.72,
+   "preis": 432.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.48,
-   "rsi": 46.1,
+   "abstand_ema200_prozent": -4.23,
+   "rsi": 47.5,
    "signale": []
   },
   {
@@ -703,10 +703,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7434,
+   "preis": 0.7471,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.39,
-   "rsi": 39.5,
+   "abstand_ema200_prozent": -4.83,
+   "rsi": 44.0,
    "signale": []
   },
   {
@@ -723,7 +723,7 @@
    "intervall": "1h",
    "preis": 0.1204,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.29,
+   "abstand_ema200_prozent": -4.21,
    "rsi": 50.4,
    "signale": []
   },
@@ -739,10 +739,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04463,
+   "preis": 0.04455,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.21,
-   "rsi": 35.2,
+   "abstand_ema200_prozent": -7.24,
+   "rsi": 34.5,
    "signale": []
   },
   {
@@ -757,10 +757,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.518,
+   "preis": 5.532,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.77,
-   "rsi": 42.3,
+   "abstand_ema200_prozent": -3.45,
+   "rsi": 45.0,
    "signale": []
   },
   {
@@ -775,10 +775,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.954,
+   "preis": 6.97,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.01,
-   "rsi": 48.6,
+   "abstand_ema200_prozent": -4.7,
+   "rsi": 50.4,
    "signale": []
   },
   {
@@ -793,13 +793,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.32,
+   "preis": 39.41,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.26,
-   "rsi": 48.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 2.44,
+   "rsi": 50.0,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -814,57 +812,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Is Bitcoin Close to the Bottom?",
-   "link": "http://videos.coindesk.com/previews/QIDjhRdf?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:29:10 +0000"
+   "titel": "Urgent: 410,000 crypto keys exposed, is your crypto safe?",
+   "link": "https://www.thestreet.com/crypto/markets/urgent-410000-crypto-keys-exposed-is-your-crypto-safe?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 18:10:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:26:34 +0000"
+   "titel": "Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
+   "link": "https://247wallst.com/investing/2026/12/15/coinbases-25-collapse-over-1-month-goldman-sachs-expects-65-returns-for-buyers-at-todays-price/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 17:45:44 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin's roller-coaster ride could get even wilder",
-   "link": "https://finance.yahoo.com/video/bitcoins-roller-coaster-ride-could-get-even-wilder-162511905.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:25:11 +0000"
+   "titel": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 17:33:09 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Before the bell: Bitcoin, S&amp;P 500 sink amid investor fear",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-s-p-500-sink-amid-investor-fear?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:23:35 +0000"
+   "titel": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+   "link": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 17:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin blinks overnight as dip buyers show up, Strategy stock tests Saylor's patience",
-   "link": "https://finance.yahoo.com/video/bitcoin-blinks-overnight-as-dip-buyers-show-up-strategy-stock-tests-saylors-patience-161352964.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:13:52 +0000"
+   "titel": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 17:29:27 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "3 Financial Stocks Investors May Prefer As Crypto Trust Weakens",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-financial-stocks-investors-may-160947825.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 16:09:47 +0000"
+   "titel": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 17:15:36 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
-   "link": "https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 15:45:56 +0000"
+   "titel": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations",
+   "link": "https://www.tikr.com/blog/circle-sinks-7-coinbase-down-6-as-bitcoin-slides-on-rate-rise-expectations?ref=yahoofinance&amp;tlnk=yf-261215-hh345qx5&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 16:57:16 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund",
-   "link": "https://www.cryptoprowl.com/releases/redstone-tests-quantum-resistant-data-feeds-for-blackrocks-buidl-fund-8398?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 15:42:00 +0000"
-  },
-  {
-   "coin": "LINK",
-   "titel": "Chainlink Brings NYSE Stock Data to More Than 70 Blockchains",
-   "link": "https://www.cryptoprowl.com/releases/chainlink-brings-nyse-stock-data-to-more-than-70-blockchains-8399?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 15:45:00 +0000"
+   "coin": "BTC",
+   "titel": "Bitcoin as a market sentiment indicator: what it signals and where it falls short",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-market-sentiment-indicator-signals-164409807.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 16:44:09 +0000"
   }
  ],
  "alarme": [],
@@ -878,14 +870,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BNBUSDT|4h|1796644800000|Stop"
  ],
  "news_gesehen": [
-  "blackrock and fidelity line up behind bitcoin's quantum fix",
-  "chamath’s top pair trade is “short crypto.” coinbase’s ceo pushes back. who’s right?",
-  "216 satoshi-era bitcoin wallets wake after 17 years, moving 10,800 btc",
-  "xrp price prediction: xrp could revisit its weekend lows if it breaks $0.75",
-  "chainlink makes post-quantum security a top priority, plans 2027 rollout",
-  "bitcoin is the 'king of comebacks' after 7 major crashes – aapl, amzn also make the list, says eric balchunas",
-  "is the ai boom fueling the strong dollar now squeezing markets?",
-  "robert kiyosaki says a crash worse than 1929 has begun — and nvidia is the 'first ai major to fall'",
   "bitcoin rebound stalls at $47k with encryption upgrades, fed in focus",
   "bitcoin had 3 major upgrades before: can shrincs tackle quantum risk in 2028?",
   "tempo announces post-quantum alliance with stripe, coinbase and uniswap",
@@ -1477,7 +1461,15 @@
   "3 financial stocks investors may prefer as crypto trust weakens",
   "bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
   "redstone tests quantum-resistant data feeds for blackrock’s buidl fund",
-  "chainlink brings nyse stock data to more than 70 blockchains"
+  "chainlink brings nyse stock data to more than 70 blockchains",
+  "urgent: 410,000 crypto keys exposed, is your crypto safe?",
+  "coinbase’s 25% collapse over 1 month: goldman sachs expects 65% returns for buyers at today’s price",
+  "stock market today: dow sinks 500 points on hot inflation; biotech name vaults higher (live coverage)",
+  "how bitcoin is being affected as hot ppi lifts fed hike odds",
+  "ant, nvda, btc, eth, near: most traded perps on decrypt",
+  "bitcoin is now down 64% from its peak: what happens next?",
+  "circle sinks 7%, coinbase down 6% as bitcoin slides on rate-rise expectations",
+  "bitcoin as a market sentiment indicator: what it signals and where it falls short"
  ],
  "quellen": [
   "Binance"
