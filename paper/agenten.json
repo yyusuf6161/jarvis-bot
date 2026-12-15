@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 00:13 UTC",
+ "erstellt": "2026-12-15 02:47 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -517,10 +517,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45740.22,
+   "preis": 45579.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.19,
-   "rsi": 32.7,
+   "abstand_ema200_prozent": -5.42,
+   "rsi": 31.0,
    "signale": []
   },
   {
@@ -535,10 +535,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1384.6,
+   "preis": 1389.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.98,
-   "rsi": 25.4,
+   "abstand_ema200_prozent": -5.54,
+   "rsi": 28.5,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -557,10 +557,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.88,
+   "preis": 55.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.77,
-   "rsi": 36.3,
+   "abstand_ema200_prozent": -6.14,
+   "rsi": 33.9,
    "signale": []
   },
   {
@@ -577,10 +577,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 435.18,
+   "preis": 433.93,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.54,
-   "rsi": 32.6,
+   "abstand_ema200_prozent": -4.73,
+   "rsi": 31.7,
    "signale": []
   },
   {
@@ -595,10 +595,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.746,
+   "preis": 0.7491,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.91,
-   "rsi": 23.5,
+   "abstand_ema200_prozent": -5.41,
+   "rsi": 28.3,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -617,10 +617,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1177,
+   "preis": 0.1178,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.29,
-   "rsi": 20.9,
+   "abstand_ema200_prozent": -7.07,
+   "rsi": 21.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -640,7 +640,7 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0458,
+   "preis": 0.04575,
    "trend": "abwärts",
    "abstand_ema200_prozent": -5.79,
    "rsi": 29.7,
@@ -662,10 +662,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.565,
+   "preis": 5.532,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.58,
-   "rsi": 33.5,
+   "abstand_ema200_prozent": -4.08,
+   "rsi": 30.7,
    "signale": []
   },
   {
@@ -680,11 +680,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.891,
+   "preis": 6.868,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.84,
-   "rsi": 30.7,
-   "signale": []
+   "abstand_ema200_prozent": -7.02,
+   "rsi": 29.6,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -700,13 +702,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.63,
+   "preis": 39.74,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.43,
-   "rsi": 46.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 3.64,
+   "rsi": 48.4,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -721,54 +721,36 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Gold fund heir says he misjudged Bitcoin's bottom",
-   "link": "https://www.thestreet.com/crypto/markets/gold-fund-heir-says-he-misjudged-bitcoins-bottom?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 23:10:00 +0000"
+   "titel": "Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
+   "link": "https://beincrypto.com/arthur-hayes-santa-rally-march-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 02:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-iren-falls-amid-sector-wide-sell-off-and-a-usd6-billion-funding-gap/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 23:05:43 +0000"
+   "titel": "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
+   "link": "https://www.cryptoprowl.com/releases/wells-fargo-slashes-coinbase-price-target-39-citing-slower-crypto-trading-8387?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 00:25:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 22:42:39 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "JPMorgan tracks binge drinking and bankruptcies in America’s betting boom",
-   "link": "https://www.thestreet.com/crypto/markets/jpmorgan-finds-a-dark-side-to-the-bets-powering-polymarket?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 22:30:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 22:09:44 +0000"
+   "titel": "Could Riot Platforms Actually Climb 100%? Or Is KeyBanc Totally Wrong?",
+   "link": "https://www.tikr.com/blog/could-riot-platforms-actually-climb-100-or-is-keybanc-totally-wrong?ref=yahoofinance&amp;tlnk=yf-261214-x4hw3vgx&amp;.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 23:38:23 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "XRP Price Prediction: XRP Could Rally to $0.80 Before the Next Leg Down Begins",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-xrp-could-190013762.html?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 19:00:13 +0000"
+   "titel": "Where Will XRP Be in 5 Years?",
+   "link": "https://www.fool.com/investing/2026/12/14/where-will-xrp-be-in-5-years/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 00:01:02 +0000"
   }
  ],
- "alarme": [
-  "⚠️ ADA KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 0.1177 $, Stop 0.1163 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|ADAUSDT|4h|1796601600000|Stop"
  ],
  "news_gesehen": [
-  "best ai trading bots for 2027: what traders should know",
-  "binance moves $11 billion of bitcoin to new wallets",
-  "as bitcoin prices steady, could ai threaten the crypto asset's cryptography?",
-  "bitmine backs openzeppelin push to bring bank deposits and money market funds to ethereum",
   "bitmine purchases more ethereum despite volatility",
   "bny expands digital asset capabilities: can it boost revenues?",
   "bitcoin slips below $47,000 as quantum computing risk lingers",
@@ -1364,7 +1346,11 @@
   "crypto market today, dec. 14: crypto slides as risk-off mood prevails",
   "jpmorgan tracks binge drinking and bankruptcies in america’s betting boom",
   "stablecoin issuers have five weeks to beat the genius act deadline as occ opens its doors",
-  "xrp price prediction: xrp could rally to $0.80 before the next leg down begins"
+  "xrp price prediction: xrp could rally to $0.80 before the next leg down begins",
+  "arthur hayes puts a march 2027 expiry date on his crypto santa rally",
+  "wells fargo slashes coinbase price target 39%, citing slower crypto trading",
+  "could riot platforms actually climb 100%? or is keybanc totally wrong?",
+  "where will xrp be in 5 years?"
  ],
  "quellen": [
   "Binance"
