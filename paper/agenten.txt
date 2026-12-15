@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-15 20:21 UTC
+JARVIS-AGENTEN · 2026-12-15 22:18 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -87,35 +87,34 @@ OFFENE TRADES (15)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        45,474  Trend abwärts  EMA200  -4.61 %  RSI 49.3  
+  BTC   1h        45,234  Trend abwärts  EMA200  -5.02 %  RSI 45.8  
   BTC   4h        45,474  Trend abwärts  EMA200 -19.09 %  RSI 40.7  
-  ETH   1h         1,408  Trend abwärts  EMA200  -3.34 %  RSI 53.6  
+  ETH   1h         1,399  Trend abwärts  EMA200  -3.87 %  RSI 48.8  
   ETH   4h         1,408  Trend abwärts  EMA200 -14.86 %  RSI 42.9  
-  SOL   1h         56.16  Trend abwärts  EMA200  -4.21 %  RSI 52.4  
+  SOL   1h         55.52  Trend abwärts  EMA200  -5.21 %  RSI 44.6  
   SOL   4h         56.16  Trend abwärts  EMA200 -17.85 %  RSI 42.8  
-  BNB   1h        437.96  Trend abwärts  EMA200  -2.96 %  RSI 56.1  kreuzt EMA50
+  BNB   1h        436.34  Trend abwärts  EMA200  -3.25 %  RSI 53.0  kreuzt EMA50
   BNB   4h        437.96  Trend abwärts  EMA200 -16.45 %  RSI 45.5  
-  XRP   1h        0.7527  Trend abwärts  EMA200  -4.03 %  RSI 50.3  
+  XRP   1h        0.7533  Trend abwärts  EMA200  -3.89 %  RSI 50.7  
   XRP   4h        0.7527  Trend abwärts  EMA200 -16.23 %  RSI 40.6  
-  ADA   1h        0.1215  Trend abwärts  EMA200  -3.26 %  RSI 56.9  kreuzt EMA50
+  ADA   1h        0.1211  Trend abwärts  EMA200  -3.52 %  RSI 53.7  kreuzt EMA50
   ADA   4h        0.1215  Trend abwärts  EMA200 -15.39 %  RSI 45.0  
-  DOGE  1h        0.0451  Trend abwärts  EMA200  -6.07 %  RSI 43.3  
+  DOGE  1h        0.0449  Trend abwärts  EMA200  -6.26 %  RSI 41.3  
   DOGE  4h        0.0451  Trend abwärts  EMA200 -18.17 %  RSI 35.6  
-  AVAX  1h        5.6030  Trend abwärts  EMA200  -2.17 %  RSI 54.6  
+  AVAX  1h        5.5730  Trend abwärts  EMA200  -2.64 %  RSI 50.3  
   AVAX  4h        5.6030  Trend abwärts  EMA200 -13.66 %  RSI 45.3  
-  LINK  1h        7.1350  Trend abwärts  EMA200  -2.39 %  RSI 64.3  Ausbruch über 20-Kerzen-Hoch
+  LINK  1h        7.0440  Trend abwärts  EMA200  -3.57 %  RSI 54.6  
   LINK  4h        7.1350  Trend abwärts  EMA200 -15.93 %  RSI 50.0  
-  LTC   1h         40.23  Trend aufwärts EMA200  +4.49 %  RSI 61.0  
+  LTC   1h         39.86  Trend aufwärts EMA200  +3.45 %  RSI 54.4  
   LTC   4h         40.23  Trend abwärts  EMA200  -3.59 %  RSI 59.1  
 
-NEWS (10 neu)
-  BTC: Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low
-  BTC: Kraken lets users borrow USDC against bitcoin at a 6.5% rate
-  BTC: History is on Bitcoin's side if the U.S. dollar slips
-  BTC: Circle Stocks Fall 6.57% as Crypto Selloff Deepens and USDC Supply Shrinks
-  BTC: Robinhood Stocks Fall 3.99% as Crypto Slide Outweighs New Buy Rating From Jones
-  BTC: Crypto theft hits $9 billion in 2026, this country took 83% of it
-  BTC: Coinbase Falls 4% as Bitcoin Slides Below $45,000 and Misses Tech Rebound
-  BTC: Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'
-  ETH: The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain
-  LINK: Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout
+NEWS (9 neu)
+  BTC: Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar
+  BTC: Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News
+  BTC: Michael Saylor’s Strategy reveals a troubling financing problem
+  BTC: Does Donald Trump Support XRP? What His Public Statements Show
+  BTC: Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem
+  BTC: Bitcoin's brutal crash sends a surprising buy signal
+  BTC: Sector Update: Financial Stocks Retreat Late Afternoon
+  BTC: Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders
+  LINK: Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap

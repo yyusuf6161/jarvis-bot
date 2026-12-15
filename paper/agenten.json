@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-15 20:21 UTC",
+ "erstellt": "2026-12-15 22:18 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -593,10 +593,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45474.36,
+   "preis": 45233.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.61,
-   "rsi": 49.3,
+   "abstand_ema200_prozent": -5.02,
+   "rsi": 45.8,
    "signale": []
   },
   {
@@ -611,10 +611,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1408.16,
+   "preis": 1399.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.34,
-   "rsi": 53.6,
+   "abstand_ema200_prozent": -3.87,
+   "rsi": 48.8,
    "signale": []
   },
   {
@@ -629,10 +629,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.16,
+   "preis": 55.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.21,
-   "rsi": 52.4,
+   "abstand_ema200_prozent": -5.21,
+   "rsi": 44.6,
    "signale": []
   },
   {
@@ -647,10 +647,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 437.96,
+   "preis": 436.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.96,
-   "rsi": 56.1,
+   "abstand_ema200_prozent": -3.25,
+   "rsi": 53.0,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -667,10 +667,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7527,
+   "preis": 0.7533,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.03,
-   "rsi": 50.3,
+   "abstand_ema200_prozent": -3.89,
+   "rsi": 50.7,
    "signale": []
   },
   {
@@ -685,10 +685,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1215,
+   "preis": 0.1211,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.26,
-   "rsi": 56.9,
+   "abstand_ema200_prozent": -3.52,
+   "rsi": 53.7,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -705,10 +705,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04506,
+   "preis": 0.04491,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.07,
-   "rsi": 43.3,
+   "abstand_ema200_prozent": -6.26,
+   "rsi": 41.3,
    "signale": []
   },
   {
@@ -723,10 +723,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.603,
+   "preis": 5.573,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.17,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": -2.64,
+   "rsi": 50.3,
    "signale": []
   },
   {
@@ -741,13 +741,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.135,
+   "preis": 7.044,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.39,
-   "rsi": 64.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -3.57,
+   "rsi": 54.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -761,10 +759,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.23,
+   "preis": 39.86,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.49,
-   "rsi": 61.0,
+   "abstand_ema200_prozent": 3.45,
+   "rsi": 54.4,
    "signale": []
   },
   {
@@ -780,63 +778,57 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
-   "link": "https://247wallst.com/investing/2026/12/15/michael-saylors-strategy-bought-just-500-bitcoin-last-week-yet-mstr-stock-has-plunged-49-in-a-month-to-a-multi-year-low/?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 20:02:12 +0000"
+   "titel": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 22:02:35 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Kraken lets users borrow USDC against bitcoin at a 6.5% rate",
-   "link": "https://finance.yahoo.com/video/kraken-lets-users-borrow-usdc-200000087.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 20:00:00 +0000"
+   "titel": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-wipes.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 21:31:31 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "History is on Bitcoin's side if the U.S. dollar slips",
-   "link": "https://www.thestreet.com/crypto/markets/history-is-on-bitcoins-side-if-the-u-s-dollar-slips?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 20:00:00 +0000"
+   "titel": "Michael Saylor’s Strategy reveals a troubling financing problem",
+   "link": "https://www.thestreet.com/crypto/business/michael-saylors-strategy-reveals-a-troubling-financing-problem?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 21:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Circle Stocks Fall 6.57% as Crypto Selloff Deepens and USDC Supply Shrinks",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/circle-stocks-fall-6-57-195122968.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 19:51:22 +0000"
+   "titel": "Does Donald Trump Support XRP? What His Public Statements Show",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/does-donald-trump-support-xrp-what-his-public-statements-show/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 21:20:06 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Robinhood Stocks Fall 3.99% as Crypto Slide Outweighs New Buy Rating From Jones",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-3-99-194640936.html?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 19:46:40 +0000"
+   "titel": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/15/why-is-bitcoin-falling-again-this-time-the-dollar-may-be-the-problem/?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 21:15:18 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto theft hits $9 billion in 2026, this country took 83% of it",
-   "link": "https://www.thestreet.com/crypto/markets/crypto-theft-hits-9-billion-in-2026-this-country-took-83-of-it?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 19:40:00 +0000"
+   "titel": "Bitcoin's brutal crash sends a surprising buy signal",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoins-brutal-crash-sends-a-surprising-buy-signal?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 21:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase Falls 4% as Bitcoin Slides Below $45,000 and Misses Tech Rebound",
-   "link": "https://www.tikr.com/blog/coinbase-falls-4-as-bitcoin-slides-below-45000-and-misses-tech-rebound?ref=yahoofinance&amp;tlnk=yf-261215-4qfx3f5m&amp;.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 19:27:08 +0000"
+   "titel": "Sector Update: Financial Stocks Retreat Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205122647.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 20:51:22 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-faces-40-k-retest-risk-with-250-m-buy-wall-below-crash-low-glassnode-says/cN5yaKNRabu?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 18:55:23 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 18:46:03 +0000"
+   "titel": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 20:50:00 +0000"
   },
   {
    "coin": "LINK",
-   "titel": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout",
-   "link": "https://www.cryptoprowl.com/releases/chainlink-makes-post-quantum-security-a-top-priority-plans-2027-rollout-8269?.tsrc=rss",
-   "datum": "Tue, 08 Dec 2026 00:22:00 +0000"
+   "titel": "Tempo Announces Post-Quantum Alliance With Stripe, Coinbase and Uniswap",
+   "link": "https://www.cryptoprowl.com/releases/tempo-announces-post-quantum-alliance-with-stripe-coinbase-and-uniswap-8270?.tsrc=rss",
+   "datum": "Tue, 08 Dec 2026 03:44:00 +0000"
   }
  ],
  "alarme": [],
@@ -850,15 +842,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BNBUSDT|4h|1796644800000|Stop"
  ],
  "news_gesehen": [
-  "can crypto survive the ai and quantum computing threat?",
-  "stock market today: dow, s&amp;p 500, nasdaq futures creep higher as chip stocks recover, fed meeting looms",
-  "strategy is more than $20 billion underwater on bitcoin: chart of the day",
-  "‘at $50,000, miners would go bankrupt and be forced to sell their btc reserves,’ michael burry warned in february. bitco",
-  "bitcoin just fell to a 35-month low on quantum and ai security fears. here's the contrarian case for buying now.",
-  "deutsche bank calls ai an 'existential threat' to bitcoin, says quantum fears are testing its core promise: report",
-  "encryption fears: is bitcoin facing an existential threat?",
-  "okx founder star xu slams proposal to give satoshi’s bitcoin to miners",
-  "had you invested $10,000 in bitcoin 5 years ago, here's the surprising amount you'd have today",
   "prediction: bitcoin will be worth $2 trillion by 2030",
   "tesla–spacex merger would have created fifth-largest public bitcoin treasury",
   "blackrock, coinbase and seven other firms back bitcoin developers’ post-quantum signature plan",
@@ -1449,7 +1432,16 @@
   "coinbase falls 4% as bitcoin slides below $45,000 and misses tech rebound",
   "bitcoin buyers stack over $250m in orders near $40k, glassnode warns a retest of crypto crash low is 'a real risk'",
   "the sec just cleared the way for wisdomtree to put etf shares directly onchain",
-  "chainlink makes post-quantum security a top priority, plans 2027 rollout"
+  "chainlink makes post-quantum security a top priority, plans 2027 rollout",
+  "crypto prices today, dec. 15: bitcoin slides toward $45,000 as sticky inflation fuels rate hike fears and a stronger dol",
+  "stock market today: dow wipes out 2026 gains as nvidia shares drop on more china chip news",
+  "michael saylor’s strategy reveals a troubling financing problem",
+  "does donald trump support xrp? what his public statements show",
+  "why is bitcoin falling again? this time the dollar may be the problem",
+  "bitcoin's brutal crash sends a surprising buy signal",
+  "sector update: financial stocks retreat late afternoon",
+  "strategy’s (mstr) bitcoin flywheel could start working against shareholders",
+  "tempo announces post-quantum alliance with stripe, coinbase and uniswap"
  ],
  "quellen": [
   "Binance"
