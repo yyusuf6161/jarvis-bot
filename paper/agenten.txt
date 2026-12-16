@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 10:53 UTC
+JARVIS-AGENTEN · 2026-12-16 11:48 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -77,28 +77,30 @@ OFFENE TRADES (13)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        43,821  Trend abwärts  EMA200  -7.32 %  RSI 33.8  Bruch unter 20-Kerzen-Tief
+  BTC   1h        43,736  Trend abwärts  EMA200  -7.43 %  RSI 33.0  
   BTC   4h        44,575  Trend abwärts  EMA200 -20.20 %  RSI 37.6  
-  ETH   1h         1,369  Trend abwärts  EMA200  -5.51 %  RSI 36.8  Bruch unter 20-Kerzen-Tief
+  ETH   1h         1,368  Trend abwärts  EMA200  -5.53 %  RSI 36.4  
   ETH   4h         1,395  Trend abwärts  EMA200 -15.21 %  RSI 42.2  
-  SOL   1h         55.18  Trend abwärts  EMA200  -5.23 %  RSI 43.8  
+  SOL   1h         55.29  Trend abwärts  EMA200  -4.99 %  RSI 45.3  
   SOL   4h         55.74  Trend abwärts  EMA200 -17.96 %  RSI 42.7  
-  BNB   1h        426.62  Trend abwärts  EMA200  -4.96 %  RSI 36.7  Bruch unter 20-Kerzen-Tief
+  BNB   1h        426.20  Trend abwärts  EMA200  -5.01 %  RSI 36.0  
   BNB   4h        431.37  Trend abwärts  EMA200 -17.24 %  RSI 41.5  
-  XRP   1h        0.7366  Trend abwärts  EMA200  -5.46 %  RSI 39.4  
+  XRP   1h        0.7369  Trend abwärts  EMA200  -5.37 %  RSI 39.8  
   XRP   4h        0.7448  Trend abwärts  EMA200 -16.65 %  RSI 38.4  
-  ADA   1h        0.1198  Trend abwärts  EMA200  -4.15 %  RSI 44.3  
+  ADA   1h        0.1203  Trend abwärts  EMA200  -3.71 %  RSI 47.6  
   ADA   4h        0.1211  Trend abwärts  EMA200 -15.19 %  RSI 45.5  
-  DOGE  1h        0.0435  Trend abwärts  EMA200  -8.41 %  RSI 31.9  Bruch unter 20-Kerzen-Tief
+  DOGE  1h        0.0436  Trend abwärts  EMA200  -8.23 %  RSI 32.9  
   DOGE  4h        0.0445  Trend abwärts  EMA200 -18.71 %  RSI 35.7  
-  AVAX  1h        5.5900  Trend abwärts  EMA200  -2.07 %  RSI 51.5  kreuzt EMA50
+  AVAX  1h        5.6350  Trend abwärts  EMA200  -1.27 %  RSI 56.9  kreuzt EMA50
   AVAX  4h        5.6420  Trend abwärts  EMA200 -12.64 %  RSI 49.5  
-  LINK  1h        6.9360  Trend abwärts  EMA200  -4.59 %  RSI 44.4  
+  LINK  1h        6.9580  Trend abwärts  EMA200  -4.24 %  RSI 46.7  
   LINK  4h        7.0320  Trend abwärts  EMA200 -16.60 %  RSI 46.5  
-  LTC   1h         41.24  Trend aufwärts EMA200  +6.05 %  RSI 54.2  
+  LTC   1h         41.13  Trend aufwärts EMA200  +5.71 %  RSI 53.0  
   LTC   4h         42.25  Trend aufwärts EMA200  +1.33 %  RSI 69.2  
 
-NEWS (3 neu)
-  BTC: Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’
-  BTC: Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials
-  BTC: US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&amp;P, Nasdaq, Wall Street
+NEWS (5 neu)
+  BTC: If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic
+  BTC: Strategy Says It Overissued STRC, Would Have Grown It More Steadily
+  BTC: Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes
+  BTC: Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings
+  BTC: Opinion: “Crypto Is Done,” per Steve Eisman. Coinbase and Strategy Have the Most to Lose

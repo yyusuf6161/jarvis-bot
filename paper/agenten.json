@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 10:53 UTC",
+ "erstellt": "2026-12-16 11:48 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -509,13 +509,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 43821.0,
+   "preis": 43736.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.32,
-   "rsi": 33.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -7.43,
+   "rsi": 33.0,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -529,13 +527,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1368.89,
+   "preis": 1367.78,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.51,
-   "rsi": 36.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -5.53,
+   "rsi": 36.4,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -549,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.18,
+   "preis": 55.29,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.23,
-   "rsi": 43.8,
+   "abstand_ema200_prozent": -4.99,
+   "rsi": 45.3,
    "signale": []
   },
   {
@@ -567,13 +563,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 426.62,
+   "preis": 426.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.96,
-   "rsi": 36.7,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -5.01,
+   "rsi": 36.0,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -587,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7366,
+   "preis": 0.7369,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.46,
-   "rsi": 39.4,
+   "abstand_ema200_prozent": -5.37,
+   "rsi": 39.8,
    "signale": []
   },
   {
@@ -605,10 +599,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1198,
+   "preis": 0.1203,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.15,
-   "rsi": 44.3,
+   "abstand_ema200_prozent": -3.71,
+   "rsi": 47.6,
    "signale": []
   },
   {
@@ -623,13 +617,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04352,
+   "preis": 0.04357,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.41,
-   "rsi": 31.9,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -8.23,
+   "rsi": 32.9,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -643,10 +635,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.59,
+   "preis": 5.635,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.07,
-   "rsi": 51.5,
+   "abstand_ema200_prozent": -1.27,
+   "rsi": 56.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -663,10 +655,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.936,
+   "preis": 6.958,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.59,
-   "rsi": 44.4,
+   "abstand_ema200_prozent": -4.24,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -681,10 +673,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.24,
+   "preis": 41.13,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.05,
-   "rsi": 54.2,
+   "abstand_ema200_prozent": 5.71,
+   "rsi": 53.0,
    "signale": []
   },
   {
@@ -700,21 +692,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-bill-gates-bitcoin-hacking-warning-engineered-selloff/cNdGdptRaRU?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 10:13:37 +0000"
+   "titel": "If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic",
+   "link": "https://www.fool.com/investing/2026/12/16/if-history-is-any-guide-this-cryptocurrency-is-about-to-go-parabolic/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 11:25:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 06:20:51 +0000"
+   "titel": "Strategy Says It Overissued STRC, Would Have Grown It More Steadily",
+   "link": "https://unchainedcrypto.com/strategy-says-it-overissued-strc-would-have-grown-it-more-steadily/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 11:15:47 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&amp;P, Nasdaq, Wall Street",
-   "link": "https://investorshub.advfn.com/market-news/article/41941/us-stock-futures-advance-as-ai-shares-recover-while-bitcoin-remains-under-pressure-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 09:59:00 +0000"
+   "titel": "Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes",
+   "link": "https://unchainedcrypto.com/gemini-adds-bitcoin-sales-as-a-fallback-for-repaying-its-planned-50-million-yield-notes/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 11:00:50 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings",
+   "link": "https://www.ccn.com/news/crypto/metaplanet-bitcoin-coinbase-deposits-sell-off-fears/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 10:47:23 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Opinion: “Crypto Is Done,” per Steve Eisman. Coinbase and Strategy Have the Most to Lose",
+   "link": "https://www.tikr.com/blog/opinion-crypto-is-done-per-steve-eisman-coinbase-and-strategy-have-the-most-to-lose?ref=yahoofinance&amp;tlnk=yf-261216-cjxpr67x&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 10:12:49 +0000"
   }
  ],
  "alarme": [],
@@ -729,11 +733,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "etfs poised to benefit as bitcoin rebounds from 3-year low",
-  "morgan stanley sees bitcoin upside, but the firm that called its 2022 crash disagrees",
-  "aevex awarded $24.7m u.s. department of homeland security contract for chaser unmanned surface vessel operations",
-  "hacking bitcoin 'won't even require' quantum computing: cloudflare ceo",
-  "bitcoin treasury companies sell holdings to repay debt and fund data centers",
   "michael saylor’s strategy is now mostly buying back preferred stock as bitcoin tumbles",
   "blackrock, coinbase, and strategy rally behind bitcoin's quantum defense",
   "kevin o'leary predicts wall street's next big crypto move",
@@ -1328,7 +1327,12 @@
   "15-year-old bitcoin is moving at 10x the previous monthly record",
   "tom lee says it’s ‘very reckless’ to claim bitcoin can be hacked after bill gates’ ai warning — calls october sell-off ‘",
   "bitcoin's 50% rout in 2026 deals blow to its hedging credentials",
-  "us stock futures advance as ai shares recover while bitcoin remains under pressure: dow jones, s&amp;p, nasdaq, wall str"
+  "us stock futures advance as ai shares recover while bitcoin remains under pressure: dow jones, s&amp;p, nasdaq, wall str",
+  "if history is any guide, this cryptocurrency is about to go parabolic",
+  "strategy says it overissued strc, would have grown it more steadily",
+  "gemini adds bitcoin sales as a fallback for repaying its planned $50 million yield notes",
+  "metaplanet moves $381m in bitcoin to coinbase, bringing total deposits to 52% of holdings",
+  "opinion: “crypto is done,” per steve eisman. coinbase and strategy have the most to lose"
  ],
  "quellen": [
   "Binance"
