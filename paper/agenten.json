@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 18:46 UTC",
+ "erstellt": "2026-12-16 19:41 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1315.5,
-   "r_jetzt": 1.56,
+   "preis_jetzt": 1342.23,
+   "r_jetzt": 0.92,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 89.6,
-    "stop_zuerst_prozent": 5.8,
-    "offen_prozent": 4.5,
-    "mittel_r": 1.7,
+    "ziel_zuerst_prozent": 70.0,
+    "stop_zuerst_prozent": 19.1,
+    "offen_prozent": 10.9,
+    "mittel_r": 1.21,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -547,13 +547,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 42699.18,
+   "preis": 43400.82,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.12,
-   "rsi": 26.9,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -7.55,
+   "rsi": 39.7,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -570,13 +568,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1315.5,
+   "preis": 1342.23,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.69,
-   "rsi": 25.2,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.78,
+   "rsi": 39.4,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -592,14 +588,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 53.09,
+   "preis": 54.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.36,
-   "rsi": 27.0,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.73,
+   "rsi": 39.6,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -615,13 +608,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 417.55,
+   "preis": 423.86,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.57,
-   "rsi": 26.1,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.11,
+   "rsi": 42.2,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -635,14 +626,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7169,
+   "preis": 0.7286,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.53,
-   "rsi": 27.0,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.96,
+   "rsi": 41.8,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -659,10 +647,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1174,
+   "preis": 0.1193,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.72,
-   "rsi": 34.3,
+   "abstand_ema200_prozent": -4.15,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -677,13 +665,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04273,
+   "preis": 0.04355,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.45,
-   "rsi": 28.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -7.64,
+   "rsi": 43.3,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -700,10 +686,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.478,
+   "preis": 5.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.83,
-   "rsi": 38.0,
+   "abstand_ema200_prozent": -2.19,
+   "rsi": 50.6,
    "signale": []
   },
   {
@@ -718,10 +704,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.754,
+   "preis": 6.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.68,
-   "rsi": 32.6,
+   "abstand_ema200_prozent": -5.31,
+   "rsi": 43.5,
    "signale": []
   },
   {
@@ -736,11 +722,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.43,
+   "preis": 40.89,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.59,
-   "rsi": 44.5,
-   "signale": []
+   "abstand_ema200_prozent": 4.72,
+   "rsi": 51.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -755,63 +743,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
-   "link": "https://finance.yahoo.com/m/e43431cf-5ab6-3958-9463-4a10f520f36d/bitcoin%27s-record-era-of.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:32:44 +0000"
+   "titel": "Riot Platforms (RIOT) Stock May Be Fully Valued Following Its 32% Five Year Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-stock-may-191219868.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 19:12:19 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why The Cryptocurrency XRP Is Falling Again",
-   "link": "https://www.fool.com/investing/2026/12/16/why-the-cryptocurrency-xrp-is-falling-again/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:25:01 +0000"
+   "titel": "Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It",
+   "link": "https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 19:09:29 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Bitcoin Is Down Again",
-   "link": "https://www.fool.com/investing/2026/12/16/why-bitcoin-is-down-again/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:11:02 +0000"
+   "titel": "Sector Update: Financial Stocks Rise Wednesday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-wednesday-185517513.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:55:17 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "The One Number Applied Digital Stock Investors Should Watch",
-   "link": "https://www.trefis.com/stock/apld/articles/635265/the-one-number-applied-digital-stock-investors-should-watch/2026-12-16?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:00:10 +0000"
+   "titel": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:48:54 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?",
-   "link": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:53:39 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Volatility's The Price of Admission Says Ponczek",
-   "link": "https://finance.yahoo.com/video/volatilitys-price-admission-says-ponczek-173154886.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:31:54 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Warren accuses regulator of corruption over Trump crypto bank",
-   "link": "http://videos.coindesk.com/previews/saVDzS5p?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:27:53 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "What Does BlackRock (BLK) Gain From 11 Tokenized ETF Listings?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/does-blackrock-blk-gain-11-181534839.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:15:34 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Are blockchains worse for privacy than your bank?",
-   "link": "http://videos.coindesk.com/previews/TG6FVfpq?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:44:41 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 18:00:00 +0000"
+   "coin": "XRP",
+   "titel": "XRP Price Prediction: XRP Aims for New Low as Selling Pressure Ramps Up at $0.76",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-xrp-aims-135735247.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:57:35 +0000"
   }
  ],
  "alarme": [],
@@ -827,11 +785,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "top 3 ai cloud stocks to watch in december 2026",
-  "crypto market today, dec. 8: bitcoin holds near $47,000 as sec unveils major crypto proposal",
-  "robinhood markets vs. interactive brokers: interactive brokers had higher revenue in eight of eight quarters",
-  "when would you have had to buy dogecoin or shiba inu to still be in profit?",
-  "trump demands no rate hike as odds hit 100% on decision day",
   "bitcoin could lead a wider crash in gold and stocks, bloomberg analyst warns",
   "the anthropic ipo raised $81 billion. that's more money than spot bitcoin etfs have accumulated in nearly 3 years.",
   "anthony pompliano challenges nvidia and microsoft investors who see no value in bitcoin",
@@ -1426,7 +1379,12 @@
   "warren accuses regulator of corruption over trump crypto bank",
   "what does blackrock (blk) gain from 11 tokenized etf listings?",
   "are blockchains worse for privacy than your bank?",
-  "cognition acquires zellic, its second cyber acquisition in as many months"
+  "cognition acquires zellic, its second cyber acquisition in as many months",
+  "riot platforms (riot) stock may be fully valued following its 32% five year fall",
+  "gold, bitcoin face first triple rate hike on record, and one bank could still spoil it",
+  "sector update: financial stocks rise wednesday afternoon",
+  "stock market today: dow, nasdaq rebounding as nvidia turns up; bitcoin, crypto names drop (live coverage)",
+  "xrp price prediction: xrp aims for new low as selling pressure ramps up at $0.76"
  ],
  "quellen": [
   "Binance"

@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 18:46 UTC
+JARVIS-AGENTEN · 2026-12-16 19:41 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (14)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,316 (+1.56 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 89.6 % · Stop zuerst 5.8 % · offen 4.5 % · Ø +1.70 R → Vorteil auf der Seite des Trades
+    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,342 (+0.92 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 70.0 % · Stop zuerst 19.1 % · offen 10.9 % · Ø +1.21 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -82,35 +82,30 @@ OFFENE TRADES (14)
     Budget: 0.109432 Stück, Einsatz 143.91 $, Gebühren ca. 0.29 $
 
 SCREENER
-  BTC   1h        42,699  Trend abwärts  EMA200  -9.12 %  RSI 26.9  überverkauft (RSI < 30)
+  BTC   1h        43,401  Trend abwärts  EMA200  -7.55 %  RSI 39.7  
   BTC   4h        42,847  Trend abwärts  EMA200 -22.96 %  RSI 29.7  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  ETH   1h         1,316  Trend abwärts  EMA200  -8.69 %  RSI 25.2  überverkauft (RSI < 30)
+  ETH   1h         1,342  Trend abwärts  EMA200  -6.78 %  RSI 39.4  
   ETH   4h         1,315  Trend abwärts  EMA200 -19.79 %  RSI 30.0  Bruch unter 20-Kerzen-Tief
-  SOL   1h         53.09  Trend abwärts  EMA200  -8.36 %  RSI 27.0  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  SOL   1h         54.00  Trend abwärts  EMA200  -6.73 %  RSI 39.6  
   SOL   4h         53.67  Trend abwärts  EMA200 -20.69 %  RSI 33.1  Bruch unter 20-Kerzen-Tief
-  BNB   1h        417.55  Trend abwärts  EMA200  -6.57 %  RSI 26.1  überverkauft (RSI < 30)
+  BNB   1h        423.86  Trend abwärts  EMA200  -5.11 %  RSI 42.2  
   BNB   4h        418.76  Trend abwärts  EMA200 -19.37 %  RSI 33.5  
-  XRP   1h        0.7169  Trend abwärts  EMA200  -7.53 %  RSI 27.0  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  XRP   1h        0.7286  Trend abwärts  EMA200  -5.96 %  RSI 41.8  
   XRP   4h        0.7208  Trend abwärts  EMA200 -19.04 %  RSI 29.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  ADA   1h        0.1174  Trend abwärts  EMA200  -5.72 %  RSI 34.3  
+  ADA   1h        0.1193  Trend abwärts  EMA200  -4.15 %  RSI 47.2  
   ADA   4h        0.1176  Trend abwärts  EMA200 -17.36 %  RSI 37.0  
-  DOGE  1h        0.0427  Trend abwärts  EMA200  -9.45 %  RSI 28.8  überverkauft (RSI < 30)
+  DOGE  1h        0.0435  Trend abwärts  EMA200  -7.64 %  RSI 43.3  
   DOGE  4h        0.0428  Trend abwärts  EMA200 -21.55 %  RSI 28.2  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  AVAX  1h        5.4780  Trend abwärts  EMA200  -3.83 %  RSI 38.0  
+  AVAX  1h        5.5700  Trend abwärts  EMA200  -2.19 %  RSI 50.6  
   AVAX  4h        5.5120  Trend abwärts  EMA200 -14.39 %  RSI 41.8  
-  LINK  1h        6.7540  Trend abwärts  EMA200  -6.68 %  RSI 32.6  
+  LINK  1h        6.8500  Trend abwärts  EMA200  -5.31 %  RSI 43.5  
   LINK  4h        6.7640  Trend abwärts  EMA200 -19.50 %  RSI 37.0  
-  LTC   1h         40.43  Trend aufwärts EMA200  +3.59 %  RSI 44.5  
+  LTC   1h         40.89  Trend aufwärts EMA200  +4.72 %  RSI 51.3  kreuzt EMA50
   LTC   4h         40.39  Trend abwärts  EMA200  -3.09 %  RSI 54.4  
 
-NEWS (10 neu)
-  BTC: Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith
-  BTC: Why The Cryptocurrency XRP Is Falling Again
-  BTC: Why Bitcoin Is Down Again
-  BTC: The One Number Applied Digital Stock Investors Should Watch
-  BTC: Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?
-  BTC: Volatility's The Price of Admission Says Ponczek
-  BTC: Warren accuses regulator of corruption over Trump crypto bank
-  ETH: What Does BlackRock (BLK) Gain From 11 Tokenized ETF Listings?
-  ETH: Are blockchains worse for privacy than your bank?
-  SOL: Cognition acquires Zellic, its second cyber acquisition in as many months
+NEWS (5 neu)
+  BTC: Riot Platforms (RIOT) Stock May Be Fully Valued Following Its 32% Five Year Fall
+  BTC: Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It
+  BTC: Sector Update: Financial Stocks Rise Wednesday Afternoon
+  BTC: Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)
+  XRP: XRP Price Prediction: XRP Aims for New Low as Selling Pressure Ramps Up at $0.76
