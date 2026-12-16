@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 16:42 UTC",
+ "erstellt": "2026-12-16 17:38 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1315.1,
-   "r_jetzt": 1.56,
+   "preis_jetzt": 1312.8,
+   "r_jetzt": 1.62,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 89.8,
-    "stop_zuerst_prozent": 6.0,
-    "offen_prozent": 4.2,
-    "mittel_r": 1.7,
+    "ziel_zuerst_prozent": 91.5,
+    "stop_zuerst_prozent": 4.7,
+    "offen_prozent": 3.8,
+    "mittel_r": 1.74,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -547,12 +547,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 42846.71,
+   "preis": 42883.94,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.97,
-   "rsi": 27.6,
+   "abstand_ema200_prozent": -8.81,
+   "rsi": 28.3,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -571,12 +570,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1315.1,
+   "preis": 1312.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.88,
-   "rsi": 23.9,
+   "abstand_ema200_prozent": -8.96,
+   "rsi": 23.5,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -594,14 +592,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 53.67,
+   "preis": 53.79,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.51,
-   "rsi": 29.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -7.23,
+   "rsi": 31.7,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -617,12 +612,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 418.76,
+   "preis": 418.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.42,
-   "rsi": 27.4,
+   "abstand_ema200_prozent": -6.41,
+   "rsi": 27.2,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -638,14 +632,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7208,
+   "preis": 0.723,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.16,
-   "rsi": 27.4,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.81,
+   "rsi": 30.8,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -662,13 +653,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1176,
+   "preis": 0.1178,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.66,
-   "rsi": 34.4,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -5.45,
+   "rsi": 36.0,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -682,14 +671,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04275,
+   "preis": 0.04294,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.57,
-   "rsi": 26.6,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -9.09,
+   "rsi": 30.6,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -706,10 +692,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.512,
+   "preis": 5.498,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.3,
-   "rsi": 41.5,
+   "abstand_ema200_prozent": -3.52,
+   "rsi": 40.1,
    "signale": []
   },
   {
@@ -724,12 +710,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.764,
+   "preis": 6.731,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.67,
-   "rsi": 31.5,
+   "abstand_ema200_prozent": -7.06,
+   "rsi": 29.6,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief"
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
    ]
   },
   {
@@ -744,13 +731,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.39,
+   "preis": 40.41,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.56,
-   "rsi": 43.9,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 3.57,
+   "rsi": 44.2,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -765,44 +750,30 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
-   "link": "https://finance.yahoo.com/markets/article/bitcoin-sinks-further-to-42000-163840678.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:38:40 +0000"
+   "titel": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”",
+   "link": "https://www.tikr.com/blog/coinbase-sinks-5-as-bitcoin-slides-cramer-says-bears-think-bitcoin-can-be-hacked?ref=yahoofinance&amp;tlnk=yf-261216-ffhfr9w3&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:18:06 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a “Double Whammy”",
-   "link": "https://www.tikr.com/blog/strategy-sinks-7-as-bitcoin-slides-below-45000-jim-cramer-blames-a-double-whammy?ref=yahoofinance&amp;tlnk=yf-261216-r3gr4rvw&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:21:51 +0000"
+   "titel": "Bitcoin's pain gauge revisits an old extreme",
+   "link": "https://finance.yahoo.com/video/bitcoins-pain-gauge-revisits-old-170000268.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
-   "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:18:43 +0000"
+   "titel": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
+   "link": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 16:49:35 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:18:09 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL",
-   "link": "https://www.bankless.com/read/news/hype-passes-bnb-by-fully-diluted-value-as-it-hits-records-against-btc-eth-and-sol?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 15:39:40 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is blockchain forcing Wall Street into 24/7 markets?",
-   "link": "http://videos.coindesk.com/previews/9W9gDg8b?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 15:34:51 +0000"
+   "titel": "S&amp;P 500 intraday reversals point to fragile rotation as downtrend holds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 16:37:35 +0000"
   }
  ],
- "alarme": [
-  "⚠️ BTC KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 42,847 $, Stop 42,655 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
@@ -815,10 +786,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "man behind bittorrent finds 41% lighter quantum shield for bitcoin",
-  "strive becomes the second-largest bitcoin holder",
-  "ai xrp price prediction: grok predicts xrp’s price if bitcoin reclaims $60,000",
-  "sector update: financial stocks rise late afternoon",
   "is the market overestimating bitcoin’s quantum risk? claude ai answers anthony pompliano",
   "anthropic limits claude's ability to crack cryptography",
   "crypto founder warns an ai lab could grab satoshi's bitcoin first",
@@ -1414,7 +1381,11 @@
   "coinbase gives wall st. the crypto treatment, bank of england puts stablecoins on a leash",
   "bitcoin keeps sliding as extreme fear grips crypto market",
   "hype passes bnb by fully diluted value as it hits records against btc, eth and sol",
-  "is blockchain forcing wall street into 24/7 markets?"
+  "is blockchain forcing wall street into 24/7 markets?",
+  "coinbase sinks 5% as bitcoin slides: cramer says bears think “bitcoin can be hacked”",
+  "bitcoin's pain gauge revisits an old extreme",
+  "coinbase’s $11b tokenized stock bet lands its biggest test yet: blackrock etfs",
+  "s&amp;p 500 intraday reversals point to fragile rotation as downtrend holds"
  ],
  "quellen": [
   "Binance"
