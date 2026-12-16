@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 21:41 UTC",
+ "erstellt": "2026-12-16 22:38 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1354.25,
-   "r_jetzt": 0.63,
+   "preis_jetzt": 1350.83,
+   "r_jetzt": 0.72,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 61.0,
-    "stop_zuerst_prozent": 26.4,
-    "offen_prozent": 12.6,
-    "mittel_r": 0.96,
+    "ziel_zuerst_prozent": 63.8,
+    "stop_zuerst_prozent": 23.8,
+    "offen_prozent": 12.4,
+    "mittel_r": 1.05,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 43832.99,
+   "preis": 43976.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.51,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": -6.15,
+   "rsi": 48.1,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1354.25,
+   "preis": 1350.83,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.83,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -6.01,
+   "rsi": 43.4,
    "signale": []
   },
   {
@@ -545,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 53.93,
+   "preis": 54.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.72,
-   "rsi": 39.5,
+   "abstand_ema200_prozent": -6.51,
+   "rsi": 40.7,
    "signale": []
   },
   {
@@ -563,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 426.95,
+   "preis": 427.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.33,
-   "rsi": 48.2,
+   "abstand_ema200_prozent": -4.12,
+   "rsi": 49.7,
    "signale": []
   },
   {
@@ -581,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7301,
+   "preis": 0.7286,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.66,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": -5.8,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -599,10 +599,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1197,
+   "preis": 0.1194,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.76,
-   "rsi": 49.4,
+   "abstand_ema200_prozent": -3.96,
+   "rsi": 47.7,
    "signale": []
   },
   {
@@ -617,10 +617,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04366,
+   "preis": 0.0436,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.27,
-   "rsi": 44.9,
+   "abstand_ema200_prozent": -7.33,
+   "rsi": 44.1,
    "signale": []
   },
   {
@@ -635,10 +635,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.598,
+   "preis": 5.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.67,
-   "rsi": 53.7,
+   "abstand_ema200_prozent": -1.09,
+   "rsi": 57.2,
    "signale": []
   },
   {
@@ -653,10 +653,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.871,
+   "preis": 6.88,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.92,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": -4.75,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -671,11 +671,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.61,
+   "preis": 40.31,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.91,
-   "rsi": 47.3,
-   "signale": []
+   "abstand_ema200_prozent": 3.11,
+   "rsi": 43.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -690,33 +692,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
-   "link": "https://www.thestreet.com/crypto/markets/2026s-biggest-crypto-shock-the-200-billion-quantum-scare?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 21:28:22 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters”",
-   "link": "https://www.tikr.com/blog/terawulf-soars-9-as-168-mw-ai-data-center-lands-within-the-timeframes-and-cost-parameters?ref=yahoofinance&amp;tlnk=yf-261216-hmmrq9jm&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 21:16:19 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
-   "link": "https://beincrypto.com/bitcoin-nvidia-historic-readings-2008-precedent/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 21:10:06 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Rise Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-210024054.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 21:00:24 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Solana holds No. 5 spot on the Roundtable 100",
-   "link": "https://www.thestreet.com/crypto/markets/solana-holds-no-5-spot-on-the-roundtable-100?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 21:22:11 +0000"
+   "titel": "Radiohead, the Beatles, and Nirvana meet in an analyst's playlist",
+   "link": "https://www.thestreet.com/crypto/investing/radiohead-the-beatles-and-nirvana-meet-in-an-analysts-playlist?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 22:10:00 +0000"
   }
  ],
  "alarme": [],
@@ -732,7 +710,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "arthur hayes says ai labs stoked bitcoin panic to win a bailout",
   "xrp has a quantum plan. it still needs a better track record.",
   "bank of new york mellon (bny) expands its digital asset services",
   "think quantum can crack bitcoin? bitgo is betting $4.75 million it can’t, and crypto punters see this outcome",
@@ -1331,7 +1308,8 @@
   "terawulf soars 9% as 168 mw ai data center lands “within the timeframes and cost parameters”",
   "bitcoin and nvidia post historic readings, with one precedent investors remember",
   "sector update: financial stocks rise late afternoon",
-  "solana holds no. 5 spot on the roundtable 100"
+  "solana holds no. 5 spot on the roundtable 100",
+  "radiohead, the beatles, and nirvana meet in an analyst's playlist"
  ],
  "quellen": [
   "Binance"
