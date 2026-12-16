@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 14:52 UTC
+JARVIS-AGENTEN · 2026-12-16 15:43 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (14)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,370 (+0.25 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 48.7 % · Stop zuerst 38.0 % · offen 13.2 % · Ø +0.61 R → Vorteil auf der Seite des Trades
+    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,338 (+1.01 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 73.8 % · Stop zuerst 16.4 % · offen 9.8 % · Ø +1.31 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -82,33 +82,29 @@ OFFENE TRADES (14)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        43,798  Trend abwärts  EMA200  -7.10 %  RSI 36.3  
+  BTC   1h        43,446  Trend abwärts  EMA200  -7.78 %  RSI 32.7  
   BTC   4h        43,970  Trend abwärts  EMA200 -21.12 %  RSI 34.6  
-  ETH   1h         1,370  Trend abwärts  EMA200  -5.22 %  RSI 39.0  
+  ETH   1h         1,338  Trend abwärts  EMA200  -7.35 %  RSI 28.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   ETH   4h         1,376  Trend abwärts  EMA200 -16.28 %  RSI 38.6  
-  SOL   1h         55.05  Trend abwärts  EMA200  -5.26 %  RSI 42.4  
+  SOL   1h         54.47  Trend abwärts  EMA200  -6.20 %  RSI 36.2  Bruch unter 20-Kerzen-Tief
   SOL   4h         55.35  Trend abwärts  EMA200 -18.40 %  RSI 40.6  
-  BNB   1h        426.62  Trend abwärts  EMA200  -4.78 %  RSI 38.3  
+  BNB   1h        422.88  Trend abwärts  EMA200  -5.56 %  RSI 32.4  
   BNB   4h        427.12  Trend abwärts  EMA200 -17.92 %  RSI 38.6  
-  XRP   1h        0.7332  Trend abwärts  EMA200  -5.69 %  RSI 36.5  
+  XRP   1h        0.7279  Trend abwärts  EMA200  -6.31 %  RSI 32.1  Bruch unter 20-Kerzen-Tief
   XRP   4h        0.7367  Trend abwärts  EMA200 -17.43 %  RSI 35.0  
-  ADA   1h        0.1199  Trend abwärts  EMA200  -3.92 %  RSI 45.8  
+  ADA   1h        0.1189  Trend abwärts  EMA200  -4.67 %  RSI 40.3  Bruch unter 20-Kerzen-Tief
   ADA   4h        0.1197  Trend abwärts  EMA200 -16.08 %  RSI 41.8  
-  DOGE  1h        0.0437  Trend abwärts  EMA200  -7.67 %  RSI 36.3  
+  DOGE  1h        0.0432  Trend abwärts  EMA200  -8.62 %  RSI 30.9  
   DOGE  4h        0.0436  Trend abwärts  EMA200 -20.21 %  RSI 31.6  Bruch unter 20-Kerzen-Tief
-  AVAX  1h        5.6070  Trend abwärts  EMA200  -1.70 %  RSI 52.9  kreuzt EMA50
+  AVAX  1h        5.5220  Trend abwärts  EMA200  -3.16 %  RSI 42.6  kreuzt EMA50
   AVAX  4h        5.6050  Trend abwärts  EMA200 -13.12 %  RSI 47.2  
-  LINK  1h        6.9410  Trend abwärts  EMA200  -4.35 %  RSI 45.2  
+  LINK  1h        6.8420  Trend abwärts  EMA200  -5.66 %  RSI 36.6  Bruch unter 20-Kerzen-Tief
   LINK  4h        6.9490  Trend abwärts  EMA200 -17.48 %  RSI 43.2  
-  LTC   1h         41.01  Trend aufwärts EMA200  +5.23 %  RSI 51.5  
+  LTC   1h         40.73  Trend aufwärts EMA200  +4.47 %  RSI 47.9  
   LTC   4h         41.10  Trend abwärts  EMA200  -1.45 %  RSI 59.5  
 
-NEWS (8 neu)
-  BTC: Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)
-  BTC: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?
-  BTC: Tether Overtakes Ethereum To Become Second Biggest Crypto
-  BTC: Gemini Warns It May Sell Bitcoin To Meet Redemption Request
-  BTC: Bitcoin analysis: Key support levels and downside targets amid ongoing decline
-  BTC: Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product
-  BTC: 5 Things Investors Need to Know About Wednesday’s Markets
-  ETH: Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions
+NEWS (4 neu)
+  BTC: Coinbase Hops on the Trading Card Trend
+  BTC: Trump's Family Has Lost Nearly $4 Billion In Crypto Wealth. But They Still Made Money in a Losing Market.
+  BTC: Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)
+  BTC: Grant Cardone Plans to Sell Bitcoin at $1 Million: 'Get Rich for Sure, Not Get Rich Quick'
