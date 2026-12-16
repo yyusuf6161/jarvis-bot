@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 02:45 UTC",
+ "erstellt": "2026-12-16 03:43 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -554,10 +554,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44617.22,
+   "preis": 44846.96,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.08,
-   "rsi": 40.2,
+   "abstand_ema200_prozent": -5.54,
+   "rsi": 44.1,
    "signale": []
   },
   {
@@ -572,10 +572,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1390.6,
+   "preis": 1398.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.31,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": -3.73,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -590,10 +590,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.22,
+   "preis": 55.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.51,
-   "rsi": 43.4,
+   "abstand_ema200_prozent": -4.71,
+   "rsi": 49.0,
    "signale": []
   },
   {
@@ -608,10 +608,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 431.15,
+   "preis": 434.56,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.25,
-   "rsi": 44.4,
+   "abstand_ema200_prozent": -3.46,
+   "rsi": 50.9,
    "signale": []
   },
   {
@@ -626,10 +626,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7431,
+   "preis": 0.7453,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.0,
-   "rsi": 42.4,
+   "abstand_ema200_prozent": -4.67,
+   "rsi": 44.9,
    "signale": []
   },
   {
@@ -644,11 +644,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1207,
+   "preis": 0.1214,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.68,
-   "rsi": 51.0,
-   "signale": []
+   "abstand_ema200_prozent": -3.1,
+   "rsi": 55.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -662,10 +664,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0444,
+   "preis": 0.04477,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.06,
-   "rsi": 37.1,
+   "abstand_ema200_prozent": -6.23,
+   "rsi": 44.1,
    "signale": []
   },
   {
@@ -680,10 +682,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.56,
+   "preis": 5.587,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.74,
-   "rsi": 49.7,
+   "abstand_ema200_prozent": -2.25,
+   "rsi": 53.2,
    "signale": []
   },
   {
@@ -698,11 +700,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.966,
+   "preis": 7.039,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.46,
-   "rsi": 47.9,
-   "signale": []
+   "abstand_ema200_prozent": -3.43,
+   "rsi": 54.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -716,12 +720,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.33,
+   "preis": 42.12,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 7.01,
-   "rsi": 69.7,
+   "abstand_ema200_prozent": 8.96,
+   "rsi": 75.0,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -734,7 +739,20 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
+   "link": "https://beincrypto.com/bitcoin-whale-40x-long-liquidation-risk/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 02:45:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time",
+   "link": "https://beincrypto.com/ethereum-staking-exit-queue-eip-8061/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 02:26:49 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -747,8 +765,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin is now in the longest bear market in its history",
-  "metamask wants to be where your paycheck lands—starting in brazil and the us",
   "stock market today: tech futures bounce ahead of fed meet; tesla extends losses (live coverage)",
   "why has the market suddenly turned so bearish on bitcoin?",
   "morning minute: the institutions back bitcoin’s quantum defense plan",
@@ -1346,7 +1362,9 @@
   "does xrp have a real use case? chatgpt responds to the fed’s neel kashkari",
   "bitcoin etfs keep $50 billion in net inflows despite 65% crash",
   "bitcoin price prediction: how high can btc go in 2027?",
-  "prediction: what could $10,000 in xrp be worth by 2030?"
+  "prediction: what could $10,000 in xrp be worth by 2030?",
+  "a whale's $68 million bitcoin long is back, despite $34 million in losses",
+  "ethereum stakers face a 26-day exit wait, and the fix won't arrive in time"
  ],
  "quellen": [
   "Binance"

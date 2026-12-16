@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 02:45 UTC
+JARVIS-AGENTEN · 2026-12-16 03:43 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -82,25 +82,27 @@ OFFENE TRADES (14)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        44,617  Trend abwärts  EMA200  -6.08 %  RSI 40.2  
+  BTC   1h        44,847  Trend abwärts  EMA200  -5.54 %  RSI 44.1  
   BTC   4h        44,306  Trend abwärts  EMA200 -21.01 %  RSI 34.5  
-  ETH   1h         1,391  Trend abwärts  EMA200  -4.31 %  RSI 45.7  
+  ETH   1h         1,399  Trend abwärts  EMA200  -3.73 %  RSI 49.9  
   ETH   4h         1,381  Trend abwärts  EMA200 -16.36 %  RSI 37.9  
-  SOL   1h         55.22  Trend abwärts  EMA200  -5.51 %  RSI 43.4  
+  SOL   1h         55.66  Trend abwärts  EMA200  -4.71 %  RSI 49.0  
   SOL   4h         54.89  Trend abwärts  EMA200 -19.55 %  RSI 36.3  
-  BNB   1h        431.15  Trend abwärts  EMA200  -4.25 %  RSI 44.4  
+  BNB   1h        434.56  Trend abwärts  EMA200  -3.46 %  RSI 50.9  
   BNB   4h        430.75  Trend abwärts  EMA200 -17.67 %  RSI 40.1  
-  XRP   1h        0.7431  Trend abwärts  EMA200  -5.00 %  RSI 42.4  
+  XRP   1h        0.7453  Trend abwärts  EMA200  -4.67 %  RSI 44.9  
   XRP   4h        0.7415  Trend abwärts  EMA200 -17.33 %  RSI 36.2  
-  ADA   1h        0.1207  Trend abwärts  EMA200  -3.68 %  RSI 51.0  
+  ADA   1h        0.1214  Trend abwärts  EMA200  -3.10 %  RSI 55.0  kreuzt EMA50
   ADA   4h        0.1196  Trend abwärts  EMA200 -16.56 %  RSI 39.9  
-  DOGE  1h        0.0444  Trend abwärts  EMA200  -7.06 %  RSI 37.1  
+  DOGE  1h        0.0448  Trend abwärts  EMA200  -6.23 %  RSI 44.1  
   DOGE  4h        0.0442  Trend abwärts  EMA200 -19.61 %  RSI 31.3  
-  AVAX  1h        5.5600  Trend abwärts  EMA200  -2.74 %  RSI 49.7  
+  AVAX  1h        5.5870  Trend abwärts  EMA200  -2.25 %  RSI 53.2  
   AVAX  4h        5.5020  Trend abwärts  EMA200 -15.10 %  RSI 39.4  
-  LINK  1h        6.9660  Trend abwärts  EMA200  -4.46 %  RSI 47.9  
+  LINK  1h        7.0390  Trend abwärts  EMA200  -3.43 %  RSI 54.2  kreuzt EMA50
   LINK  4h        6.9320  Trend abwärts  EMA200 -18.15 %  RSI 41.8  
-  LTC   1h         41.33  Trend aufwärts EMA200  +7.01 %  RSI 69.7  Ausbruch über 20-Kerzen-Hoch
+  LTC   1h         42.12  Trend aufwärts EMA200  +8.96 %  RSI 75.0  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LTC   4h         40.67  Trend abwärts  EMA200  -2.48 %  RSI 61.7  
 
-NEWS (0 neu)
+NEWS (2 neu)
+  BTC: A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses
+  ETH: Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time
