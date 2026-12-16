@@ -6,18 +6,18 @@
   "trendfilter": true,
   "trend_ema": 200,
   "train": {
-   "n": 221,
-   "quote": 27.601809954751133,
-   "summe": -1.1001461476851806,
-   "pro_trade": -0.004978036867353758
+   "n": 222,
+   "quote": 27.92792792792793,
+   "summe": 1.70985385231482,
+   "pro_trade": 0.007702044379796486
   },
   "pruef": {
    "n": 111,
    "quote": 34.234234234234236,
-   "summe": 25.160117392481602,
-   "pro_trade": 0.226667724256591
+   "summe": 25.275280657787725,
+   "pro_trade": 0.22770523115124078
   },
-  "bestanden": false
+  "bestanden": true
  },
  {
   "name": "TJR 4h Ziel 3R + Trendfilter",
@@ -40,42 +40,42 @@
   "bestanden": true
  },
  {
-  "name": "TJR 1h Ziel 2R + Trendfilter",
-  "intervall": "1h",
-  "ziel_r": 2.0,
-  "trendfilter": true,
-  "trend_ema": 200,
-  "train": {
-   "n": 237,
-   "quote": 40.50632911392405,
-   "summe": 24.992014354528926,
-   "pro_trade": 0.10545153736088154
-  },
-  "pruef": {
-   "n": 113,
-   "quote": 40.70796460176991,
-   "summe": 9.003240657787725,
-   "pro_trade": 0.07967469608661704
-  },
-  "bestanden": true
- },
- {
   "name": "TJR 1h Ziel 2R",
   "intervall": "1h",
   "ziel_r": 2.0,
   "trendfilter": false,
   "trend_ema": 200,
   "train": {
-   "n": 395,
-   "quote": 40.75949367088607,
-   "summe": 42.268176488280446,
-   "pro_trade": 0.10700804174248214
+   "n": 396,
+   "quote": 40.90909090909091,
+   "summe": 44.07817648828044,
+   "pro_trade": 0.11130852648555667
   },
   "pruef": {
-   "n": 198,
-   "quote": 40.4040404040404,
-   "summe": 14.56846009700034,
-   "pro_trade": 0.07357808129798152
+   "n": 197,
+   "quote": 40.101522842639596,
+   "summe": 12.75846009700034,
+   "pro_trade": 0.06476375683756518
+  },
+  "bestanden": true
+ },
+ {
+  "name": "TJR 1h Ziel 2R + Trendfilter",
+  "intervall": "1h",
+  "ziel_r": 2.0,
+  "trendfilter": true,
+  "trend_ema": 200,
+  "train": {
+   "n": 238,
+   "quote": 40.7563025210084,
+   "summe": 26.80201435452893,
+   "pro_trade": 0.11261350569129802
+  },
+  "pruef": {
+   "n": 112,
+   "quote": 40.17857142857143,
+   "summe": 7.193240657787725,
+   "pro_trade": 0.06422536301596184
   },
   "bestanden": true
  },
@@ -86,16 +86,16 @@
   "trendfilter": false,
   "trend_ema": 200,
   "train": {
-   "n": 362,
-   "quote": 29.834254143646408,
-   "summe": 27.981751483684732,
-   "pro_trade": 0.07729765603227827
+   "n": 363,
+   "quote": 30.02754820936639,
+   "summe": 30.79175148368473,
+   "pro_trade": 0.08482576166304334
   },
   "pruef": {
-   "n": 179,
-   "quote": 30.16759776536313,
-   "summe": 12.466331455556968,
-   "pro_trade": 0.06964430980758082
+   "n": 178,
+   "quote": 29.775280898876403,
+   "summe": 9.656331455556968,
+   "pro_trade": 0.05424905312110656
   },
   "bestanden": true
  },
