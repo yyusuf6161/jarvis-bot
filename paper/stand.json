@@ -1,7 +1,21 @@
 {
  "start": 1795123533945,
  "konto": 1073.58,
- "offen": [],
+ "offen": [
+  {
+   "coin": "ETHUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "VERKAUF",
+   "einstieg": 1380.89,
+   "stop": 1422.93,
+   "ziel": 1296.8100000000002,
+   "risiko_usd": 10.74,
+   "eroeffnet": 1797418800000,
+   "geprueft_bis": 1797418800000,
+   "kerzen": 1
+  }
+ ],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -141,6 +155,7 @@
   "SOLUSDT-1h-kauf-1796742000000",
   "LINKUSDT-1h-verkauf-1796907600000",
   "ETHUSDT-1h-verkauf-1796986800000",
-  "ETHUSDT-1h-verkauf-1797235200000"
+  "ETHUSDT-1h-verkauf-1797235200000",
+  "ETHUSDT-1h-verkauf-1797357600000"
  ]
 }
