@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 13:57 UTC",
+ "erstellt": "2026-12-16 14:52 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1376.61,
-   "r_jetzt": 0.1,
+   "preis_jetzt": 1370.17,
+   "r_jetzt": 0.25,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 44.1,
-    "stop_zuerst_prozent": 43.1,
-    "offen_prozent": 12.8,
-    "mittel_r": 0.46,
+    "ziel_zuerst_prozent": 48.7,
+    "stop_zuerst_prozent": 38.0,
+    "offen_prozent": 13.2,
+    "mittel_r": 0.61,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -547,10 +547,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44087.45,
+   "preis": 43798.37,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.56,
-   "rsi": 39.7,
+   "abstand_ema200_prozent": -7.1,
+   "rsi": 36.3,
    "signale": []
   },
   {
@@ -565,10 +565,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1376.61,
+   "preis": 1370.17,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.83,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": -5.22,
+   "rsi": 39.0,
    "signale": []
   },
   {
@@ -583,10 +583,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.26,
+   "preis": 55.05,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.95,
-   "rsi": 45.0,
+   "abstand_ema200_prozent": -5.26,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -601,10 +601,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 427.89,
+   "preis": 426.62,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.54,
-   "rsi": 40.6,
+   "abstand_ema200_prozent": -4.78,
+   "rsi": 38.3,
    "signale": []
   },
   {
@@ -619,10 +619,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.734,
+   "preis": 0.7332,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.64,
-   "rsi": 37.2,
+   "abstand_ema200_prozent": -5.69,
+   "rsi": 36.5,
    "signale": []
   },
   {
@@ -637,10 +637,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1201,
+   "preis": 0.1199,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.8,
-   "rsi": 47.0,
+   "abstand_ema200_prozent": -3.92,
+   "rsi": 45.8,
    "signale": []
   },
   {
@@ -655,10 +655,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04364,
+   "preis": 0.04373,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.93,
-   "rsi": 34.3,
+   "abstand_ema200_prozent": -7.67,
+   "rsi": 36.3,
    "signale": []
   },
   {
@@ -675,10 +675,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.589,
+   "preis": 5.607,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.03,
-   "rsi": 50.5,
+   "abstand_ema200_prozent": -1.7,
+   "rsi": 52.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -695,10 +695,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.937,
+   "preis": 6.941,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.45,
-   "rsi": 44.7,
+   "abstand_ema200_prozent": -4.35,
+   "rsi": 45.2,
    "signale": []
   },
   {
@@ -713,10 +713,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.97,
+   "preis": 41.01,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.19,
-   "rsi": 51.0,
+   "abstand_ema200_prozent": 5.23,
+   "rsi": 51.5,
    "signale": []
   },
   {
@@ -732,51 +732,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:45:38 +0000"
+   "titel": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 14:44:17 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
-   "link": "https://247wallst.com/investing/2026/12/16/the-new-401k-rule-opens-the-door-to-crypto-the-last-2-times-retirement-plans-opened-up-savers-learned-hard-lessons/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:03:37 +0000"
+   "titel": "MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?",
+   "link": "https://beincrypto.com/strategy-moves-bitcoin-26-billion-loss/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 14:37:37 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:02:25 +0000"
+   "titel": "Tether Overtakes Ethereum To Become Second Biggest Crypto",
+   "link": "https://www.cryptoprowl.com/releases/tether-overtakes-ethereum-to-become-second-biggest-crypto-8411?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 14:22:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:01:02 +0000"
+   "titel": "Gemini Warns It May Sell Bitcoin To Meet Redemption Request",
+   "link": "https://www.cryptoprowl.com/releases/gemini-warns-it-may-sell-bitcoin-to-meet-redemption-request-8410?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 14:19:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Olenox Engages Texas Land &amp; Power to Identify Acquisitions and Joint Ventures Across Energy, Power and Digital Infrastructure",
-   "link": "https://finance.yahoo.com/energy/articles/olenox-engages-texas-land-power-130000373.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:00:00 +0000"
+   "titel": "Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-analysis-key-support-levels-141254900.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 14:12:54 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
-   "link": "https://www.ccn.com/news/crypto/cathie-wood-dumps-42m-in-nvidia-she-buys-the-crypto-crash/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 12:45:10 +0000"
+   "titel": "Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product",
+   "link": "https://www.ccn.com/news/crypto/gemini-bitcoin-sale-retail-yield-product/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:47:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Never Needed Permission From Australia’s Central Bank",
-   "link": "https://thewolfden.substack.com/p/australias-central-bank-just-made?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 12:02:33 +0000"
+   "titel": "5 Things Investors Need to Know About Wednesday’s Markets",
+   "link": "https://www.investopedia.com/5-things-to-know-stock-market-december-16-2026-12381704?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:40:32 +0000"
   },
   {
-   "coin": "SOL",
-   "titel": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 13:31:09 +0000"
+   "coin": "ETH",
+   "titel": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/binance-3iq-ethereum-institutional-add-114836352.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 11:48:36 +0000"
   }
  ],
  "alarme": [],
@@ -791,14 +791,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
-  "sec plan would let brokers hold non-security crypto, outside sipc’s protection",
-  "stocks edge higher as tesla continues slide",
-  "sec proposes tweaks for brokers to custody more cryptoassets",
-  "cz says he bought bitcoin daily through the crash. here’s what the investment would have returned",
-  "bmnr stock hits lowest level since ethereum treasury pivot: retail traders turn on chairman tom lee",
-  "president trump's stocks are up in 2026, but crypto and truth social cost him $3 billion",
-  "nyse owner wants a dollar that works when banks don't",
   "stocks gain as tesla continues slide",
   "xrp is worth $15 billion more than solana: why is xrp worth more than solana with so little built on its ledger?",
   "nearly 9,000 email addresses from jack dorsey’s wallet app leaked",
@@ -1390,7 +1382,15 @@
   "olenox engages texas land &amp; power to identify acquisitions and joint ventures across energy, power and digital infra",
   "cathie wood dumps $42m in nvidia as she buys the crypto crash",
   "bitcoin never needed permission from australia’s central bank",
-  "exclusive: softbank-backed provable adds private trading of tokenized u.s. stocks"
+  "exclusive: softbank-backed provable adds private trading of tokenized u.s. stocks",
+  "stock market today: dow falls as salesforce, unitedhealth slide; anthropic, nvidia shares rally (live coverage)",
+  "microstrategy moves $1.18b in bitcoin as its loss grows bigger than the company. is it selling?",
+  "tether overtakes ethereum to become second biggest crypto",
+  "gemini warns it may sell bitcoin to meet redemption request",
+  "bitcoin analysis: key support levels and downside targets amid ongoing decline",
+  "gemini may sell bitcoin to repay investors in proposed $50m retail yield product",
+  "5 things investors need to know about wednesday’s markets",
+  "binance, 3iq and ethereum institutional add momentum to abu dhabi’s digital finance ambitions"
  ],
  "quellen": [
   "Binance"

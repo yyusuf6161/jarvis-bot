@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 13:57 UTC
+JARVIS-AGENTEN · 2026-12-16 14:52 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (14)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,377 (+0.10 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 44.1 % · Stop zuerst 43.1 % · offen 12.8 % · Ø +0.46 R → Vorteil auf der Seite des Trades
+    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,370 (+0.25 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 48.7 % · Stop zuerst 38.0 % · offen 13.2 % · Ø +0.61 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -82,33 +82,33 @@ OFFENE TRADES (14)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        44,087  Trend abwärts  EMA200  -6.56 %  RSI 39.7  
+  BTC   1h        43,798  Trend abwärts  EMA200  -7.10 %  RSI 36.3  
   BTC   4h        43,970  Trend abwärts  EMA200 -21.12 %  RSI 34.6  
-  ETH   1h         1,377  Trend abwärts  EMA200  -4.83 %  RSI 41.8  
+  ETH   1h         1,370  Trend abwärts  EMA200  -5.22 %  RSI 39.0  
   ETH   4h         1,376  Trend abwärts  EMA200 -16.28 %  RSI 38.6  
-  SOL   1h         55.26  Trend abwärts  EMA200  -4.95 %  RSI 45.0  
+  SOL   1h         55.05  Trend abwärts  EMA200  -5.26 %  RSI 42.4  
   SOL   4h         55.35  Trend abwärts  EMA200 -18.40 %  RSI 40.6  
-  BNB   1h        427.89  Trend abwärts  EMA200  -4.54 %  RSI 40.6  
+  BNB   1h        426.62  Trend abwärts  EMA200  -4.78 %  RSI 38.3  
   BNB   4h        427.12  Trend abwärts  EMA200 -17.92 %  RSI 38.6  
-  XRP   1h        0.7340  Trend abwärts  EMA200  -5.64 %  RSI 37.2  
+  XRP   1h        0.7332  Trend abwärts  EMA200  -5.69 %  RSI 36.5  
   XRP   4h        0.7367  Trend abwärts  EMA200 -17.43 %  RSI 35.0  
-  ADA   1h        0.1201  Trend abwärts  EMA200  -3.80 %  RSI 47.0  
+  ADA   1h        0.1199  Trend abwärts  EMA200  -3.92 %  RSI 45.8  
   ADA   4h        0.1197  Trend abwärts  EMA200 -16.08 %  RSI 41.8  
-  DOGE  1h        0.0436  Trend abwärts  EMA200  -7.93 %  RSI 34.3  
+  DOGE  1h        0.0437  Trend abwärts  EMA200  -7.67 %  RSI 36.3  
   DOGE  4h        0.0436  Trend abwärts  EMA200 -20.21 %  RSI 31.6  Bruch unter 20-Kerzen-Tief
-  AVAX  1h        5.5890  Trend abwärts  EMA200  -2.03 %  RSI 50.5  kreuzt EMA50
+  AVAX  1h        5.6070  Trend abwärts  EMA200  -1.70 %  RSI 52.9  kreuzt EMA50
   AVAX  4h        5.6050  Trend abwärts  EMA200 -13.12 %  RSI 47.2  
-  LINK  1h        6.9370  Trend abwärts  EMA200  -4.45 %  RSI 44.7  
+  LINK  1h        6.9410  Trend abwärts  EMA200  -4.35 %  RSI 45.2  
   LINK  4h        6.9490  Trend abwärts  EMA200 -17.48 %  RSI 43.2  
-  LTC   1h         40.97  Trend aufwärts EMA200  +5.19 %  RSI 51.0  
+  LTC   1h         41.01  Trend aufwärts EMA200  +5.23 %  RSI 51.5  
   LTC   4h         41.10  Trend abwärts  EMA200  -1.45 %  RSI 59.5  
 
 NEWS (8 neu)
-  BTC: Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)
-  BTC: The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.
-  BTC: Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day
-  BTC: From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup
-  BTC: Olenox Engages Texas Land &amp; Power to Identify Acquisitions and Joint Ventures Across Energy, Power and Digital Infrastructure
-  BTC: Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash
-  BTC: Bitcoin Never Needed Permission From Australia’s Central Bank
-  SOL: Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks
+  BTC: Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)
+  BTC: MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling?
+  BTC: Tether Overtakes Ethereum To Become Second Biggest Crypto
+  BTC: Gemini Warns It May Sell Bitcoin To Meet Redemption Request
+  BTC: Bitcoin analysis: Key support levels and downside targets amid ongoing decline
+  BTC: Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product
+  BTC: 5 Things Investors Need to Know About Wednesday’s Markets
+  ETH: Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions
