@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 04:47 UTC",
+ "erstellt": "2026-12-16 05:44 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44830.4,
+   "preis": 45060.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.53,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": -5.0,
+   "rsi": 47.8,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1402.92,
+   "preis": 1410.25,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.39,
-   "rsi": 52.1,
+   "abstand_ema200_prozent": -2.86,
+   "rsi": 55.6,
    "signale": []
   },
   {
@@ -545,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.83,
+   "preis": 56.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.38,
-   "rsi": 51.0,
+   "abstand_ema200_prozent": -3.98,
+   "rsi": 53.5,
    "signale": []
   },
   {
@@ -563,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 434.76,
+   "preis": 435.37,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.38,
-   "rsi": 51.2,
+   "abstand_ema200_prozent": -3.21,
+   "rsi": 52.4,
    "signale": []
   },
   {
@@ -581,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.745,
+   "preis": 0.7478,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.66,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -599,10 +599,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1219,
+   "preis": 0.122,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.67,
-   "rsi": 57.6,
+   "abstand_ema200_prozent": -2.57,
+   "rsi": 58.2,
    "signale": []
   },
   {
@@ -617,10 +617,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04488,
+   "preis": 0.04483,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.94,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": -5.99,
+   "rsi": 45.2,
    "signale": []
   },
   {
@@ -635,11 +635,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.586,
+   "preis": 5.611,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.25,
-   "rsi": 53.1,
-   "signale": []
+   "abstand_ema200_prozent": -1.79,
+   "rsi": 56.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -653,10 +655,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.041,
+   "preis": 7.031,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.37,
-   "rsi": 54.4,
+   "abstand_ema200_prozent": -3.47,
+   "rsi": 53.4,
    "signale": []
   },
   {
@@ -671,10 +673,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.88,
+   "preis": 42.73,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 8.25,
-   "rsi": 70.9,
+   "abstand_ema200_prozent": 10.33,
+   "rsi": 76.0,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -694,9 +696,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-45k-amid-040400689.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 04:04:00 +0000"
+   "titel": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
+   "link": "https://beincrypto.com/bitcoin-believers-selling-quantum-ai-fears/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 05:03:23 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-coinbase-circle-crypto-stocks-52-week-lows/cN56x58RaRa?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 04:52:19 +0000"
   }
  ],
  "alarme": [],
@@ -711,8 +719,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "why has the market suddenly turned so bearish on bitcoin?",
-  "morning minute: the institutions back bitcoin’s quantum defense plan",
   "jensen huang's return to nvidia sparked the crypto market. here's why bitcoin is crashing.",
   "can xrp be frozen? david schwartz explains who can change the rules",
   "tether could overtake ethereum by market cap in crypto risk-off signal",
@@ -1310,7 +1316,9 @@
   "prediction: what could $10,000 in xrp be worth by 2030?",
   "a whale's $68 million bitcoin long is back, despite $34 million in losses",
   "ethereum stakers face a 26-day exit wait, and the fix won't arrive in time",
-  "bitcoin pinned below $45k amid little relief from rate hike jitters"
+  "bitcoin pinned below $45k amid little relief from rate hike jitters",
+  "bloomberg says some longtime bitcoin believers have had enough",
+  "coin and crcl stocks hit 52-week lows: cathie wood's ark doubles down on coinbase and circle"
  ],
  "quellen": [
   "Binance"
