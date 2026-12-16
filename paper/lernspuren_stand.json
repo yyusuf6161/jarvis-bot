@@ -12,8 +12,8 @@
      "ziel": 1172.9891175013295,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 67
+     "geprueft_bis": 1797393600000,
+     "kerzen": 68
     },
     {
      "coin": "ADAUSDT",
@@ -24,8 +24,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 67
+     "geprueft_bis": 1797393600000,
+     "kerzen": 68
     },
     {
      "coin": "DOGEUSDT",
@@ -36,8 +36,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 67
+     "geprueft_bis": 1797393600000,
+     "kerzen": 68
     },
     {
      "coin": "AVAXUSDT",
@@ -48,8 +48,8 @@
      "ziel": 4.491387115457593,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 67
+     "geprueft_bis": 1797393600000,
+     "kerzen": 68
     },
     {
      "coin": "LINKUSDT",
@@ -60,8 +60,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 67
+     "geprueft_bis": 1797393600000,
+     "kerzen": 68
     }
    ],
    "geschlossen": [
@@ -262,8 +262,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 54
+     "geprueft_bis": 1797393600000,
+     "kerzen": 55
     },
     {
      "coin": "BTCUSDT",
@@ -274,8 +274,8 @@
      "ziel": 57487.92613190406,
      "risiko_usd": 10.0,
      "eroeffnet": 1796630400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 52
+     "geprueft_bis": 1797393600000,
+     "kerzen": 53
     },
     {
      "coin": "XRPUSDT",
@@ -286,8 +286,8 @@
      "ziel": 0.9426046435071932,
      "risiko_usd": 10.0,
      "eroeffnet": 1796630400000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 52
+     "geprueft_bis": 1797393600000,
+     "kerzen": 53
     },
     {
      "coin": "ETHUSDT",
@@ -298,8 +298,8 @@
      "ziel": 1754.781737403251,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 51
+     "geprueft_bis": 1797393600000,
+     "kerzen": 52
     },
     {
      "coin": "BNBUSDT",
@@ -310,8 +310,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 51
+     "geprueft_bis": 1797393600000,
+     "kerzen": 52
     },
     {
      "coin": "AVAXUSDT",
@@ -322,8 +322,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 51
+     "geprueft_bis": 1797393600000,
+     "kerzen": 52
     }
    ],
    "geschlossen": [
@@ -406,8 +406,8 @@
      "ziel": 39397.042426463115,
      "risiko_usd": 10.0,
      "eroeffnet": 1797307200000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 5
+     "geprueft_bis": 1797393600000,
+     "kerzen": 6
     },
     {
      "coin": "DOGEUSDT",
@@ -418,8 +418,8 @@
      "ziel": 0.039678527075593814,
      "risiko_usd": 10.0,
      "eroeffnet": 1797307200000,
-     "geprueft_bis": 1797379200000,
-     "kerzen": 5
+     "geprueft_bis": 1797393600000,
+     "kerzen": 6
     }
    ],
    "geschlossen": [
