@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 17:38 UTC",
+ "erstellt": "2026-12-16 18:46 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1312.8,
-   "r_jetzt": 1.62,
+   "preis_jetzt": 1315.5,
+   "r_jetzt": 1.56,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 91.5,
-    "stop_zuerst_prozent": 4.7,
-    "offen_prozent": 3.8,
-    "mittel_r": 1.74,
+    "ziel_zuerst_prozent": 89.6,
+    "stop_zuerst_prozent": 5.8,
+    "offen_prozent": 4.5,
+    "mittel_r": 1.7,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -547,10 +547,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 42883.94,
+   "preis": 42699.18,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.81,
-   "rsi": 28.3,
+   "abstand_ema200_prozent": -9.12,
+   "rsi": 26.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -570,10 +570,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1312.8,
+   "preis": 1315.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.96,
-   "rsi": 23.5,
+   "abstand_ema200_prozent": -8.69,
+   "rsi": 25.2,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -592,11 +592,14 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 53.79,
+   "preis": 53.09,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.23,
-   "rsi": 31.7,
-   "signale": []
+   "abstand_ema200_prozent": -8.36,
+   "rsi": 27.0,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "SOL",
@@ -612,10 +615,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 418.55,
+   "preis": 417.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.41,
-   "rsi": 27.2,
+   "abstand_ema200_prozent": -6.57,
+   "rsi": 26.1,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -632,11 +635,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.723,
+   "preis": 0.7169,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.81,
-   "rsi": 30.8,
-   "signale": []
+   "abstand_ema200_prozent": -7.53,
+   "rsi": 27.0,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -653,10 +659,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1178,
+   "preis": 0.1174,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.45,
-   "rsi": 36.0,
+   "abstand_ema200_prozent": -5.72,
+   "rsi": 34.3,
    "signale": []
   },
   {
@@ -671,11 +677,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04294,
+   "preis": 0.04273,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.09,
-   "rsi": 30.6,
-   "signale": []
+   "abstand_ema200_prozent": -9.45,
+   "rsi": 28.8,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "DOGE",
@@ -692,10 +700,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.498,
+   "preis": 5.478,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.52,
-   "rsi": 40.1,
+   "abstand_ema200_prozent": -3.83,
+   "rsi": 38.0,
    "signale": []
   },
   {
@@ -710,14 +718,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.731,
+   "preis": 6.754,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.06,
-   "rsi": 29.6,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.68,
+   "rsi": 32.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -731,10 +736,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.41,
+   "preis": 40.43,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.57,
-   "rsi": 44.2,
+   "abstand_ema200_prozent": 3.59,
+   "rsi": 44.5,
    "signale": []
   },
   {
@@ -750,27 +755,63 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked”",
-   "link": "https://www.tikr.com/blog/coinbase-sinks-5-as-bitcoin-slides-cramer-says-bears-think-bitcoin-can-be-hacked?ref=yahoofinance&amp;tlnk=yf-261216-ffhfr9w3&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:18:06 +0000"
+   "titel": "Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith",
+   "link": "https://finance.yahoo.com/m/e43431cf-5ab6-3958-9463-4a10f520f36d/bitcoin%27s-record-era-of.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:32:44 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin's pain gauge revisits an old extreme",
-   "link": "https://finance.yahoo.com/video/bitcoins-pain-gauge-revisits-old-170000268.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 17:00:00 +0000"
+   "titel": "Why The Cryptocurrency XRP Is Falling Again",
+   "link": "https://www.fool.com/investing/2026/12/16/why-the-cryptocurrency-xrp-is-falling-again/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:25:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
-   "link": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:49:35 +0000"
+   "titel": "Why Bitcoin Is Down Again",
+   "link": "https://www.fool.com/investing/2026/12/16/why-bitcoin-is-down-again/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:11:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "S&amp;P 500 intraday reversals point to fragile rotation as downtrend holds",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 16:37:35 +0000"
+   "titel": "The One Number Applied Digital Stock Investors Should Watch",
+   "link": "https://www.trefis.com/stock/apld/articles/635265/the-one-number-applied-digital-stock-investors-should-watch/2026-12-16?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:00:10 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming?",
+   "link": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:53:39 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Volatility's The Price of Admission Says Ponczek",
+   "link": "https://finance.yahoo.com/video/volatilitys-price-admission-says-ponczek-173154886.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:31:54 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Warren accuses regulator of corruption over Trump crypto bank",
+   "link": "http://videos.coindesk.com/previews/saVDzS5p?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:27:53 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "What Does BlackRock (BLK) Gain From 11 Tokenized ETF Listings?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/does-blackrock-blk-gain-11-181534839.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:15:34 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Are blockchains worse for privacy than your bank?",
+   "link": "http://videos.coindesk.com/previews/TG6FVfpq?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 17:44:41 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 18:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -786,16 +827,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "is the market overestimating bitcoin’s quantum risk? claude ai answers anthony pompliano",
-  "anthropic limits claude's ability to crack cryptography",
-  "crypto founder warns an ai lab could grab satoshi's bitcoin first",
-  "has bitcoin ever lost money 3 years after a 65% crash?",
-  "nebius eyes q4 2027 breakeven, luxor estimates 25% haircut to btc hashrate, and ercot oks batch zero’s first 5 gw",
-  "eth, hype, btc, silver, nvda: most traded perps on decrypt",
-  "xrp price prediction: new quantum-resistant signatures could push xrp back to 90 cents",
-  "hackers demand millions in bitcoin from kitkat owner",
-  "gamestop dumps entire btc position",
-  "roundtable 100 analyst downgrades hive's safety score",
   "top 3 ai cloud stocks to watch in december 2026",
   "crypto market today, dec. 8: bitcoin holds near $47,000 as sec unveils major crypto proposal",
   "robinhood markets vs. interactive brokers: interactive brokers had higher revenue in eight of eight quarters",
@@ -1385,7 +1416,17 @@
   "coinbase sinks 5% as bitcoin slides: cramer says bears think “bitcoin can be hacked”",
   "bitcoin's pain gauge revisits an old extreme",
   "coinbase’s $11b tokenized stock bet lands its biggest test yet: blackrock etfs",
-  "s&amp;p 500 intraday reversals point to fragile rotation as downtrend holds"
+  "s&amp;p 500 intraday reversals point to fragile rotation as downtrend holds",
+  "bitcoin's record era of futility nears 6 years, breaking faith",
+  "why the cryptocurrency xrp is falling again",
+  "why bitcoin is down again",
+  "the one number applied digital stock investors should watch",
+  "metaplanet moves 52% of its bitcoin to coinbase prime: is a big sell-off coming?",
+  "volatility's the price of admission says ponczek",
+  "warren accuses regulator of corruption over trump crypto bank",
+  "what does blackrock (blk) gain from 11 tokenized etf listings?",
+  "are blockchains worse for privacy than your bank?",
+  "cognition acquires zellic, its second cyber acquisition in as many months"
  ],
  "quellen": [
   "Binance"
