@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 05:44 UTC",
+ "erstellt": "2026-12-16 06:56 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45060.34,
+   "preis": 44756.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.0,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -5.58,
+   "rsi": 43.5,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1410.25,
+   "preis": 1405.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.86,
-   "rsi": 55.6,
+   "abstand_ema200_prozent": -3.14,
+   "rsi": 53.0,
    "signale": []
   },
   {
@@ -545,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.04,
+   "preis": 55.79,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.98,
-   "rsi": 53.5,
+   "abstand_ema200_prozent": -4.37,
+   "rsi": 50.2,
    "signale": []
   },
   {
@@ -563,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 435.37,
+   "preis": 434.19,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.21,
-   "rsi": 52.4,
+   "abstand_ema200_prozent": -3.44,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -581,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7478,
+   "preis": 0.7419,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.27,
-   "rsi": 48.0,
+   "abstand_ema200_prozent": -4.97,
+   "rsi": 42.2,
    "signale": []
   },
   {
@@ -599,11 +599,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.122,
+   "preis": 0.1209,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.57,
-   "rsi": 58.2,
-   "signale": []
+   "abstand_ema200_prozent": -3.41,
+   "rsi": 50.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -617,10 +619,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04483,
+   "preis": 0.04454,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.99,
-   "rsi": 45.2,
+   "abstand_ema200_prozent": -6.54,
+   "rsi": 41.0,
    "signale": []
   },
   {
@@ -635,13 +637,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.611,
+   "preis": 5.608,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.79,
-   "rsi": 56.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.82,
+   "rsi": 55.8,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -655,11 +655,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.031,
+   "preis": 7.021,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.47,
-   "rsi": 53.4,
-   "signale": []
+   "abstand_ema200_prozent": -3.58,
+   "rsi": 52.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -673,10 +675,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.73,
+   "preis": 42.43,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 10.33,
-   "rsi": 76.0,
+   "abstand_ema200_prozent": 9.46,
+   "rsi": 71.3,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -696,15 +698,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
-   "link": "https://beincrypto.com/bitcoin-believers-selling-quantum-ai-fears/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 05:03:23 +0000"
+   "titel": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: ‘We Did Over-Issue’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/mstr-stock-crashes-to-52-week-low-strategy-strc-issuance-we-did-over-issue/cN56C0GRaR0?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 06:18:56 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-coinbase-circle-crypto-stocks-52-week-lows/cN56x58RaRa?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 04:52:19 +0000"
+   "titel": "Strategy’s Bitcoin floor price risks and what could trigger forced selling",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-bitcoin-floor-price-risks-050510661.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 05:05:10 +0000"
   }
  ],
  "alarme": [],
@@ -719,8 +721,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "jensen huang's return to nvidia sparked the crypto market. here's why bitcoin is crashing.",
-  "can xrp be frozen? david schwartz explains who can change the rules",
   "tether could overtake ethereum by market cap in crypto risk-off signal",
   "bitmine's tom lee makes the case for ethereum as a store of value. here's why he's wrong.",
   "tornado cash records $28.5m in outflows after ethereum foundation security warning",
@@ -1318,7 +1318,9 @@
   "ethereum stakers face a 26-day exit wait, and the fix won't arrive in time",
   "bitcoin pinned below $45k amid little relief from rate hike jitters",
   "bloomberg says some longtime bitcoin believers have had enough",
-  "coin and crcl stocks hit 52-week lows: cathie wood's ark doubles down on coinbase and circle"
+  "coin and crcl stocks hit 52-week lows: cathie wood's ark doubles down on coinbase and circle",
+  "mstr stock crashes to 52-week low, strategy reconsiders $6b strc issuance: ‘we did over-issue’",
+  "strategy’s bitcoin floor price risks and what could trigger forced selling"
  ],
  "quellen": [
   "Binance"
