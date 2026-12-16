@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 12:54 UTC",
+ "erstellt": "2026-12-16 13:57 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1375.75,
-   "r_jetzt": 0.12,
+   "preis_jetzt": 1376.61,
+   "r_jetzt": 0.1,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 45.5,
-    "stop_zuerst_prozent": 42.1,
-    "offen_prozent": 12.5,
-    "mittel_r": 0.5,
+    "ziel_zuerst_prozent": 44.1,
+    "stop_zuerst_prozent": 43.1,
+    "offen_prozent": 12.8,
+    "mittel_r": 0.46,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -547,10 +547,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 43969.5,
+   "preis": 44087.45,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.87,
-   "rsi": 37.5,
+   "abstand_ema200_prozent": -6.56,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -565,10 +565,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1375.75,
+   "preis": 1376.61,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.93,
-   "rsi": 41.3,
+   "abstand_ema200_prozent": -4.83,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -583,10 +583,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.35,
+   "preis": 55.26,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.84,
-   "rsi": 46.1,
+   "abstand_ema200_prozent": -4.95,
+   "rsi": 45.0,
    "signale": []
   },
   {
@@ -601,10 +601,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 427.12,
+   "preis": 427.89,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.76,
-   "rsi": 38.5,
+   "abstand_ema200_prozent": -4.54,
+   "rsi": 40.6,
    "signale": []
   },
   {
@@ -619,10 +619,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7367,
+   "preis": 0.734,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.34,
-   "rsi": 39.6,
+   "abstand_ema200_prozent": -5.64,
+   "rsi": 37.2,
    "signale": []
   },
   {
@@ -637,10 +637,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1197,
+   "preis": 0.1201,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.15,
-   "rsi": 44.3,
+   "abstand_ema200_prozent": -3.8,
+   "rsi": 47.0,
    "signale": []
   },
   {
@@ -655,10 +655,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04359,
+   "preis": 0.04364,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -8.11,
-   "rsi": 33.3,
+   "abstand_ema200_prozent": -7.93,
+   "rsi": 34.3,
    "signale": []
   },
   {
@@ -675,11 +675,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.605,
+   "preis": 5.589,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.77,
-   "rsi": 52.7,
-   "signale": []
+   "abstand_ema200_prozent": -2.03,
+   "rsi": 50.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -693,10 +695,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.949,
+   "preis": 6.937,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.33,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": -4.45,
+   "rsi": 44.7,
    "signale": []
   },
   {
@@ -711,10 +713,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.1,
+   "preis": 40.97,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.57,
-   "rsi": 52.6,
+   "abstand_ema200_prozent": 5.19,
+   "rsi": 51.0,
    "signale": []
   },
   {
@@ -730,15 +732,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Australia’s Central Bank Just Made My Case For Bitcoin",
+   "titel": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:45:38 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "The New 401(k) Rule Opens the Door to Crypto. The Last 2 Times Retirement Plans Opened Up, Savers Learned Hard Lessons.",
+   "link": "https://247wallst.com/investing/2026/12/16/the-new-401k-rule-opens-the-door-to-crypto-the-last-2-times-retirement-plans-opened-up-savers-learned-hard-lessons/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:03:37 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:02:25 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:01:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Olenox Engages Texas Land &amp; Power to Identify Acquisitions and Joint Ventures Across Energy, Power and Digital Infrastructure",
+   "link": "https://finance.yahoo.com/energy/articles/olenox-engages-texas-land-power-130000373.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:00:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash",
+   "link": "https://www.ccn.com/news/crypto/cathie-wood-dumps-42m-in-nvidia-she-buys-the-crypto-crash/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 12:45:10 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Never Needed Permission From Australia’s Central Bank",
    "link": "https://thewolfden.substack.com/p/australias-central-bank-just-made?.tsrc=rss",
    "datum": "Wed, 16 Dec 2026 12:02:33 +0000"
   },
   {
-   "coin": "XRP",
-   "titel": "BNY (BNY) Stock Trades Below Fair Value On Excess Returns",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bny-bny-stock-trades-below-121035162.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 12:10:35 +0000"
+   "coin": "SOL",
+   "titel": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 13:31:09 +0000"
   }
  ],
  "alarme": [],
@@ -753,14 +791,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "kevin o'leary predicts wall street's next big crypto move",
-  "some bitcoin investors are refusing to sell despite massive losses. has conviction gone too far?",
-  "sec opens path for broker-dealers to custody crypto with new financial rules proposal",
-  "avengers of bitcoin assemble to tackle quantum and ai threat",
-  "a crypto wunderkind raised $35m from a16z, thrive to solve ai’s fundamental cybersecurity problem",
-  "sec and cftc to gain first democrats in over a year",
-  "sector update: financial stocks softer in afternoon trading",
-  "wall street joins race to save crypto from existential ai threat",
   "bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses",
   "sec plan would let brokers hold non-security crypto, outside sipc’s protection",
   "stocks edge higher as tesla continues slide",
@@ -1352,7 +1382,15 @@
   "metaplanet moves $381m in bitcoin to coinbase, bringing total deposits to 52% of holdings",
   "opinion: “crypto is done,” per steve eisman. coinbase and strategy have the most to lose",
   "australia’s central bank just made my case for bitcoin",
-  "bny (bny) stock trades below fair value on excess returns"
+  "bny (bny) stock trades below fair value on excess returns",
+  "stock market today: dow wavers after retail report; anthropic, nvidia rally (live coverage)",
+  "the new 401(k) rule opens the door to crypto. the last 2 times retirement plans opened up, savers learned hard lessons.",
+  "nvidia, micron lead stocks' bid to claw back $4 trillion december wipeout: chart of the day",
+  "from apple shares to treasuries: coinbase adds blackrock etfs to its base lineup",
+  "olenox engages texas land &amp; power to identify acquisitions and joint ventures across energy, power and digital infra",
+  "cathie wood dumps $42m in nvidia as she buys the crypto crash",
+  "bitcoin never needed permission from australia’s central bank",
+  "exclusive: softbank-backed provable adds private trading of tokenized u.s. stocks"
  ],
  "quellen": [
   "Binance"
