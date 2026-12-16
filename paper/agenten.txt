@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-16 20:44 UTC
+JARVIS-AGENTEN · 2026-12-16 21:41 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (13)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,352 (+0.68 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 62.0 % · Stop zuerst 25.1 % · offen 12.9 % · Ø +1.00 R → Vorteil auf der Seite des Trades
+    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,354 (+0.63 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 61.0 % · Stop zuerst 26.4 % · offen 12.6 % · Ø +0.96 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -77,33 +77,30 @@ OFFENE TRADES (13)
     Budget: 0.109432 Stück, Einsatz 143.91 $, Gebühren ca. 0.29 $
 
 SCREENER
-  BTC   1h        43,789  Trend abwärts  EMA200  -6.67 %  RSI 45.4  
+  BTC   1h        43,833  Trend abwärts  EMA200  -6.51 %  RSI 46.0  
   BTC   4h        43,789  Trend abwärts  EMA200 -21.11 %  RSI 37.6  
-  ETH   1h         1,352  Trend abwärts  EMA200  -6.03 %  RSI 43.7  
+  ETH   1h         1,354  Trend abwärts  EMA200  -5.83 %  RSI 44.6  
   ETH   4h         1,352  Trend abwärts  EMA200 -17.41 %  RSI 38.9  
-  SOL   1h         53.84  Trend abwärts  EMA200  -6.94 %  RSI 38.4  
+  SOL   1h         53.93  Trend abwärts  EMA200  -6.72 %  RSI 39.5  
   SOL   4h         53.84  Trend abwärts  EMA200 -20.31 %  RSI 34.5  
-  BNB   1h        426.80  Trend abwärts  EMA200  -4.41 %  RSI 48.0  
+  BNB   1h        426.95  Trend abwärts  EMA200  -4.33 %  RSI 48.2  
   BNB   4h        426.80  Trend abwärts  EMA200 -17.70 %  RSI 41.5  
-  XRP   1h        0.7319  Trend abwärts  EMA200  -5.48 %  RSI 45.2  
+  XRP   1h        0.7301  Trend abwärts  EMA200  -5.66 %  RSI 43.7  
   XRP   4h        0.7319  Trend abwärts  EMA200 -17.67 %  RSI 36.9  
-  ADA   1h        0.1197  Trend abwärts  EMA200  -3.79 %  RSI 49.4  
+  ADA   1h        0.1197  Trend abwärts  EMA200  -3.76 %  RSI 49.4  
   ADA   4h        0.1197  Trend abwärts  EMA200 -15.78 %  RSI 43.9  
-  DOGE  1h        0.0436  Trend abwärts  EMA200  -7.40 %  RSI 44.5  
+  DOGE  1h        0.0437  Trend abwärts  EMA200  -7.27 %  RSI 44.9  
   DOGE  4h        0.0436  Trend abwärts  EMA200 -19.79 %  RSI 35.9  
-  AVAX  1h        5.5920  Trend abwärts  EMA200  -1.79 %  RSI 53.0  kreuzt EMA50
+  AVAX  1h        5.5980  Trend abwärts  EMA200  -1.67 %  RSI 53.7  
   AVAX  4h        5.5920  Trend abwärts  EMA200 -13.08 %  RSI 47.4  
-  LINK  1h        6.8870  Trend abwärts  EMA200  -4.75 %  RSI 47.1  
+  LINK  1h        6.8710  Trend abwärts  EMA200  -4.92 %  RSI 45.7  
   LINK  4h        6.8870  Trend abwärts  EMA200 -17.91 %  RSI 42.9  
-  LTC   1h         40.98  Trend aufwärts EMA200  +4.89 %  RSI 52.5  
+  LTC   1h         40.61  Trend aufwärts EMA200  +3.91 %  RSI 47.3  
   LTC   4h         40.98  Trend abwärts  EMA200  -1.68 %  RSI 57.7  
 
-NEWS (8 neu)
-  BTC: Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)
-  BTC: Strategy Slides 5% a Day After Hitting a 52-Week Low as Its Investor Relations Chief Admits, ‘We Did Over-Issue STRC’
-  BTC: Strategy Admits It Overissued STRC
-  BTC: Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps
-  BTC: Cathie Wood buys $16 million of two tumbling crypto stocks
-  ADA: RealFi launches USDrf and sUSDrf on Ethereum with onchain data
-  DOGE: When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit?
-  LINK: Chainlink brings S&amp;P stablecoin assessments to Canton Network
+NEWS (5 neu)
+  BTC: 2026's Biggest Crypto Shock: The $200 Billion Quantum Scare
+  BTC: TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters”
+  BTC: Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember
+  BTC: Sector Update: Financial Stocks Rise Late Afternoon
+  SOL: Solana holds No. 5 spot on the Roundtable 100
