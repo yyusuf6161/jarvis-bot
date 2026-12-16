@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16 08:58 UTC",
+ "erstellt": "2026-12-16 09:54 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44574.74,
+   "preis": 44247.45,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.85,
-   "rsi": 42.2,
+   "abstand_ema200_prozent": -6.48,
+   "rsi": 38.2,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1395.45,
+   "preis": 1379.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.77,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -4.86,
+   "rsi": 40.5,
    "signale": []
   },
   {
@@ -545,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.74,
+   "preis": 55.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.36,
-   "rsi": 50.0,
+   "abstand_ema200_prozent": -4.73,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -563,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 431.37,
+   "preis": 429.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.99,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -4.42,
+   "rsi": 40.9,
    "signale": []
   },
   {
@@ -581,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7448,
+   "preis": 0.7401,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.51,
-   "rsi": 46.6,
+   "abstand_ema200_prozent": -5.06,
+   "rsi": 42.3,
    "signale": []
   },
   {
@@ -599,10 +599,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1211,
+   "preis": 0.1205,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.18,
-   "rsi": 51.9,
+   "abstand_ema200_prozent": -3.63,
+   "rsi": 48.3,
    "signale": []
   },
   {
@@ -617,10 +617,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04448,
+   "preis": 0.04407,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.53,
-   "rsi": 42.3,
+   "abstand_ema200_prozent": -7.33,
+   "rsi": 37.3,
    "signale": []
   },
   {
@@ -635,13 +635,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.642,
+   "preis": 5.603,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.19,
-   "rsi": 59.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.86,
+   "rsi": 53.3,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -655,10 +653,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.032,
+   "preis": 6.966,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.35,
-   "rsi": 53.2,
+   "abstand_ema200_prozent": -4.22,
+   "rsi": 47.0,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -675,10 +673,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.25,
+   "preis": 41.85,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 8.8,
-   "rsi": 67.3,
+   "abstand_ema200_prozent": 7.69,
+   "rsi": 61.7,
    "signale": []
   },
   {
@@ -694,15 +692,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 08:08:43 +0000"
+   "titel": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
+   "link": "https://www.fool.com/investing/2026/12/16/prediction-2-popular-cryptocurrencies-plunge-50-more-2027/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 09:49:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bill Gates Just Made A Bold Prediction About Bitcoin",
-   "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 08:00:09 +0000"
+   "titel": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 09:38:29 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Robert Kiyosaki's New Doomsday Call Backfires as Critics Ask Where the Crash Is",
+   "link": "https://beincrypto.com/kiyosaki-historic-stock-crash-critics/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 09:24:54 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
+   "link": "https://beincrypto.com/bitcoin-oldest-coins-record-month/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 09:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -717,10 +727,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LTCUSDT|4h|1796644800000|Ziel"
  ],
  "news_gesehen": [
-  "xrp (ripple) plunged below $1 in 2026. here's my prediction for 2027.",
-  "ubs taps galaxy digital to help wealthy us clients move bitcoin into etps",
-  "before the bell: bitcoin etfs turn green. is there hope after all?",
-  "unpacking the bitcoin etf options frenzy",
   "mara holdings (mara) sold off with bitcoin, is the stock still undervalued?",
   "what does strategy (mstr) joining a bitcoin security consortium change?",
   "bitmine's tom lee says ethereum is as scarce as bitcoin. here's why he's wrong.",
@@ -1316,7 +1322,11 @@
   "bitcoin could face ‘a bad time next year’ if developers miss january quantum deadline, anthony scaramucci warns",
   "bitcoin slips below $44k amid little relief from rate hike jitters",
   "coinbase (coin) raised bitcoin backed borrowing caps to $15 million",
-  "bill gates just made a bold prediction about bitcoin"
+  "bill gates just made a bold prediction about bitcoin",
+  "prediction: these 2 popular cryptocurrencies will plunge by 50% (or more) in 2027",
+  "futures climb amid ai stock bounce; bitcoin drops - what’s moving markets",
+  "robert kiyosaki's new doomsday call backfires as critics ask where the crash is",
+  "15-year-old bitcoin is moving at 10x the previous monthly record"
  ],
  "quellen": [
   "Binance"
