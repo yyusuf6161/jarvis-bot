@@ -12,8 +12,8 @@
      "ziel": 1172.9891175013295,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 73
+     "geprueft_bis": 1797480000000,
+     "kerzen": 74
     },
     {
      "coin": "ADAUSDT",
@@ -24,8 +24,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 73
+     "geprueft_bis": 1797480000000,
+     "kerzen": 74
     },
     {
      "coin": "DOGEUSDT",
@@ -36,8 +36,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 73
+     "geprueft_bis": 1797480000000,
+     "kerzen": 74
     },
     {
      "coin": "AVAXUSDT",
@@ -48,8 +48,8 @@
      "ziel": 4.491387115457593,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 73
+     "geprueft_bis": 1797480000000,
+     "kerzen": 74
     },
     {
      "coin": "LINKUSDT",
@@ -60,8 +60,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 73
+     "geprueft_bis": 1797480000000,
+     "kerzen": 74
     }
    ],
    "geschlossen": [
@@ -251,7 +251,7 @@
    "start": 1795974521873
   },
   "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R": {
-   "konto": 958.56,
+   "konto": 948.59,
    "offen": [
     {
      "coin": "ADAUSDT",
@@ -262,8 +262,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 60
+     "geprueft_bis": 1797480000000,
+     "kerzen": 61
     },
     {
      "coin": "BNBUSDT",
@@ -274,8 +274,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 57
+     "geprueft_bis": 1797480000000,
+     "kerzen": 58
     },
     {
      "coin": "AVAXUSDT",
@@ -286,20 +286,20 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 57
+     "geprueft_bis": 1797480000000,
+     "kerzen": 58
     },
     {
-     "coin": "ETHUSDT",
+     "coin": "LINKUSDT",
      "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 1315.1,
-     "stop": 1405.5668825978516,
-     "ziel": 1134.1662348042964,
-     "risiko_usd": 9.69,
-     "eroeffnet": 1797422400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 3
+     "richtung": "KAUF",
+     "einstieg": 7.395,
+     "stop": 6.927520339072771,
+     "ziel": 8.329959321854457,
+     "risiko_usd": 9.49,
+     "eroeffnet": 1797480000000,
+     "geprueft_bis": 1797480000000,
+     "kerzen": 0
     }
    ],
    "geschlossen": [
@@ -414,12 +414,28 @@
      "ausstieg": 42655.01693404797,
      "r": -1.019,
      "gewinn_usd": -10.19
+    },
+    {
+     "coin": "ETHUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 1315.1,
+     "stop": 1405.5668825978516,
+     "ziel": 1134.1662348042964,
+     "risiko_usd": 9.69,
+     "eroeffnet": 1797422400000,
+     "geprueft_bis": 1797480000000,
+     "kerzen": 4,
+     "ergebnis": "STOP",
+     "ausstieg": 1405.5668825978516,
+     "r": -1.029,
+     "gewinn_usd": -9.97
     }
    ],
    "start": 1796443471237
   },
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200": {
-   "konto": 989.55,
+   "konto": 979.36,
    "offen": [
     {
      "coin": "BTCUSDT",
@@ -430,8 +446,8 @@
      "ziel": 39397.042426463115,
      "risiko_usd": 10.0,
      "eroeffnet": 1797307200000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 11
+     "geprueft_bis": 1797480000000,
+     "kerzen": 12
     },
     {
      "coin": "DOGEUSDT",
@@ -442,20 +458,8 @@
      "ziel": 0.039678527075593814,
      "risiko_usd": 10.0,
      "eroeffnet": 1797307200000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 11
-    },
-    {
-     "coin": "ETHUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 1315.1,
-     "stop": 1405.5668825978516,
-     "ziel": 1134.1662348042964,
-     "risiko_usd": 9.9,
-     "eroeffnet": 1797422400000,
-     "geprueft_bis": 1797465600000,
-     "kerzen": 3
+     "geprueft_bis": 1797480000000,
+     "kerzen": 12
     }
    ],
    "geschlossen": [
@@ -474,6 +478,22 @@
      "ausstieg": 439.4226398702058,
      "r": -1.045,
      "gewinn_usd": -10.45
+    },
+    {
+     "coin": "ETHUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 1315.1,
+     "stop": 1405.5668825978516,
+     "ziel": 1134.1662348042964,
+     "risiko_usd": 9.9,
+     "eroeffnet": 1797422400000,
+     "geprueft_bis": 1797480000000,
+     "kerzen": 4,
+     "ergebnis": "STOP",
+     "ausstieg": 1405.5668825978516,
+     "r": -1.029,
+     "gewinn_usd": -10.19
     }
    ],
    "start": 1796967687763
@@ -510,6 +530,7 @@
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|BNBUSDT|1797307200000",
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|DOGEUSDT|1797307200000",
   "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|ETHUSDT|1797422400000",
-  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|ETHUSDT|1797422400000"
+  "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|ETHUSDT|1797422400000",
+  "Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|1797480000000"
  ]
 }
