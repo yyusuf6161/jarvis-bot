@@ -1,21 +1,7 @@
 {
  "start": 1795123533945,
- "konto": 1062.13,
- "offen": [
-  {
-   "coin": "SOLUSDT",
-   "intervall": "1h",
-   "strategie": "TJR 1h Ziel 2R + Trendfilter",
-   "richtung": "VERKAUF",
-   "einstieg": 57.29,
-   "stop": 58.3,
-   "ziel": 55.27,
-   "risiko_usd": 10.62,
-   "eroeffnet": 1797501600000,
-   "geprueft_bis": 1797523200000,
-   "kerzen": 7
-  }
- ],
+ "konto": 1050.31,
+ "offen": [],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -160,6 +146,24 @@
    "r": -1.066,
    "gewinn_usd": -11.45,
    "geschlossen": 1797501600000
+  },
+  {
+   "coin": "SOLUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "VERKAUF",
+   "einstieg": 57.29,
+   "stop": 58.3,
+   "ziel": 55.27,
+   "risiko_usd": 10.62,
+   "eroeffnet": 1797501600000,
+   "geprueft_bis": 1797526800000,
+   "kerzen": 8,
+   "ergebnis": "STOP",
+   "ausstieg": 58.3,
+   "r": -1.113,
+   "gewinn_usd": -11.82,
+   "geschlossen": 1797526800000
   }
  ],
  "gemeldet": [
