@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 04:48 UTC",
+ "erstellt": "2026-12-17 05:45 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1397.23,
-   "r_jetzt": -0.39,
+   "preis_jetzt": 1397.04,
+   "r_jetzt": -0.38,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 25.6,
-    "stop_zuerst_prozent": 65.5,
-    "offen_prozent": 8.9,
-    "mittel_r": -0.16,
+    "ziel_zuerst_prozent": 26.2,
+    "stop_zuerst_prozent": 65.3,
+    "offen_prozent": 8.6,
+    "mittel_r": -0.15,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45107.17,
+   "preis": 45017.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.46,
-   "rsi": 61.2,
+   "abstand_ema200_prozent": -3.61,
+   "rsi": 59.8,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1397.23,
+   "preis": 1397.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.55,
-   "rsi": 61.4,
+   "abstand_ema200_prozent": -2.54,
+   "rsi": 61.3,
    "signale": []
   },
   {
@@ -545,13 +545,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.47,
+   "preis": 55.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.71,
-   "rsi": 57.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.57,
+   "rsi": 58.4,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -565,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 434.5,
+   "preis": 433.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.43,
-   "rsi": 60.6,
+   "abstand_ema200_prozent": -2.6,
+   "rsi": 58.4,
    "signale": []
   },
   {
@@ -583,13 +581,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7442,
+   "preis": 0.744,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.53,
-   "rsi": 57.9,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.52,
+   "rsi": 57.6,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -603,11 +599,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1218,
+   "preis": 0.1225,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.87,
-   "rsi": 59.8,
-   "signale": []
+   "abstand_ema200_prozent": -1.3,
+   "rsi": 63.0,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ADA",
@@ -621,13 +619,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04497,
+   "preis": 0.045,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.11,
-   "rsi": 62.0,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -4.0,
+   "rsi": 62.4,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -641,14 +637,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.829,
+   "preis": 5.802,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.34,
-   "rsi": 72.7,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 1.85,
+   "rsi": 68.3,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -665,12 +658,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.264,
+   "preis": 7.268,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.7,
-   "rsi": 73.3,
+   "abstand_ema200_prozent": 0.74,
+   "rsi": 73.5,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -688,10 +680,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.2,
+   "preis": 39.99,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.67,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": 2.11,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -704,24 +696,8 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin flat below $45k with c.bank meetings in focus",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 04:16:26 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Coinbase takes on Wall Street with stock perpetuals",
-   "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 04:00:00 +0000"
-  }
- ],
- "alarme": [
-  "⚠️ ETH VERKAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 1,397 $, Stop 1,406 $",
-  "⚠️ ETH VERKAUF (Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200) ist kurz vor dem Stop: jetzt 1,397 $, Stop 1,406 $"
- ],
+ "news": [],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
