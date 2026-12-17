@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 13:58 UTC",
+ "erstellt": "2026-12-17 14:51 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1062.13,
@@ -18,14 +18,14 @@
    "einstieg": 57.29,
    "stop": 58.3,
    "ziel": 55.27,
-   "preis_jetzt": 56.93,
-   "r_jetzt": 0.36,
+   "preis_jetzt": 57.03,
+   "r_jetzt": 0.26,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 54.6,
-    "stop_zuerst_prozent": 45.3,
+    "ziel_zuerst_prozent": 51.2,
+    "stop_zuerst_prozent": 48.7,
     "offen_prozent": 0.1,
-    "mittel_r": 0.53,
+    "mittel_r": 0.42,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -471,10 +471,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45607.23,
+   "preis": 45564.43,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.12,
-   "rsi": 63.4,
+   "abstand_ema200_prozent": -2.19,
+   "rsi": 62.6,
    "signale": []
   },
   {
@@ -489,11 +489,12 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1441.16,
+   "preis": 1447.41,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.63,
-   "rsi": 74.3,
+   "abstand_ema200_prozent": 1.06,
+   "rsi": 75.8,
    "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -511,11 +512,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.93,
+   "preis": 57.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.98,
-   "rsi": 69.9,
-   "signale": []
+   "abstand_ema200_prozent": -0.8,
+   "rsi": 70.8,
+   "signale": [
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "SOL",
@@ -529,10 +532,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 436.4,
+   "preis": 437.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.79,
-   "rsi": 61.2,
+   "abstand_ema200_prozent": -1.46,
+   "rsi": 63.8,
    "signale": []
   },
   {
@@ -547,13 +550,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7655,
+   "preis": 0.7631,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.6,
-   "rsi": 70.8,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": -0.91,
+   "rsi": 67.1,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -567,14 +568,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1301,
+   "preis": 0.1279,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.67,
-   "rsi": 83.7,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 2.87,
+   "rsi": 68.8,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -590,13 +588,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04614,
+   "preis": 0.0459,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.38,
-   "rsi": 73.7,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": -1.87,
+   "rsi": 67.6,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -610,12 +606,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.962,
+   "preis": 5.953,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.37,
-   "rsi": 77.9,
+   "abstand_ema200_prozent": 4.17,
+   "rsi": 76.0,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -633,10 +628,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.484,
+   "preis": 7.489,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.5,
-   "rsi": 80.9,
+   "abstand_ema200_prozent": 3.54,
+   "rsi": 81.1,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -655,13 +650,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.77,
+   "preis": 40.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.38,
-   "rsi": 65.7,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 3.87,
+   "rsi": 52.8,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -676,39 +669,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/onramp-issues-end-report-bitcoin-135500596.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 13:55:00 +0000"
+   "titel": "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
+   "link": "https://beincrypto.com/pound-bitcoin-gold-bank-england-hold/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:40:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 13:46:52 +0000"
+   "titel": "CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
+   "link": "https://www.tikr.com/blog/cleanspark-soars-13-on-texas-power-milestone-372-million-bitcoin-sale-ceo-cites-the-capital-intensity?ref=yahoofinance&amp;tlnk=yf-261217-p7hj6wp3&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:32:15 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "CLSK vs MARA: comparing Bitcoin mining holdings and valuations",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/clsk-vs-mara-comparing-bitcoin-134048828.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 13:40:48 +0000"
+   "titel": "Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-20k-200k-scaramucci-admits-wrong-investors-pull-1b/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:27:57 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?",
-   "link": "https://www.tikr.com/blog/coinbase-sinks-19-in-a-week-to-a-52-week-low-as-bitcoin-slides-dead-money-or-due-for-a-bounce?ref=yahoofinance&amp;tlnk=yf-261217-29rv3q68&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 12:07:16 +0000"
+   "titel": "Bitcoin’s Fear Gauge Hits All-Time High",
+   "link": "https://www.cryptoprowl.com/releases/bitcoins-fear-gauge-hits-all-time-high-8428?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:23:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?",
-   "link": "https://www.tikr.com/blog/mara-sinks-21-in-a-week-to-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&amp;tlnk=yf-261217-pfp9vfmr&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 11:28:08 +0000"
+   "titel": "Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?",
+   "link": "https://unchainedcrypto.com/bitcoin-is-down-63-most-amazing-time-to-enter-crypto/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:15:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "CleanSpark stock rises after Texas power approval and $372M Bitcoin sale",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-stock-rises-texas-power-141416227.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:14:16 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "88% of the Trump Family’s Crypto Fortune Is Now Gone",
+   "link": "https://247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:07:39 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "Ukraine Eyes Sale of 392,500 XRP as It Completes Historic $7.7M Crypto Deal",
-   "link": "https://www.ccn.com/news/crypto/ukraine-eyes-sale-392500-xrp-historic-7-7m-crypto-deal/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 13:07:16 +0000"
+   "titel": "Evernorth Now Holds Over 500 Million XRP. How Much XRP Is Behind Each XRPN Share?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/evernorth-now-holds-over-500-million-xrp-how-much-xrp-is-behind-each-xrpn-share/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:31:09 +0000"
   }
  ],
  "alarme": [],
@@ -727,14 +732,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|AVAXUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin (btc-usd) today: what’s driving the cryptocurrency’s price and what investors should watch next",
-  "is this really the end for bitcoin?",
-  "how collectibles growth will impact gamestop stock (gme) investors",
-  "gamestop stock rises as collectibles shine in q3, video game sales soften",
-  "trump media says it could sell bitcoin to pay loan interest — how much would it need to sell?",
-  "bitcoin races back toward $50,000, with strategy, coinbase, and robinhood leading the stock market",
-  "healthcare smart contracts market forecast to grow from $2.8 billion (2025) to $11.3 billion by 2032, profiling ibm, mic",
-  "abu dhabi opens crypto etf market to grayscale, but investors face familiar trade-offs",
   "amadeus protocol raises $8m to keep ai agents' trading strategies private",
   "visa's dan roesbery on stablecoins, open usd and the future of money movement",
   "cloudflare stock slides as bitcoin backers fight fud with fud",
@@ -1326,7 +1323,15 @@
   "clsk vs mara: comparing bitcoin mining holdings and valuations",
   "coinbase sinks 19% in a week to a 52-week low as bitcoin slides. dead money, or due for a bounce?",
   "mara sinks 21% in a week to a new 52-week low. is the selling overdone?",
-  "ukraine eyes sale of 392,500 xrp as it completes historic $7.7m crypto deal"
+  "ukraine eyes sale of 392,500 xrp as it completes historic $7.7m crypto deal",
+  "pound slides, bitcoin and gold whipsaw after bank of england breaks from the fed",
+  "cleanspark soars 13% on texas power milestone, $372 million bitcoin sale: ceo cites “the capital intensity”",
+  "bitcoin to $20k or $200k? anthony scaramucci admits he was wrong as investors pull $1b",
+  "bitcoin’s fear gauge hits all-time high",
+  "bitcoin is down 63%. ‘most amazing time’ to enter crypto?",
+  "cleanspark stock rises after texas power approval and $372m bitcoin sale",
+  "88% of the trump family’s crypto fortune is now gone",
+  "evernorth now holds over 500 million xrp. how much xrp is behind each xrpn share?"
  ],
  "quellen": [
   "Binance"
