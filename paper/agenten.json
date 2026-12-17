@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 02:48 UTC",
+ "erstellt": "2026-12-17 03:43 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1393.23,
-   "r_jetzt": -0.29,
+   "preis_jetzt": 1391.66,
+   "r_jetzt": -0.26,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 30.1,
-    "stop_zuerst_prozent": 60.4,
-    "offen_prozent": 9.5,
-    "mittel_r": -0.01,
+    "ziel_zuerst_prozent": 31.4,
+    "stop_zuerst_prozent": 58.6,
+    "offen_prozent": 10.0,
+    "mittel_r": 0.03,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -509,13 +509,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45042.04,
+   "preis": 44770.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.67,
-   "rsi": 62.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.21,
+   "rsi": 57.6,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -529,13 +527,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1393.23,
+   "preis": 1391.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.88,
-   "rsi": 60.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.96,
+   "rsi": 59.6,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -549,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.22,
+   "preis": 55.23,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.22,
-   "rsi": 55.3,
+   "abstand_ema200_prozent": -4.16,
+   "rsi": 55.4,
    "signale": []
   },
   {
@@ -567,10 +563,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 435.05,
+   "preis": 433.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.35,
-   "rsi": 62.6,
+   "abstand_ema200_prozent": -2.63,
+   "rsi": 59.3,
    "signale": []
   },
   {
@@ -585,10 +581,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.742,
+   "preis": 0.7406,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.89,
-   "rsi": 56.2,
+   "abstand_ema200_prozent": -4.03,
+   "rsi": 54.6,
    "signale": []
   },
   {
@@ -603,13 +599,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1216,
+   "preis": 0.1213,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.08,
-   "rsi": 59.4,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.3,
+   "rsi": 57.4,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -623,13 +617,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04481,
+   "preis": 0.04462,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.53,
-   "rsi": 61.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.89,
+   "rsi": 58.0,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -643,12 +635,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.802,
+   "preis": 5.795,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.91,
-   "rsi": 71.6,
+   "abstand_ema200_prozent": 1.77,
+   "rsi": 70.5,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -664,10 +655,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.066,
+   "preis": 7.138,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.05,
-   "rsi": 62.7,
+   "abstand_ema200_prozent": -1.04,
+   "rsi": 67.2,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -684,10 +675,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.29,
+   "preis": 40.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.95,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": 2.42,
+   "rsi": 43.8,
    "signale": []
   },
   {
@@ -702,10 +693,16 @@
  ],
  "news": [
   {
-   "coin": "XRP",
-   "titel": "Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Dogecoin Need to Offset New Supply?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/dogecoin-creates-new-coins-while-xrp-releases-existing-ones-how-much-more-demand-would-xrp-and-dogecoin-need-to-offset-new-supply/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 02:03:03 +0000"
+   "coin": "BTC",
+   "titel": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
+   "link": "https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 03:03:08 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 02:30:05 +0000"
   }
  ],
  "alarme": [],
@@ -721,8 +718,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "gamestop quietly sold its bitcoin before the crash, filing reveals",
-  "stock market today: dow, s&amp;p 500, nasdaq futures slump ahead of fed interest rate decision",
   "arthur hayes is quietly buying zcash, calls it ‘high beta bitcoin’ and plans to ‘fire the bazooka’ after fed signal",
   "metaplanet (tse:3350) makes bitcoin its top reserve asset, is the premium already too high?",
   "is blackrock (blk) worth more after its recent expansion moves?",
@@ -1320,7 +1315,9 @@
   "a bitcoin wallet from 2011 just moved 1,000 btc. how much has its value changed?",
   "can you stake xrp (ripple)?",
   "the best fidelity bond etfs to buy for monthly income",
-  "dogecoin creates new coins while xrp releases existing ones. how much more demand would xrp and dogecoin need to offset "
+  "dogecoin creates new coins while xrp releases existing ones. how much more demand would xrp and dogecoin need to offset ",
+  "benjamin cowen's no-ceo case for bitcoin faces a 1.1 million btc test",
+  "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai"
  ],
  "quellen": [
   "Binance"
