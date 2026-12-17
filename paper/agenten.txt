@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-17 08:53 UTC
+JARVIS-AGENTEN · 2026-12-17 09:50 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (12)
   ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,407 (-0.63 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 16.7 % · Stop zuerst 77.6 % · offen 5.6 % · Ø -0.47 R → eher gegen den Trade
+    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,403 (-0.53 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 20.5 % · Stop zuerst 72.6 % · offen 6.9 % · Ø -0.34 R → eher gegen den Trade
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -72,28 +72,27 @@ OFFENE TRADES (12)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        45,223  Trend abwärts  EMA200  -3.08 %  RSI 62.2  
+  BTC   1h        44,896  Trend abwärts  EMA200  -3.74 %  RSI 56.0  
   BTC   4h        45,223  Trend abwärts  EMA200 -18.03 %  RSI 47.8  
-  ETH   1h         1,407  Trend abwärts  EMA200  -1.77 %  RSI 64.8  
+  ETH   1h         1,403  Trend abwärts  EMA200  -2.04 %  RSI 62.1  
   ETH   4h         1,407  Trend abwärts  EMA200 -13.60 %  RSI 49.9  
-  SOL   1h         56.12  Trend abwärts  EMA200  -2.46 %  RSI 64.3  Ausbruch über 20-Kerzen-Hoch
+  SOL   1h         56.22  Trend abwärts  EMA200  -2.27 %  RSI 65.2  
   SOL   4h         56.12  Trend abwärts  EMA200 -16.41 %  RSI 49.9  
-  BNB   1h        434.90  Trend abwärts  EMA200  -2.24 %  RSI 60.5  
+  BNB   1h        432.60  Trend abwärts  EMA200  -2.73 %  RSI 54.1  
   BNB   4h        434.90  Trend abwärts  EMA200 -15.68 %  RSI 48.5  
-  XRP   1h        0.7560  Trend abwärts  EMA200  -1.90 %  RSI 67.3  Ausbruch über 20-Kerzen-Hoch
+  XRP   1h        0.7554  Trend abwärts  EMA200  -1.95 %  RSI 66.4  
   XRP   4h        0.7560  Trend abwärts  EMA200 -14.47 %  RSI 50.4  
-  ADA   1h        0.1249  Trend aufwärts EMA200  +0.63 %  RSI 71.7  überkauft (RSI > 70)
+  ADA   1h        0.1253  Trend aufwärts EMA200  +0.94 %  RSI 73.0  überkauft (RSI > 70)
   ADA   4h        0.1249  Trend abwärts  EMA200 -11.67 %  RSI 57.7  kreuzt EMA50
-  DOGE  1h        0.0456  Trend abwärts  EMA200  -2.59 %  RSI 68.9  Ausbruch über 20-Kerzen-Hoch
+  DOGE  1h        0.0456  Trend abwärts  EMA200  -2.67 %  RSI 67.8  
   DOGE  4h        0.0456  Trend abwärts  EMA200 -15.60 %  RSI 50.0  
-  AVAX  1h        5.8810  Trend aufwärts EMA200  +3.14 %  RSI 73.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  AVAX  1h        5.8730  Trend aufwärts EMA200  +2.97 %  RSI 72.1  überkauft (RSI > 70)
   AVAX  4h        5.8810  Trend abwärts  EMA200  -8.19 %  RSI 62.3  Ausbruch über 20-Kerzen-Hoch
-  LINK  1h        7.3950  Trend aufwärts EMA200  +2.43 %  RSI 77.5  überkauft (RSI > 70)
+  LINK  1h        7.4040  Trend aufwärts EMA200  +2.53 %  RSI 77.8  überkauft (RSI > 70)
   LINK  4h        7.3950  Trend abwärts  EMA200 -11.40 %  RSI 60.6  Ausbruch über 20-Kerzen-Hoch
-  LTC   1h         40.24  Trend aufwärts EMA200  +2.67 %  RSI 47.3  
+  LTC   1h         40.09  Trend aufwärts EMA200  +2.27 %  RSI 45.4  
   LTC   4h         40.24  Trend abwärts  EMA200  -3.29 %  RSI 52.6  
 
-NEWS (3 neu)
-  BTC: This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen
-  BTC: $30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations
-  BTC: Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data
+NEWS (2 neu)
+  ETH: Should Tornado Cash Users Withdraw Now? Privacy Builders Weigh In
+  XRP: XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy?

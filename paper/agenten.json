@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 08:53 UTC",
+ "erstellt": "2026-12-17 09:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1407.22,
-   "r_jetzt": -0.63,
+   "preis_jetzt": 1403.12,
+   "r_jetzt": -0.53,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 16.7,
-    "stop_zuerst_prozent": 77.6,
-    "offen_prozent": 5.6,
-    "mittel_r": -0.47,
+    "ziel_zuerst_prozent": 20.5,
+    "stop_zuerst_prozent": 72.6,
+    "offen_prozent": 6.9,
+    "mittel_r": -0.34,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -471,10 +471,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45222.96,
+   "preis": 44896.05,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.08,
-   "rsi": 62.2,
+   "abstand_ema200_prozent": -3.74,
+   "rsi": 56.0,
    "signale": []
   },
   {
@@ -489,10 +489,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1407.22,
+   "preis": 1403.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.77,
-   "rsi": 64.8,
+   "abstand_ema200_prozent": -2.04,
+   "rsi": 62.1,
    "signale": []
   },
   {
@@ -507,13 +507,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 56.12,
+   "preis": 56.22,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.46,
-   "rsi": 64.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -2.27,
+   "rsi": 65.2,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -527,10 +525,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 434.9,
+   "preis": 432.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.24,
-   "rsi": 60.5,
+   "abstand_ema200_prozent": -2.73,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -545,13 +543,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.756,
+   "preis": 0.7554,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.9,
-   "rsi": 67.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -1.95,
+   "rsi": 66.4,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -565,10 +561,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1249,
+   "preis": 0.1253,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.63,
-   "rsi": 71.7,
+   "abstand_ema200_prozent": 0.94,
+   "rsi": 73.0,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -587,13 +583,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04562,
+   "preis": 0.04557,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.59,
-   "rsi": 68.9,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -2.67,
+   "rsi": 67.8,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -607,12 +601,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.881,
+   "preis": 5.873,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.14,
-   "rsi": 73.6,
+   "abstand_ema200_prozent": 2.97,
+   "rsi": 72.1,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -630,10 +623,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.395,
+   "preis": 7.404,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.43,
-   "rsi": 77.5,
+   "abstand_ema200_prozent": 2.53,
+   "rsi": 77.8,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -652,10 +645,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.24,
+   "preis": 40.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.67,
-   "rsi": 47.3,
+   "abstand_ema200_prozent": 2.27,
+   "rsi": 45.4,
    "signale": []
   },
   {
@@ -670,22 +663,16 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen",
-   "link": "https://beincrypto.com/bitcoin-capitulation-inflation-problem-cowen/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 08:00:00 +0000"
+   "coin": "ETH",
+   "titel": "Should Tornado Cash Users Withdraw Now? Privacy Builders Weigh In",
+   "link": "https://unchainedcrypto.com/should-tornado-cash-users-withdraw-now-privacy-builders-weigh-in/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 02:00:00 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "$30 Billion in Bitcoin Moves as Crypto Accelerates Post-Quantum Preparations",
-   "link": "https://beincrypto.com/bitcoin-quantum-migration-30-billion/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 07:33:27 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data",
-   "link": "https://beincrypto.com/bitcoin-new-wallets-crash-low-demand/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 07:17:01 +0000"
+   "coin": "XRP",
+   "titel": "XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy?",
+   "link": "https://beincrypto.com/xrp-whale-withdrawals-binance-lowest-2020/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 09:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -703,8 +690,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|ETHUSDT|4h|1797422400000|Stop"
  ],
  "news_gesehen": [
-  "us stock futures decline ahead of nvidia filing deadline, broadcom earnings and federal reserve decision: dow jones, s&a",
-  "gamestop sold off its bitcoin last quarter, 10-q shows",
   "suze orman just called bitcoin ‘a big gamble’ and told holders who can’t stomach it, ‘maybe this is where you take your ",
   "gamestop sells $329m in bitcoin, exiting the treasury it built for $500m",
   "anthropic's claude is close to making a major cryptography breakthrough. here's what crypto investors need to know.",
@@ -1302,7 +1287,9 @@
   "bitcoin recovers to above $45k with c.bank meetings in focus",
   "this bitcoin capitulation has an inflation problem 2018 did not, says cowen",
   "$30 billion in bitcoin moves as crypto accelerates post-quantum preparations",
-  "is fresh bitcoin demand real? one warning sits inside the data"
+  "is fresh bitcoin demand real? one warning sits inside the data",
+  "should tornado cash users withdraw now? privacy builders weigh in",
+  "xrp whales pull back to 2020 levels on binance. who is left to buy?"
  ],
  "quellen": [
   "Binance"
