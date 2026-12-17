@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 01:54 UTC",
+ "erstellt": "2026-12-17 02:48 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,18 +18,18 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1370.29,
-   "r_jetzt": 0.25,
+   "preis_jetzt": 1393.23,
+   "r_jetzt": -0.29,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 49.4,
-    "stop_zuerst_prozent": 38.0,
-    "offen_prozent": 12.6,
-    "mittel_r": 0.62,
+    "ziel_zuerst_prozent": 30.1,
+    "stop_zuerst_prozent": 60.4,
+    "offen_prozent": 9.5,
+    "mittel_r": -0.01,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
-    "urteil": "Vorteil auf der Seite des Trades"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -509,11 +509,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44373.33,
+   "preis": 45042.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.13,
-   "rsi": 54.1,
-   "signale": []
+   "abstand_ema200_prozent": -3.67,
+   "rsi": 62.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -527,11 +529,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1370.29,
+   "preis": 1393.23,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.51,
-   "rsi": 52.1,
-   "signale": []
+   "abstand_ema200_prozent": -2.88,
+   "rsi": 60.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -545,10 +549,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 54.45,
+   "preis": 55.22,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.6,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -4.22,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -563,13 +567,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 431.44,
+   "preis": 435.05,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.19,
-   "rsi": 56.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.35,
+   "rsi": 62.6,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -583,10 +585,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7345,
+   "preis": 0.742,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.89,
-   "rsi": 48.8,
+   "abstand_ema200_prozent": -3.89,
+   "rsi": 56.2,
    "signale": []
   },
   {
@@ -601,10 +603,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1202,
+   "preis": 0.1216,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.22,
-   "rsi": 52.1,
+   "abstand_ema200_prozent": -2.08,
+   "rsi": 59.4,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -621,11 +623,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04424,
+   "preis": 0.04481,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.79,
-   "rsi": 54.1,
-   "signale": []
+   "abstand_ema200_prozent": -4.53,
+   "rsi": 61.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -639,12 +643,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.733,
+   "preis": 5.802,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.71,
-   "rsi": 66.8,
+   "abstand_ema200_prozent": 1.91,
+   "rsi": 71.6,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -659,11 +664,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.984,
+   "preis": 7.066,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.21,
-   "rsi": 56.4,
-   "signale": []
+   "abstand_ema200_prozent": -2.05,
+   "rsi": 62.7,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "LINK",
@@ -677,10 +684,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.88,
+   "preis": 40.29,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.93,
-   "rsi": 40.1,
+   "abstand_ema200_prozent": 2.95,
+   "rsi": 46.0,
    "signale": []
   },
   {
@@ -695,22 +702,10 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 01:29:53 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Can You Stake XRP (Ripple)?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 00:57:05 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "The Best Fidelity Bond ETFs to Buy for Monthly Income",
-   "link": "https://www.kiplinger.com/investing/etfs/best-fidelity-bond-etfs-to-buy?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 23:31:40 +0000"
+   "coin": "XRP",
+   "titel": "Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Dogecoin Need to Offset New Supply?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/dogecoin-creates-new-coins-while-xrp-releases-existing-ones-how-much-more-demand-would-xrp-and-dogecoin-need-to-offset-new-supply/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 02:03:03 +0000"
   }
  ],
  "alarme": [],
@@ -726,7 +721,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "nvidia 10-q filing deadline; fed decision ahead - what’s moving markets",
   "gamestop quietly sold its bitcoin before the crash, filing reveals",
   "stock market today: dow, s&amp;p 500, nasdaq futures slump ahead of fed interest rate decision",
   "arthur hayes is quietly buying zcash, calls it ‘high beta bitcoin’ and plans to ‘fire the bazooka’ after fed signal",
@@ -1325,7 +1319,8 @@
   "is this bitcoin’s worst bear market since 2015?",
   "a bitcoin wallet from 2011 just moved 1,000 btc. how much has its value changed?",
   "can you stake xrp (ripple)?",
-  "the best fidelity bond etfs to buy for monthly income"
+  "the best fidelity bond etfs to buy for monthly income",
+  "dogecoin creates new coins while xrp releases existing ones. how much more demand would xrp and dogecoin need to offset "
  ],
  "quellen": [
   "Binance"
