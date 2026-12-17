@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 16:45 UTC",
+ "erstellt": "2026-12-17 17:37 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1062.13,
@@ -18,18 +18,18 @@
    "einstieg": 57.29,
    "stop": 58.3,
    "ziel": 55.27,
-   "preis_jetzt": 57.15,
-   "r_jetzt": 0.14,
+   "preis_jetzt": 57.63,
+   "r_jetzt": -0.34,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 46.2,
-    "stop_zuerst_prozent": 53.8,
+    "ziel_zuerst_prozent": 28.8,
+    "stop_zuerst_prozent": 71.1,
     "offen_prozent": 0.1,
-    "mittel_r": 0.27,
+    "mittel_r": -0.25,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
-    "urteil": "Vorteil auf der Seite des Trades"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -433,10 +433,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45536.4,
+   "preis": 45774.96,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.22,
-   "rsi": 58.7,
+   "abstand_ema200_prozent": -1.69,
+   "rsi": 61.4,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1466.84,
+   "preis": 1480.86,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.36,
-   "rsi": 73.9,
+   "abstand_ema200_prozent": 3.3,
+   "rsi": 76.5,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -471,10 +471,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.15,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.59,
-   "rsi": 65.1,
+   "preis": 57.63,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.24,
+   "rsi": 68.8,
    "signale": []
   },
   {
@@ -489,10 +489,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 440.3,
+   "preis": 441.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.89,
-   "rsi": 64.4,
+   "abstand_ema200_prozent": -0.61,
+   "rsi": 66.2,
    "signale": []
   },
   {
@@ -507,10 +507,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7688,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.17,
-   "rsi": 67.7,
+   "preis": 0.771,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.12,
+   "rsi": 69.1,
    "signale": []
   },
   {
@@ -525,10 +525,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1285,
+   "preis": 0.1295,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.28,
-   "rsi": 67.4,
+   "abstand_ema200_prozent": 4.04,
+   "rsi": 69.9,
    "signale": []
   },
   {
@@ -543,10 +543,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04665,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.27,
-   "rsi": 72.9,
+   "preis": 0.04719,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.88,
+   "rsi": 76.8,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -563,10 +563,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.976,
+   "preis": 5.989,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.47,
-   "rsi": 72.7,
+   "abstand_ema200_prozent": 4.65,
+   "rsi": 73.6,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -585,10 +585,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.531,
+   "preis": 7.57,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.03,
-   "rsi": 76.1,
+   "abstand_ema200_prozent": 4.52,
+   "rsi": 77.7,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -607,10 +607,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.49,
+   "preis": 41.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.52,
-   "rsi": 59.2,
+   "abstand_ema200_prozent": 5.23,
+   "rsi": 58.1,
    "signale": []
   },
   {
@@ -626,45 +626,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:20:54 +0000"
+   "titel": "What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/does-strategy-mstr-moving-1-171345067.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 17:13:45 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?",
-   "link": "https://unchainedcrypto.com/is-bitcoins-elliptic-curve-really-exempt-from-the-new-cryptography-threat/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:15:00 +0000"
+   "titel": "Charles Hoskinson flags Bitcoin's biggest quantum risk",
+   "link": "https://www.thestreet.com/crypto/markets/charles-hoskinson-flags-bitcoins-biggest-quantum-risk?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 17:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Is in “the Very Death Spiral I Predicted,” Says Peter Schiff. Its $4.5 Billion Cash Pile Says Otherwise",
-   "link": "https://www.tikr.com/blog/strategy-is-in-the-very-death-spiral-i-predicted-says-peter-schiff-its-4-5-billion-cash-pile-says-otherwise?ref=yahoofinance&amp;tlnk=yf-261217-v6v9h34c&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:06:43 +0000"
+   "titel": "Lutnick tells Senate he expects Alice Huang and Kang Wei indictments soon",
+   "link": "https://finance.yahoo.com/video/lutnick-tells-senate-he-expects-alice-huang-and-kang-wei-indictments-soon-165949269.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 16:59:49 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-bounces-but-fund-money-keeps-heading-out?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:02:48 +0000"
+   "titel": "Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
+   "link": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 16:52:23 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Grant Cardone reveals his $1 million Bitcoin plan",
-   "link": "https://www.thestreet.com/crypto/bitcoin/grant-cardone-reveals-his-1-million-bitcoin-plan?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip",
-   "link": "https://beincrypto.com/changpeng-zhao-bnb-holdings-bitcoin-aster/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027",
-   "link": "https://finance.yahoo.com/m/1c6d65a1-81aa-34e4-8a6e-cf5fa882d9c2/bitcoin-reclaims-%2445%2C000-with.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:00:00 +0000"
+   "titel": "Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness",
+   "link": "https://finance.yahoo.com/video/onramp-2026-repricing-reveals-drove-164047057.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 16:40:47 +0000"
   }
  ],
  "alarme": [],
@@ -683,11 +671,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|AVAXUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "ai xrp price prediction: chatgpt predicts xrp’s price for the next 6 months",
-  "sector update: financial stocks decline wednesday afternoon",
-  "why 90% of bitcoin’s value could move to quantum-safe addresses in just days",
-  "‘godfather of crypto’ michael terpin predicted this bitcoin crash. here’s where he sees btc going next.",
-  "crypto faces a quantum deadline and a liquidity squeeze at the same time",
   "sector update: financial",
   "how bitcoin developers are upgrading their quantum-security plans",
   "ethereum price prediction: eth risks drop to $1,000 on upcoming economic data",
@@ -1282,7 +1265,12 @@
   "before the bell: bitcoin bounces, but fund money keeps heading out",
   "grant cardone reveals his $1 million bitcoin plan",
   "changpeng zhao (cz) sends a big bnb signal after buying the bitcoin dip",
-  "bitcoin reclaims $45,000 with reasons for optimism heading into 2027"
+  "bitcoin reclaims $45,000 with reasons for optimism heading into 2027",
+  "what does strategy (mstr) moving $1.18 billion in bitcoin mean now?",
+  "charles hoskinson flags bitcoin's biggest quantum risk",
+  "lutnick tells senate he expects alice huang and kang wei indictments soon",
+  "exchanges move coins off exposed keys, \nethereum's drake warns of a worse attack",
+  "onramp’s 2026 ‘the repricing’ reveals what drove bitcoin price choppiness"
  ],
  "quellen": [
   "Binance"
