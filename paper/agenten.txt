@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-17 14:51 UTC
+JARVIS-AGENTEN · 2026-12-17 15:42 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (12)
   SOL 1h VERKAUF · Haupt-Spur
-    Einstieg 57.29 · Stop 58.30 · Ziel 55.27 · jetzt 57.03 (+0.26 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 51.2 % · Stop zuerst 48.7 % · offen 0.1 % · Ø +0.42 R → Vorteil auf der Seite des Trades
+    Einstieg 57.29 · Stop 58.30 · Ziel 55.27 · jetzt 57.79 (-0.50 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 23.5 % · Stop zuerst 76.3 % · offen 0.1 % · Ø -0.41 R → eher gegen den Trade
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 10.514851 Stück, Einsatz 602.40 $, Gebühren ca. 1.20 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -72,33 +72,31 @@ OFFENE TRADES (12)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        45,564  Trend abwärts  EMA200  -2.19 %  RSI 62.6  
+  BTC   1h        46,006  Trend abwärts  EMA200  -1.23 %  RSI 67.4  Ausbruch über 20-Kerzen-Hoch
   BTC   4h        45,763  Trend abwärts  EMA200 -16.90 %  RSI 51.3  
-  ETH   1h         1,447  Trend aufwärts EMA200  +1.06 %  RSI 75.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  ETH   1h         1,480  Trend aufwärts EMA200  +3.29 %  RSI 81.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   ETH   4h         1,435  Trend abwärts  EMA200 -11.75 %  RSI 54.6  kreuzt EMA50
-  SOL   1h         57.03  Trend abwärts  EMA200  -0.80 %  RSI 70.8  überkauft (RSI > 70)
+  SOL   1h         57.79  Trend aufwärts EMA200  +0.51 %  RSI 76.4  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   SOL   4h         57.06  Trend abwärts  EMA200 -14.83 %  RSI 54.9  
-  BNB   1h        437.80  Trend abwärts  EMA200  -1.46 %  RSI 63.8  
+  BNB   1h        442.60  Trend abwärts  EMA200  -0.38 %  RSI 71.0  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   BNB   4h        436.80  Trend abwärts  EMA200 -15.16 %  RSI 50.2  
-  XRP   1h        0.7631  Trend abwärts  EMA200  -0.91 %  RSI 67.1  
+  XRP   1h        0.7727  Trend aufwärts EMA200  +0.34 %  RSI 73.1  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   XRP   4h        0.7678  Trend abwärts  EMA200 -12.99 %  RSI 55.6  
-  ADA   1h        0.1279  Trend aufwärts EMA200  +2.87 %  RSI 68.8  
+  ADA   1h        0.1294  Trend aufwärts EMA200  +4.04 %  RSI 72.4  überkauft (RSI > 70)
   ADA   4h        0.1289  Trend abwärts  EMA200  -8.69 %  RSI 65.2  Ausbruch über 20-Kerzen-Hoch
-  DOGE  1h        0.0459  Trend abwärts  EMA200  -1.87 %  RSI 67.6  
+  DOGE  1h        0.0468  Trend abwärts  EMA200  -0.01 %  RSI 75.5  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   DOGE  4h        0.0461  Trend abwärts  EMA200 -14.61 %  RSI 52.6  
-  AVAX  1h        5.9530  Trend aufwärts EMA200  +4.17 %  RSI 76.0  überkauft (RSI > 70)
+  AVAX  1h        6.0100  Trend aufwärts EMA200  +5.11 %  RSI 79.5  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   AVAX  4h        5.9560  Trend abwärts  EMA200  -6.86 %  RSI 65.3  Ausbruch über 20-Kerzen-Hoch
-  LINK  1h        7.4890  Trend aufwärts EMA200  +3.54 %  RSI 81.1  überkauft (RSI > 70)
+  LINK  1h        7.5870  Trend aufwärts EMA200  +4.84 %  RSI 84.4  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LINK  4h        7.4530  Trend abwärts  EMA200 -10.55 %  RSI 62.2  Ausbruch über 20-Kerzen-Hoch
-  LTC   1h         40.80  Trend aufwärts EMA200  +3.87 %  RSI 52.8  
+  LTC   1h         41.09  Trend aufwärts EMA200  +4.56 %  RSI 55.6  
   LTC   4h         40.94  Trend abwärts  EMA200  -1.50 %  RSI 57.0  
 
-NEWS (8 neu)
-  BTC: Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed
-  BTC: CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”
-  BTC: Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B
-  BTC: Bitcoin’s Fear Gauge Hits All-Time High
-  BTC: Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?
-  BTC: CleanSpark stock rises after Texas power approval and $372M Bitcoin sale
-  BTC: 88% of the Trump Family’s Crypto Fortune Is Now Gone
-  XRP: Evernorth Now Holds Over 500 Million XRP. How Much XRP Is Behind Each XRPN Share?
+NEWS (6 neu)
+  BTC: Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”
+  BTC: Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage)
+  BTC: Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”
+  BTC: A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan
+  BTC: Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument
+  BTC: Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next

@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 14:51 UTC",
+ "erstellt": "2026-12-17 15:42 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1062.13,
@@ -18,18 +18,18 @@
    "einstieg": 57.29,
    "stop": 58.3,
    "ziel": 55.27,
-   "preis_jetzt": 57.03,
-   "r_jetzt": 0.26,
+   "preis_jetzt": 57.79,
+   "r_jetzt": -0.5,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 51.2,
-    "stop_zuerst_prozent": 48.7,
+    "ziel_zuerst_prozent": 23.5,
+    "stop_zuerst_prozent": 76.3,
     "offen_prozent": 0.1,
-    "mittel_r": 0.42,
+    "mittel_r": -0.41,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
-    "urteil": "Vorteil auf der Seite des Trades"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "OK",
@@ -471,11 +471,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45564.43,
+   "preis": 46006.02,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.19,
-   "rsi": 62.6,
-   "signale": []
+   "abstand_ema200_prozent": -1.23,
+   "rsi": 67.4,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "BTC",
@@ -489,10 +491,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1447.41,
+   "preis": 1479.79,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.06,
-   "rsi": 75.8,
+   "abstand_ema200_prozent": 3.29,
+   "rsi": 81.8,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
@@ -512,11 +514,12 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.03,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.8,
-   "rsi": 70.8,
+   "preis": 57.79,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.51,
+   "rsi": 76.4,
    "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -532,11 +535,14 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 437.8,
+   "preis": 442.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.46,
-   "rsi": 63.8,
-   "signale": []
+   "abstand_ema200_prozent": -0.38,
+   "rsi": 71.0,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "BNB",
@@ -550,11 +556,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7631,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.91,
-   "rsi": 67.1,
-   "signale": []
+   "preis": 0.7727,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.34,
+   "rsi": 73.1,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "XRP",
@@ -568,11 +577,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1279,
+   "preis": 0.1294,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.87,
-   "rsi": 68.8,
-   "signale": []
+   "abstand_ema200_prozent": 4.04,
+   "rsi": 72.4,
+   "signale": [
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "ADA",
@@ -588,11 +599,14 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0459,
+   "preis": 0.04677,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.87,
-   "rsi": 67.6,
-   "signale": []
+   "abstand_ema200_prozent": -0.01,
+   "rsi": 75.5,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "DOGE",
@@ -606,11 +620,12 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.953,
+   "preis": 6.01,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.17,
-   "rsi": 76.0,
+   "abstand_ema200_prozent": 5.11,
+   "rsi": 79.5,
    "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -628,11 +643,12 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.489,
+   "preis": 7.587,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.54,
-   "rsi": 81.1,
+   "abstand_ema200_prozent": 4.84,
+   "rsi": 84.4,
    "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -650,10 +666,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.8,
+   "preis": 41.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.87,
-   "rsi": 52.8,
+   "abstand_ema200_prozent": 4.56,
+   "rsi": 55.6,
    "signale": []
   },
   {
@@ -669,51 +685,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
-   "link": "https://beincrypto.com/pound-bitcoin-gold-bank-england-hold/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:40:30 +0000"
+   "titel": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
+   "link": "https://www.tikr.com/blog/nvidia-soars-8-as-chip-stocks-rally-before-lutnick-hearing-trump-reportedly-says-huang-is-ten-years-ahead?ref=yahoofinance&amp;tlnk=yf-261217-5cj6ghm3&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 15:27:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "CleanSpark Soars 13% on Texas Power Milestone, $372 Million Bitcoin Sale: CEO Cites “The Capital Intensity”",
-   "link": "https://www.tikr.com/blog/cleanspark-soars-13-on-texas-power-milestone-372-million-bitcoin-sale-ceo-cites-the-capital-intensity?ref=yahoofinance&amp;tlnk=yf-261217-p7hj6wp3&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:32:15 +0000"
+   "titel": "Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-up.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 15:19:31 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-20k-200k-scaramucci-admits-wrong-investors-pull-1b/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:27:57 +0000"
+   "titel": "Strategy Soars 9% as Bitcoin Rebounds: CEO Says Quantum Threat Fears Have “No Proof”",
+   "link": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-rebounds-ceo-says-quantum-threat-fears-have-no-proof?ref=yahoofinance&amp;tlnk=yf-261217-f7f732jc&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 15:02:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin’s Fear Gauge Hits All-Time High",
-   "link": "https://www.cryptoprowl.com/releases/bitcoins-fear-gauge-hits-all-time-high-8428?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:23:00 +0000"
+   "titel": "A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan",
+   "link": "https://beincrypto.com/microstrategy-10-billion-cash-clock-bitcoin/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 15:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Is Down 63%. ‘Most Amazing Time’ to Enter Crypto?",
-   "link": "https://unchainedcrypto.com/bitcoin-is-down-63-most-amazing-time-to-enter-crypto/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:15:00 +0000"
+   "titel": "Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/could-bitcoin-fall-below-10000-in-2027-chatgpt-responds-to-peter-schiffs-argument/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:42:12 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "CleanSpark stock rises after Texas power approval and $372M Bitcoin sale",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-stock-rises-texas-power-141416227.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:14:16 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "88% of the Trump Family’s Crypto Fortune Is Now Gone",
-   "link": "https://247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:07:39 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Evernorth Now Holds Over 500 Million XRP. How Much XRP Is Behind Each XRPN Share?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/evernorth-now-holds-over-500-million-xrp-how-much-xrp-is-behind-each-xrpn-share/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 14:31:09 +0000"
+   "titel": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+   "link": "https://247wallst.com/investing/2026/12/17/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next-3/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 14:32:42 +0000"
   }
  ],
  "alarme": [],
@@ -732,12 +736,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|AVAXUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "amadeus protocol raises $8m to keep ai agents' trading strategies private",
-  "visa's dan roesbery on stablecoins, open usd and the future of money movement",
-  "cloudflare stock slides as bitcoin backers fight fud with fud",
-  "gamestop retreats on bitcoin portfolio, video games sales drop",
-  "google’s 21-second bitcoin hack warning comes with a catch",
-  "google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
   "ryan cohen’s bitcoin bet is over: gamestop sold every coin",
   "washington opens the door to crypto in retirement plans and brokerages",
   "bitcoin reclaims $50,000 ahead of fed decision",
@@ -1331,7 +1329,13 @@
   "bitcoin is down 63%. ‘most amazing time’ to enter crypto?",
   "cleanspark stock rises after texas power approval and $372m bitcoin sale",
   "88% of the trump family’s crypto fortune is now gone",
-  "evernorth now holds over 500 million xrp. how much xrp is behind each xrpn share?"
+  "evernorth now holds over 500 million xrp. how much xrp is behind each xrpn share?",
+  "nvidia soars 8% as chip stocks rally before lutnick hearing: trump reportedly says huang is “ten years ahead”",
+  "stock market today: dow up 500 points as lutnick testifies; chip firms, micron surge (live coverage)",
+  "strategy soars 9% as bitcoin rebounds: ceo says quantum threat fears have “no proof”",
+  "a $10 billion clock is running against microstrategy's bitcoin plan",
+  "could bitcoin fall below $10,000 in 2027? chatgpt responds to peter schiff’s argument",
+  "bitcoin (btc-usd) today: what’s driving the cryptocurrency’s price and what investors should watch next"
  ],
  "quellen": [
   "Binance"
