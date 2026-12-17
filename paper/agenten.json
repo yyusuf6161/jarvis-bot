@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 00:58 UTC",
+ "erstellt": "2026-12-17 01:54 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1360.46,
-   "r_jetzt": 0.49,
+   "preis_jetzt": 1370.29,
+   "r_jetzt": 0.25,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 56.3,
-    "stop_zuerst_prozent": 30.7,
-    "offen_prozent": 13.0,
-    "mittel_r": 0.83,
+    "ziel_zuerst_prozent": 49.4,
+    "stop_zuerst_prozent": 38.0,
+    "offen_prozent": 12.6,
+    "mittel_r": 0.62,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44038.03,
+   "preis": 44373.33,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.9,
-   "rsi": 49.2,
+   "abstand_ema200_prozent": -5.13,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -527,10 +527,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1360.46,
+   "preis": 1370.29,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.24,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -4.51,
+   "rsi": 52.1,
    "signale": []
   },
   {
@@ -545,10 +545,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 54.21,
+   "preis": 54.45,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.06,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": -5.6,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -563,11 +563,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 430.38,
+   "preis": 431.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.45,
-   "rsi": 54.7,
-   "signale": []
+   "abstand_ema200_prozent": -3.19,
+   "rsi": 56.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -581,10 +583,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7336,
+   "preis": 0.7345,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.06,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": -4.89,
+   "rsi": 48.8,
    "signale": []
   },
   {
@@ -599,10 +601,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1207,
+   "preis": 0.1202,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.85,
-   "rsi": 55.4,
+   "abstand_ema200_prozent": -3.22,
+   "rsi": 52.1,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -619,10 +621,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04407,
+   "preis": 0.04424,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.21,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": -5.79,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -637,11 +639,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.684,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.14,
-   "rsi": 62.5,
-   "signale": []
+   "preis": 5.733,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.71,
+   "rsi": 66.8,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "AVAX",
@@ -655,13 +659,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 6.962,
+   "preis": 6.984,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.54,
-   "rsi": 54.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.21,
+   "rsi": 56.4,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -675,10 +677,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.3,
+   "preis": 39.88,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.03,
-   "rsi": 44.8,
+   "abstand_ema200_prozent": 1.93,
+   "rsi": 40.1,
    "signale": []
   },
   {
@@ -694,21 +696,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Jim Cramer blames a 'double whammy' for crypto stocks' slide",
-   "link": "https://www.thestreet.com/crypto/markets/jim-cramer-blames-a-double-whammy-for-crypto-stocks-slide?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 00:30:00 +0000"
+   "titel": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 01:29:53 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/michael-saylor-calls-bitcoin-a-bargain-is-btc-a-buy-right-now/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 00:23:04 +0000"
+   "titel": "Can You Stake XRP (Ripple)?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/can-you-stake-xrp-ripple/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 00:57:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is This Bitcoin’s Worst Bear Market Since 2015?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/is-this-bitcoins-worst-bear-market-since-2015/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 23:21:39 +0000"
+   "titel": "The Best Fidelity Bond ETFs to Buy for Monthly Income",
+   "link": "https://www.kiplinger.com/investing/etfs/best-fidelity-bond-etfs-to-buy?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 23:31:40 +0000"
   }
  ],
  "alarme": [],
@@ -724,9 +726,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1796630400000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin's oldest holders stayed put while 2024-2025 buyers sold the crash",
-  "blackrock bitcoin etf filing flags quantum risk its cfo did not mention",
-  "robert kiyosaki, once a big bitcoin bull, says dollar is ‘fake money’ again — but cash is ‘king’ for now",
   "nvidia 10-q filing deadline; fed decision ahead - what’s moving markets",
   "gamestop quietly sold its bitcoin before the crash, filing reveals",
   "stock market today: dow, s&amp;p 500, nasdaq futures slump ahead of fed interest rate decision",
@@ -1323,7 +1322,10 @@
   "stock market today, dec. 16: strategy stock hits fresh lows as a $1.18 billion bitcoin transfer raises questions",
   "jim cramer blames a 'double whammy' for crypto stocks' slide",
   "michael saylor calls bitcoin a bargain. is btc a buy right now?",
-  "is this bitcoin’s worst bear market since 2015?"
+  "is this bitcoin’s worst bear market since 2015?",
+  "a bitcoin wallet from 2011 just moved 1,000 btc. how much has its value changed?",
+  "can you stake xrp (ripple)?",
+  "the best fidelity bond etfs to buy for monthly income"
  ],
  "quellen": [
   "Binance"
