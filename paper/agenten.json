@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 05:45 UTC",
+ "erstellt": "2026-12-17 06:57 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,18 +18,18 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1397.04,
-   "r_jetzt": -0.38,
+   "preis_jetzt": 1403.28,
+   "r_jetzt": -0.53,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 26.2,
-    "stop_zuerst_prozent": 65.3,
-    "offen_prozent": 8.6,
-    "mittel_r": -0.15,
+    "ziel_zuerst_prozent": 20.3,
+    "stop_zuerst_prozent": 72.5,
+    "offen_prozent": 7.1,
+    "mittel_r": -0.35,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "OK",
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45017.55,
+   "preis": 45107.72,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.61,
-   "rsi": 59.8,
+   "abstand_ema200_prozent": -3.39,
+   "rsi": 60.8,
    "signale": []
   },
   {
@@ -527,11 +527,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1397.04,
+   "preis": 1403.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.54,
-   "rsi": 61.3,
-   "signale": []
+   "abstand_ema200_prozent": -2.08,
+   "rsi": 63.5,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ETH",
@@ -545,10 +547,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.53,
+   "preis": 55.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.57,
-   "rsi": 58.4,
+   "abstand_ema200_prozent": -3.25,
+   "rsi": 60.1,
    "signale": []
   },
   {
@@ -563,10 +565,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 433.6,
+   "preis": 434.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.6,
-   "rsi": 58.4,
+   "abstand_ema200_prozent": -2.38,
+   "rsi": 60.0,
    "signale": []
   },
   {
@@ -581,11 +583,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.744,
+   "preis": 0.7489,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.52,
-   "rsi": 57.6,
-   "signale": []
+   "abstand_ema200_prozent": -2.86,
+   "rsi": 61.9,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "XRP",
@@ -599,10 +603,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1225,
+   "preis": 0.1239,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.3,
-   "rsi": 63.0,
+   "abstand_ema200_prozent": -0.17,
+   "rsi": 68.5,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -619,11 +623,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.045,
+   "preis": 0.04518,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.0,
-   "rsi": 62.4,
-   "signale": []
+   "abstand_ema200_prozent": -3.59,
+   "rsi": 64.4,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "DOGE",
@@ -637,11 +643,14 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.802,
+   "preis": 5.86,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.85,
-   "rsi": 68.3,
-   "signale": []
+   "abstand_ema200_prozent": 2.84,
+   "rsi": 72.2,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "AVAX",
@@ -658,11 +667,12 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.268,
+   "preis": 7.394,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.74,
-   "rsi": 73.5,
+   "abstand_ema200_prozent": 2.46,
+   "rsi": 78.1,
    "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -680,10 +690,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.99,
+   "preis": 40.19,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.11,
-   "rsi": 42.9,
+   "abstand_ema200_prozent": 2.59,
+   "rsi": 45.9,
    "signale": []
   },
   {
@@ -696,7 +706,20 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/btc-rebounds-strategy-ceo-no-proof-quantum-computing-threat-bitcoin-cryptography/cNdcdnrRacN?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 05:43:37 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-043802771.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 04:38:02 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -712,8 +735,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|ETHUSDT|4h|1797422400000|Stop"
  ],
  "news_gesehen": [
-  "is blackrock (blk) worth more after its recent expansion moves?",
-  "gamestop dumps its entire bitcoin treasury, sells $329m in btc nearly 20% below purchase price — retail investors ask wh",
   "ethena vs monero: which rally still has buyers when the hype fades?",
   "80-year-old kansas woman lost nearly $700k in 19 days — appeals court rules her banks may share the blame",
   "be greedy when others are fearful? the crypto fear &amp; greed index is now flashing extreme fear.",
@@ -1311,7 +1332,9 @@
   "benjamin cowen's no-ceo case for bitcoin faces a 1.1 million btc test",
   "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai",
   "bitcoin flat below $45k with c.bank meetings in focus",
-  "coinbase takes on wall street with stock perpetuals"
+  "coinbase takes on wall street with stock perpetuals",
+  "btc rebounds towards $45k: strategy ceo says ‘no proof’ quantum computing threatens bitcoin – ‘buy what fear has put on ",
+  "eric trump likens his approach to elon musk’s, shrugs off american bitcoin’s nearly $1 billion wipeout"
  ],
  "quellen": [
   "Binance"
