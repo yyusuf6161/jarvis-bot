@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-17 21:41 UTC
+JARVIS-AGENTEN · 2026-12-17 22:38 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -57,30 +57,29 @@ OFFENE TRADES (9)
     Budget: 0.004222 Stück, Einsatz 186.34 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        46,114  Trend abwärts  EMA200  -0.92 %  RSI 62.0  
+  BTC   1h        45,990  Trend abwärts  EMA200  -1.18 %  RSI 59.8  
   BTC   4h        45,890  Trend abwärts  EMA200 -16.46 %  RSI 52.2  
-  ETH   1h         1,490  Trend aufwärts EMA200  +3.81 %  RSI 76.2  überkauft (RSI > 70)
+  ETH   1h         1,491  Trend aufwärts EMA200  +3.81 %  RSI 76.3  überkauft (RSI > 70)
   ETH   4h         1,489  Trend abwärts  EMA200  -8.38 %  RSI 62.4  
-  SOL   1h         58.09  Trend aufwärts EMA200  +1.00 %  RSI 67.0  
+  SOL   1h         57.91  Trend aufwärts EMA200  +0.68 %  RSI 64.4  
   SOL   4h         57.72  Trend abwärts  EMA200 -13.76 %  RSI 58.3  kreuzt EMA50
-  BNB   1h        447.00  Trend aufwärts EMA200  +0.61 %  RSI 71.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  BNB   1h        445.80  Trend aufwärts EMA200  +0.34 %  RSI 68.2  
   BNB   4h        444.70  Trend abwärts  EMA200 -13.47 %  RSI 56.7  kreuzt EMA50
-  XRP   1h        0.7890  Trend aufwärts EMA200  +2.40 %  RSI 76.3  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  XRP   1h        0.7803  Trend aufwärts EMA200  +1.25 %  RSI 65.9  
   XRP   4h        0.7806  Trend abwärts  EMA200 -11.46 %  RSI 60.8  kreuzt EMA50
-  ADA   1h        0.1304  Trend aufwärts EMA200  +4.57 %  RSI 71.4  überkauft (RSI > 70)
+  ADA   1h        0.1301  Trend aufwärts EMA200  +4.29 %  RSI 69.3  
   ADA   4h        0.1303  Trend abwärts  EMA200  -7.70 %  RSI 66.9  
-  DOGE  1h        0.0474  Trend aufwärts EMA200  +1.25 %  RSI 73.4  überkauft (RSI > 70)
+  DOGE  1h        0.0471  Trend aufwärts EMA200  +0.69 %  RSI 67.9  
   DOGE  4h        0.0473  Trend abwärts  EMA200 -12.18 %  RSI 59.5  kreuzt EMA50
-  AVAX  1h        6.0480  Trend aufwärts EMA200  +5.45 %  RSI 73.8  überkauft (RSI > 70)
+  AVAX  1h        6.0310  Trend aufwärts EMA200  +5.10 %  RSI 70.5  überkauft (RSI > 70)
   AVAX  4h        6.0300  Trend abwärts  EMA200  -5.77 %  RSI 68.1  
-  LINK  1h        7.6480  Trend aufwärts EMA200  +5.37 %  RSI 75.6  überkauft (RSI > 70)
+  LINK  1h        7.6590  Trend aufwärts EMA200  +5.47 %  RSI 76.1  überkauft (RSI > 70)
   LINK  4h        7.6410  Trend abwärts  EMA200  -8.31 %  RSI 66.9  
-  LTC   1h         41.68  Trend aufwärts EMA200  +5.71 %  RSI 59.9  
+  LTC   1h         41.85  Trend aufwärts EMA200  +6.07 %  RSI 61.6  
   LTC   4h         41.75  Trend aufwärts EMA200  +0.28 %  RSI 61.5  
 
-NEWS (5 neu)
-  BTC: 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%
-  BTC: Sector Update: Financial Stocks Higher Late Afternoon
-  BTC: GameStop Just Sold All Its Bitcoin. Should You?
-  ETH: Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears
-  AVAX: Ethena Pay Opens Its Earn+ Vault to U.S. Users
+NEWS (4 neu)
+  BTC: Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets
+  ETH: How Much XRP Would You Need to Have $50,000 if XRP Gets Back to Its High?
+  SOL: Payward launches xPO on Solana, targeting $1 billion in private company token sales
+  XRP: Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?

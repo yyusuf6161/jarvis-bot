@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 21:41 UTC",
+ "erstellt": "2026-12-17 22:38 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1050.31,
@@ -357,10 +357,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46113.68,
+   "preis": 45990.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.92,
-   "rsi": 62.0,
+   "abstand_ema200_prozent": -1.18,
+   "rsi": 59.8,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1490.44,
+   "preis": 1490.99,
    "trend": "aufwärts",
    "abstand_ema200_prozent": 3.81,
-   "rsi": 76.2,
+   "rsi": 76.3,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.09,
+   "preis": 57.91,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.0,
-   "rsi": 67.0,
+   "abstand_ema200_prozent": 0.68,
+   "rsi": 64.4,
    "signale": []
   },
   {
@@ -415,14 +415,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 447.0,
+   "preis": 445.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.61,
-   "rsi": 71.8,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 0.34,
+   "rsi": 68.2,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -438,14 +435,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.789,
+   "preis": 0.7803,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.4,
-   "rsi": 76.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 1.25,
+   "rsi": 65.9,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -461,13 +455,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1304,
+   "preis": 0.1301,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.57,
-   "rsi": 71.4,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 4.29,
+   "rsi": 69.3,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -481,13 +473,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04739,
+   "preis": 0.04713,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.25,
-   "rsi": 73.4,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 0.69,
+   "rsi": 67.9,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -503,10 +493,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 6.048,
+   "preis": 6.031,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.45,
-   "rsi": 73.8,
+   "abstand_ema200_prozent": 5.1,
+   "rsi": 70.5,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -523,10 +513,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.648,
+   "preis": 7.659,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.37,
-   "rsi": 75.6,
+   "abstand_ema200_prozent": 5.47,
+   "rsi": 76.1,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -543,10 +533,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.68,
+   "preis": 41.85,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.71,
-   "rsi": 59.9,
+   "abstand_ema200_prozent": 6.07,
+   "rsi": 61.6,
    "signale": []
   },
   {
@@ -562,33 +552,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
-   "link": "https://beincrypto.com/why-is-bitcoin-up-today-rally/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 21:03:55 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Higher Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205645618.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 20:56:45 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "GameStop Just Sold All Its Bitcoin. Should You?",
-   "link": "https://www.fool.com/investing/2026/12/17/gamestop-just-sold-all-its-bitcoin-should-you/?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 20:36:01 +0000"
+   "titel": "Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets",
+   "link": "https://www.thestreet.com/crypto/innovation/blockhouse-falcon-join-hands-to-offer-bitcoin-denominated-strategies-in-tokenized-markets?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 21:45:45 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/languishing-ether-finds-rare-edge-190631234.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 19:06:31 +0000"
+   "titel": "How Much XRP Would You Need to Have $50,000 if XRP Gets Back to Its High?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/17/how-much-xrp-would-you-need-to-have-50000-if-xrp-gets-back-to-its-high/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 21:57:44 +0000"
   },
   {
-   "coin": "AVAX",
-   "titel": "Ethena Pay Opens Its Earn+ Vault to U.S. Users",
-   "link": "https://www.bankless.com/read/news/ethena-pay-opens-its-earn-vault-to-u-s-users?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 19:11:21 +0000"
+   "coin": "SOL",
+   "titel": "Payward launches xPO on Solana, targeting $1 billion in private company token sales",
+   "link": "https://www.thestreet.com/crypto/markets/payward-launches-xpo-on-solana-targeting-1-billion-in-private-company-token-sales?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 21:42:34 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+   "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 22:20:02 +0000"
   }
  ],
  "alarme": [],
@@ -607,10 +591,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|AVAXUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "can xrp still reach $10 after falling more than 75% from its peak?",
-  "bitcoin is down more than 40% this year. is this a good time to start dollar-cost averaging?",
-  "bitcoin is down 45% since ray dalio's quantum warning",
-  "bitcoin slips below $50,000 after fed raises rates by a quarter point",
   "interactive brokers group vs. upstart: which stock is a better buy?",
   "as bitcoin cracks $50,000 long positions approach record highs",
   "core scientific (corz) stock looks overvalued following its 32% slide",
@@ -1206,7 +1186,11 @@
   "sector update: financial stocks higher late afternoon",
   "gamestop just sold all its bitcoin. should you?",
   "languishing ether finds rare edge over bitcoin on quantum fears",
-  "ethena pay opens its earn+ vault to u.s. users"
+  "ethena pay opens its earn+ vault to u.s. users",
+  "blockhouse, falcon join hands to offer bitcoin-denominated strategies in tokenized markets",
+  "how much xrp would you need to have $50,000 if xrp gets back to its high?",
+  "payward launches xpo on solana, targeting $1 billion in private company token sales",
+  "coinbase global vs. mastercard: which financal stock has a better revenue trend?"
  ],
  "quellen": [
   "Binance"
