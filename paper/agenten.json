@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17 06:57 UTC",
+ "erstellt": "2026-12-17 07:59 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1073.58,
@@ -18,14 +18,14 @@
    "einstieg": 1380.89,
    "stop": 1422.93,
    "ziel": 1296.8100000000002,
-   "preis_jetzt": 1403.28,
-   "r_jetzt": -0.53,
+   "preis_jetzt": 1405.83,
+   "r_jetzt": -0.59,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 20.3,
-    "stop_zuerst_prozent": 72.5,
-    "offen_prozent": 7.1,
-    "mittel_r": -0.35,
+    "ziel_zuerst_prozent": 18.5,
+    "stop_zuerst_prozent": 75.3,
+    "offen_prozent": 6.2,
+    "mittel_r": -0.41,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -509,10 +509,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 45107.72,
+   "preis": 45112.64,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.39,
-   "rsi": 60.8,
+   "abstand_ema200_prozent": -3.34,
+   "rsi": 60.9,
    "signale": []
   },
   {
@@ -527,13 +527,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1403.28,
+   "preis": 1405.83,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.08,
-   "rsi": 63.5,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -1.88,
+   "rsi": 64.3,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -547,11 +545,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 55.7,
+   "preis": 55.95,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.25,
-   "rsi": 60.1,
-   "signale": []
+   "abstand_ema200_prozent": -2.78,
+   "rsi": 62.6,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "SOL",
@@ -565,10 +565,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 434.5,
+   "preis": 434.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.38,
-   "rsi": 60.0,
+   "abstand_ema200_prozent": -2.42,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -583,10 +583,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7489,
+   "preis": 0.7543,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.86,
-   "rsi": 61.9,
+   "abstand_ema200_prozent": -2.13,
+   "rsi": 66.1,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -603,12 +603,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1239,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.17,
-   "rsi": 68.5,
+   "preis": 0.1248,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.55,
+   "rsi": 71.4,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -623,10 +624,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04518,
+   "preis": 0.04545,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.59,
-   "rsi": 64.4,
+   "abstand_ema200_prozent": -2.98,
+   "rsi": 67.2,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -645,10 +646,9 @@
    "intervall": "1h",
    "preis": 5.86,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.84,
+   "abstand_ema200_prozent": 2.81,
    "rsi": 72.2,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -667,12 +667,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.394,
+   "preis": 7.385,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.46,
-   "rsi": 78.1,
+   "abstand_ema200_prozent": 2.32,
+   "rsi": 77.1,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -690,10 +689,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.19,
+   "preis": 39.97,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.59,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": 2.01,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -709,15 +708,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’",
-   "link": "https://stocktwits.com/news-articles/markets/equity/btc-rebounds-strategy-ceo-no-proof-quantum-computing-threat-bitcoin-cryptography/cNdcdnrRacN?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 05:43:37 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-043802771.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 04:38:02 +0000"
+   "titel": "Bitcoin recovers to above $45k with c.bank meetings in focus",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-flat-below-45k-c-041626656.html?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 04:16:26 +0000"
   }
  ],
  "alarme": [],
@@ -735,7 +728,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200|ETHUSDT|4h|1797422400000|Stop"
  ],
  "news_gesehen": [
-  "ethena vs monero: which rally still has buyers when the hype fades?",
   "80-year-old kansas woman lost nearly $700k in 19 days — appeals court rules her banks may share the blame",
   "be greedy when others are fearful? the crypto fear &amp; greed index is now flashing extreme fear.",
   "gamestop reveals complete bitcoin exit as famed 'bottom predictor' eyes further downside",
@@ -1334,10 +1326,11 @@
   "bitcoin flat below $45k with c.bank meetings in focus",
   "coinbase takes on wall street with stock perpetuals",
   "btc rebounds towards $45k: strategy ceo says ‘no proof’ quantum computing threatens bitcoin – ‘buy what fear has put on ",
-  "eric trump likens his approach to elon musk’s, shrugs off american bitcoin’s nearly $1 billion wipeout"
+  "eric trump likens his approach to elon musk’s, shrugs off american bitcoin’s nearly $1 billion wipeout",
+  "bitcoin recovers to above $45k with c.bank meetings in focus"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-16"
+ "bericht_tag": "2026-12-17"
 }
