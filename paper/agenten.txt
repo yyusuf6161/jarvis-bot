@@ -1,8 +1,8 @@
-JARVIS-AGENTEN · 2026-12-17 10:45 UTC
+JARVIS-AGENTEN · 2026-12-17 11:41 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
-  Haupt-Spur                     1,073.58 $
+  Haupt-Spur                     1,062.13 $
   Kauf-Spur                      1,000.00 $
   Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200   1,060.92 $
   Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF   1,000.00 $
@@ -10,11 +10,11 @@ KONTEN
   Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200     979.36 $
 
 OFFENE TRADES (12)
-  ETH 1h VERKAUF · Haupt-Spur
-    Einstieg 1,381 · Stop 1,423 · Ziel 1,297 · jetzt 1,407 (-0.62 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 16.4 % · Stop zuerst 77.6 % · offen 6.0 % · Ø -0.48 R → eher gegen den Trade
+  SOL 1h VERKAUF · Haupt-Spur
+    Einstieg 57.29 · Stop 58.30 · Ziel 55.27 · jetzt 56.82 (+0.47 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 58.8 % · Stop zuerst 41.0 % · offen 0.1 % · Ø +0.65 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
-    Budget: 0.255471 Stück, Einsatz 352.78 $, Gebühren ca. 0.71 $
+    Budget: 10.514851 Stück, Einsatz 602.40 $, Gebühren ca. 1.20 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
     Einstieg 1,414 · Stop 1,575 · Ziel 1,173 · jetzt 1,407 (+0.04 R)
     Time Machine (10,000x, 30 Kerzen): Ziel zuerst 12.2 % · Stop zuerst 8.3 % · offen 79.5 % · Ø +0.36 R → Vorteil auf der Seite des Trades
@@ -72,28 +72,27 @@ OFFENE TRADES (12)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        44,961  Trend abwärts  EMA200  -3.57 %  RSI 57.0  
+  BTC   1h        45,429  Trend abwärts  EMA200  -2.54 %  RSI 62.9  Ausbruch über 20-Kerzen-Hoch
   BTC   4h        45,223  Trend abwärts  EMA200 -18.03 %  RSI 47.8  
-  ETH   1h         1,407  Trend abwärts  EMA200  -1.74 %  RSI 63.7  
+  ETH   1h         1,423  Trend abwärts  EMA200  -0.59 %  RSI 69.4  Ausbruch über 20-Kerzen-Hoch
   ETH   4h         1,407  Trend abwärts  EMA200 -13.60 %  RSI 49.9  
-  SOL   1h         56.34  Trend abwärts  EMA200  -2.04 %  RSI 66.4  
+  SOL   1h         56.82  Trend abwärts  EMA200  -1.19 %  RSI 70.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   SOL   4h         56.12  Trend abwärts  EMA200 -16.41 %  RSI 49.9  
-  BNB   1h        432.20  Trend abwärts  EMA200  -2.79 %  RSI 53.1  
+  BNB   1h        434.70  Trend abwärts  EMA200  -2.21 %  RSI 58.5  
   BNB   4h        434.90  Trend abwärts  EMA200 -15.68 %  RSI 48.5  
-  XRP   1h        0.7551  Trend abwärts  EMA200  -1.97 %  RSI 65.9  
+  XRP   1h        0.7627  Trend abwärts  EMA200  -0.98 %  RSI 71.4  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   XRP   4h        0.7560  Trend abwärts  EMA200 -14.47 %  RSI 50.4  
-  ADA   1h        0.1264  Trend aufwärts EMA200  +1.81 %  RSI 76.1  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  ADA   1h        0.1273  Trend aufwärts EMA200  +2.51 %  RSI 78.4  überkauft (RSI > 70)
   ADA   4h        0.1249  Trend abwärts  EMA200 -11.67 %  RSI 57.7  kreuzt EMA50
-  DOGE  1h        0.0456  Trend abwärts  EMA200  -2.50 %  RSI 68.6  
+  DOGE  1h        0.0457  Trend abwärts  EMA200  -2.37 %  RSI 69.1  
   DOGE  4h        0.0456  Trend abwärts  EMA200 -15.60 %  RSI 50.0  
-  AVAX  1h        5.8930  Trend aufwärts EMA200  +3.29 %  RSI 73.5  überkauft (RSI > 70)
+  AVAX  1h        5.8920  Trend aufwärts EMA200  +3.24 %  RSI 73.3  überkauft (RSI > 70)
   AVAX  4h        5.8810  Trend abwärts  EMA200  -8.19 %  RSI 62.3  Ausbruch über 20-Kerzen-Hoch
-  LINK  1h        7.4360  Trend aufwärts EMA200  +2.94 %  RSI 79.0  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  LINK  1h        7.4480  Trend aufwärts EMA200  +3.08 %  RSI 79.4  überkauft (RSI > 70)
   LINK  4h        7.3950  Trend abwärts  EMA200 -11.40 %  RSI 60.6  Ausbruch über 20-Kerzen-Hoch
-  LTC   1h         40.21  Trend aufwärts EMA200  +2.55 %  RSI 47.3  
+  LTC   1h         40.46  Trend aufwärts EMA200  +3.15 %  RSI 51.1  kreuzt EMA50
   LTC   4h         40.24  Trend abwärts  EMA200  -3.29 %  RSI 52.6  
 
-NEWS (3 neu)
-  BTC: Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?
-  BTC: Coinbase Puts S&amp;P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs
-  BNB: 3 Altcoins Rally Hard After Upbit Listing With One Exploding 140%
+NEWS (2 neu)
+  BTC: Bitcoin rebounds to $45.3k with c.bank meetings in focus
+  XRP: Flare Co-Founder Challenges ‘Retire Your Bloodline’ XRP Hype as Holders Push Back
