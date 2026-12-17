@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-17 12:52 UTC
+JARVIS-AGENTEN · 2026-12-17 13:58 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,8 +11,8 @@ KONTEN
 
 OFFENE TRADES (12)
   SOL 1h VERKAUF · Haupt-Spur
-    Einstieg 57.29 · Stop 58.30 · Ziel 55.27 · jetzt 57.06 (+0.23 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 50.2 % · Stop zuerst 49.6 % · offen 0.2 % · Ø +0.40 R → Vorteil auf der Seite des Trades
+    Einstieg 57.29 · Stop 58.30 · Ziel 55.27 · jetzt 56.93 (+0.36 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 54.6 % · Stop zuerst 45.3 % · offen 0.1 % · Ø +0.53 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 10.514851 Stück, Einsatz 602.40 $, Gebühren ca. 1.20 $
   ETH 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -72,27 +72,31 @@ OFFENE TRADES (12)
     Budget: 4209.221081 Stück, Einsatz 187.02 $, Gebühren ca. 0.37 $
 
 SCREENER
-  BTC   1h        45,763  Trend abwärts  EMA200  -1.81 %  RSI 66.5  Ausbruch über 20-Kerzen-Hoch
+  BTC   1h        45,607  Trend abwärts  EMA200  -2.12 %  RSI 63.4  
   BTC   4h        45,763  Trend abwärts  EMA200 -16.90 %  RSI 51.3  
-  ETH   1h         1,435  Trend aufwärts EMA200  +0.18 %  RSI 72.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  ETH   1h         1,441  Trend aufwärts EMA200  +0.63 %  RSI 74.3  überkauft (RSI > 70)
   ETH   4h         1,435  Trend abwärts  EMA200 -11.75 %  RSI 54.6  kreuzt EMA50
-  SOL   1h         57.06  Trend abwärts  EMA200  -0.77 %  RSI 72.5  überkauft (RSI > 70)
+  SOL   1h         56.93  Trend abwärts  EMA200  -0.98 %  RSI 69.9  
   SOL   4h         57.06  Trend abwärts  EMA200 -14.83 %  RSI 54.9  
-  BNB   1h        436.80  Trend abwärts  EMA200  -1.72 %  RSI 62.4  
+  BNB   1h        436.40  Trend abwärts  EMA200  -1.79 %  RSI 61.2  
   BNB   4h        436.80  Trend abwärts  EMA200 -15.16 %  RSI 50.2  
-  XRP   1h        0.7678  Trend abwärts  EMA200  -0.31 %  RSI 74.4  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  XRP   1h        0.7655  Trend abwärts  EMA200  -0.60 %  RSI 70.8  überkauft (RSI > 70)
   XRP   4h        0.7678  Trend abwärts  EMA200 -12.99 %  RSI 55.6  
-  ADA   1h        0.1289  Trend aufwärts EMA200  +3.75 %  RSI 81.7  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  ADA   1h        0.1301  Trend aufwärts EMA200  +4.67 %  RSI 83.7  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   ADA   4h        0.1289  Trend abwärts  EMA200  -8.69 %  RSI 65.2  Ausbruch über 20-Kerzen-Hoch
-  DOGE  1h        0.0461  Trend abwärts  EMA200  -1.56 %  RSI 73.0  überkauft (RSI > 70)
+  DOGE  1h        0.0461  Trend abwärts  EMA200  -1.38 %  RSI 73.7  überkauft (RSI > 70)
   DOGE  4h        0.0461  Trend abwärts  EMA200 -14.61 %  RSI 52.6  
-  AVAX  1h        5.9560  Trend aufwärts EMA200  +4.31 %  RSI 77.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  AVAX  1h        5.9620  Trend aufwärts EMA200  +4.37 %  RSI 77.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   AVAX  4h        5.9560  Trend abwärts  EMA200  -6.86 %  RSI 65.3  Ausbruch über 20-Kerzen-Hoch
-  LINK  1h        7.4530  Trend aufwärts EMA200  +3.11 %  RSI 79.6  überkauft (RSI > 70)
+  LINK  1h        7.4840  Trend aufwärts EMA200  +3.50 %  RSI 80.9  überkauft (RSI > 70)
   LINK  4h        7.4530  Trend abwärts  EMA200 -10.55 %  RSI 62.2  Ausbruch über 20-Kerzen-Hoch
-  LTC   1h         40.94  Trend aufwärts EMA200  +4.33 %  RSI 57.4  
+  LTC   1h         41.77  Trend aufwärts EMA200  +6.38 %  RSI 65.7  Ausbruch über 20-Kerzen-Hoch
   LTC   4h         40.94  Trend abwärts  EMA200  -1.50 %  RSI 57.0  
 
-NEWS (2 neu)
-  BTC: Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain
-  BTC: Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds
+NEWS (6 neu)
+  BTC: Onramp Issues Year-End Report on Bitcoin, 'The Repricing': NYSE Content Update
+  BTC: Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)
+  BTC: CLSK vs MARA: comparing Bitcoin mining holdings and valuations
+  BTC: Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?
+  BTC: MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?
+  XRP: Ukraine Eyes Sale of 392,500 XRP as It Completes Historic $7.7M Crypto Deal
