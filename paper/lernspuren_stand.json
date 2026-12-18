@@ -12,8 +12,8 @@
      "ziel": 1172.9891175013295,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 78
+     "geprueft_bis": 1797566400000,
+     "kerzen": 80
     },
     {
      "coin": "ADAUSDT",
@@ -24,8 +24,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 78
+     "geprueft_bis": 1797566400000,
+     "kerzen": 80
     },
     {
      "coin": "DOGEUSDT",
@@ -36,8 +36,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 78
+     "geprueft_bis": 1797566400000,
+     "kerzen": 80
     },
     {
      "coin": "LINKUSDT",
@@ -48,8 +48,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 78
+     "geprueft_bis": 1797566400000,
+     "kerzen": 80
     }
    ],
    "geschlossen": [
@@ -266,8 +266,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 65
+     "geprueft_bis": 1797566400000,
+     "kerzen": 67
     },
     {
      "coin": "BNBUSDT",
@@ -278,8 +278,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 62
+     "geprueft_bis": 1797566400000,
+     "kerzen": 64
     },
     {
      "coin": "AVAXUSDT",
@@ -290,8 +290,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 62
+     "geprueft_bis": 1797566400000,
+     "kerzen": 64
     },
     {
      "coin": "LINKUSDT",
@@ -302,8 +302,8 @@
      "ziel": 8.329959321854457,
      "risiko_usd": 9.49,
      "eroeffnet": 1797480000000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 4
+     "geprueft_bis": 1797566400000,
+     "kerzen": 6
     }
    ],
    "geschlossen": [
@@ -450,8 +450,8 @@
      "ziel": 39397.042426463115,
      "risiko_usd": 10.0,
      "eroeffnet": 1797307200000,
-     "geprueft_bis": 1797537600000,
-     "kerzen": 16
+     "geprueft_bis": 1797566400000,
+     "kerzen": 18
     }
    ],
    "geschlossen": [
