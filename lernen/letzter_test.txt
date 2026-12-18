@@ -1,10 +1,10 @@
-Jarvis-Test vom 2026-12-17 (10 Coins, inkl. Gebuehren)
+Jarvis-Test vom 2026-12-18 (10 Coins, inkl. Gebuehren)
 Variante                                  Training            Pruefung
-TJR 1h Ziel 3R + Trendfilter    221  28%   -1.1R   111  34%  +25.3R  --
-TJR 4h Ziel 3R + Trendfilter    122  34%  +35.8R    42  31%   +7.7R  OK
-TJR 1h Ziel 2R                  395  41%  +42.3R   197  40%  +12.8R  OK
-TJR 1h Ziel 2R + Trendfilter    237  41%  +25.0R   112  40%   +7.2R  OK
-TJR 1h Ziel 3R                  362  30%  +28.0R   178  30%   +9.7R  OK
-TJR 4h Ziel 3R                  208  29%  +25.2R    73  27%   +3.3R  OK
-TJR 4h Ziel 2R                  223  37%  +14.1R    75  35%   -0.9R  --
-TJR 4h Ziel 2R + Trendfilter    127  40%  +19.5R    42  33%   -2.3R  --
+TJR 1h Ziel 3R + Trendfilter    221  28%   -1.1R   113  34%  +23.1R  --
+TJR 4h Ziel 3R + Trendfilter    122  34%  +35.8R    43  30%   +6.7R  OK
+TJR 1h Ziel 2R                  395  41%  +42.3R   199  40%  +10.6R  OK
+TJR 1h Ziel 2R + Trendfilter    237  41%  +25.0R   114  39%   +5.0R  OK
+TJR 1h Ziel 3R                  362  30%  +28.0R   180  29%   +7.5R  OK
+TJR 4h Ziel 3R                  208  29%  +25.2R    74  27%   +2.3R  OK
+TJR 4h Ziel 2R                  224  38%  +16.0R    75  33%   -3.8R  --
+TJR 4h Ziel 2R + Trendfilter    127  40%  +19.5R    43  33%   -3.3R  --
