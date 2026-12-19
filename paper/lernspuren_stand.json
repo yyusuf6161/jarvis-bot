@@ -1,20 +1,8 @@
 {
  "spuren": {
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": {
-   "konto": 1050.17,
+   "konto": 1039.41,
    "offen": [
-    {
-     "coin": "ETHUSDT",
-     "intervall": "4h",
-     "richtung": "VERKAUF",
-     "einstieg": 1414.43,
-     "stop": 1575.3905883324471,
-     "ziel": 1172.9891175013295,
-     "risiko_usd": 10.57,
-     "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 85
-    },
     {
      "coin": "ADAUSDT",
      "intervall": "4h",
@@ -24,8 +12,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 85
+     "geprueft_bis": 1797667200000,
+     "kerzen": 87
     },
     {
      "coin": "DOGEUSDT",
@@ -36,8 +24,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 85
+     "geprueft_bis": 1797667200000,
+     "kerzen": 87
     },
     {
      "coin": "LINKUSDT",
@@ -48,8 +36,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 85
+     "geprueft_bis": 1797667200000,
+     "kerzen": 87
     }
    ],
    "geschlossen": [
@@ -244,6 +232,22 @@
      "ausstieg": 6.075741923028271,
      "r": -1.017,
      "gewinn_usd": -10.75
+    },
+    {
+     "coin": "ETHUSDT",
+     "intervall": "4h",
+     "richtung": "VERKAUF",
+     "einstieg": 1414.43,
+     "stop": 1575.3905883324471,
+     "ziel": 1172.9891175013295,
+     "risiko_usd": 10.57,
+     "eroeffnet": 1796414400000,
+     "geprueft_bis": 1797652800000,
+     "kerzen": 86,
+     "ergebnis": "STOP",
+     "ausstieg": 1575.3905883324471,
+     "r": -1.018,
+     "gewinn_usd": -10.76
     }
    ],
    "start": 1795974521309
@@ -266,8 +270,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 72
+     "geprueft_bis": 1797667200000,
+     "kerzen": 74
     },
     {
      "coin": "BNBUSDT",
@@ -278,8 +282,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 69
+     "geprueft_bis": 1797667200000,
+     "kerzen": 71
     },
     {
      "coin": "AVAXUSDT",
@@ -290,8 +294,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 69
+     "geprueft_bis": 1797667200000,
+     "kerzen": 71
     },
     {
      "coin": "LINKUSDT",
@@ -302,8 +306,8 @@
      "ziel": 8.329959321854457,
      "risiko_usd": 9.49,
      "eroeffnet": 1797480000000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 11
+     "geprueft_bis": 1797667200000,
+     "kerzen": 13
     },
     {
      "coin": "ETHUSDT",
@@ -314,8 +318,8 @@
      "ziel": 1699.462702735612,
      "risiko_usd": 9.49,
      "eroeffnet": 1797595200000,
-     "geprueft_bis": 1797638400000,
-     "kerzen": 3
+     "geprueft_bis": 1797667200000,
+     "kerzen": 5
     }
    ],
    "geschlossen": [
