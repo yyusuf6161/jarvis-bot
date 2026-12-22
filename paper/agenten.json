@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-21 18:52 UTC",
+ "erstellt": "2026-12-22 01:20 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1050.31,
@@ -18,14 +18,14 @@
    "einstieg": 0.1216,
    "stop": 0.1370592045280652,
    "ziel": 0.0984111932079022,
-   "preis_jetzt": 0.1264,
-   "r_jetzt": -0.31,
+   "preis_jetzt": 0.1261,
+   "r_jetzt": -0.29,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.2,
-    "stop_zuerst_prozent": 20.9,
-    "offen_prozent": 74.9,
-    "mittel_r": -0.04,
+    "ziel_zuerst_prozent": 4.3,
+    "stop_zuerst_prozent": 19.9,
+    "offen_prozent": 75.8,
+    "mittel_r": -0.02,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 19,
@@ -56,13 +56,13 @@
    "einstieg": 0.04704,
    "stop": 0.053073553351680645,
    "ziel": 0.03798966997247903,
-   "preis_jetzt": 0.04781,
-   "r_jetzt": -0.13,
+   "preis_jetzt": 0.04777,
+   "r_jetzt": -0.12,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 7.1,
-    "stop_zuerst_prozent": 12.7,
-    "offen_prozent": 80.2,
+    "ziel_zuerst_prozent": 7.4,
+    "stop_zuerst_prozent": 12.9,
+    "offen_prozent": 79.7,
     "mittel_r": 0.14,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
@@ -94,14 +94,14 @@
    "einstieg": 7.562,
    "stop": 8.396586998852731,
    "ziel": 6.310119501720903,
-   "preis_jetzt": 7.707,
-   "r_jetzt": -0.17,
+   "preis_jetzt": 7.697,
+   "r_jetzt": -0.16,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 8.9,
-    "stop_zuerst_prozent": 22.6,
-    "offen_prozent": 68.5,
-    "mittel_r": 0.06,
+    "ziel_zuerst_prozent": 9.5,
+    "stop_zuerst_prozent": 21.4,
+    "offen_prozent": 69.1,
+    "mittel_r": 0.09,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 21,
@@ -132,14 +132,14 @@
    "einstieg": 0.129,
    "stop": 0.11630342479288222,
    "ziel": 0.15439315041423557,
-   "preis_jetzt": 0.1264,
-   "r_jetzt": -0.2,
+   "preis_jetzt": 0.1261,
+   "r_jetzt": -0.23,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.7,
-    "stop_zuerst_prozent": 52.4,
-    "offen_prozent": 46.9,
-    "mittel_r": -0.51,
+    "ziel_zuerst_prozent": 0.6,
+    "stop_zuerst_prozent": 53.7,
+    "offen_prozent": 45.7,
+    "mittel_r": -0.53,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 22,
@@ -170,14 +170,14 @@
    "einstieg": 453.8,
    "stop": 414.03155519770115,
    "ziel": 533.3368896045977,
-   "preis_jetzt": 440.5,
-   "r_jetzt": -0.33,
+   "preis_jetzt": 441.4,
+   "r_jetzt": -0.31,
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.1,
-    "stop_zuerst_prozent": 57.7,
-    "offen_prozent": 42.3,
-    "mittel_r": -0.65,
+    "stop_zuerst_prozent": 55.5,
+    "offen_prozent": 44.4,
+    "mittel_r": -0.62,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 23,
@@ -208,18 +208,18 @@
    "einstieg": 5.677,
    "stop": 5.175488348361955,
    "ziel": 6.680023303276089,
-   "preis_jetzt": 5.763,
-   "r_jetzt": 0.17,
+   "preis_jetzt": 5.734,
+   "r_jetzt": 0.11,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.3,
-    "stop_zuerst_prozent": 39.4,
-    "offen_prozent": 54.3,
-    "mittel_r": -0.16,
+    "ziel_zuerst_prozent": 5.1,
+    "stop_zuerst_prozent": 43.4,
+    "offen_prozent": 51.5,
+    "mittel_r": -0.26,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 24,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "OK",
@@ -246,14 +246,14 @@
    "einstieg": 7.395,
    "stop": 6.927520339072771,
    "ziel": 8.329959321854457,
-   "preis_jetzt": 7.707,
-   "r_jetzt": 0.67,
+   "preis_jetzt": 7.697,
+   "r_jetzt": 0.65,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 25.0,
-    "stop_zuerst_prozent": 38.1,
+    "ziel_zuerst_prozent": 25.4,
+    "stop_zuerst_prozent": 37.7,
     "offen_prozent": 36.9,
-    "mittel_r": 0.23,
+    "mittel_r": 0.24,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 25,
@@ -284,14 +284,14 @@
    "einstieg": 1497.22,
    "stop": 1396.098648632194,
    "ziel": 1699.462702735612,
-   "preis_jetzt": 1481.84,
-   "r_jetzt": -0.15,
+   "preis_jetzt": 1487.46,
+   "r_jetzt": -0.1,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.5,
-    "stop_zuerst_prozent": 64.1,
-    "offen_prozent": 31.5,
-    "mittel_r": -0.5,
+    "ziel_zuerst_prozent": 5.0,
+    "stop_zuerst_prozent": 62.3,
+    "offen_prozent": 32.7,
+    "mittel_r": -0.46,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 26,
@@ -319,37 +319,37 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 44869.59,
+   "preis": 45025.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.02,
-   "rsi": 33.4,
+   "abstand_ema200_prozent": -2.49,
+   "rsi": 41.1,
    "signale": []
   },
   {
    "coin": "BTC",
    "intervall": "4h",
-   "preis": 45185.4,
+   "preis": 45047.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -14.87,
-   "rsi": 42.1,
+   "abstand_ema200_prozent": -14.88,
+   "rsi": 41.9,
    "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1479.52,
+   "preis": 1485.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.5,
-   "rsi": 35.9,
+   "abstand_ema200_prozent": -0.1,
+   "rsi": 43.0,
    "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "4h",
-   "preis": 1481.84,
+   "preis": 1487.46,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.52,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": -7.05,
+   "rsi": 46.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -357,290 +357,228 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.24,
+   "preis": 57.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.78,
-   "rsi": 31.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
-  },
-  {
-   "coin": "SOL",
-   "intervall": "4h",
-   "preis": 57.78,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -11.37,
+   "abstand_ema200_prozent": -0.65,
    "rsi": 45.1,
    "signale": []
   },
   {
+   "coin": "SOL",
+   "intervall": "4h",
+   "preis": 58.03,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -10.8,
+   "rsi": 47.8,
+   "signale": []
+  },
+  {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 438.7,
+   "preis": 440.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.61,
-   "rsi": 36.4,
+   "abstand_ema200_prozent": -1.03,
+   "rsi": 45.2,
    "signale": []
   },
   {
    "coin": "BNB",
    "intervall": "4h",
-   "preis": 440.5,
+   "preis": 441.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -11.94,
-   "rsi": 43.9,
-   "signale": []
-  },
-  {
-   "coin": "XRP",
-   "intervall": "1h",
-   "preis": 0.7496,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -3.15,
-   "rsi": 32.1,
-   "signale": []
-  },
-  {
-   "coin": "XRP",
-   "intervall": "4h",
-   "preis": 0.7498,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -12.82,
-   "rsi": 37.4,
-   "signale": []
-  },
-  {
-   "coin": "ADA",
-   "intervall": "1h",
-   "preis": 0.1255,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -2.34,
-   "rsi": 22.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
-  },
-  {
-   "coin": "ADA",
-   "intervall": "4h",
-   "preis": 0.1264,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.98,
-   "rsi": 40.4,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "1h",
-   "preis": 0.04772,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.38,
-   "rsi": 38.6,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "4h",
-   "preis": 0.04781,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -9.39,
-   "rsi": 47.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "1h",
-   "preis": 5.739,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -2.56,
-   "rsi": 27.0,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "4h",
-   "preis": 5.763,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.54,
-   "rsi": 37.7,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
-  },
-  {
-   "coin": "LINK",
-   "intervall": "1h",
-   "preis": 7.639,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.52,
-   "rsi": 32.2,
-   "signale": []
-  },
-  {
-   "coin": "LINK",
-   "intervall": "4h",
-   "preis": 7.707,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -6.26,
-   "rsi": 49.6,
-   "signale": []
-  },
-  {
-   "coin": "LTC",
-   "intervall": "1h",
-   "preis": 41.48,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.44,
-   "rsi": 33.6,
-   "signale": []
-  },
-  {
-   "coin": "LTC",
-   "intervall": "4h",
-   "preis": 41.61,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.41,
+   "abstand_ema200_prozent": -11.62,
    "rsi": 45.7,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "1h",
+   "preis": 0.7526,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.57,
+   "rsi": 39.6,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "4h",
+   "preis": 0.7544,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -12.1,
+   "rsi": 40.6,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "1h",
+   "preis": 0.1256,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.11,
+   "rsi": 34.3,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "4h",
+   "preis": 0.1261,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -9.09,
+   "rsi": 41.0,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "1h",
+   "preis": 0.04751,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.77,
+   "rsi": 39.7,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "4h",
+   "preis": 0.04777,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -9.34,
+   "rsi": 47.3,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "1h",
+   "preis": 5.706,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.94,
+   "rsi": 28.1,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "4h",
+   "preis": 5.734,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -8.9,
+   "rsi": 36.2,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "1h",
+   "preis": 7.678,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.97,
+   "rsi": 42.4,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "4h",
+   "preis": 7.697,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -6.32,
+   "rsi": 49.3,
+   "signale": []
+  },
+  {
+   "coin": "LTC",
+   "intervall": "1h",
+   "preis": 41.59,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.65,
+   "rsi": 38.9,
+   "signale": []
+  },
+  {
+   "coin": "LTC",
+   "intervall": "4h",
+   "preis": 41.69,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.25,
+   "rsi": 46.4,
    "signale": []
   }
  ],
  "news": [
   {
    "coin": "BTC",
-   "titel": "Strategy Adds 1,500 BTC, Spends Nearly Five Times as Much Buying Back STRC",
-   "link": "https://unchainedcrypto.com/strategy-adds-1500-btc-spends-nearly-five-times-as-much-buying-back-strc/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:45:57 +0000"
+   "titel": "Michael Saylor just got $4.5 billion poorer",
+   "link": "https://www.thestreet.com/crypto/markets/michael-saylor-just-got-4-5-billion-poorer?.tsrc=rss",
+   "datum": "Tue, 22 Dec 2026 01:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Barclays Cut Its Strategy Target to $75 From $175. It Still Sees 27% Upside",
-   "link": "https://www.tikr.com/blog/barclays-cut-its-strategy-target-to-75-from-175-it-still-sees-27-upside?ref=yahoofinance&amp;tlnk=yf-261221-mx593fcf&amp;.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:45:08 +0000"
+   "titel": "Crypto tycoon’s sudden death at 32 sparks nasty family feud over $1.1B fortune",
+   "link": "https://nypost.com/2026/12/21/business/crypto-tycoon-nate-allmans-death-sparks-family-feud-over-1-1b-fortune/?.tsrc=rss",
+   "datum": "Tue, 22 Dec 2026 00:16:17 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Is Down 60% From Its High. How Often Did BTC Recover After Similar Crashes?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/bitcoin-is-down-60-from-its-high-how-often-did-btc-recover-after-similar-crashes/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:42:23 +0000"
+   "titel": "MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age”",
+   "link": "https://www.tikr.com/blog/mara-sinks-9-cleanspark-down-7-as-bitcoin-slides-below-45000-the-crypto-ice-age?ref=yahoofinance&amp;tlnk=yf-261221-q62wcxmp&amp;.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 21:53:08 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Quantum risk puts early bitcoin miners' addresses in focus",
-   "link": "https://finance.yahoo.com/video/quantum-risk-puts-early-bitcoin-173000495.html?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:30:00 +0000"
+   "titel": "Coinbase CEO believes speculative phase for crypto, bitcoin, DeFi is finally over",
+   "link": "https://finance.yahoo.com/video/coinbase-ceo-believes-speculative-phase-210000712.html?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 21:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Aptos holders approve post-quantum security upgrade",
-   "link": "https://www.thestreet.com/crypto/innovation/aptos-holders-approve-post-quantum-security-upgrade?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:13:12 +0000"
+   "titel": "Is Coinbase Giving Up on Altcoins? CEO Hints at Major Business Shift",
+   "link": "https://beincrypto.com/coinbase-brian-armstrong-altcoin-speculation/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 20:15:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "5 Big Funds Bought Hut 8 Last Quarter. It’s Down 28% Since. Time to Buy?",
-   "link": "https://www.tikr.com/blog/5-big-funds-bought-hut-8-last-quarter-its-down-28-since-time-to-buy?ref=yahoofinance&amp;tlnk=yf-261221-6p6455qr&amp;.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:09:58 +0000"
+   "titel": "Justin Sun ate a $6.2 million banana, but his Bitcoin gift was pricier",
+   "link": "https://www.thestreet.com/crypto/markets/justin-sun-ate-a-6-2-million-banana-but-his-bitcoin-gift-was-pricier?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 20:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-   "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:01:03 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Strategy keeps stacking bitcoin through the drawdown",
-   "link": "https://finance.yahoo.com/video/strategy-keeps-stacking-bitcoin-drawdown-170000989.html?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 17:00:00 +0000"
+   "titel": "How tokenization reshapes the capital markets; AI agents start trading for retail",
+   "link": "http://videos.coindesk.com/previews/tk1JgNAs?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 19:51:52 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Arbitrum Breaks Crypto’s Sacred Rule Again to Recover Binance Funds",
-   "link": "https://beincrypto.com/arbitrum-breaks-crypto-rule-binance-hack-recovery/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 18:04:42 +0000"
+   "titel": "ETHDenver taps Anvil to secure hackathon prizes onchain",
+   "link": "https://www.thestreet.com/crypto/innovation/ethdenver-taps-anvil-to-secure-hackathon-prizes-onchain?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 22:00:00 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying",
-   "link": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 16:45:12 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Ethereum ETFs post $47.8M weekly inflow, but ETH slips 6% from Saturday’s high",
-   "link": "https://www.coinspeaker.com/ethereum-etfs-47-8m-weekly-inflow-eth-two-week-high/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 16:10:57 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bitmine-hits-alchemy-of-5-goal-tom-lee-claims-bmnr-plays-an-important-leadership-role-in-ethereum/cNdQfr9RaEP?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 15:25:07 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Coinbase and Kakao Pay Explore Korean Won-Backed Stablecoin for Payments",
-   "link": "https://www.cryptoprowl.com/releases/coinbase-and-kakao-pay-explore-korean-won-backed-stablecoin-for-payments-8468?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 15:25:00 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Bitmine Hits Goal Of Owning 5% Of Ethereum’s Circulating Supply",
-   "link": "https://www.cryptoprowl.com/releases/bitmine-hits-goal-of-owning-5-of-ethereums-circulating-supply-8466?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 14:34:00 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 14:28:41 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree",
-   "link": "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 14:23:51 +0000"
+   "titel": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-price-prediction-downtrend-may-191007791.html?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 19:10:07 +0000"
   },
   {
    "coin": "SOL",
-   "titel": "Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves",
-   "link": "https://cryptonews.com/news/forward-industries-548m-loss-solana-treasury/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 08:29:09 +0000"
+   "titel": "Solana speeds up quantum-safety timeline to February 2027",
+   "link": "https://www.thestreet.com/crypto/innovation/solana-speeds-up-quantum-safety-timeline-to-february-2027?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 23:42:21 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto",
+   "link": "https://beincrypto.com/blackrock-tokenization-319-trillion-crypto-tokens/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 11 Dec 2026 19:42:01 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "Two Years After Trump’s Election, Bitcoin Is Down 35% While XRP Is Up 47%.",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/two-years-after-trumps-election-bitcoin-is-down-35-while-xrp-is-up-47/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 16:26:21 +0000"
+   "titel": "XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-confirmed-liquidity-201128808.html?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 20:11:28 +0000"
   },
   {
    "coin": "XRP",
-   "titel": "XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/xrp-has-fallen-in-the-final-11-days-of-the-year-for-8-straight-years-will-2026-break-the-streak/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 15:46:56 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP to $10,000? Flare CEO Explains $1.5T Scenario as Traders Doubt Even $2",
-   "link": "https://www.ccn.com/news/crypto/xrp-to-10000-flare-ceo-explains-1-5t-scenario-as-traders-doubt-even-2/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 12:02:22 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Armada Acquisition Corp. II Investor Update: Evernorth Puts XRP Treasury to Work",
-   "link": "https://www.marketbeat.com/instant-alerts/event-armada-acquisition-corp-ii-investor-update-evernorth-puts-xrp-treasury-to-work-2026-12-21/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 09:12:14 +0000"
-  },
-  {
-   "coin": "DOGE",
-   "titel": "HyperScale Technologies Ltd. (CSE: HYPE) Expands Mining Operations with Purchase of 1,000 ASIC Rigs and Explores Distributed AI Hosting",
-   "link": "https://canadianmarkets.news/hyperscale-technologies-ltd-cse-hype-expands-mining-operations-with-purchase-of-1000-asic-rigs-and-explores-distributed-ai-hosting/?.tsrc=rss",
-   "datum": "Mon, 21 Dec 2026 08:01:09 +0000"
+   "titel": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/21/could-100000-dogecoin-or-20000-xrp-still-turn-into-life-changing-money/?.tsrc=rss",
+   "datum": "Mon, 21 Dec 2026 18:56:38 +0000"
   }
  ],
  "alarme": [],
@@ -661,19 +599,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|ADAUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin has bottomed, says morgan creek ceo mark yusko",
-  "has bitcoin finally bottomed? three market signals to watch",
-  "could robinhood actually climb 101%? or is btig totally wrong?",
-  "another billionaire investor just warned that bitcoin could go to zero. here's why that's unlikely.",
-  "trump media’s bitcoin lender can sell its collateral without a margin call if the loan reaches 87% of the coins’ value. ",
-  "elon musk says u.s. debt crisis is \"already here.\" bitcoin miners feel the heat",
-  "anvil enters mastercard's crypto program alongside circle and paypal",
-  "xrp price prediction: macroeconomic woes could push down xrp back to $0.65",
-  "breaking bitcoin requires computing power that doesn’t exist yet",
-  "bitcoin and crypto ‘belong’ to their users: cynthia lummis introduces new bill to protect etf investors in case of block",
-  "coinbase ceo brian armstrong says bitcoin could become ai's preferred currency — echoes elon musk's energy thesis",
-  "why did goldman kill its “boomer candy” bitcoin fund? a bloomberg analyst weighs in",
-  "tom lee says he's 'very confident' on bitcoin, bets crypto will beat banks to quantum-proof security",
   "bitcoin rebounds above $47k as miner distress and capital outflows weigh",
   "will ai agents ever pay in bitcoin? brian armstrong's case vs. coinbase's data",
   "goldman sachs abandons its bitcoin premium income etf, says ‘no plans to proceed’ — btc on track to post second worst mo",
@@ -1260,7 +1185,20 @@
   "xrp has fallen in the final 11 days of the year for 8 straight years. will 2026 break the streak?",
   "xrp to $10,000? flare ceo explains $1.5t scenario as traders doubt even $2",
   "armada acquisition corp. ii investor update: evernorth puts xrp treasury to work",
-  "hyperscale technologies ltd. (cse: hype) expands mining operations with purchase of 1,000 asic rigs and explores distrib"
+  "hyperscale technologies ltd. (cse: hype) expands mining operations with purchase of 1,000 asic rigs and explores distrib",
+  "michael saylor just got $4.5 billion poorer",
+  "crypto tycoon’s sudden death at 32 sparks nasty family feud over $1.1b fortune",
+  "mara sinks 9%, cleanspark down 7% as bitcoin slides below $45,000: “the crypto ice age”",
+  "coinbase ceo believes speculative phase for crypto, bitcoin, defi is finally over",
+  "is coinbase giving up on altcoins? ceo hints at major business shift",
+  "justin sun ate a $6.2 million banana, but his bitcoin gift was pricier",
+  "how tokenization reshapes the capital markets; ai agents start trading for retail",
+  "ethdenver taps anvil to secure hackathon prizes onchain",
+  "ethereum price prediction: downtrend may resume as selling pressure ramps up at $1,500",
+  "solana speeds up quantum-safety timeline to february 2027",
+  "blackrock sees a $319 trillion opportunity coming to crypto",
+  "xrp price prediction: confirmed liquidity sweep at $0.80 sets stage for xrp’s next leg down",
+  "could 100,000 dogecoin or 20,000 xrp still turn into life-changing money?"
  ],
  "quellen": [
   "Binance"

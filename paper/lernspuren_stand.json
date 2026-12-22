@@ -12,8 +12,8 @@
      "ziel": 0.0984111932079022,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 100
+     "geprueft_bis": 1797883200000,
+     "kerzen": 102
     },
     {
      "coin": "DOGEUSDT",
@@ -24,8 +24,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 100
+     "geprueft_bis": 1797883200000,
+     "kerzen": 102
     },
     {
      "coin": "LINKUSDT",
@@ -36,8 +36,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 100
+     "geprueft_bis": 1797883200000,
+     "kerzen": 102
     }
    ],
    "geschlossen": [
@@ -270,8 +270,8 @@
      "ziel": 0.15439315041423557,
      "risiko_usd": 10.0,
      "eroeffnet": 1796601600000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 87
+     "geprueft_bis": 1797883200000,
+     "kerzen": 89
     },
     {
      "coin": "BNBUSDT",
@@ -282,8 +282,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 84
+     "geprueft_bis": 1797883200000,
+     "kerzen": 86
     },
     {
      "coin": "AVAXUSDT",
@@ -294,8 +294,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 84
+     "geprueft_bis": 1797883200000,
+     "kerzen": 86
     },
     {
      "coin": "LINKUSDT",
@@ -306,8 +306,8 @@
      "ziel": 8.329959321854457,
      "risiko_usd": 9.49,
      "eroeffnet": 1797480000000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 26
+     "geprueft_bis": 1797883200000,
+     "kerzen": 28
     },
     {
      "coin": "ETHUSDT",
@@ -318,8 +318,8 @@
      "ziel": 1699.462702735612,
      "risiko_usd": 9.49,
      "eroeffnet": 1797595200000,
-     "geprueft_bis": 1797854400000,
-     "kerzen": 18
+     "geprueft_bis": 1797883200000,
+     "kerzen": 20
     }
    ],
    "geschlossen": [
