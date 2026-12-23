@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-23 09:50 UTC",
+ "erstellt": "2026-12-23 17:12 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1050.31,
@@ -18,14 +18,14 @@
    "einstieg": 0.04704,
    "stop": 0.053073553351680645,
    "ziel": 0.03798966997247903,
-   "preis_jetzt": 0.04962,
-   "r_jetzt": -0.43,
+   "preis_jetzt": 0.04871,
+   "r_jetzt": -0.28,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 3.6,
-    "stop_zuerst_prozent": 33.9,
-    "offen_prozent": 62.5,
-    "mittel_r": -0.24,
+    "ziel_zuerst_prozent": 5.2,
+    "stop_zuerst_prozent": 22.7,
+    "offen_prozent": 72.1,
+    "mittel_r": -0.06,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 19,
@@ -56,14 +56,14 @@
    "einstieg": 7.562,
    "stop": 8.396586998852731,
    "ziel": 6.310119501720903,
-   "preis_jetzt": 7.721,
-   "r_jetzt": -0.19,
+   "preis_jetzt": 7.627,
+   "r_jetzt": -0.08,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 8.4,
-    "stop_zuerst_prozent": 25.1,
-    "offen_prozent": 66.6,
-    "mittel_r": 0.01,
+    "ziel_zuerst_prozent": 11.1,
+    "stop_zuerst_prozent": 19.3,
+    "offen_prozent": 69.6,
+    "mittel_r": 0.15,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 20,
@@ -94,14 +94,14 @@
    "einstieg": 453.8,
    "stop": 414.03155519770115,
    "ziel": 533.3368896045977,
-   "preis_jetzt": 451.6,
-   "r_jetzt": -0.06,
+   "preis_jetzt": 449.3,
+   "r_jetzt": -0.11,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.6,
-    "stop_zuerst_prozent": 39.9,
-    "offen_prozent": 59.5,
-    "mittel_r": -0.39,
+    "ziel_zuerst_prozent": 0.4,
+    "stop_zuerst_prozent": 43.4,
+    "offen_prozent": 56.3,
+    "mittel_r": -0.45,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 21,
@@ -132,18 +132,18 @@
    "einstieg": 5.677,
    "stop": 5.175488348361955,
    "ziel": 6.680023303276089,
-   "preis_jetzt": 5.725,
-   "r_jetzt": 0.1,
+   "preis_jetzt": 5.651,
+   "r_jetzt": -0.05,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.2,
-    "stop_zuerst_prozent": 42.9,
-    "offen_prozent": 50.9,
-    "mittel_r": -0.22,
+    "ziel_zuerst_prozent": 4.0,
+    "stop_zuerst_prozent": 50.6,
+    "offen_prozent": 45.4,
+    "mittel_r": -0.37,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 22,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "OK",
@@ -170,18 +170,18 @@
    "einstieg": 7.395,
    "stop": 6.927520339072771,
    "ziel": 8.329959321854457,
-   "preis_jetzt": 7.721,
-   "r_jetzt": 0.7,
+   "preis_jetzt": 7.627,
+   "r_jetzt": 0.5,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 29.0,
-    "stop_zuerst_prozent": 35.0,
-    "offen_prozent": 36.0,
-    "mittel_r": 0.34,
+    "ziel_zuerst_prozent": 21.8,
+    "stop_zuerst_prozent": 42.4,
+    "offen_prozent": 35.8,
+    "mittel_r": 0.12,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 23,
-    "urteil": "Vorteil auf der Seite des Trades"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -208,18 +208,18 @@
    "einstieg": 1497.22,
    "stop": 1396.098648632194,
    "ziel": 1699.462702735612,
-   "preis_jetzt": 1528.12,
-   "r_jetzt": 0.31,
+   "preis_jetzt": 1501.04,
+   "r_jetzt": 0.04,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 13.7,
-    "stop_zuerst_prozent": 44.4,
-    "offen_prozent": 42.0,
-    "mittel_r": -0.05,
+    "ziel_zuerst_prozent": 7.8,
+    "stop_zuerst_prozent": 56.0,
+    "offen_prozent": 36.2,
+    "mittel_r": -0.33,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 24,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "eher gegen den Trade"
    },
    "risiko": {
     "status": "OK",
@@ -243,248 +243,280 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47290.1,
+   "preis": 46752.08,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.35,
-   "rsi": 57.8,
+   "abstand_ema200_prozent": 1.06,
+   "rsi": 49.7,
    "signale": []
   },
   {
    "coin": "BTC",
    "intervall": "4h",
-   "preis": 47437.9,
+   "preis": 46677.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -9.4,
-   "rsi": 59.0,
+   "abstand_ema200_prozent": -10.72,
+   "rsi": 53.3,
    "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1521.21,
+   "preis": 1502.69,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.09,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": 0.74,
+   "rsi": 46.4,
    "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "4h",
-   "preis": 1528.12,
+   "preis": 1501.04,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.88,
-   "rsi": 54.9,
+   "abstand_ema200_prozent": -5.57,
+   "rsi": 49.7,
    "signale": []
   },
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.07,
+   "preis": 58.61,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.39,
-   "rsi": 53.4,
-   "signale": []
-  },
-  {
-   "coin": "SOL",
-   "intervall": "4h",
-   "preis": 59.22,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.06,
-   "rsi": 54.2,
-   "signale": []
-  },
-  {
-   "coin": "BNB",
-   "intervall": "1h",
-   "preis": 451.4,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.17,
-   "rsi": 52.8,
-   "signale": []
-  },
-  {
-   "coin": "BNB",
-   "intervall": "4h",
-   "preis": 451.6,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.73,
-   "rsi": 54.4,
-   "signale": []
-  },
-  {
-   "coin": "XRP",
-   "intervall": "1h",
-   "preis": 0.7702,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.25,
-   "rsi": 56.1,
-   "signale": []
-  },
-  {
-   "coin": "XRP",
-   "intervall": "4h",
-   "preis": 0.7748,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.74,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": 0.53,
+   "rsi": 49.0,
    "signale": [
     "kreuzt EMA50"
    ]
   },
   {
-   "coin": "ADA",
-   "intervall": "1h",
-   "preis": 0.1277,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.06,
-   "rsi": 54.9,
-   "signale": []
-  },
-  {
-   "coin": "ADA",
+   "coin": "SOL",
    "intervall": "4h",
-   "preis": 0.1274,
+   "preis": 58.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.26,
-   "rsi": 49.5,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "1h",
-   "preis": 0.04967,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.25,
-   "rsi": 56.1,
-   "signale": []
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "4h",
-   "preis": 0.04962,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -5.06,
-   "rsi": 56.3,
-   "signale": []
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "1h",
-   "preis": 5.709,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -2.05,
-   "rsi": 49.2,
-   "signale": []
-  },
-  {
-   "coin": "AVAX",
-   "intervall": "4h",
-   "preis": 5.725,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -8.18,
-   "rsi": 44.8,
-   "signale": []
-  },
-  {
-   "coin": "LINK",
-   "intervall": "1h",
-   "preis": 7.721,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.29,
-   "rsi": 51.7,
-   "signale": []
-  },
-  {
-   "coin": "LINK",
-   "intervall": "4h",
-   "preis": 7.721,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -5.3,
-   "rsi": 51.3,
-   "signale": []
-  },
-  {
-   "coin": "LTC",
-   "intervall": "1h",
-   "preis": 42.0,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.22,
+   "abstand_ema200_prozent": -9.11,
    "rsi": 50.4,
    "signale": []
   },
   {
-   "coin": "LTC",
-   "intervall": "4h",
-   "preis": 41.86,
+   "coin": "BNB",
+   "intervall": "1h",
+   "preis": 449.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.37,
-   "rsi": 48.7,
+   "abstand_ema200_prozent": 0.61,
+   "rsi": 49.2,
+   "signale": []
+  },
+  {
+   "coin": "BNB",
+   "intervall": "4h",
+   "preis": 449.3,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -9.12,
+   "rsi": 52.3,
+   "signale": []
+  },
+  {
+   "coin": "XRP",
+   "intervall": "1h",
+   "preis": 0.7623,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.73,
+   "rsi": 49.6,
    "signale": [
     "kreuzt EMA50"
    ]
+  },
+  {
+   "coin": "XRP",
+   "intervall": "4h",
+   "preis": 0.762,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -10.16,
+   "rsi": 48.8,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "1h",
+   "preis": 0.1251,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -1.89,
+   "rsi": 44.4,
+   "signale": []
+  },
+  {
+   "coin": "ADA",
+   "intervall": "4h",
+   "preis": 0.1255,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -8.58,
+   "rsi": 45.6,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "1h",
+   "preis": 0.04863,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.93,
+   "rsi": 44.1,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "4h",
+   "preis": 0.04871,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -6.79,
+   "rsi": 51.1,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "1h",
+   "preis": 5.677,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.4,
+   "rsi": 47.7,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "4h",
+   "preis": 5.651,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -9.28,
+   "rsi": 41.0,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "1h",
+   "preis": 7.647,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.28,
+   "rsi": 47.2,
+   "signale": []
+  },
+  {
+   "coin": "LINK",
+   "intervall": "4h",
+   "preis": 7.627,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -6.41,
+   "rsi": 47.3,
+   "signale": []
+  },
+  {
+   "coin": "LTC",
+   "intervall": "1h",
+   "preis": 42.12,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 1.45,
+   "rsi": 53.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
+  },
+  {
+   "coin": "LTC",
+   "intervall": "4h",
+   "preis": 41.66,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.2,
+   "rsi": 47.0,
+   "signale": []
   }
  ],
  "news": [
   {
    "coin": "BTC",
-   "titel": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 09:28:23 +0000"
+   "titel": "Anthropic flags flaws in Bitcoin's quantum upgrade",
+   "link": "http://videos.coindesk.com/previews/3d8EoqKG?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:57:04 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Ethereum Could be Gaining Relative Ground on Bitcoin",
-   "link": "https://beincrypto.com/ethereum-outperforms-bitcoin-quantum-fears-etf-flows/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 09:23:08 +0000"
+   "titel": "Robinhood sets an end-of-2027 deadline for quantum-resistant crypto",
+   "link": "https://finance.yahoo.com/video/robinhood-sets-an-end-of-2027-deadline-for-quantum-resistant-crypto-163840198.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:38:40 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 05:57:08 +0000"
+   "titel": "Claude sees a path to quantum-proofing bitcoin",
+   "link": "https://finance.yahoo.com/video/claude-sees-a-path-to-quantum-proofing-bitcoin-162228538.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:22:28 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season",
-   "link": "https://beincrypto.com/hyperliquid-etfs-longest-inflow-streak-june/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 09:00:00 +0000"
+   "titel": "Claude finds no break in bitcoin’s quantum backup",
+   "link": "https://finance.yahoo.com/video/claude-finds-no-break-in-bitcoins-quantum-backup-161954669.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:19:54 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitmax sells all 551.5 BTC in two days at half its cost, and its stock hits limit up again",
-   "link": "https://99bitcoins.com/news/bitmax-sells-551-5-btc-treasury-loss/?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 08:11:52 +0000"
+   "titel": "Before the bell: It's been a hot minute since Bitcoin was this high",
+   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-its-been-a-hot-minute-since-bitcoin-was-this-high?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:07:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Can Bitcoin Survive An AI-Dominated World? ARK’s Brett Winton Says It Could Emerge Stronger",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/ark-brett-winton-bitcoin-ai-superintelligence-cathie-wood/cNdKWHbRae2?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 07:48:01 +0000"
+   "titel": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/23/bitcoin-has-plunged-47-in-2026-here-are-3-reasons-it-can-rebound-in-2027/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 15:57:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 06:07:31 +0000"
+   "titel": "Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks",
+   "link": "https://beincrypto.com/us-inflation-bitcoin-stocks-christmas-rally/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 15:46:23 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/zcash-bitcoin-anthropic-claude-quantum-security-research/cNdKBzYRaIq?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 04:45:25 +0000"
+   "titel": "Bitcoin 2027 outlook: 5 forces that could shape the year",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2027-outlook-5-forces-154354675.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 15:43:54 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bmnr-staked-ethereum-quantum-security-push-with-coinbase-bny/cNdKXG8RaIy?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 06:39:29 +0000"
+   "titel": "Sharplink CEO Joseph Chalom on CoinDesk- Institutional Demand for Tokenization",
+   "link": "https://finance.yahoo.com/video/sharplink-ceo-joseph-chalom-coindesk-164618350.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:46:18 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End",
-   "link": "https://beincrypto.com/ethereum-warning-signs-end-of-2026/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 04:24:30 +0000"
+   "titel": "Smart Contract Development Platforms Market 2026-2031: Recurring Infrastructure Consumption, Data Products, Monitoring, Security and Enterprise Support Drive Growth",
+   "link": "https://finance.yahoo.com/technology/ai/articles/smart-contract-development-platforms-market-163600151.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 16:36:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/schwab-favors-bitcoin-ethereum-over-151317799.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 15:13:17 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "$10,000 XRP, $1M Bitcoin? We Asked AI to Fact-Check Crypto’s Biggest 2026 Calls",
+   "link": "https://www.ccn.com/news/crypto/we-ai-fact-check-cryptos-biggest-calls-heading-into-2027/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 13:27:14 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "World Liberty Financial Moved $256 Million to Wallets Linked to Trump",
+   "link": "https://247wallst.com/investing/2026/12/23/world-liberty-financial-moved-256-million-to-wallets-linked-to-trump/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 12:32:24 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes",
+   "link": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 10:30:43 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "MoonPay Launches Stablecoin Visa Card For Businesses",
+   "link": "https://www.cryptoprowl.com/releases/moonpay-launches-stablecoin-visa-card-for-businesses-8514?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 14:57:00 +0000"
   }
  ],
  "alarme": [],
@@ -505,21 +537,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|ADAUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "charles hoskinson says satoshi's bitcoin will be stolen",
-  "could satoshi’s bitcoin become the market’s biggest supply shock? what happens to btc if the estimated 1.1 million coins",
-  "crypto market today, dec. 13: bitcoin hovers near $48,000 as historic 10-week losing streak looms",
-  "vitalik could lose 90% in an ai ‘apocalypse,' but takes a hard stance like michael saylor",
-  "how much would xrp need to gain to recover its 2026 losses?",
-  "coinbase launches crypto options for non-us users",
-  "bitcoin stalls at $47k as rates, security jitters persist",
-  "no blockchain can beat bitcoin? former ripple cto calls that old idea ‘silly'",
-  "institutions holding eth, sol or hype can now borrow up to five years at a $4 billion lender",
-  "quantum tokens beat the fed hike. now their gains are slipping away",
-  "bitcoin’s ai security gap: cathie wood backs mit researcher’s concerns– coinbase’s armstrong backs upgrades",
-  "did avalanche’s new nyse deal just make solana and xrp irrelevant?",
-  "is avalanche’s new deal with the new york stock exchange a threat to hyperliquid?",
-  "solana breakpoint: what crypto investors should watch",
-  "bitwise aims to expand retail access to crypto etps on borsa italiana",
   "meme stock gamestop just sold all its bitcoin. is this the end of the bitcoin treasury model?",
   "vaneck ceo got his $60k bitcoin call wrong but says michael saylor, coinbase and blackrock could save btc from quantum t",
   "why this week matters for the dollar's seven-week winning streak",
@@ -1104,7 +1121,22 @@
   "wall street is betting on a big 2027 for stocks – mike mcglone says bitcoin is sending a warning",
   "zec leads crypto rally after anthropic’s new research on quantum security – claude calls zcash’s cryptography ‘most soph",
   "bmnr has billions in staked ethereum at stake as it leads quantum security push with coinbase, bny",
-  "3 warning signs for ethereum as a brutal 2026 comes to an end"
+  "3 warning signs for ethereum as a brutal 2026 comes to an end",
+  "anthropic flags flaws in bitcoin's quantum upgrade",
+  "robinhood sets an end-of-2027 deadline for quantum-resistant crypto",
+  "claude sees a path to quantum-proofing bitcoin",
+  "claude finds no break in bitcoin’s quantum backup",
+  "before the bell: it's been a hot minute since bitcoin was this high",
+  "bitcoin has plunged 47% in 2026. here are 3 reasons it can rebound in 2027.",
+  "final us inflation report of 2026 doesn’t look good for bitcoin and stocks",
+  "bitcoin 2027 outlook: 5 forces that could shape the year",
+  "sharplink ceo joseph chalom on coindesk- institutional demand for tokenization",
+  "smart contract development platforms market 2026-2031: recurring infrastructure consumption, data products, monitoring, ",
+  "schwab favors bitcoin, ethereum over xrp ledger, avalanche heading into 2027",
+  "$10,000 xrp, $1m bitcoin? we asked ai to fact-check crypto’s biggest 2026 calls",
+  "world liberty financial moved $256 million to wallets linked to trump",
+  "zcash tops $840 as bitcoin and crypto rally after anthropic posts cryptography notes",
+  "moonpay launches stablecoin visa card for businesses"
  ],
  "quellen": [
   "Binance"
