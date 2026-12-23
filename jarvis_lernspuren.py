@@ -6,6 +6,8 @@ mit SPIELGELD. Jede Spur hat ihr eigenes Konto (1.000 $, 1 % Risiko pro
 Trade). Strategien, die das Labor rauswirft, machen keine neuen Trades
 mehr, ihre offenen Trades laufen aber zu Ende.
 
+Startet GitHub den Bot zu spaet, werden verpasste Kerzen nachgeholt.
+
 Es wird KEIN echtes Geld bewegt.
 """
 
@@ -14,7 +16,8 @@ import os
 import time
 
 import jarvis_strategien as st
-from jarvis_daten import COINS, DAUER_MS, ema, kerzen_laden
+from jarvis_daten import (COINS, DAUER_MS, ema, kerzen_laden, nachgeholt_stunden,
+                          verpasste_zeiten)
 
 ORDNER = os.path.dirname(os.path.abspath(__file__))
 SPUREN_DATEI = os.path.join(ORDNER, "lernspuren.json")
@@ -64,9 +67,12 @@ def preis(p):
     return f"{p:,.4f}" if p < 10 else f"{p:,.2f}" if p < 1000 else f"{p:,.0f}"
 
 
-def offene_pruefen(konto, kerzen_von, label):
+def offene_pruefen(konto, kerzen_von, label, bis=None):
+    """bis = nur Kerzen bis zu dieser Zeit anschauen (beim Nachholen)."""
     for t in list(konto["offen"]):
         kerzen = kerzen_von(t["coin"], t["intervall"])
+        if bis is not None:
+            kerzen = [x for x in kerzen if x["zeit"] <= bis]
         kauf = t["richtung"] == "KAUF"
         ergebnis = None
         for x in kerzen:
@@ -116,10 +122,14 @@ def neue_signale(konto, spur, coin, k, stand):
              "einstieg": einstieg, "stop": stop, "ziel": ziel,
              "risiko_usd": round(konto["konto"] * RISIKO_PROZENT / 100, 2),
              "eroeffnet": k[i]["zeit"], "geprueft_bis": k[i]["zeit"], "kerzen": 0}
+    spaet = nachgeholt_stunden(k[i]["zeit"], spur["intervall"])
+    if spaet:
+        trade["nachgeholt_std"] = spaet
     konto["offen"].append(trade)
     senden(f"🧪 {spur['id']}\n{'🟢' if kauf else '🔴'} Spielgeld-Trade: {trade['richtung']} {kurz(coin)}\n"
            f"Einstieg {preis(einstieg)} $ · Stop {preis(stop)} $ · Ziel {preis(ziel)} $\n"
-           f"Risiko {trade['risiko_usd']:.0f} $ Spielgeld")
+           f"Risiko {trade['risiko_usd']:.0f} $ Spielgeld"
+           + (f"\n⏪ Nachgeholt: Signal ist {spaet:g} Std. alt" if spaet else ""))
 
 
 def main(laden=kerzen_laden):
@@ -144,10 +154,25 @@ def main(laden=kerzen_laden):
                                     "start": int(time.time() * 1000)}
             senden(f"🧪 Neue Lern-Spur startet mit 1.000 $ Spielgeld:\n{sid}")
     for sid, konto in stand["spuren"].items():
+        if sid not in aktive:
+            konto.pop("geprueft_kerze", None)   # kommt sie wieder, startet sie bei der neuesten Kerze
+            offene_pruefen(konto, kerzen_von, sid)
+            continue
+        intervall = aktive[sid]["intervall"]
+        geprueft = konto.setdefault("geprueft_kerze", {})
+        dran = {}   # kerzenzeit -> Coins, bei denen diese Kerze noch nicht geprueft ist
+        for coin in COINS:
+            kerzen = kerzen_von(coin, intervall)
+            for zeit in verpasste_zeiten(kerzen, geprueft.get(coin)):
+                dran.setdefault(zeit, []).append(coin)
+            if kerzen:
+                geprueft[coin] = kerzen[-1]["zeit"]
+        for zeit in sorted(dran):
+            offene_pruefen(konto, kerzen_von, sid, zeit)
+            for coin in dran[zeit]:
+                neue_signale(konto, aktive[sid], coin,
+                             [x for x in kerzen_von(coin, intervall) if x["zeit"] <= zeit], stand)
         offene_pruefen(konto, kerzen_von, sid)
-        if sid in aktive:
-            for coin in COINS:
-                neue_signale(konto, aktive[sid], coin, kerzen_von(coin, aktive[sid]["intervall"]), stand)
     schreiben(STAND_DATEI, stand)
     print(zusammenfassung(stand, aktive))
 

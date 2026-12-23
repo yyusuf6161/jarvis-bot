@@ -179,7 +179,8 @@ def ideen_pruefen(varianten, im_plus, bestanden):
 
 
 def spuren_waehlen(varianten, bestanden, alt_ids=()):
-    """Bis zu 4 Spuren: die besten aus verschiedenen Methoden + die beste NUR-KAUF.
+    """Bis zu 4 Spuren: die besten aus verschiedenen Methoden + die beste NUR-KAUF,
+    freie Plaetze gehen an zweite Varianten.
 
     Spuren-Treue: Eine Spur, die schon laeuft und heute WIEDER bestanden hat,
     bleibt drin, auch wenn eine fast gleiche Schwester-Variante im Training
@@ -202,6 +203,14 @@ def spuren_waehlen(varianten, bestanden, alt_ids=()):
         kauf = [z for z in bestanden if varianten[z["vi"]]["richtung"] == "nur_kauf"]
         if kauf:
             gewaehlt.append(kauf[0])
+    # Noch Plaetze frei? Dann duerfen auch zweite Varianten einer Methode mitlernen
+    # (hoechstens 2 pro Methode), damit schneller genug Spielgeld-Trades zusammenkommen.
+    for z in bestanden:
+        if len(gewaehlt) >= MAX_SPUREN:
+            break
+        fam = varianten[z["vi"]]["familie"]
+        if z not in gewaehlt and sum(varianten[g["vi"]]["familie"] == fam for g in gewaehlt) < 2:
+            gewaehlt.append(z)
     spuren = []
     for z in gewaehlt[:MAX_SPUREN]:
         v = varianten[z["vi"]]

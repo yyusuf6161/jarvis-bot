@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "jarvis-bot"
           git config user.email "jarvis-bot@users.noreply.github.com"
-          git add lern_bericht.txt lern_regeln.json
+          git add lern_bericht.txt lern_regeln.json lern_gedaechtnis.json
           git diff --cached --quiet && exit 0
           git commit -m "Memecoin-Lernbericht $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

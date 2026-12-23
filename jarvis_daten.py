@@ -85,6 +85,26 @@ def kerzen_laden(coin, intervall, tage):
     return kerzen, quelle
 
 
+MAX_NACHHOLEN = 100   # so viele verpasste Kerzen holt Jarvis hoechstens nach
+
+
+def verpasste_zeiten(kerzen, bis):
+    """Welche fertigen Kerzen hat Jarvis noch nicht angeschaut?
+    bis = Zeit der letzten geprueften Kerze (None = allererster Lauf: nur die neueste).
+    GitHub startet den Bot oft nur alle paar Stunden statt jede Stunde. Damit dabei
+    keine Einstiege verloren gehen, werden alle Kerzen dazwischen nachgeholt."""
+    zeiten = [k["zeit"] for k in kerzen]
+    if bis is None:
+        return zeiten[-1:]
+    return [z for z in zeiten if z > bis][-MAX_NACHHOLEN:]
+
+
+def nachgeholt_stunden(zeit, intervall):
+    """Wie viele Stunden nach Kerzenschluss kommt das Signal? 0 = rechtzeitig."""
+    alter = time.time() * 1000 - (zeit + DAUER_MS[intervall])
+    return round(alter / 3600000, 1) if alter >= DAUER_MS[intervall] else 0
+
+
 def ema(werte, n):
     a, out = 2 / (n + 1), []
     e = werte[0] if werte else 0

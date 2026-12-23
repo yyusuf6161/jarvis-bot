@@ -15,6 +15,11 @@ Damit nicht der Zufall gewinnt, gibt es eine strenge Pruefung:
     (Pruefung). Diese Daten hat das Training nie gesehen.
   - Kosten (Gebuehren + Slippage) werden immer abgezogen.
 
+GEDAECHTNIS (lern_gedaechtnis.json): Gute Regeln werden gemerkt und jede Nacht
+weiter getestet, aber NUR mit Daten, die NACH dem Fund dazugekommen sind. So
+sammelt jede Regel ueber Wochen echte Beweise, statt dass jede Nacht alles
+vergessen wird. Wer dabei ins Minus rutscht, fliegt raus.
+
 Besteht eine Regel, schreibt das Programm sie in lern_regeln.json.
 Der Bot handelt sie dann mit SPIELGELD (Lern-Spur). Echtes Geld: nie
 automatisch.
@@ -34,12 +39,12 @@ import time
 from array import array
 from datetime import datetime
 
-from meme_regeln import (BERICHT_DATEI, DATEN_ORDNER, KOSTEN_PROZENT, REGEL_DATEI,
+from meme_regeln import (BERICHT_DATEI, DATEN_ORDNER, GEDAECHTNIS_DATEI, KOSTEN_PROZENT, REGEL_DATEI,
                          ausstieg, regel_text)
 from meme_regeln import regel_passt
 
 # ---------------------------------------------------------------- Einstellungen
-TAGE_ZURUECK = 7           # so viele Tage Daten werden benutzt
+TAGE_ZURUECK = 14          # so viele Tage Daten werden benutzt (vorher 7)
 TAGE_AUFHEBEN = 14         # aeltere Daten-Dateien werden geloescht
 MIN_STUNDEN_DATEN = 48     # vorher wird nur gesammelt, nicht entschieden
 ANZAHL_REGELN = 1500       # Einstiegs-Regeln pro Nacht (x 27 Ausstiege)
@@ -49,6 +54,13 @@ MIN_TRADES_PRUEFUNG = 20    # vorher 8: bei ~40.000 getesteten Strategien besteh
                             # immer irgendeine aus purem Glueck. Lieber "keine bestanden" als Zufall.
 KANDIDATEN_PRUEFEN = 20    # nur so viele duerfen in die Pruefung (gegen Zufall)
 PAUSE_PRO_COIN_MIN = 120   # gleicher Coin hoechstens alle 2 Std. kaufen
+MAX_GEDAECHTNIS = 40       # so viele Regeln merkt er sich hoechstens
+NEU_PRO_NACHT = 5          # so viele neue Regeln kommen pro Nacht hoechstens dazu
+MIN_TRADES_MERKEN = 5      # so viele Pruefungs-Trades im Plus, damit eine Regel gemerkt wird
+RAUSWURF_AB_TRADES = 20    # ab so vielen neuen Trades fliegt eine Regel im Minus raus
+BEWAEHRT_AB_TRADES = 30    # so viele neue Trades braucht eine Regel, um sich zu bewaehren
+BEWAEHRT_GUETE = 2.0       # und so deutlich muss das Plus sein (gegen Glueck)
+VERGESSEN_TAGE = 28        # Regeln, die bis dahin kaum gehandelt haben, werden vergessen
 LUECKE_MIN = 10            # Datenluecke (Bot war aus) = Verlauf endet dort
 
 STOPS = [-10, -20, -35]
@@ -185,9 +197,10 @@ def regeln_erzeugen():
     return regeln
 
 
-def treffer(regel, kandidaten):
-    """Welche Kandidaten wuerde die Regel kaufen (mit Pause pro Coin)?"""
-    letzter = {}
+def treffer(regel, kandidaten, letzter=None):
+    """Welche Kandidaten wuerde die Regel kaufen (mit Pause pro Coin)?
+    letzter = {coin: Zeit vom letzten Kauf}, falls die Regel schon frueher lief."""
+    letzter = dict(letzter or {})
     out = []
     for z, ergebnisse in kandidaten:
         if not regel_passt(regel, z):
@@ -201,7 +214,10 @@ def treffer(regel, kandidaten):
 
 
 def werten(liste, j):
-    werte = [e[j] for _, e in liste]
+    return kennzahlen([e[j] for _, e in liste])
+
+
+def kennzahlen(werte):
     n = len(werte)
     if not n:
         return {"trades": 0, "schnitt": 0.0, "summe": 0.0, "treffer": 0.0, "guete": -1e9}
@@ -210,6 +226,70 @@ def werten(liste, j):
     return {"trades": n, "schnitt": round(schnitt, 2), "summe": round(sum(werte), 1),
             "treffer": round(100 * sum(1 for w in werte if w > 0) / n),
             "guete": schnitt / streu * math.sqrt(n)}   # wie sicher ist das Plus?
+
+
+# ---------------------------------------------------------------- Gedaechtnis
+
+def gedaechtnis_laden():
+    try:
+        with open(GEDAECHTNIS_DATEI, encoding="utf-8") as f:
+            return json.load(f)["regeln"]
+    except (OSError, ValueError, KeyError):
+        return []
+
+
+def gedaechtnis_nachtesten(gemerkt, kandidaten, ausstiege, t_max):
+    """Testet gemerkte Regeln nur mit Kaufmomenten, die neuer sind als alles, was sie
+    schon gesehen haben. Gibt (bleiben, rausgeflogen) zurueck."""
+    bleiben, raus = [], []
+    for g in gemerkt:
+        r = g["regel"]
+        ausstieg_id = (r["sl"], r["tp"], r["halten"])
+        if ausstieg_id not in ausstiege:
+            continue
+        j = ausstiege.index(ausstieg_id)
+        # Die letzten Minuten auslassen: diese Trades koennen noch gar nicht fertig sein
+        fertig_bis = t_max - r["halten"] * 60
+        neu = [k for k in kandidaten if g["bis"] < k[0]["ts"] <= fertig_bis]
+        letzter = {}
+        for ts, a, _ in g["trades"]:
+            letzter[a] = max(ts, letzter.get(a, 0))
+        g["trades"] += [[z["ts"], z["adresse"], round(e[j], 2)] for z, e in treffer(r, neu, letzter)]
+        g["bis"] = max(g["bis"], fertig_bis)
+        g["neu"] = kennzahlen([t[2] for t in g["trades"]])
+        n, alter = g["neu"]["trades"], (t_max - g["gefunden_ts"]) / 86400
+        if (n >= RAUSWURF_AB_TRADES and g["neu"]["schnitt"] <= 0) or \
+                (n < MIN_TRADES_MERKEN and alter > VERGESSEN_TAGE):
+            raus.append(g)
+        else:
+            bleiben.append(g)
+    return bleiben, raus
+
+
+def gedaechtnis_ergaenzen(gemerkt, geprueft, regeln, ausstiege, t_max):
+    """Merkt sich die besten Regeln dieser Nacht. Gibt die Anzahl neuer Regeln zurueck."""
+    neu, gesehen = 0, {tuple(g["fingerabdruck"]) for g in gemerkt}
+    for ri, j, w_tr, w_pr in geprueft:
+        if neu >= NEU_PRO_NACHT or len(gemerkt) >= MAX_GEDAECHTNIS:
+            break
+        sl, tp, h = ausstiege[j]
+        regel = dict(regeln[ri], sl=sl, tp=tp, halten=h)
+        abdruck = (w_tr["trades"], w_tr["schnitt"], w_pr["trades"], w_pr["schnitt"])
+        if w_pr["trades"] < MIN_TRADES_MERKEN or w_pr["schnitt"] <= 0 or abdruck in gesehen \
+                or any(g["regel"] == regel for g in gemerkt):
+            continue
+        gesehen.add(abdruck)
+        gemerkt.append({"regel": regel, "gefunden": datetime.now().strftime("%Y-%m-%d"), "gefunden_ts": t_max,
+                        "bis": t_max, "fingerabdruck": list(abdruck), "training": w_tr, "pruefung": w_pr,
+                        "trades": [], "neu": kennzahlen([])})
+        neu += 1
+    return neu
+
+
+def bewaehrte_regel(gemerkt):
+    gut = [g for g in gemerkt if g["neu"]["trades"] >= BEWAEHRT_AB_TRADES
+           and g["neu"]["schnitt"] > 0 and g["neu"]["guete"] >= BEWAEHRT_GUETE]
+    return max(gut, key=lambda g: g["neu"]["guete"]) if gut else None
 
 
 def telegram(text):
@@ -274,6 +354,9 @@ def main():
             gewinner = (ri, j, w_tr, w_pr)
 
     genug_daten = stunden >= MIN_STUNDEN_DATEN
+    gemerkt, raus = gedaechtnis_nachtesten(gedaechtnis_laden(), kandidaten, ausstiege, t_max)
+    dazu = gedaechtnis_ergaenzen(gemerkt, geprueft, regeln, ausstiege, t_max) if genug_daten else 0
+    bewaehrt = bewaehrte_regel(gemerkt)
     zeilen_bericht = [
         f"🧠 Memecoin-Lernen {datetime.now().strftime('%d.%m. %H:%M')}",
         f"Daten: {len(verlaeufe)} Coins, {stunden:.0f} Std., {len(kandidaten)} Kaufmomente",
@@ -287,6 +370,14 @@ def main():
     if not genug_daten:
         zeilen_bericht.append(f"⏳ Erst {stunden:.0f} von {MIN_STUNDEN_DATEN} Std. Daten. "
                               "Noch keine Entscheidung, Bot sammelt weiter.")
+    elif bewaehrt:
+        w = bewaehrt["neu"]
+        zeilen_bericht += [
+            "🏆 BEWAEHRT - Regel aus dem Gedaechtnis, wird mit Spielgeld getestet (Lern-Spur):",
+            regel_text(bewaehrt["regel"]),
+            f"Seit dem Fund am {bewaehrt['gefunden']}: {w['trades']} neue Trades, "
+            f"{w['treffer']} % Treffer, {w['schnitt']:+.1f} %/Trade",
+        ]
     elif gewinner:
         ri, j, w_tr, w_pr = gewinner
         sl, tp, h = ausstiege[j]
@@ -300,6 +391,12 @@ def main():
     else:
         zeilen_bericht.append("❌ Keine Strategie hat die Pruefung bestanden. Lern-Spur pausiert. "
                               "Das ist ehrlich: lieber kein Trade als ein schlechter.")
+    zeilen_bericht.append(f"\n📒 Gedaechtnis: {len(gemerkt)} Regeln unter Beobachtung "
+                          f"({dazu} neu, {len(raus)} rausgeflogen)")
+    for g in sorted((g for g in gemerkt if g["neu"]["trades"]), key=lambda g: -g["neu"]["guete"])[:3]:
+        r, w = g["regel"], g["neu"]
+        zeilen_bericht.append(f"- vom {g['gefunden']}, ab +{r['min_m5']:g} %, Stop {r['sl']}/Ziel +{r['tp']}/"
+                              f"{r['halten']} Min: {w['trades']} neue Trades, {w['schnitt']:+.1f} %/Trade")
     if geprueft:
         zeilen_bericht.append("\nTop 5 aus dem Training und wie sie in der Pruefung waren:")
         gezeigt = set()
@@ -316,13 +413,18 @@ def main():
     bericht = "\n".join(zeilen_bericht)
 
     daten = {"datum": datetime.now().isoformat(timespec="minutes"), "aktiv": False}
-    if genug_daten and gewinner:
+    if genug_daten and bewaehrt:
+        daten.update({"aktiv": True, "regel": bewaehrt["regel"],
+                      "training": bewaehrt["training"], "pruefung": bewaehrt["neu"]})
+    elif genug_daten and gewinner:
         ri, j, w_tr, w_pr = gewinner
         sl, tp, h = ausstiege[j]
         daten.update({"aktiv": True, "regel": dict(regeln[ri], sl=sl, tp=tp, halten=h),
                       "training": w_tr, "pruefung": w_pr})
     with open(REGEL_DATEI, "w", encoding="utf-8") as f:
         json.dump(daten, f, indent=1, ensure_ascii=False)
+    with open(GEDAECHTNIS_DATEI, "w", encoding="utf-8") as f:
+        json.dump({"stand": daten["datum"], "regeln": gemerkt}, f, ensure_ascii=False)
     with open(BERICHT_DATEI, "w", encoding="utf-8") as f:
         f.write(bericht + "\n")
     print(bericht)

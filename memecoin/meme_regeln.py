@@ -12,6 +12,7 @@ ORDNER = os.environ.get("MEME_ORDNER") or os.path.dirname(os.path.abspath(__file
 DATEN_ORDNER = os.path.join(ORDNER, "daten")
 REGEL_DATEI = os.path.join(ORDNER, "lern_regeln.json")
 BERICHT_DATEI = os.path.join(ORDNER, "lern_bericht.txt")
+GEDAECHTNIS_DATEI = os.path.join(ORDNER, "lern_gedaechtnis.json")
 
 # Kosten pro Trade (Kauf + Verkauf zusammen): DEX-Gebuehren, Priority-Fee
 # und Slippage. Lieber zu hoch als zu niedrig.

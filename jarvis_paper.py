@@ -6,6 +6,8 @@ Laeuft jede Stunde auf GitHub:
   2. Sucht das TJR-Muster mit der Strategie aus strategie.json
      (die stellt jarvis_lernen.py jede Nacht selbst ein).
   3. Eroeffnet Spielgeld-Trades, prueft offene Trades auf Ziel oder Stop.
+     Startet GitHub den Bot zu spaet, werden die verpassten Kerzen der Reihe
+     nach nachgeholt (Trade bekommt dann "nachgeholt_std").
   4. Meldet alles per Telegram und speichert das Tagebuch in paper/stand.json.
 
 Es wird KEIN echtes Geld bewegt.
@@ -16,7 +18,8 @@ import os
 import time
 
 import jarvis_stufe1 as jarvis
-from jarvis_daten import COINS, DAUER_MS, ema, kerzen_laden
+from jarvis_daten import (COINS, DAUER_MS, ema, kerzen_laden, nachgeholt_stunden,
+                          verpasste_zeiten)
 
 jarvis.TELEGRAM_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 jarvis.TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
@@ -91,15 +94,19 @@ def neue_signale(stand, strat, coin, kerzen):
              "richtung": sig["richtung"], "einstieg": sig["einstieg"], "stop": sig["stop"], "ziel": ziel,
              "risiko_usd": round(stand["konto"] * RISIKO_PROZENT / 100, 2),
              "eroeffnet": kerzen[-1]["zeit"], "geprueft_bis": kerzen[-1]["zeit"] - 1, "kerzen": 0}
+    spaet = nachgeholt_stunden(kerzen[-1]["zeit"], strat["intervall"])
+    if spaet:
+        trade["nachgeholt_std"] = spaet
     stand["offen"].append(trade)
     pfeil = "🟢" if kauf else "🔴"
     senden(f"{strat.get('label', '')}📝 {pfeil} Paper-Trade: {sig['richtung']} {kurz(coin)} ({strat['intervall']})\n"
            f"Einstieg {preis(sig['einstieg'])} $ · Stop {preis(sig['stop'])} $ · Ziel {preis(ziel)} $\n"
-           f"Spielgeld-Risiko: {trade['risiko_usd']:.0f} $")
+           f"Spielgeld-Risiko: {trade['risiko_usd']:.0f} $"
+           + (f"\n⏪ Nachgeholt: Signal ist {spaet:g} Std. alt" if spaet else ""))
 
 
-def offene_pruefen(stand, coin, kerzen, label=""):
-    for t in [t for t in stand["offen"] if t["coin"] == coin]:
+def offene_pruefen(stand, coin, intervall, kerzen, label=""):
+    for t in [t for t in stand["offen"] if t["coin"] == coin and t["intervall"] == intervall]:
         kauf = t["richtung"] == "KAUF"
         ergebnis = None
         for k in kerzen:
@@ -143,6 +150,10 @@ def spur(strat, stand_pfad, cache):
     stand = lesen(stand_pfad, {"start": int(time.time() * 1000), "konto": STARTKONTO,
                                "offen": [], "geschlossen": [], "gemeldet": []})
     label = strat.get("label", "")
+    # Bis zu welcher Kerze wurde jeder Coin schon geprueft? Neue Strategie = von vorn.
+    if stand.get("geprueft_strategie") != strat["name"]:
+        stand["geprueft_strategie"], stand["geprueft_kerze"] = strat["name"], {}
+    plan = []   # (kerzenzeit, coin) fuer alle Kerzen, die noch dran sind
     for coin in COINS:
         intervalle = {strat["intervall"]} | {t["intervall"] for t in stand["offen"] if t["coin"] == coin}
         for intervall in intervalle:
@@ -163,10 +174,20 @@ def spur(strat, stand_pfad, cache):
                     sig = jarvis.suche_signal(kerzen[-199:])
                     if sig:
                         stand["gemeldet"].append(f"{coin}-{intervall}-{sig['id']}")
+                    offene_pruefen(stand, coin, intervall, kerzen, label)
                 else:
-                    neue_signale(stand, strat, coin, kerzen)
-            offene_pruefen(stand, coin, kerzen, label)
+                    plan += [(z, coin) for z in
+                             verpasste_zeiten(kerzen, stand["geprueft_kerze"].get(coin))]
+                stand["geprueft_kerze"][coin] = kerzen[-1]["zeit"]
+            else:
+                offene_pruefen(stand, coin, intervall, kerzen, label)
             print(f"{label.strip()} {kurz(coin)} {intervall}: {preis(kerzen[-1]['close'])} $ ({quelle})")
+    # Der Reihe nach, als waere Jarvis jede Stunde gelaufen. sorted() laesst bei
+    # gleicher Zeit die Reihenfolge der Coins, wie sie ist.
+    for zeit, coin in sorted(plan, key=lambda p: p[0]):
+        bis_dahin = [k for k in cache[(coin, strat["intervall"])][0] if k["zeit"] <= zeit]
+        neue_signale(stand, strat, coin, bis_dahin)
+        offene_pruefen(stand, coin, strat["intervall"], bis_dahin, label)
     if neu:
         senden(f"{label}🚀 Paper Trading gestartet\nStrategie: {strat['name']}\n"
                f"Coins: {', '.join(kurz(c) for c in COINS)}\nSpielgeld: {STARTKONTO:,.0f} $")

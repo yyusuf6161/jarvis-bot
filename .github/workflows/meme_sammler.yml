@@ -2,7 +2,7 @@ name: Memecoin Daten sammeln
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # alle 30 Min; ein Lauf sammelt 45 Min, der naechste wartet in der Schlange
+    - cron: "*/30 * * * *"   # ein Lauf sammelt ca. 5 Std., der naechste wartet in der Schlange
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   sammeln:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -25,18 +25,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Memecoins beobachten (kauft nichts)
-        run: python memecoin/meme_sammler.py
+      # GitHub startet Zeitplaene oft nur ein paar Mal am Tag. Darum sammelt ein Lauf
+      # 6 Runden hintereinander (ca. 5 Std.) und speichert nach jeder Runde.
+      - name: Memecoins beobachten und speichern (kauft nichts)
+        run: |
+          git -C md config user.name "jarvis-bot"
+          git -C md config user.email "jarvis-bot@users.noreply.github.com"
+          fehler=0
+          for runde in 1 2 3 4 5 6; do
+            echo "== Runde $runde von 6"
+            python memecoin/meme_sammler.py || { fehler=$((fehler+1)); sleep 60; }
+            git -C md add -A
+            git -C md diff --cached --quiet || git -C md commit -q -m "Memecoin-Daten $(date -u +%Y-%m-%d_%H%M)"
+            for i in 1 2 3 4 5; do git -C md pull --rebase -q && git -C md push -q && break; sleep 5; done
+          done
+          [ "$fehler" -lt 6 ]   # nur rot, wenn jede Runde schiefging
         env:
           MEME_ORDNER: ${{ github.workspace }}/md
-          LAUFZEIT_MIN: "45"
+          LAUFZEIT_MIN: "50"
           TZ: Europe/Berlin
-      - name: Daten speichern
-        working-directory: md
-        run: |
-          git config user.name "jarvis-bot"
-          git config user.email "jarvis-bot@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet && exit 0
-          git commit -m "Memecoin-Daten $(date -u +%Y-%m-%d_%H%M)"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
