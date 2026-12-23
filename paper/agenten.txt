@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-23 02:10 UTC
+JARVIS-AGENTEN · 2026-12-23 09:50 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -11,64 +11,66 @@ KONTEN
 
 OFFENE TRADES (6)
   DOGE 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
-    Einstieg 0.0470 · Stop 0.0531 · Ziel 0.0380 · jetzt 0.0512 (-0.70 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.8 % · Stop zuerst 59.0 % · offen 39.2 % · Ø -0.57 R → eher gegen den Trade
+    Einstieg 0.0470 · Stop 0.0531 · Ziel 0.0380 · jetzt 0.0496 (-0.43 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 3.6 % · Stop zuerst 33.9 % · offen 62.5 % · Ø -0.24 R → nahe am Münzwurf
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 1751.869816 Stück, Einsatz 82.41 $, Gebühren ca. 0.16 $
   LINK 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
-    Einstieg 7.5620 · Stop 8.3966 · Ziel 6.3101 · jetzt 7.8780 (-0.38 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 5.5 % · Stop zuerst 37.1 % · offen 57.4 % · Ø -0.20 R → nahe am Münzwurf
+    Einstieg 7.5620 · Stop 8.3966 · Ziel 6.3101 · jetzt 7.7210 (-0.19 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 8.4 % · Stop zuerst 25.1 % · offen 66.6 % · Ø +0.01 R → nahe am Münzwurf
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 12.664947 Stück, Einsatz 95.77 $, Gebühren ca. 0.19 $
   BNB 4h KAUF · Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R
-    Einstieg 453.80 · Stop 414.03 · Ziel 533.34 · jetzt 461.20 (+0.19 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 1.2 % · Stop zuerst 28.9 % · offen 69.9 % · Ø -0.20 R → nahe am Münzwurf
+    Einstieg 453.80 · Stop 414.03 · Ziel 533.34 · jetzt 451.60 (-0.06 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 0.6 % · Stop zuerst 39.9 % · offen 59.5 % · Ø -0.39 R → eher gegen den Trade
     Risiko: OK – alle Regeln eingehalten
     Budget: 0.251456 Stück, Einsatz 114.11 $, Gebühren ca. 0.23 $
   AVAX 4h KAUF · Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R
-    Einstieg 5.6770 · Stop 5.1755 · Ziel 6.6800 · jetzt 5.8200 (+0.29 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 8.8 % · Stop zuerst 33.9 % · offen 57.2 % · Ø -0.04 R → nahe am Münzwurf
+    Einstieg 5.6770 · Stop 5.1755 · Ziel 6.6800 · jetzt 5.7250 (+0.10 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 6.2 % · Stop zuerst 42.9 % · offen 50.9 % · Ø -0.22 R → nahe am Münzwurf
     Risiko: OK – alle Regeln eingehalten
     Budget: 19.939716 Stück, Einsatz 113.20 $, Gebühren ca. 0.23 $
   LINK 4h KAUF · Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R
-    Einstieg 7.3950 · Stop 6.9275 · Ziel 8.3300 · jetzt 7.8780 (+1.03 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 42.4 % · Stop zuerst 25.8 % · offen 31.7 % · Ø +0.69 R → Vorteil auf der Seite des Trades
+    Einstieg 7.3950 · Stop 6.9275 · Ziel 8.3300 · jetzt 7.7210 (+0.70 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 29.0 % · Stop zuerst 35.0 % · offen 36.0 % · Ø +0.34 R → Vorteil auf der Seite des Trades
     Risiko: OK – alle Regeln eingehalten
     Budget: 20.300348 Stück, Einsatz 150.12 $, Gebühren ca. 0.30 $
   ETH 4h KAUF · Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R
-    Einstieg 1,497 · Stop 1,396 · Ziel 1,699 · jetzt 1,547 (+0.49 R)
-    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 17.3 % · Stop zuerst 39.1 % · offen 43.5 % · Ø +0.09 R → nahe am Münzwurf
+    Einstieg 1,497 · Stop 1,396 · Ziel 1,699 · jetzt 1,528 (+0.31 R)
+    Time Machine (10,000x, 30 Kerzen): Ziel zuerst 13.7 % · Stop zuerst 44.4 % · offen 42.0 % · Ø -0.05 R → nahe am Münzwurf
     Risiko: OK – alle Regeln eingehalten
     Budget: 0.093848 Stück, Einsatz 140.51 $, Gebühren ca. 0.28 $
 
 SCREENER
-  BTC   1h        47,237  Trend aufwärts EMA200  +2.40 %  RSI 59.8  
-  BTC   4h        48,034  Trend abwärts  EMA200  -8.49 %  RSI 64.5  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  ETH   1h         1,525  Trend aufwärts EMA200  +2.49 %  RSI 57.5  
-  ETH   4h         1,547  Trend abwärts  EMA200  -2.90 %  RSI 58.8  kreuzt EMA50
-  SOL   1h         58.94  Trend aufwärts EMA200  +1.23 %  RSI 52.5  
-  SOL   4h         60.41  Trend abwärts  EMA200  -6.47 %  RSI 62.2  kreuzt EMA50
-  BNB   1h        453.90  Trend aufwärts EMA200  +1.81 %  RSI 56.4  
-  BNB   4h        461.20  Trend abwärts  EMA200  -7.03 %  RSI 64.3  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
-  XRP   1h        0.7681  Trend abwärts  EMA200  -0.03 %  RSI 56.4  
-  XRP   4h        0.7795  Trend abwärts  EMA200  -8.41 %  RSI 57.8  kreuzt EMA50
-  ADA   1h        0.1268  Trend abwärts  EMA200  -0.71 %  RSI 51.3  kreuzt EMA50
-  ADA   4h        0.1304  Trend abwärts  EMA200  -5.33 %  RSI 56.2  kreuzt EMA50
-  DOGE  1h        0.0499  Trend aufwärts EMA200  +4.01 %  RSI 59.0  
-  DOGE  4h        0.0512  Trend abwärts  EMA200  -2.16 %  RSI 67.0  Ausbruch über 20-Kerzen-Hoch
-  AVAX  1h        5.7350  Trend abwärts  EMA200  -1.76 %  RSI 50.9  kreuzt EMA50
-  AVAX  4h        5.8200  Trend abwärts  EMA200  -6.88 %  RSI 49.4  
-  LINK  1h        7.7150  Trend aufwärts EMA200  +1.27 %  RSI 50.6  
-  LINK  4h        7.8780  Trend abwärts  EMA200  -3.59 %  RSI 58.9  kreuzt EMA50
-  LTC   1h         41.64  Trend aufwärts EMA200  +0.39 %  RSI 44.8  
-  LTC   4h         42.53  Trend aufwärts EMA200  +1.92 %  RSI 54.4  
+  BTC   1h        47,290  Trend aufwärts EMA200  +2.35 %  RSI 57.8  
+  BTC   4h        47,438  Trend abwärts  EMA200  -9.40 %  RSI 59.0  
+  ETH   1h         1,521  Trend aufwärts EMA200  +2.09 %  RSI 54.6  
+  ETH   4h         1,528  Trend abwärts  EMA200  -3.88 %  RSI 54.9  
+  SOL   1h         59.07  Trend aufwärts EMA200  +1.39 %  RSI 53.4  
+  SOL   4h         59.22  Trend abwärts  EMA200  -8.06 %  RSI 54.2  
+  BNB   1h        451.40  Trend aufwärts EMA200  +1.17 %  RSI 52.8  
+  BNB   4h        451.60  Trend abwärts  EMA200  -8.73 %  RSI 54.4  
+  XRP   1h        0.7702  Trend aufwärts EMA200  +0.25 %  RSI 56.1  
+  XRP   4h        0.7748  Trend abwärts  EMA200  -8.74 %  RSI 54.6  kreuzt EMA50
+  ADA   1h        0.1277  Trend aufwärts EMA200  +0.06 %  RSI 54.9  
+  ADA   4h        0.1274  Trend abwärts  EMA200  -7.26 %  RSI 49.5  
+  DOGE  1h        0.0497  Trend aufwärts EMA200  +3.25 %  RSI 56.1  
+  DOGE  4h        0.0496  Trend abwärts  EMA200  -5.06 %  RSI 56.3  
+  AVAX  1h        5.7090  Trend abwärts  EMA200  -2.05 %  RSI 49.2  
+  AVAX  4h        5.7250  Trend abwärts  EMA200  -8.18 %  RSI 44.8  
+  LINK  1h        7.7210  Trend aufwärts EMA200  +1.29 %  RSI 51.7  
+  LINK  4h        7.7210  Trend abwärts  EMA200  -5.30 %  RSI 51.3  
+  LTC   1h         42.00  Trend aufwärts EMA200  +1.22 %  RSI 50.4  
+  LTC   4h         41.86  Trend aufwärts EMA200  +0.37 %  RSI 48.7  kreuzt EMA50
 
-NEWS (8 neu)
-  BTC: Bitcoin rallies above $49,000 as Anthropic research eases quantum fears
-  BTC: Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave
-  BTC: Anthropic publishes Claude’s notes on Bitcoin’s security
-  BTC: Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research
-  BTC: Crypto stocks rally as Bitcoin jumps on Anthropic quantum research
-  BTC: Grant Cardone reveals real threat to your money
-  BTC: Anthony Scaramucci Refuses to Sell Bitcoin: 'I'm Going Down With the Ship'
-  ETH: Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes
+NEWS (10 neu)
+  BTC: Trump on chip-export controls; PCE data ahead - what’s moving markets
+  BTC: Why Ethereum Could be Gaining Relative Ground on Bitcoin
+  BTC: Bitcoin Rallies After Anthropic Research on Quantum Threat
+  BTC: Hyperliquid ETFs Haven't Seen a Buying Streak Like This Since Launch Season
+  BTC: Bitmax sells all 551.5 BTC in two days at half its cost, and its stock hits limit up again
+  BTC: Can Bitcoin Survive An AI-Dominated World? ARK’s Brett Winton Says It Could Emerge Stronger
+  BTC: Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning
+  BTC: ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’
+  ETH: BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY
+  ETH: 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End
