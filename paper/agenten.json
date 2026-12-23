@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-23 20:26 UTC",
+ "erstellt": "2026-12-23 22:50 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1050.31,
@@ -10,6 +10,44 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200": 958.62
  },
  "trades": [
+  {
+   "spur": "Haupt-Spur",
+   "coin": "SOL",
+   "intervall": "1h",
+   "richtung": "KAUF",
+   "einstieg": 59.01,
+   "stop": 57.95,
+   "ziel": 61.12999999999999,
+   "preis_jetzt": 58.9,
+   "r_jetzt": -0.1,
+   "ziel_r": 2.0,
+   "time_machine": {
+    "ziel_zuerst_prozent": 22.5,
+    "stop_zuerst_prozent": 77.4,
+    "offen_prozent": 0.1,
+    "mittel_r": -0.43,
+    "wiederholungen": 10000,
+    "kerzen_voraus": 72,
+    "seed": 19,
+    "urteil": "eher gegen den Trade"
+   },
+   "risiko": {
+    "status": "OK",
+    "gruende": [
+     "alle Regeln eingehalten"
+    ]
+   },
+   "budget": {
+    "menge": 9.90566,
+    "einsatz_usd": 584.53,
+    "gebuehren_usd": 1.17,
+    "beispiel_100_konto": {
+     "risiko": 1.0,
+     "menge": 0.943396,
+     "einsatz": 55.67
+    }
+   }
+  },
   {
    "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "DOGE",
@@ -22,13 +60,13 @@
    "r_jetzt": -0.38,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 3.8,
-    "stop_zuerst_prozent": 29.3,
-    "offen_prozent": 66.9,
-    "mittel_r": -0.17,
+    "ziel_zuerst_prozent": 4.0,
+    "stop_zuerst_prozent": 29.7,
+    "offen_prozent": 66.2,
+    "mittel_r": -0.18,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 19,
+    "seed": 20,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -60,13 +98,13 @@
    "r_jetzt": -0.16,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 9.3,
-    "stop_zuerst_prozent": 22.9,
-    "offen_prozent": 67.8,
-    "mittel_r": 0.06,
+    "ziel_zuerst_prozent": 9.6,
+    "stop_zuerst_prozent": 22.4,
+    "offen_prozent": 68.0,
+    "mittel_r": 0.07,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 20,
+    "seed": 21,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -99,12 +137,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 0.5,
-    "stop_zuerst_prozent": 39.1,
-    "offen_prozent": 60.4,
-    "mittel_r": -0.38,
+    "stop_zuerst_prozent": 38.8,
+    "offen_prozent": 60.7,
+    "mittel_r": -0.39,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 21,
+    "seed": 22,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -137,12 +175,12 @@
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 6.5,
-    "stop_zuerst_prozent": 41.4,
-    "offen_prozent": 52.1,
-    "mittel_r": -0.2,
+    "stop_zuerst_prozent": 40.7,
+    "offen_prozent": 52.8,
+    "mittel_r": -0.18,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 22,
+    "seed": 23,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -174,13 +212,13 @@
    "r_jetzt": 0.64,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 26.7,
-    "stop_zuerst_prozent": 38.1,
+    "ziel_zuerst_prozent": 27.0,
+    "stop_zuerst_prozent": 37.7,
     "offen_prozent": 35.2,
-    "mittel_r": 0.27,
+    "mittel_r": 0.28,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 23,
+    "seed": 24,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -212,13 +250,13 @@
    "r_jetzt": 0.18,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 10.5,
-    "stop_zuerst_prozent": 50.5,
+    "ziel_zuerst_prozent": 10.3,
+    "stop_zuerst_prozent": 50.6,
     "offen_prozent": 39.1,
     "mittel_r": -0.2,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 24,
+    "seed": 25,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -243,10 +281,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47087.08,
+   "preis": 46967.82,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.73,
-   "rsi": 54.9,
+   "abstand_ema200_prozent": 1.44,
+   "rsi": 52.2,
    "signale": []
   },
   {
@@ -261,10 +299,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1515.07,
+   "preis": 1519.19,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.52,
-   "rsi": 52.4,
+   "abstand_ema200_prozent": 1.76,
+   "rsi": 53.9,
    "signale": []
   },
   {
@@ -279,10 +317,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.4,
+   "preis": 58.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.83,
-   "rsi": 56.8,
+   "abstand_ema200_prozent": 0.95,
+   "rsi": 50.5,
    "signale": []
   },
   {
@@ -299,8 +337,8 @@
    "intervall": "1h",
    "preis": 453.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.56,
-   "rsi": 57.2,
+   "abstand_ema200_prozent": 1.53,
+   "rsi": 56.1,
    "signale": []
   },
   {
@@ -315,10 +353,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7706,
+   "preis": 0.7709,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.34,
-   "rsi": 56.4,
+   "abstand_ema200_prozent": 0.37,
+   "rsi": 56.0,
    "signale": []
   },
   {
@@ -335,11 +373,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1267,
+   "preis": 0.1266,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.61,
-   "rsi": 51.9,
-   "signale": []
+   "abstand_ema200_prozent": -0.68,
+   "rsi": 51.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -353,10 +393,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04936,
+   "preis": 0.04942,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.38,
-   "rsi": 53.5,
+   "abstand_ema200_prozent": 2.45,
+   "rsi": 53.9,
    "signale": []
   },
   {
@@ -371,10 +411,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.756,
+   "preis": 5.794,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.01,
-   "rsi": 56.9,
+   "abstand_ema200_prozent": -0.34,
+   "rsi": 61.0,
    "signale": []
   },
   {
@@ -389,10 +429,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.693,
+   "preis": 7.66,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.86,
-   "rsi": 51.0,
+   "abstand_ema200_prozent": 0.41,
+   "rsi": 47.8,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -411,10 +451,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.59,
+   "preis": 42.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.5,
-   "rsi": 58.7,
+   "abstand_ema200_prozent": 1.29,
+   "rsi": 50.6,
    "signale": []
   },
   {
@@ -430,99 +470,69 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/anthropic-turns-one-bitcoins-biggest-200404206.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 20:04:04 +0000"
+   "titel": "Peter Schiff warns Saylor’s company of bankruptcy",
+   "link": "https://www.thestreet.com/crypto/markets/peter-schiff-warns-saylors-company-of-bankruptcy?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:50:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 20:01:02 +0000"
+   "titel": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:36:51 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Ether Beats Hyperliquid in 2027",
-   "link": "http://videos.coindesk.com/previews/dS0r4N2D?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 19:42:24 +0000"
+   "titel": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:32:46 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Higher Wednesday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-wednesday-185451042.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 18:54:51 +0000"
+   "titel": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/zcash-co-founder-says-bitcoin-212621070.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:26:21 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase faces a threat its customers can't ignore",
-   "link": "https://www.thestreet.com/investing/stocks/coinbase-faces-a-threat-its-customers-cant-ignore?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 18:07:00 +0000"
+   "titel": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-bulls-face-a-9-billion-options-expiry-on-christmas-day?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:10:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 17:30:41 +0000"
+   "titel": "Sector Update: Financial Stocks Advance Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210350847.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:03:50 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027",
-   "link": "https://www.cryptoprowl.com/releases/coinbase-warns-fed-rate-hikes-quantum-fears-could-weigh-on-crypto-in-2027-8517?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 17:19:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "BoursoBank gets MiCA clearance to route crypto orders",
-   "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/boursobank-gets-mica-clearance-to-route-crypto-orders?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 17:12:40 +0000"
+   "titel": "Morgan Stanley names two rivals beating Bitcoin on one big threat",
+   "link": "https://www.thestreet.com/crypto/markets/morgan-stanley-names-two-rivals-beating-bitcoin-on-one-big-threat?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:00:00 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
-   "link": "https://www.fool.com/investing/2026/12/23/ethereum-has-a-post-quantum-plan-here-s-what-crypto-investors-need-to-watch/?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 19:20:02 +0000"
+   "titel": "Prediction: How High Could XRP Realistically Go by 2030?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/prediction-how-high-could-xrp-realistically-go-by-2030/?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:53:46 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Bitmine forms post-quantum alliance to secure Ethereum validators",
-   "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/bitmine-forms-post-quantum-alliance-to-secure-ethereum-validators?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 16:57:17 +0000"
+   "titel": "ProPublica: $366M from World Liberty traced to Trump family-linked wallets",
+   "link": "https://finance.yahoo.com/video/propublica-366m-world-liberty-traced-210000512.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 21:00:00 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-eth-weekly-forecast-high-151740000.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 15:17:40 +0000"
-  },
-  {
-   "coin": "BNB",
-   "titel": "Binance, KGI Financial and BNB Chain sign agreement to explore tokenized banking and stablecoins",
-   "link": "https://www.thestreet.com/crypto/markets/binance-kgi-financial-and-bnb-chain-sign-agreement-to-explore-tokenized-banking-and-stablecoins?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 20:18:15 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Robinhood, Kraken parent inch toward charters as boom enters new year",
-   "link": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 17:43:54 +0000"
-  },
-  {
-   "coin": "AVAX",
-   "titel": "Coinbase Launches Crypto Options for Non-US Users",
-   "link": "https://www.cryptoprowl.com/releases/coinbase-launches-crypto-options-for-non-us-users-8007?.tsrc=rss",
-   "datum": "Fri, 20 Nov 2026 16:59:00 +0000"
-  },
-  {
-   "coin": "AVAX",
-   "titel": "Institutions Holding ETH, SOL or HYPE Can Now Borrow Up to Five Years at a $4 Billion Lender",
-   "link": "https://unchainedcrypto.com/institutions-holding-eth-sol-or-hype-can-now-borrow-up-to-five-years-at-a-4-billion-lender/?.tsrc=rss",
-   "datum": "Thu, 19 Nov 2026 11:00:00 +0000"
+   "titel": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-joins-post-200605410.html?.tsrc=rss",
+   "datum": "Wed, 23 Dec 2026 20:06:05 +0000"
   },
   {
    "coin": "LTC",
-   "titel": "Litecoin Price Prediction: Does LTC Have a Path Back to $200?",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/litecoin-price-prediction-does-ltc-170007642.html?.tsrc=rss",
-   "datum": "Wed, 23 Dec 2026 17:00:07 +0000"
+   "titel": "Bitcoin Gained 7% in September, but NEAR and Arbitrum Reportedly Surged 187% and 137%",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/11/12/bitcoin-gained-7-in-september-but-near-and-arbitrum-reportedly-surged-187-and-137/?.tsrc=rss",
+   "datum": "Thu, 12 Nov 2026 14:19:21 +0000"
   }
  ],
  "alarme": [],
@@ -543,17 +553,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200|ADAUSDT|4h|1796414400000|Stop"
  ],
  "news_gesehen": [
-  "td cowen cuts 2027 bitcoin forecast to $104,038, slashes strategy and strive targets",
-  "ethereum climbs off its lows, yet 3 signals point to lingering pressure",
-  "accretion admits its hylo audit flagged the flaw behind the $9.86m exploit",
-  "aws executive highlights xrp ledger as analyst draws amazon parallel",
-  "fidelity chainlink etf: s-1 filing makes it the third us link fund",
-  "property manager halts crypto buying as debts loom",
-  "mark cuban admits “i was wrong. it never happened” about one potential crypto application, as bitcoin falls to its lowes",
-  "fidelity adds aave, chainlink and uniswap to its crypto trading platform",
-  "xrp holders hit back at litecoin’s latest jab with one chart",
-  "thorchain restarts most swaps after analyst said operators would expect north korea to launder",
-  "can this cryptocurrency hit a price of $1 in 2027? the answer might shock you.",
   "us futures advance premarket monday as ai stocks stabilize, investors brace for central bank decisions",
   "coinbase’s biggest opportunity may have little to do with bitcoin",
   "ai stocks seek a santa rally, bitcoin tries to stay in the green, anthropic faces 303m share unlock: 3 charts to watch t",
@@ -1142,7 +1141,18 @@
   "robinhood, kraken parent inch toward charters as boom enters new year",
   "coinbase launches crypto options for non-us users",
   "institutions holding eth, sol or hype can now borrow up to five years at a $4 billion lender",
-  "litecoin price prediction: does ltc have a path back to $200?"
+  "litecoin price prediction: does ltc have a path back to $200?",
+  "peter schiff warns saylor’s company of bankruptcy",
+  "bitcoin is recovering. why is crypto market sentiment still in extreme fear?",
+  "charles schwab calls xrp a “show-me story.” what would change its view?",
+  "zcash co-founder says bitcoin must adapt to quantum threat or risk going obsolete",
+  "bitcoin bulls face a $9 billion options expiry on christmas day",
+  "sector update: financial stocks advance late afternoon",
+  "morgan stanley names two rivals beating bitcoin on one big threat",
+  "prediction: how high could xrp realistically go by 2030?",
+  "propublica: $366m from world liberty traced to trump family-linked wallets",
+  "coinbase global (coin) joins post quantum alliance to protect ethereum security",
+  "bitcoin gained 7% in september, but near and arbitrum reportedly surged 187% and 137%"
  ],
  "quellen": [
   "Binance"
