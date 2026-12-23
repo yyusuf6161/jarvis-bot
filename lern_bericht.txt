@@ -1,14 +1,14 @@
-🧠 Memecoin-Lernen 22.12. 11:16
-Daten: 1204 Coins, 99 Std., 13020 Kaufmomente
-Getestet: 40527 Strategien, 18 im Training im Plus
+🧠 Memecoin-Lernen 23.12. 11:03
+Daten: 1134 Coins, 83 Std., 10161 Kaufmomente
+Getestet: 40527 Strategien, 220 im Training im Plus
 Kosten pro Trade: 4 % schon abgezogen
-Alte v4-Regel (Stop -10/Ziel +20/30 Min): Training 17 Trades -17.6 %/Trade, Pruefung 5 Trades -2.3 %/Trade
+Alte v4-Regel (Stop -10/Ziel +20/30 Min): Training 15 Trades -20.3 %/Trade, Pruefung 5 Trades -3.4 %/Trade
 ❌ Keine Strategie hat die Pruefung bestanden. Lern-Spur pausiert. Das ist ehrlich: lieber kein Trade als ein schlechter.
 
 Top 5 aus dem Training und wie sie in der Pruefung waren:
-- ab +20 %, Liq 10k, Stop -35/Ziel +50/90 Min: Training +3.5 % (43), Pruefung -29.1 % (7)
-- ab +20 %, Liq 10k, Stop -35/Ziel +50/240 Min: Training +3.2 % (43), Pruefung -29.1 % (7)
-- ab +20 %, Liq 10k, Stop -10/Ziel +20/30 Min: Training +1.8 % (42), Pruefung -9.0 % (5)
-- ab +20 %, Liq 10k, Stop -10/Ziel +100/240 Min: Training +3.0 % (43), Pruefung -20.9 % (7)
-- ab +20 %, Liq 10k, Stop -10/Ziel +100/30 Min: Training +2.6 % (43), Pruefung -20.9 % (7)
-Dauer: 7 Sek.
+- ab +12 %, Liq 10k, Stop -35/Ziel +20/30 Min: Training +8.5 % (33), Pruefung +4.9 % (9)
+- ab +12 %, Liq 10k, Stop -35/Ziel +20/90 Min: Training +8.2 % (33), Pruefung +4.9 % (9)
+- ab +12 %, Liq 10k, Stop -20/Ziel +20/30 Min: Training +6.2 % (33), Pruefung +4.8 % (9)
+- ab +12 %, Liq 10k, Stop -20/Ziel +20/90 Min: Training +5.7 % (33), Pruefung +4.8 % (9)
+- ab +5 %, Liq 10k, Stop -10/Ziel +100/90 Min: Training +8.1 % (47), Pruefung -16.7 % (20)
+Dauer: 4 Sek.
