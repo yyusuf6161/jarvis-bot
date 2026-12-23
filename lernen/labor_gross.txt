@@ -1,7 +1,7 @@
-Jarvis GROSSES Labor 2026-12-22 (10 Coins, 1h + 4h, inkl. Gebuehren)
+Jarvis GROSSES Labor 2026-12-23 (10 Coins, 1h + 4h, inkl. Gebuehren)
 Getestet: 1800 Strategien
-Im Training brauchbar: 264  ->  Top 30 in die Pruefung  ->  bestanden: 6
-Dauer: 8 Min.
+Im Training brauchbar: 256  ->  Top 30 in die Pruefung  ->  bestanden: 6
+Dauer: 9 Min.
 
 FINALISTEN:
 RSI-Umkehr (n=14, unten=20, oben=70) 4h Stop 2.5xATR Ziel 2.0R NUR KAUF
@@ -21,49 +21,49 @@ RSI-Umkehr (n=14, unten=20, oben=70) 4h Stop 1.5xATR Ziel 3.0R NUR KAUF
 RSI-Umkehr (n=14, unten=20, oben=80) 4h Stop 1.5xATR Ziel 3.0R NUR KAUF
    Training 105 Trades 46% +74.7R | Pruefung A 46 +12.6R | B 35 -20.9R | 5/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 1h Stop 2.5xATR Ziel 3.0R
-   Training 1102 Trades 33% +218.1R | Pruefung A 354 -82.2R | B 372 +41.1R | 3/10 Coins im Plus | durchgefallen
+   Training 1101 Trades 33% +211.2R | Pruefung A 354 -82.2R | B 377 +35.7R | 3/10 Coins im Plus | durchgefallen
 Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R NUR KAUF
-   Training 428 Trades 43% +100.7R | Pruefung A 148 -37.3R | B 81 -0.0R | 2/10 Coins im Plus | durchgefallen
+   Training 428 Trades 43% +100.7R | Pruefung A 148 -37.3R | B 83 +3.9R | 2/10 Coins im Plus | durchgefallen
 RSI-Umkehr (n=14, unten=20, oben=70) 4h Stop 1.5xATR Ziel 2.0R NUR KAUF
-   Training 105 Trades 51% +50.6R | Pruefung A 46 +11.8R | B 36 -13.9R | 5/10 Coins im Plus | durchgefallen
+   Training 105 Trades 51% +50.6R | Pruefung A 46 +11.8R | B 37 -12.0R | 5/10 Coins im Plus | durchgefallen
 RSI-Umkehr (n=14, unten=20, oben=80) 4h Stop 1.5xATR Ziel 2.0R NUR KAUF
-   Training 105 Trades 51% +50.6R | Pruefung A 46 +11.8R | B 36 -13.9R | 5/10 Coins im Plus | durchgefallen
+   Training 105 Trades 51% +50.6R | Pruefung A 46 +11.8R | B 37 -12.0R | 5/10 Coins im Plus | durchgefallen
 RSI-Umkehr (n=14, unten=20, oben=70) 4h Stop 1.5xATR Ziel 1.5R NUR KAUF
    Training 106 Trades 58% +41.3R | Pruefung A 46 +4.3R | B 38 -10.0R | 4/10 Coins im Plus | durchgefallen
 RSI-Umkehr (n=14, unten=20, oben=80) 4h Stop 1.5xATR Ziel 1.5R NUR KAUF
    Training 106 Trades 58% +41.3R | Pruefung A 46 +4.3R | B 38 -10.0R | 4/10 Coins im Plus | durchgefallen
-Keltner (n=20, mult=2.5) 1h Stop 2.5xATR Ziel 3.0R +Trend EMA200
-   Training 1069 Trades 32% +184.4R | Pruefung A 341 -64.2R | B 360 +49.6R | 4/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 1.5R +Trend EMA200
    Training 815 Trades 48% +107.1R | Pruefung A 305 +1.1R | B 250 -1.1R | 4/10 Coins im Plus | durchgefallen
+Keltner (n=20, mult=2.5) 1h Stop 2.5xATR Ziel 3.0R +Trend EMA200
+   Training 1068 Trades 32% +177.5R | Pruefung A 341 -64.2R | B 364 +45.3R | 4/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 1.5R
    Training 873 Trades 48% +107.8R | Pruefung A 338 -11.3R | B 271 -3.7R | 4/10 Coins im Plus | durchgefallen
 Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 3.0R NUR KAUF
    Training 350 Trades 34% +99.5R | Pruefung A 134 -28.8R | B 76 +9.2R | 2/10 Coins im Plus | durchgefallen
 Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R
-   Training 821 Trades 31% +152.1R | Pruefung A 331 +19.7R | B 205 +3.3R | 6/10 Coins im Plus | BESTANDEN
+   Training 821 Trades 31% +152.1R | Pruefung A 331 +19.7R | B 206 +6.2R | 6/10 Coins im Plus | BESTANDEN
 Bollinger-Ausbruch (n=50, mult=2.0) 1h Stop 2.5xATR Ziel 3.0R
-   Training 1427 Trades 31% +189.2R | Pruefung A 459 -78.3R | B 484 -48.1R | 1/10 Coins im Plus | durchgefallen
+   Training 1421 Trades 31% +195.6R | Pruefung A 463 -78.7R | B 486 -50.2R | 1/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200
-   Training 595 Trades 40% +97.5R | Pruefung A 225 +11.2R | B 174 +42.8R | 7/10 Coins im Plus | BESTANDEN
+   Training 595 Trades 40% +97.5R | Pruefung A 225 +11.2R | B 175 +41.8R | 7/10 Coins im Plus | BESTANDEN
 Korridor-Umkehr (n=20, mult=3.0) 4h Stop 2.5xATR Ziel 2.0R NUR KAUF
    Training 187 Trades 45% +54.2R | Pruefung A 86 -8.7R | B 68 -46.4R | 1/10 Coins im Plus | durchgefallen
 Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R
-   Training 601 Trades 40% +96.7R | Pruefung A 241 +29.5R | B 144 +19.0R | 8/10 Coins im Plus | BESTANDEN
+   Training 601 Trades 40% +96.7R | Pruefung A 241 +29.5R | B 146 +22.9R | 8/10 Coins im Plus | BESTANDEN
 Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R +Trend EMA200
    Training 685 Trades 31% +129.0R | Pruefung A 243 +83.9R | B 166 +28.1R | 10/10 Coins im Plus | BESTANDEN
 Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
-   Training 655 Trades 47% +84.6R | Pruefung A 248 -2.3R | B 197 +16.4R | 5/10 Coins im Plus | durchgefallen
+   Training 655 Trades 47% +84.6R | Pruefung A 248 -2.3R | B 198 +15.4R | 5/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 2.0R +Trend EMA200
    Training 772 Trades 40% +107.8R | Pruefung A 288 +3.8R | B 238 +8.2R | 5/10 Coins im Plus | BESTANDEN
 Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 1.5R NUR KAUF
-   Training 473 Trades 47% +69.3R | Pruefung A 160 -36.2R | B 92 -2.9R | 3/10 Coins im Plus | durchgefallen
+   Training 473 Trades 47% +69.3R | Pruefung A 160 -36.2R | B 94 +0.1R | 3/10 Coins im Plus | durchgefallen
+Bollinger-Ausbruch (n=50, mult=2.0) 1h Stop 2.5xATR Ziel 3.0R +Trend EMA200
+   Training 1356 Trades 31% +168.3R | Pruefung A 436 -58.7R | B 464 -34.6R | 1/10 Coins im Plus | durchgefallen
 Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 3.0R +Trend EMA200
    Training 714 Trades 31% +123.3R | Pruefung A 265 +19.1R | B 213 +34.7R | 7/10 Coins im Plus | BESTANDEN
 Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R
-   Training 699 Trades 46% +81.4R | Pruefung A 272 -17.2R | B 212 +5.7R | 4/10 Coins im Plus | durchgefallen
-Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 2.0R
-   Training 827 Trades 40% +103.3R | Pruefung A 319 -8.0R | B 256 +3.9R | 4/10 Coins im Plus | durchgefallen
+   Training 699 Trades 46% +81.4R | Pruefung A 272 -17.2R | B 213 +4.7R | 4/10 Coins im Plus | durchgefallen
 
 IDEEN-GEDAECHTNIS (ideen.json):
 💡 Idee I-001 (Korridor-Umkehr): ❌ durchgefallen – Im Training gut, aber in einer Pruefung (neue Daten) im Minus.
