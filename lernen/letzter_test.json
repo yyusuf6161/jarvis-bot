@@ -12,10 +12,10 @@
    "pro_trade": -0.005054655758995063
   },
   "pruef": {
-   "n": 112,
-   "quote": 33.92857142857143,
-   "summe": 24.169824656275733,
-   "pro_trade": 0.21580200585960477
+   "n": 113,
+   "quote": 34.51327433628319,
+   "summe": 27.05848503363422,
+   "pro_trade": 0.2394556197666745
   },
   "bestanden": false
  },
@@ -40,42 +40,42 @@
   "bestanden": true
  },
  {
-  "name": "TJR 1h Ziel 2R",
-  "intervall": "1h",
-  "ziel_r": 2.0,
-  "trendfilter": false,
-  "trend_ema": 200,
-  "train": {
-   "n": 395,
-   "quote": 40.0,
-   "summe": 33.22686235028776,
-   "pro_trade": 0.084118638861488
-  },
-  "pruef": {
-   "n": 199,
-   "quote": 40.20100502512563,
-   "summe": 13.561620945418003,
-   "pro_trade": 0.06814884897194977
-  },
-  "bestanden": true
- },
- {
   "name": "TJR 1h Ziel 3R",
   "intervall": "1h",
   "ziel_r": 3.0,
   "trendfilter": false,
   "trend_ema": 200,
   "train": {
-   "n": 362,
-   "quote": 29.558011049723756,
-   "summe": 23.940437345692047,
-   "pro_trade": 0.06613380482235372
+   "n": 361,
+   "quote": 29.6398891966759,
+   "summe": 25.019218367589858,
+   "pro_trade": 0.06930531403764503
   },
   "pruef": {
-   "n": 180,
-   "quote": 30.0,
-   "summe": 11.45949230397463,
-   "pro_trade": 0.06366384613319238
+   "n": 181,
+   "quote": 30.386740331491712,
+   "summe": 14.34815268133312,
+   "pro_trade": 0.0792715617753211
+  },
+  "bestanden": true
+ },
+ {
+  "name": "TJR 1h Ziel 2R",
+  "intervall": "1h",
+  "ziel_r": 2.0,
+  "trendfilter": false,
+  "trend_ema": 200,
+  "train": {
+   "n": 394,
+   "quote": 40.101522842639596,
+   "summe": 34.30564337218557,
+   "pro_trade": 0.08707016084311059
+  },
+  "pruef": {
+   "n": 200,
+   "quote": 40.5,
+   "summe": 15.450281322776492,
+   "pro_trade": 0.07725140661388247
   },
   "bestanden": true
  },
@@ -92,10 +92,10 @@
    "pro_trade": 0.09272186320454093
   },
   "pruef": {
-   "n": 113,
-   "quote": 39.823008849557525,
-   "summe": 6.0877846562757325,
-   "pro_trade": 0.053874200498015334
+   "n": 114,
+   "quote": 40.35087719298246,
+   "summe": 7.9764450336342225,
+   "pro_trade": 0.06996881608451072
   },
   "bestanden": true
  },
