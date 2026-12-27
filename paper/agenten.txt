@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-27 22:06 UTC
+JARVIS-AGENTEN · 2026-12-27 23:05 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -13,8 +13,8 @@ KONTEN
 
 OFFENE TRADES (10)
   SOL 1h KAUF · Haupt-Spur
-    Einstieg 60.08 · Stop 59.41 · Ziel 61.42 · jetzt 60.28 (+0.30 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 38.7 % · Stop zuerst 61.3 % · offen -0.0 % · Ø -0.02 R → nahe am Münzwurf
+    Einstieg 60.08 · Stop 59.41 · Ziel 61.42 · jetzt 60.14 (+0.09 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 32.2 % · Stop zuerst 67.8 % · offen 0.0 % · Ø -0.21 R → nahe am Münzwurf
     Risiko: OK – alle Regeln eingehalten
     Budget: 15.970149 Stück, Einsatz 959.49 $, Gebühren ca. 1.92 $
   SOL 4h KAUF · Kauf-Spur
@@ -64,27 +64,28 @@ OFFENE TRADES (10)
     Budget: 0.006755 Stück, Einsatz 333.51 $, Gebühren ca. 0.67 $
 
 SCREENER
-  BTC   1h        49,658  Trend aufwärts EMA200  +3.08 %  RSI 48.9  
+  BTC   1h        49,578  Trend aufwärts EMA200  +2.88 %  RSI 46.9  
   BTC   4h        50,199  Trend abwärts  EMA200  -2.65 %  RSI 63.8  
-  ETH   1h         1,586  Trend aufwärts EMA200  +2.63 %  RSI 46.9  
+  ETH   1h         1,587  Trend aufwärts EMA200  +2.71 %  RSI 48.0  
   ETH   4h         1,608  Trend aufwärts EMA200  +1.45 %  RSI 63.0  
-  SOL   1h         60.28  Trend aufwärts EMA200  +1.00 %  RSI 47.0  kreuzt EMA50
+  SOL   1h         60.14  Trend aufwärts EMA200  +0.75 %  RSI 44.7  
   SOL   4h         61.10  Trend abwärts  EMA200  -3.70 %  RSI 57.4  
-  BNB   1h        467.20  Trend aufwärts EMA200  +1.85 %  RSI 43.9  kreuzt EMA50
+  BNB   1h        466.50  Trend aufwärts EMA200  +1.68 %  RSI 41.6  
   BNB   4h        471.70  Trend abwärts  EMA200  -3.36 %  RSI 62.2  
-  XRP   1h        0.7985  Trend aufwärts EMA200  +0.94 %  RSI 41.1  
+  XRP   1h        0.7971  Trend aufwärts EMA200  +0.75 %  RSI 39.4  
   XRP   4h        0.8067  Trend abwärts  EMA200  -3.75 %  RSI 54.6  
-  ADA   1h        0.1252  Trend abwärts  EMA200  -2.23 %  RSI 39.7  
+  ADA   1h        0.1248  Trend abwärts  EMA200  -2.52 %  RSI 37.7  
   ADA   4h        0.1266  Trend abwärts  EMA200  -6.30 %  RSI 44.5  
-  DOGE  1h        0.0484  Trend abwärts  EMA200  -1.15 %  RSI 41.3  
+  DOGE  1h        0.0483  Trend abwärts  EMA200  -1.30 %  RSI 39.9  
   DOGE  4h        0.0490  Trend abwärts  EMA200  -5.12 %  RSI 47.9  kreuzt EMA50
-  AVAX  1h        5.7560  Trend abwärts  EMA200  -1.21 %  RSI 46.4  
+  AVAX  1h        5.7380  Trend abwärts  EMA200  -1.51 %  RSI 43.2  
   AVAX  4h        5.8170  Trend abwärts  EMA200  -5.19 %  RSI 49.7  
-  LINK  1h        7.7830  Trend aufwärts EMA200  +0.17 %  RSI 41.6  
+  LINK  1h        7.7540  Trend abwärts  EMA200  -0.20 %  RSI 38.9  Bruch unter 20-Kerzen-Tief
   LINK  4h        7.9280  Trend abwärts  EMA200  -1.87 %  RSI 56.1  
-  LTC   1h         42.09  Trend aufwärts EMA200  +0.31 %  RSI 43.4  
+  LTC   1h         41.69  Trend abwärts  EMA200  -0.64 %  RSI 35.4  
   LTC   4h         42.58  Trend aufwärts EMA200  +1.74 %  RSI 55.3  
 
-NEWS (2 neu)
-  ETH: Only 0.035% of Scroll’s SCR has left for Ethereum days before exchanges switch
-  XRP: How High Could XRP Go Without Mass Banking Adoption? ChatGPT Gives a Surprising Answer
+NEWS (3 neu)
+  BTC: Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street
+  BTC: Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027
+  BTC: What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000?
