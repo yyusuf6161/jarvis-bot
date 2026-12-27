@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 14:06 UTC",
+ "erstellt": "2026-12-27 15:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1070.14,
@@ -20,14 +20,14 @@
    "einstieg": 60.08,
    "stop": 59.41,
    "ziel": 61.42,
-   "preis_jetzt": 60.15,
-   "r_jetzt": 0.1,
+   "preis_jetzt": 60.44,
+   "r_jetzt": 0.54,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 32.0,
-    "stop_zuerst_prozent": 68.0,
+    "ziel_zuerst_prozent": 46.3,
+    "stop_zuerst_prozent": 53.7,
     "offen_prozent": 0.0,
-    "mittel_r": -0.22,
+    "mittel_r": 0.21,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -58,18 +58,18 @@
    "einstieg": 7.822,
    "stop": 7.754,
    "ziel": 7.958000000000001,
-   "preis_jetzt": 7.832,
-   "r_jetzt": 0.15,
+   "preis_jetzt": 7.865,
+   "r_jetzt": 0.63,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 35.5,
-    "stop_zuerst_prozent": 64.5,
+    "ziel_zuerst_prozent": 50.0,
+    "stop_zuerst_prozent": 50.0,
     "offen_prozent": 0.0,
-    "mittel_r": -0.17,
+    "mittel_r": 0.27,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 20,
-    "urteil": "nahe am Münzwurf"
+    "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
     "status": "OK",
@@ -397,10 +397,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49596.53,
+   "preis": 49845.65,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.27,
-   "rsi": 52.7,
+   "abstand_ema200_prozent": 3.75,
+   "rsi": 58.2,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1586.11,
+   "preis": 1594.22,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.96,
-   "rsi": 52.1,
+   "abstand_ema200_prozent": 3.45,
+   "rsi": 58.0,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.15,
+   "preis": 60.44,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.92,
-   "rsi": 48.2,
+   "abstand_ema200_prozent": 1.4,
+   "rsi": 54.3,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -453,10 +453,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 468.0,
+   "preis": 469.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.24,
-   "rsi": 50.7,
+   "abstand_ema200_prozent": 2.51,
+   "rsi": 55.8,
    "signale": []
   },
   {
@@ -471,13 +471,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7998,
+   "preis": 0.8035,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.23,
-   "rsi": 41.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.68,
+   "rsi": 47.7,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -491,10 +489,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1258,
+   "preis": 0.1263,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.89,
-   "rsi": 39.5,
+   "abstand_ema200_prozent": -1.49,
+   "rsi": 43.6,
    "signale": []
   },
   {
@@ -509,10 +507,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0484,
+   "preis": 0.04853,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.26,
-   "rsi": 37.4,
+   "abstand_ema200_prozent": -0.98,
+   "rsi": 41.1,
    "signale": []
   },
   {
@@ -527,10 +525,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.765,
+   "preis": 5.776,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.12,
-   "rsi": 49.7,
+   "abstand_ema200_prozent": -0.92,
+   "rsi": 52.1,
    "signale": []
   },
   {
@@ -545,10 +543,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.832,
+   "preis": 7.865,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.91,
-   "rsi": 49.2,
+   "abstand_ema200_prozent": 1.32,
+   "rsi": 53.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -565,10 +563,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.66,
+   "preis": 42.69,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.78,
-   "rsi": 64.2,
+   "abstand_ema200_prozent": 1.83,
+   "rsi": 64.8,
    "signale": []
   },
   {
@@ -581,38 +579,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 14:00:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bit Digital Q3: What Investors Should Know",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/27/bit-digital-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 13:18:18 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 13:01:05 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chainlink-has-outperformed-xrp-in-2026-what-could-that-mean-for-2027/?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 13:19:58 +0000"
-  },
-  {
-   "coin": "ADA",
-   "titel": "Urgent: 410,000 crypto keys exposed, is your crypto safe?",
-   "link": "https://www.thestreet.com/crypto/markets/urgent-410000-crypto-keys-exposed-is-your-crypto-safe?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 18:10:00 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",

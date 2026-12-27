@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-27 14:06 UTC
+JARVIS-AGENTEN · 2026-12-27 15:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -13,13 +13,13 @@ KONTEN
 
 OFFENE TRADES (10)
   SOL 1h KAUF · Haupt-Spur
-    Einstieg 60.08 · Stop 59.41 · Ziel 61.42 · jetzt 60.15 (+0.10 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 32.0 % · Stop zuerst 68.0 % · offen 0.0 % · Ø -0.22 R → nahe am Münzwurf
+    Einstieg 60.08 · Stop 59.41 · Ziel 61.42 · jetzt 60.44 (+0.54 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 46.3 % · Stop zuerst 53.7 % · offen 0.0 % · Ø +0.21 R → nahe am Münzwurf
     Risiko: OK – alle Regeln eingehalten
     Budget: 15.970149 Stück, Einsatz 959.49 $, Gebühren ca. 1.92 $
   LINK 1h KAUF · Haupt-Spur
-    Einstieg 7.8220 · Stop 7.7540 · Ziel 7.9580 · jetzt 7.8320 (+0.15 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 35.5 % · Stop zuerst 64.5 % · offen 0.0 % · Ø -0.17 R → nahe am Münzwurf
+    Einstieg 7.8220 · Stop 7.7540 · Ziel 7.9580 · jetzt 7.8650 (+0.63 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 50.0 % · Stop zuerst 50.0 % · offen 0.0 % · Ø +0.27 R → Vorteil auf der Seite des Trades
     Risiko: OK – alle Regeln eingehalten
     Budget: 157.352941 Stück, Einsatz 1,230.81 $, Gebühren ca. 2.46 $
   DOGE 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -64,30 +64,25 @@ OFFENE TRADES (10)
     Budget: 0.006755 Stück, Einsatz 333.51 $, Gebühren ca. 0.67 $
 
 SCREENER
-  BTC   1h        49,597  Trend aufwärts EMA200  +3.27 %  RSI 52.7  
+  BTC   1h        49,846  Trend aufwärts EMA200  +3.75 %  RSI 58.2  
   BTC   4h        50,018  Trend abwärts  EMA200  -3.15 %  RSI 62.8  
-  ETH   1h         1,586  Trend aufwärts EMA200  +2.96 %  RSI 52.1  
+  ETH   1h         1,594  Trend aufwärts EMA200  +3.45 %  RSI 58.0  
   ETH   4h         1,598  Trend aufwärts EMA200  +0.79 %  RSI 60.8  
-  SOL   1h         60.15  Trend aufwärts EMA200  +0.92 %  RSI 48.2  kreuzt EMA50
+  SOL   1h         60.44  Trend aufwärts EMA200  +1.40 %  RSI 54.3  kreuzt EMA50
   SOL   4h         60.58  Trend abwärts  EMA200  -4.74 %  RSI 53.8  
-  BNB   1h        468.00  Trend aufwärts EMA200  +2.24 %  RSI 50.7  
+  BNB   1h        469.40  Trend aufwärts EMA200  +2.51 %  RSI 55.8  
   BNB   4h        471.00  Trend abwärts  EMA200  -3.61 %  RSI 62.1  
-  XRP   1h        0.7998  Trend aufwärts EMA200  +1.23 %  RSI 41.5  kreuzt EMA50
+  XRP   1h        0.8035  Trend aufwärts EMA200  +1.68 %  RSI 47.7  
   XRP   4h        0.8088  Trend abwärts  EMA200  -3.72 %  RSI 56.1  
-  ADA   1h        0.1258  Trend abwärts  EMA200  -1.89 %  RSI 39.5  
+  ADA   1h        0.1263  Trend abwärts  EMA200  -1.49 %  RSI 43.6  
   ADA   4h        0.1276  Trend abwärts  EMA200  -5.87 %  RSI 47.4  
-  DOGE  1h        0.0484  Trend abwärts  EMA200  -1.26 %  RSI 37.4  
+  DOGE  1h        0.0485  Trend abwärts  EMA200  -0.98 %  RSI 41.1  
   DOGE  4h        0.0490  Trend abwärts  EMA200  -5.40 %  RSI 47.1  
-  AVAX  1h        5.7650  Trend abwärts  EMA200  -1.12 %  RSI 49.7  
+  AVAX  1h        5.7760  Trend abwärts  EMA200  -0.92 %  RSI 52.1  
   AVAX  4h        5.7890  Trend abwärts  EMA200  -5.94 %  RSI 47.4  
-  LINK  1h        7.8320  Trend aufwärts EMA200  +0.91 %  RSI 49.2  kreuzt EMA50
+  LINK  1h        7.8650  Trend aufwärts EMA200  +1.32 %  RSI 53.9  kreuzt EMA50
   LINK  4h        7.8970  Trend abwärts  EMA200  -2.45 %  RSI 54.5  
-  LTC   1h         42.66  Trend aufwärts EMA200  +1.78 %  RSI 64.2  
+  LTC   1h         42.69  Trend aufwärts EMA200  +1.83 %  RSI 64.8  
   LTC   4h         42.59  Trend aufwärts EMA200  +1.65 %  RSI 56.0  
 
-NEWS (5 neu)
-  BTC: Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day
-  BTC: Bit Digital Q3: What Investors Should Know
-  BTC: Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?
-  ETH: Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027?
-  ADA: Urgent: 410,000 crypto keys exposed, is your crypto safe?
+NEWS (0 neu)

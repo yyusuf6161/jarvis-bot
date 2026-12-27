@@ -12,8 +12,8 @@
    "ziel": 61.42,
    "risiko_usd": 10.7,
    "eroeffnet": 1798376400000,
-   "geprueft_bis": 1798376400000,
-   "kerzen": 1
+   "geprueft_bis": 1798380000000,
+   "kerzen": 2
   },
   {
    "coin": "LINKUSDT",
@@ -25,8 +25,8 @@
    "ziel": 7.958000000000001,
    "risiko_usd": 10.7,
    "eroeffnet": 1798376400000,
-   "geprueft_bis": 1798376400000,
-   "kerzen": 1
+   "geprueft_bis": 1798380000000,
+   "kerzen": 2
   }
  ],
  "geschlossen": [
@@ -232,15 +232,15 @@
  ],
  "geprueft_strategie": "TJR 1h Ziel 2R + Trendfilter",
  "geprueft_kerze": {
-  "BTCUSDT": 1798376400000,
-  "ETHUSDT": 1798376400000,
-  "SOLUSDT": 1798376400000,
-  "BNBUSDT": 1798376400000,
-  "XRPUSDT": 1798376400000,
-  "ADAUSDT": 1798376400000,
-  "DOGEUSDT": 1798376400000,
-  "AVAXUSDT": 1798376400000,
-  "LINKUSDT": 1798376400000,
-  "LTCUSDT": 1798376400000
+  "BTCUSDT": 1798380000000,
+  "ETHUSDT": 1798380000000,
+  "SOLUSDT": 1798380000000,
+  "BNBUSDT": 1798380000000,
+  "XRPUSDT": 1798380000000,
+  "ADAUSDT": 1798380000000,
+  "DOGEUSDT": 1798380000000,
+  "AVAXUSDT": 1798380000000,
+  "LINKUSDT": 1798380000000,
+  "LTCUSDT": 1798380000000
  }
 }
