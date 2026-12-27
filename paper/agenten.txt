@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-27 16:02 UTC
+JARVIS-AGENTEN · 2026-12-27 16:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -90,5 +90,4 @@ SCREENER
   LTC   1h         42.73  Trend aufwärts EMA200  +1.91 %  RSI 65.7  
   LTC   4h         42.73  Trend aufwärts EMA200  +1.98 %  RSI 57.4  
 
-NEWS (1 neu)
-  BTC: XRP could post worst-ever Q4 loss
+NEWS (0 neu)
