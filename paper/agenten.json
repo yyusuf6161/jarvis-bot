@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 01:24 UTC",
+ "erstellt": "2026-12-27 02:13 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1070.14,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49239.95,
+   "preis": 49286.32,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.98,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": 3.05,
+   "rsi": 48.1,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1577.3,
+   "preis": 1580.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.82,
-   "rsi": 51.4,
+   "abstand_ema200_prozent": 3.02,
+   "rsi": 54.6,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.74,
+   "preis": 59.83,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.37,
-   "rsi": 37.4,
+   "abstand_ema200_prozent": 0.51,
+   "rsi": 39.9,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 466.3,
+   "preis": 466.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.2,
-   "rsi": 51.2,
+   "abstand_ema200_prozent": 2.31,
+   "rsi": 53.5,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8009,
+   "preis": 0.8028,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.62,
-   "rsi": 40.9,
+   "abstand_ema200_prozent": 1.84,
+   "rsi": 44.4,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1261,
+   "preis": 0.1266,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.8,
-   "rsi": 33.4,
+   "abstand_ema200_prozent": -1.4,
+   "rsi": 39.0,
    "signale": []
   },
   {
@@ -429,10 +429,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04867,
+   "preis": 0.04861,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.81,
-   "rsi": 33.7,
+   "abstand_ema200_prozent": -0.92,
+   "rsi": 32.7,
    "signale": []
   },
   {
@@ -449,10 +449,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.729,
+   "preis": 5.743,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.92,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": -1.66,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -467,10 +467,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.784,
+   "preis": 7.801,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.42,
-   "rsi": 42.3,
+   "abstand_ema200_prozent": 0.63,
+   "rsi": 45.2,
    "signale": []
   },
   {
@@ -485,11 +485,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.19,
+   "preis": 42.06,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.75,
-   "rsi": 54.3,
-   "signale": []
+   "abstand_ema200_prozent": 0.44,
+   "rsi": 50.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -501,20 +503,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/?.tsrc=rss",
-   "datum": "Sat, 26 Dec 2026 22:16:03 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "SBI’s yen stablecoin has ¥32.5 billion and one exchange. On January 6 it reaches Ethereum",
-   "link": "https://www.coinspeaker.com/sbi-jpysc-yen-stablecoin-ethereum-january-6/?.tsrc=rss",
-   "datum": "Sat, 26 Dec 2026 21:59:24 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
