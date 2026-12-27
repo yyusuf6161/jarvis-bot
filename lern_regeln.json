@@ -1,4 +1,36 @@
 {
- "datum": "2026-12-26T11:01",
- "aktiv": false
+ "datum": "2026-12-27T11:19",
+ "aktiv": true,
+ "regel": {
+  "min_m5": 8,
+  "max_m5": 1000,
+  "max_h1": 100000,
+  "min_liq": 30000,
+  "mcap_min": 0,
+  "mcap_max": 1000000,
+  "min_vol_m5": 0,
+  "min_kaeufe": 30,
+  "min_verhaeltnis": 2.5,
+  "min_alter": 0,
+  "max_alter": 100000,
+  "socials": false,
+  "rug_ok": false,
+  "sl": -35,
+  "tp": 50,
+  "halten": 30
+ },
+ "training": {
+  "trades": 98,
+  "schnitt": 1.59,
+  "summe": 156.1,
+  "treffer": 40,
+  "guete": 0.43231436466907347
+ },
+ "pruefung": {
+  "trades": 82,
+  "schnitt": 0.79,
+  "summe": 64.8,
+  "treffer": 48,
+  "guete": 0.15697933751259746
+ }
 }
