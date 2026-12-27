@@ -16,7 +16,7 @@ permissions:
   actions: write              # darf Workflows starten, sonst nichts
 
 concurrency:
-  group: jarvis-wecker        # nie zwei Wecker gleichzeitig
+  group: jarvis-wecker-test        # nie zwei Wecker gleichzeitig
   cancel-in-progress: false
 
 jobs:
@@ -26,7 +26,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      WECKEN: "5"             # so oft wecken, dann Neustart (GitHub erlaubt max. 6 Std. pro Lauf)
+      WECKEN: "1"             # so oft wecken, dann Neustart (GitHub erlaubt max. 6 Std. pro Lauf)
       MINUTE: "5"             # 5 nach, dann ist die 1h-Kerze sicher fertig
     steps:
       - name: Jede Stunde Jarvis wecken
@@ -49,7 +49,7 @@ jobs:
             warten=$(( (MINUTE * 60 - jetzt % 3600 + 3600) % 3600 ))
             [ "$warten" -eq 0 ] && warten=3600
             echo "Runde $runde von $WECKEN: schlafe $((warten / 60)) Min."
-            sleep "$warten"
+            sleep 2
             # Nicht dazwischenfunken: GitHub merkt sich pro Gruppe nur einen wartenden Lauf
             # und wuerde sonst das wartende Labor abbrechen.
             for i in $(seq 20); do labor_laeuft || break; echo "Labor laeuft, warte"; sleep 60; done
