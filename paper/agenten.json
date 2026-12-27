@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 20:36 UTC",
+ "erstellt": "2026-12-27 21:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1089.08,
@@ -20,18 +20,18 @@
    "einstieg": 60.08,
    "stop": 59.41,
    "ziel": 61.42,
-   "preis_jetzt": 61.1,
-   "r_jetzt": 1.52,
+   "preis_jetzt": 60.44,
+   "r_jetzt": 0.54,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 79.4,
-    "stop_zuerst_prozent": 20.6,
+    "ziel_zuerst_prozent": 46.1,
+    "stop_zuerst_prozent": 53.9,
     "offen_prozent": 0.0,
-    "mittel_r": 1.2,
+    "mittel_r": 0.2,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
-    "urteil": "Vorteil auf der Seite des Trades"
+    "urteil": "nahe am Münzwurf"
    },
    "risiko": {
     "status": "OK",
@@ -397,10 +397,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 50198.7,
+   "preis": 49767.18,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.27,
-   "rsi": 64.7,
+   "abstand_ema200_prozent": 3.34,
+   "rsi": 51.6,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1607.56,
+   "preis": 1590.16,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.11,
-   "rsi": 63.6,
+   "abstand_ema200_prozent": 2.95,
+   "rsi": 49.7,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.1,
+   "preis": 60.44,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.39,
-   "rsi": 63.6,
+   "abstand_ema200_prozent": 1.27,
+   "rsi": 49.7,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 471.7,
+   "preis": 468.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.87,
-   "rsi": 63.4,
+   "abstand_ema200_prozent": 2.13,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -469,11 +469,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8067,
+   "preis": 0.7994,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.99,
-   "rsi": 52.7,
-   "signale": []
+   "abstand_ema200_prozent": 1.06,
+   "rsi": 42.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -487,10 +489,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1266,
+   "preis": 0.125,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.19,
-   "rsi": 47.2,
+   "abstand_ema200_prozent": -2.41,
+   "rsi": 38.1,
    "signale": []
   },
   {
@@ -505,10 +507,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04903,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.05,
-   "rsi": 53.3,
+   "preis": 0.04854,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.94,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -525,11 +527,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.817,
+   "preis": 5.76,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.19,
-   "rsi": 59.3,
-   "signale": []
+   "abstand_ema200_prozent": -1.16,
+   "rsi": 47.1,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -543,11 +547,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.928,
+   "preis": 7.835,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.05,
-   "rsi": 60.5,
-   "signale": []
+   "abstand_ema200_prozent": 0.84,
+   "rsi": 47.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -561,11 +567,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.58,
+   "preis": 42.24,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.49,
-   "rsi": 57.4,
-   "signale": []
+   "abstand_ema200_prozent": 0.67,
+   "rsi": 47.1,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -577,7 +585,26 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
+   "link": "https://beincrypto.com/bitcoin-gold-stocks-events-final-week/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 21:00:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent",
+   "link": "https://beincrypto.com/debank-hack-hi-bug-wallets-refunded/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 20:30:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says",
+   "link": "https://cryptonews.com/news/bybit-freezes-coinbase-exploit-usdc/?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 20:23:47 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -597,9 +624,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "kraken lets users borrow usdc against bitcoin at a 6.5% rate",
-  "history is on bitcoin's side if the u.s. dollar slips",
-  "circle stocks fall 6.57% as crypto selloff deepens and usdc supply shrinks",
   "robinhood stocks fall 3.99% as crypto slide outweighs new buy rating from jones",
   "crypto theft hits $9 billion in 2026, this country took 83% of it",
   "coinbase falls 4% as bitcoin slides below $45,000 and misses tech rebound",
@@ -1196,7 +1220,10 @@
   "chainlink has outperformed xrp in 2026. what could that mean for 2027?",
   "urgent: 410,000 crypto keys exposed, is your crypto safe?",
   "xrp could post worst-ever q4 loss",
-  "chatgpt identifies the cryptocurrency that could pose the biggest threat to xrp"
+  "chatgpt identifies the cryptocurrency that could pose the biggest threat to xrp",
+  "5 events that could move bitcoin, gold and stocks in the final week of 2026",
+  "ethereum users lost money to a “hi” they say they never sent",
+  "bybit froze 604,095 usdc tied to coinbase exploit, investigator says"
  ],
  "quellen": [
   "Binance"
