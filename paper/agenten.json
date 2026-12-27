@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 21:06 UTC",
+ "erstellt": "2026-12-27 22:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1089.08,
@@ -20,14 +20,14 @@
    "einstieg": 60.08,
    "stop": 59.41,
    "ziel": 61.42,
-   "preis_jetzt": 60.44,
-   "r_jetzt": 0.54,
+   "preis_jetzt": 60.28,
+   "r_jetzt": 0.3,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 46.1,
-    "stop_zuerst_prozent": 53.9,
-    "offen_prozent": 0.0,
-    "mittel_r": 0.2,
+    "ziel_zuerst_prozent": 38.7,
+    "stop_zuerst_prozent": 61.3,
+    "offen_prozent": -0.0,
+    "mittel_r": -0.02,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -397,10 +397,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49767.18,
+   "preis": 49658.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.34,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": 3.08,
+   "rsi": 48.9,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1590.16,
+   "preis": 1585.65,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.95,
-   "rsi": 49.7,
+   "abstand_ema200_prozent": 2.63,
+   "rsi": 46.9,
    "signale": []
   },
   {
@@ -433,11 +433,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.44,
+   "preis": 60.28,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.27,
-   "rsi": 49.7,
-   "signale": []
+   "abstand_ema200_prozent": 1.0,
+   "rsi": 47.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -451,11 +453,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 468.4,
+   "preis": 467.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.13,
-   "rsi": 48.0,
-   "signale": []
+   "abstand_ema200_prozent": 1.85,
+   "rsi": 43.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -469,13 +473,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7994,
+   "preis": 0.7985,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.06,
-   "rsi": 42.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.94,
+   "rsi": 41.1,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -489,10 +491,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.125,
+   "preis": 0.1252,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.41,
-   "rsi": 38.1,
+   "abstand_ema200_prozent": -2.23,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -507,10 +509,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04854,
+   "preis": 0.04843,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.94,
-   "rsi": 43.2,
+   "abstand_ema200_prozent": -1.15,
+   "rsi": 41.3,
    "signale": []
   },
   {
@@ -527,13 +529,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.76,
+   "preis": 5.756,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.16,
-   "rsi": 47.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.21,
+   "rsi": 46.4,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -547,13 +547,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.835,
+   "preis": 7.783,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.84,
-   "rsi": 47.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.17,
+   "rsi": 41.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -567,13 +565,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.24,
+   "preis": 42.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.67,
-   "rsi": 47.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.31,
+   "rsi": 43.4,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -587,22 +583,16 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
-   "link": "https://beincrypto.com/bitcoin-gold-stocks-events-final-week/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 21:00:00 +0000"
+   "coin": "ETH",
+   "titel": "Only 0.035% of Scroll’s SCR has left for Ethereum days before exchanges switch",
+   "link": "https://www.coinspeaker.com/scroll-scr-migration-ethereum-exchanges-december-31/?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 20:39:17 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent",
-   "link": "https://beincrypto.com/debank-hack-hi-bug-wallets-refunded/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 20:30:00 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says",
-   "link": "https://cryptonews.com/news/bybit-freezes-coinbase-exploit-usdc/?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 20:23:47 +0000"
+   "coin": "XRP",
+   "titel": "How High Could XRP Go Without Mass Banking Adoption? ChatGPT Gives a Surprising Answer",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/how-high-could-xrp-go-without-mass-banking-adoption-chatgpt-gives-a-surprising-answer/?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 21:23:50 +0000"
   }
  ],
  "alarme": [],
@@ -624,8 +614,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "robinhood stocks fall 3.99% as crypto slide outweighs new buy rating from jones",
-  "crypto theft hits $9 billion in 2026, this country took 83% of it",
   "coinbase falls 4% as bitcoin slides below $45,000 and misses tech rebound",
   "bitcoin buyers stack over $250m in orders near $40k, glassnode warns a retest of crypto crash low is 'a real risk'",
   "the sec just cleared the way for wisdomtree to put etf shares directly onchain",
@@ -1223,7 +1211,9 @@
   "chatgpt identifies the cryptocurrency that could pose the biggest threat to xrp",
   "5 events that could move bitcoin, gold and stocks in the final week of 2026",
   "ethereum users lost money to a “hi” they say they never sent",
-  "bybit froze 604,095 usdc tied to coinbase exploit, investigator says"
+  "bybit froze 604,095 usdc tied to coinbase exploit, investigator says",
+  "only 0.035% of scroll’s scr has left for ethereum days before exchanges switch",
+  "how high could xrp go without mass banking adoption? chatgpt gives a surprising answer"
  ],
  "quellen": [
   "Binance"
