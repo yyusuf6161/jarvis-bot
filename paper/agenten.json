@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 04:06 UTC",
+ "erstellt": "2026-12-27 05:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1070.14,
@@ -321,11 +321,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49297.83,
+   "preis": 49199.61,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.01,
-   "rsi": 48.7,
-   "signale": []
+   "abstand_ema200_prozent": 2.77,
+   "rsi": 45.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -339,10 +341,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1579.78,
+   "preis": 1577.91,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.89,
-   "rsi": 53.3,
+   "abstand_ema200_prozent": 2.74,
+   "rsi": 51.4,
    "signale": []
   },
   {
@@ -357,10 +359,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.84,
+   "preis": 59.92,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.52,
-   "rsi": 42.7,
+   "abstand_ema200_prozent": 0.65,
+   "rsi": 44.7,
    "signale": []
   },
   {
@@ -375,10 +377,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 467.5,
+   "preis": 467.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.4,
-   "rsi": 55.5,
+   "abstand_ema200_prozent": 2.39,
+   "rsi": 55.9,
    "signale": []
   },
   {
@@ -393,10 +395,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8033,
+   "preis": 0.8023,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.87,
-   "rsi": 46.7,
+   "abstand_ema200_prozent": 1.73,
+   "rsi": 45.3,
    "signale": []
   },
   {
@@ -411,10 +413,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1265,
+   "preis": 0.1263,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.44,
-   "rsi": 40.8,
+   "abstand_ema200_prozent": -1.58,
+   "rsi": 39.5,
    "signale": []
   },
   {
@@ -429,10 +431,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04847,
+   "preis": 0.04845,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.18,
-   "rsi": 32.5,
+   "abstand_ema200_prozent": -1.21,
+   "rsi": 32.1,
    "signale": []
   },
   {
@@ -449,10 +451,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.714,
+   "preis": 5.711,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.11,
-   "rsi": 38.9,
+   "abstand_ema200_prozent": -2.14,
+   "rsi": 38.4,
    "signale": []
   },
   {
@@ -467,10 +469,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.785,
+   "preis": 7.774,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.42,
-   "rsi": 43.9,
+   "abstand_ema200_prozent": 0.27,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -485,10 +487,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.81,
+   "preis": 41.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.15,
-   "rsi": 43.3,
+   "abstand_ema200_prozent": -0.39,
+   "rsi": 40.7,
    "signale": []
   },
   {
@@ -506,9 +508,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoins-slide-stocks-lower-treasury-yields-highest-mcglone-warns/cNdAGSlRaBK?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 03:28:52 +0000"
+   "titel": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 04:12:15 +0000"
   }
  ],
  "alarme": [],
@@ -530,7 +532,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin's roller-coaster ride could get even wilder",
   "before the bell: bitcoin, s&amp;p 500 sink amid investor fear",
   "bitcoin blinks overnight as dip buyers show up, strategy stock tests saylor's patience",
   "3 financial stocks investors may prefer as crypto trust weakens",
@@ -1129,7 +1130,8 @@
   "has holding ethereum instead of bitcoin been worth the extra risk?",
   "crypto market today, dec. 26: crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
   "sbi’s yen stablecoin has ¥32.5 billion and one exchange. on january 6 it reaches ethereum",
-  "bitcoin’s slide could drag stocks lower as treasury yields near highest year-end level since 2001, mcglone warns"
+  "bitcoin’s slide could drag stocks lower as treasury yields near highest year-end level since 2001, mcglone warns",
+  "bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh"
  ],
  "quellen": [
   "Binance"
