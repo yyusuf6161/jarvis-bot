@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 09:06 UTC",
+ "erstellt": "2026-12-27 10:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1070.14,
@@ -321,13 +321,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49768.82,
+   "preis": 49676.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.83,
-   "rsi": 61.8,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 3.6,
+   "rsi": 58.6,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -341,13 +339,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1599.51,
+   "preis": 1593.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.01,
-   "rsi": 68.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 3.58,
+   "rsi": 61.5,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -361,14 +357,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.5,
+   "preis": 60.31,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.58,
-   "rsi": 57.9,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.25,
+   "rsi": 53.1,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -382,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 470.4,
+   "preis": 469.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.89,
-   "rsi": 65.4,
+   "abstand_ema200_prozent": 2.65,
+   "rsi": 59.7,
    "signale": []
   },
   {
@@ -400,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8078,
+   "preis": 0.8056,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.34,
-   "rsi": 54.6,
+   "abstand_ema200_prozent": 2.04,
+   "rsi": 50.6,
    "signale": []
   },
   {
@@ -418,11 +411,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.128,
+   "preis": 0.1271,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.23,
-   "rsi": 54.8,
-   "signale": []
+   "abstand_ema200_prozent": -0.92,
+   "rsi": 47.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -436,10 +431,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04891,
+   "preis": 0.04875,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.25,
-   "rsi": 47.1,
+   "abstand_ema200_prozent": -0.57,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -454,13 +449,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.786,
+   "preis": 5.777,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.81,
-   "rsi": 55.1,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -0.95,
+   "rsi": 53.0,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -474,14 +467,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.886,
+   "preis": 7.874,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.68,
-   "rsi": 59.7,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.51,
+   "rsi": 57.6,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -495,12 +485,12 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.21,
+   "preis": 42.49,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.79,
-   "rsi": 56.4,
+   "abstand_ema200_prozent": 1.45,
+   "rsi": 62.8,
    "signale": [
-    "kreuzt EMA50"
+    "Ausbruch über 20-Kerzen-Hoch"
    ]
   },
   {
@@ -517,10 +507,10 @@
  ],
  "news": [
   {
-   "coin": "ETH",
-   "titel": "Sifi users on all seven chains urged to revoke approvals after exploit drains $235k",
-   "link": "https://cryptonews.com/news/sifi-users-revoke-approvals-exploit/?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 08:08:59 +0000"
+   "coin": "BTC",
+   "titel": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win?",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/privacy-coins-had-their-moment-in-2026-as-bitcoin-sank-but-did-the-whole-sector-win/cNdAJksRaBV?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 09:06:50 +0000"
   }
  ],
  "alarme": [],
@@ -542,7 +532,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "3 financial stocks investors may prefer as crypto trust weakens",
   "bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
   "redstone tests quantum-resistant data feeds for blackrock’s buidl fund",
   "chainlink brings nyse stock data to more than 70 blockchains",
@@ -1141,7 +1130,8 @@
   "bitcoin’s slide could drag stocks lower as treasury yields near highest year-end level since 2001, mcglone warns",
   "bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
   "bittensor’s tao ignites on supply cuts and musk’s ai shoutout — is a 200% rally against bitcoin next?",
-  "sifi users on all seven chains urged to revoke approvals after exploit drains $235k"
+  "sifi users on all seven chains urged to revoke approvals after exploit drains $235k",
+  "privacy coins had their moment in 2026 as bitcoin sank — but did the whole sector win?"
  ],
  "quellen": [
   "Binance"
