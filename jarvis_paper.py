@@ -191,7 +191,7 @@ def spur(strat, stand_pfad, cache):
     if neu:
         senden(f"{label}🚀 Paper Trading gestartet\nStrategie: {strat['name']}\n"
                f"Coins: {', '.join(kurz(c) for c in COINS)}\nSpielgeld: {STARTKONTO:,.0f} $")
-    elif os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    elif os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and os.environ.get("VOM_WECKER") != "true":
         senden(f"{label}☁️ Jarvis laeuft. Strategie: {strat['name']}\n"
                f"Offene Trades: {len(stand['offen'])} · Abgeschlossen: {len(stand['geschlossen'])}\n"
                f"Spielgeld-Konto: {stand['konto']:,.2f} $")

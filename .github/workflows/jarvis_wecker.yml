@@ -1,0 +1,66 @@
+name: Jarvis Wecker
+
+# GitHub startet Zeitplaene oft nur alle 4 bis 10 Stunden statt jede Stunde.
+# Darum gibt es diesen Wecker: Er bleibt ca. 5 Stunden wach und startet jede Stunde
+# um 5 nach "Jarvis Paper Trading". Danach startet er sich selbst neu.
+# Er handelt nicht und aendert keine Dateien.
+#
+# Ausschalten: Actions -> "Jarvis Wecker" -> Drei Punkte -> "Disable workflow".
+
+on:
+  schedule:
+    - cron: "35 */2 * * *"   # nur Notfall: falls die Kette mal reisst, faengt sie so neu an
+  workflow_dispatch:
+
+permissions:
+  actions: write              # darf Workflows starten, sonst nichts
+
+concurrency:
+  group: jarvis-wecker        # nie zwei Wecker gleichzeitig
+  cancel-in-progress: false
+
+jobs:
+  wecker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      WECKEN: "5"             # so oft wecken, dann Neustart (GitHub erlaubt max. 6 Std. pro Lauf)
+      MINUTE: "5"             # 5 nach, dann ist die 1h-Kerze sicher fertig
+    steps:
+      - name: Jede Stunde Jarvis wecken
+        run: |
+          versuche() {        # bis zu 5 Versuche, falls GitHub kurz hakt
+            for i in 1 2 3 4 5; do "$@" && return 0; sleep 20; done
+            return 1
+          }
+          labor_laeuft() {    # Lernen oder Labor aktiv oder in der Warteschlange?
+            for w in jarvis_lernen.yml jarvis_labor_gross.yml; do
+              n=$(gh run list --workflow "$w" --limit 5 --json status \
+                    --jq '[.[] | select(.status != "completed")] | length') || n=0
+              [ "${n:-0}" -gt 0 ] && return 0
+            done
+            return 1
+          }
+          geklappt=0
+          for runde in $(seq "$WECKEN"); do
+            jetzt=$(date +%s)
+            warten=$(( (MINUTE * 60 - jetzt % 3600 + 3600) % 3600 ))
+            [ "$warten" -eq 0 ] && warten=3600
+            echo "Runde $runde von $WECKEN: schlafe $((warten / 60)) Min."
+            sleep "$warten"
+            # Nicht dazwischenfunken: GitHub merkt sich pro Gruppe nur einen wartenden Lauf
+            # und wuerde sonst das wartende Labor abbrechen.
+            for i in $(seq 20); do labor_laeuft || break; echo "Labor laeuft, warte"; sleep 60; done
+            if versuche gh workflow run jarvis.yml -f wecker=true; then
+              geklappt=$((geklappt + 1)); echo "Jarvis geweckt: $(date -u +%H:%M) UTC"
+            else
+              echo "::warning::Wecken hat nicht geklappt"
+            fi
+          done
+          [ "$geklappt" -gt 0 ]   # nur rot, wenn gar nichts ging
+      - name: Naechsten Wecker starten
+        run: |
+          for i in 1 2 3 4 5; do gh workflow run jarvis_wecker.yml && exit 0; sleep 20; done
+          exit 1

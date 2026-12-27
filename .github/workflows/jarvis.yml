@@ -2,8 +2,13 @@ name: Jarvis Paper Trading
 
 on:
   schedule:
-    - cron: "5 * * * *"      # jede Stunde, 5 Minuten nach jeder fertigen 1h-Kerze
+    - cron: "5 * * * *"      # Reserve. Puenktlich jede Stunde startet ihn jarvis_wecker.yml
   workflow_dispatch:          # Knopf "Run workflow" zum Testen
+    inputs:
+      wecker:
+        description: "Vom Wecker gestartet (dann keine Status-Nachricht)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # damit Jarvis sein Tagebuch speichern darf
@@ -16,6 +21,8 @@ jobs:
   paper:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      VOM_WECKER: ${{ inputs.wecker }}   # "true" = keine Status-Nachricht jede Stunde
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

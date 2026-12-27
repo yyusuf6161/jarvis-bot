@@ -379,7 +379,8 @@ def main():
         telegram(a, tg)
     stunde = datetime.now(timezone.utc).hour
     heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if args.bericht or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or \
+    von_hand = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and os.environ.get("VOM_WECKER") != "true"
+    if args.bericht or von_hand or \
             (stunde == BERICHT_STUNDE_UTC and alt.get("bericht_tag") != heute):
         telegram(kurzbericht(ergebnisse, scan, neue_news), tg)
         daten = lesen(AUSGABE_JSON, {})
