@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27 10:06 UTC",
+ "erstellt": "2026-12-27 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1070.14,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49676.8,
+   "preis": 49790.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.6,
-   "rsi": 58.6,
+   "abstand_ema200_prozent": 3.79,
+   "rsi": 61.3,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1593.5,
+   "preis": 1592.79,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.58,
-   "rsi": 61.5,
+   "abstand_ema200_prozent": 3.5,
+   "rsi": 60.7,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.31,
+   "preis": 60.32,
    "trend": "aufwärts",
    "abstand_ema200_prozent": 1.25,
-   "rsi": 53.1,
+   "rsi": 53.3,
    "signale": []
   },
   {
@@ -377,7 +377,7 @@
    "intervall": "1h",
    "preis": 469.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.65,
+   "abstand_ema200_prozent": 2.62,
    "rsi": 59.7,
    "signale": []
   },
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.8056,
+   "preis": 0.8057,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.04,
-   "rsi": 50.6,
+   "abstand_ema200_prozent": 2.03,
+   "rsi": 50.8,
    "signale": []
   },
   {
@@ -411,13 +411,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1271,
+   "preis": 0.1268,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.92,
-   "rsi": 47.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.14,
+   "rsi": 45.0,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -431,10 +429,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04875,
+   "preis": 0.04874,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.57,
-   "rsi": 43.2,
+   "abstand_ema200_prozent": -0.58,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -449,10 +447,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.777,
+   "preis": 5.765,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.95,
-   "rsi": 53.0,
+   "abstand_ema200_prozent": -1.15,
+   "rsi": 50.3,
    "signale": []
   },
   {
@@ -467,10 +465,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.874,
+   "preis": 7.868,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.51,
-   "rsi": 57.6,
+   "abstand_ema200_prozent": 1.42,
+   "rsi": 56.5,
    "signale": []
   },
   {
@@ -485,10 +483,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 42.49,
+   "preis": 42.55,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.45,
-   "rsi": 62.8,
+   "abstand_ema200_prozent": 1.57,
+   "rsi": 64.1,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch"
    ]
@@ -508,9 +506,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win?",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/privacy-coins-had-their-moment-in-2026-as-bitcoin-sank-but-did-the-whole-sector-win/cNdAJksRaBV?.tsrc=rss",
-   "datum": "Sun, 27 Dec 2026 09:06:50 +0000"
+   "titel": "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness",
+   "link": "https://stocktwits.com/news-articles/markets/equity/eric-balchunas-says-bitcoin-survived-seven-50-crashes-in-17-years-and-et-fs-fixed-its-biggest-weakness/cNdAOikRaBA?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 10:56:39 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns",
+   "link": "https://stocktwits.com/news-articles/markets/equity/arthur-hayes-says-an-oracle-or-soft-bank-bankruptcy-would-signal-the-ai-bubble-has-popped-he-d-bet-on-crypto-and-gold-for-5x-returns/cNdAaFlRaBp?.tsrc=rss",
+   "datum": "Sun, 27 Dec 2026 10:26:02 +0000"
   }
  ],
  "alarme": [],
@@ -532,8 +536,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
-  "redstone tests quantum-resistant data feeds for blackrock’s buidl fund",
   "chainlink brings nyse stock data to more than 70 blockchains",
   "urgent: 410,000 crypto keys exposed, is your crypto safe?",
   "coinbase’s 25% collapse over 1 month: goldman sachs expects 65% returns for buyers at today’s price",
@@ -1131,7 +1133,9 @@
   "bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
   "bittensor’s tao ignites on supply cuts and musk’s ai shoutout — is a 200% rally against bitcoin next?",
   "sifi users on all seven chains urged to revoke approvals after exploit drains $235k",
-  "privacy coins had their moment in 2026 as bitcoin sank — but did the whole sector win?"
+  "privacy coins had their moment in 2026 as bitcoin sank — but did the whole sector win?",
+  "eric balchunas says bitcoin survived seven 50% crashes in 17 years — and etfs fixed its biggest weakness",
+  "arthur hayes says an oracle or softbank bankruptcy would signal the ai bubble has popped — he'd bet on crypto and gold f"
  ],
  "quellen": [
   "Binance"
