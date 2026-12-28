@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 10:06 UTC",
+ "erstellt": "2026-12-28 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48333.89,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.23,
-   "rsi": 34.6,
+   "preis": 48201.87,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.05,
+   "rsi": 32.7,
    "signale": []
   },
   {
@@ -304,10 +304,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1536.68,
+   "preis": 1534.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.63,
-   "rsi": 29.4,
+   "abstand_ema200_prozent": -0.75,
+   "rsi": 28.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -326,10 +326,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.73,
+   "preis": 58.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.51,
-   "rsi": 32.8,
+   "abstand_ema200_prozent": -1.73,
+   "rsi": 31.2,
    "signale": []
   },
   {
@@ -348,7 +348,7 @@
    "intervall": "1h",
    "preis": 455.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.71,
+   "abstand_ema200_prozent": -0.7,
    "rsi": 27.2,
    "signale": [
     "überverkauft (RSI < 30)"
@@ -369,10 +369,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7699,
+   "preis": 0.7677,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.53,
-   "rsi": 24.6,
+   "abstand_ema200_prozent": -2.78,
+   "rsi": 23.2,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -391,10 +391,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1229,
+   "preis": 0.1228,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.63,
-   "rsi": 37.3,
+   "abstand_ema200_prozent": -3.67,
+   "rsi": 36.8,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04706,
+   "preis": 0.04704,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.64,
-   "rsi": 31.2,
+   "abstand_ema200_prozent": -3.65,
+   "rsi": 30.9,
    "signale": []
   },
   {
@@ -431,13 +431,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.555,
+   "preis": 5.572,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.3,
-   "rsi": 26.6,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.97,
+   "rsi": 30.9,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -453,10 +451,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.476,
+   "preis": 7.461,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.55,
-   "rsi": 22.7,
+   "abstand_ema200_prozent": -3.71,
+   "rsi": 21.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -475,10 +473,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.8,
+   "preis": 40.32,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.61,
-   "rsi": 28.8,
+   "abstand_ema200_prozent": -3.72,
+   "rsi": 23.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -495,50 +493,7 @@
    ]
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-stocks-erase-christmas-gains-50k-us-strikes-cuba/cNdM0NORa9m?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 09:41:53 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Should You Buy Bitcoin While It's Under $50,000?",
-   "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-bitcoin-while-it-s-under-usd50-000/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 09:15:01 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went",
-   "link": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 09:04:46 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Gopax reopens crypto trading after a 52-day freeze, to a near-empty order book",
-   "link": "https://www.coinspeaker.com/gopax-reopens-trading-after-52-day-freeze/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:14:44 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Mt. Gox estate moves 34,358 BTC into six new wallets: what creditors should know",
-   "link": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:11:29 +0000"
-  },
-  {
-   "coin": "ADA",
-   "titel": "What Would It Take for Cardano to Get Back to $1?",
-   "link": "https://www.fool.com/investing/2026/12/28/what-would-it-take-for-cardano-to-get-back-to-usd1/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 09:50:02 +0000"
-  },
-  {
-   "coin": "AVAX",
-   "titel": "Aave Risk Adviser Moves to Close Borrowing on Four Volatile Tokens",
-   "link": "https://www.cryptoprowl.com/releases/aave-risk-adviser-moves-to-close-borrowing-on-four-volatile-tokens-8404?.tsrc=rss",
-   "datum": "Tue, 15 Dec 2026 22:44:00 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
