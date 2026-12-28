@@ -20,7 +20,7 @@
    "familie": "Korridor-Umkehr",
    "status": "durchgefallen",
    "labor": {
-    "getestet": "2026-12-27",
+    "getestet": "2026-12-28",
     "bestanden": false,
     "warum": "Im Training gut, aber in einer Pruefung (neue Daten) im Minus.",
     "beste": {
@@ -126,6 +126,10 @@
     },
     {
      "datum": "2026-12-27",
+     "bestanden": false
+    },
+    {
+     "datum": "2026-12-28",
      "bestanden": false
     }
    ]
