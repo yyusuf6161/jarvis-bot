@@ -1,7 +1,8 @@
 {
  "start": 1795382454173,
- "konto": 1000.0,
- "offen": [
+ "konto": 988.44,
+ "offen": [],
+ "geschlossen": [
   {
    "coin": "SOLUSDT",
    "intervall": "4h",
@@ -12,11 +13,15 @@
    "ziel": 61.720000000000006,
    "risiko_usd": 10.0,
    "eroeffnet": 1798372800000,
-   "geprueft_bis": 1798387200000,
-   "kerzen": 2
+   "geprueft_bis": 1798401600000,
+   "kerzen": 3,
+   "ergebnis": "STOP",
+   "ausstieg": 59.41,
+   "r": -1.156,
+   "gewinn_usd": -11.56,
+   "geschlossen": 1798401600000
   }
  ],
- "geschlossen": [],
  "gemeldet": [
   "ETHUSDT-4h-verkauf-1794830400000",
   "XRPUSDT-4h-verkauf-1795435200000",
@@ -29,15 +34,15 @@
  ],
  "geprueft_strategie": "NUR KAUF 4h Ziel 2R + Trendfilter",
  "geprueft_kerze": {
-  "BTCUSDT": 1798387200000,
-  "ETHUSDT": 1798387200000,
-  "SOLUSDT": 1798387200000,
-  "BNBUSDT": 1798387200000,
-  "XRPUSDT": 1798387200000,
-  "ADAUSDT": 1798387200000,
-  "DOGEUSDT": 1798387200000,
-  "AVAXUSDT": 1798387200000,
-  "LINKUSDT": 1798387200000,
-  "LTCUSDT": 1798387200000
+  "BTCUSDT": 1798401600000,
+  "ETHUSDT": 1798401600000,
+  "SOLUSDT": 1798401600000,
+  "BNBUSDT": 1798401600000,
+  "XRPUSDT": 1798401600000,
+  "ADAUSDT": 1798401600000,
+  "DOGEUSDT": 1798401600000,
+  "AVAXUSDT": 1798401600000,
+  "LINKUSDT": 1798401600000,
+  "LTCUSDT": 1798401600000
  }
 }
