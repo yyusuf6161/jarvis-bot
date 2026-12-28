@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 21:06 UTC",
+ "erstellt": "2026-12-28 22:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48670.9,
+   "preis": 48636.57,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.87,
-   "rsi": 48.1,
+   "abstand_ema200_prozent": 0.79,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1555.26,
+   "preis": 1555.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.6,
-   "rsi": 50.4,
+   "abstand_ema200_prozent": 0.59,
+   "rsi": 50.3,
    "signale": []
   },
   {
@@ -397,10 +397,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.26,
+   "preis": 59.21,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.51,
-   "rsi": 48.8,
+   "abstand_ema200_prozent": -0.59,
+   "rsi": 47.8,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.9,
+   "preis": 460.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.25,
-   "rsi": 48.4,
+   "abstand_ema200_prozent": 0.31,
+   "rsi": 49.5,
    "signale": []
   },
   {
@@ -435,13 +435,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7639,
+   "preis": 0.765,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.96,
-   "rsi": 29.6,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -2.79,
+   "rsi": 32.4,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -455,10 +453,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.122,
+   "preis": 0.1224,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.95,
-   "rsi": 34.7,
+   "abstand_ema200_prozent": -3.6,
+   "rsi": 39.6,
    "signale": []
   },
   {
@@ -473,10 +471,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04694,
+   "preis": 0.04693,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.53,
-   "rsi": 34.4,
+   "abstand_ema200_prozent": -3.51,
+   "rsi": 34.2,
    "signale": []
   },
   {
@@ -491,10 +489,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.564,
+   "preis": 5.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.73,
-   "rsi": 38.0,
+   "abstand_ema200_prozent": -3.59,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -509,10 +507,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.458,
+   "preis": 7.446,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.4,
-   "rsi": 32.3,
+   "abstand_ema200_prozent": -3.52,
+   "rsi": 31.1,
    "signale": []
   },
   {
@@ -529,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.66,
+   "preis": 39.61,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.89,
-   "rsi": 32.0,
+   "abstand_ema200_prozent": -4.96,
+   "rsi": 31.4,
    "signale": []
   },
   {
@@ -551,33 +549,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 20:57:37 +0000"
+   "titel": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 21:33:36 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 20:16:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
-   "link": "https://beincrypto.com/peter-schiff-microstrategy-strc-bitcoin-warning/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 19:51:53 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Could XRP Become More Valuable Than Ethereum? Claude AI Examines the Possibility",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/could-xrp-become-more-valuable-than-ethereum-claude-ai-examines-the-possibility/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 19:53:21 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-confirmed-liquidity-152325723.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 15:23:25 +0000"
+   "titel": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
+   "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 21:10:00 +0000"
   }
  ],
  "alarme": [],
@@ -599,8 +579,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "metaplanet moves 52% of its bitcoin to coinbase prime: is a big sell-off coming?",
-  "volatility's the price of admission says ponczek",
   "warren accuses regulator of corruption over trump crypto bank",
   "what does blackrock (blk) gain from 11 tokenized etf listings?",
   "are blockchains worse for privacy than your bank?",
@@ -1198,7 +1176,9 @@
   "bitcoin mining difficulty drops 5.9%, set for first annual decline since 2009",
   "peter schiff sees a disaster brewing at microstrategy after latest bitcoin move",
   "could xrp become more valuable than ethereum? claude ai examines the possibility",
-  "xrp price prediction: confirmed liquidity sweep sets stage for a drop to $0.70"
+  "xrp price prediction: confirmed liquidity sweep sets stage for a drop to $0.70",
+  "if the crypto market doubles in value, what could xrp, bitcoin and ethereum be worth?",
+  "economist who called 2008 crash says 'ride bitcoin down to zero'"
  ],
  "quellen": [
   "Binance"
