@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 13:06 UTC",
+ "erstellt": "2026-12-28 14:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48325.0,
+   "preis": 48620.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.21,
-   "rsi": 37.2,
+   "abstand_ema200_prozent": 0.81,
+   "rsi": 44.9,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1535.35,
+   "preis": 1543.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.69,
-   "rsi": 32.4,
+   "abstand_ema200_prozent": -0.16,
+   "rsi": 39.0,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.84,
+   "preis": 59.11,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.28,
-   "rsi": 37.9,
+   "abstand_ema200_prozent": -0.82,
+   "rsi": 43.7,
    "signale": []
   },
   {
@@ -337,10 +337,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 456.5,
+   "preis": 458.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.49,
-   "rsi": 33.4,
+   "abstand_ema200_prozent": -0.03,
+   "rsi": 41.4,
    "signale": []
   },
   {
@@ -355,10 +355,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7661,
+   "preis": 0.7666,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.93,
-   "rsi": 23.5,
+   "abstand_ema200_prozent": -2.84,
+   "rsi": 24.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -377,7 +377,7 @@
    "intervall": "1h",
    "preis": 0.123,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.45,
+   "abstand_ema200_prozent": -3.42,
    "rsi": 39.2,
    "signale": []
   },
@@ -393,10 +393,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04715,
+   "preis": 0.04718,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.35,
-   "rsi": 35.3,
+   "abstand_ema200_prozent": -3.26,
+   "rsi": 36.1,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.57,
+   "preis": 5.586,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.92,
-   "rsi": 33.3,
+   "abstand_ema200_prozent": -3.61,
+   "rsi": 37.1,
    "signale": []
   },
   {
@@ -429,10 +429,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.459,
+   "preis": 7.483,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.66,
-   "rsi": 22.0,
+   "abstand_ema200_prozent": -3.32,
+   "rsi": 27.2,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -449,13 +449,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.34,
+   "preis": 40.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.61,
-   "rsi": 27.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.2,
+   "rsi": 32.1,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -470,45 +468,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "US launches 'precision strike' against Cuba, stock futures fall",
-   "link": "https://finance.yahoo.com/markets/article/us-launches-precision-strike-against-cuba-stock-futures-fall-121307193.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:13:07 +0000"
+   "titel": "Cipher Digital's Debt Is The Risk Behind Its Leases",
+   "link": "https://www.trefis.com/stock/cifr/articles/638960/cipher-digital-s-debt-is-the-risk-behind-its-leases/2026-12-28?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:50:05 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Mining Difficulty Heads for First-Ever Annual Drop — Why Are Miners Switching Off?",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-mining-difficulty-first-annual-decline/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:47:16 +0000"
+   "titel": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:23:42 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is Bitcoin a Buy in 2027?",
-   "link": "https://www.fool.com/investing/2026/12/28/is-bitcoin-a-buy-in-2027/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:11:01 +0000"
+   "titel": "Strategy's 855,000 Bitcoin Sit About $23 Billion Below Cost as Shares Fall",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategys-855-000-bitcoin-sit-132159421.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:21:59 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Wondering Why IREN Fell 68%? Here's What Investors Missed",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wondering-why-iren-fell-68-120552063.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:05:52 +0000"
+   "titel": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-premarket-bitcoin-131200744.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:12:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
-   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:00:22 +0000"
+   "titel": "US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-strike-on-cuba-chip-export-curbs-cloud-market-santa-rally-as-fed-minutes-loom-3-charts-to-watch-this-week/cNdMNCzRa9w?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:02:15 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go?",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-falls-below-trump-announces-us-strike-cuba-low-go/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 11:52:16 +0000"
+   "coin": "XRP",
+   "titel": "XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss",
+   "link": "https://www.ccn.com/news/crypto/xrp-wall-street-journal-ad-lands-xrp-faces-worst-q4-record/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 13:37:16 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Lido Is Moving $397 Million in ETH Off One Operator After a Security Incident",
-   "link": "https://unchainedcrypto.com/lido-is-moving-397-million-in-eth-off-one-operator-after-a-security-incident/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:45:33 +0000"
+   "coin": "DOGE",
+   "titel": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
+   "link": "https://www.fool.com/investing/2026/12/16/prediction-2-popular-cryptocurrencies-plunge-50-more-2027/?.tsrc=rss",
+   "datum": "Wed, 16 Dec 2026 09:49:01 +0000"
   }
  ],
  "alarme": [],
@@ -530,13 +528,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "15-year-old bitcoin is moving at 10x the previous monthly record",
-  "tom lee says it’s ‘very reckless’ to claim bitcoin can be hacked after bill gates’ ai warning — calls october sell-off ‘",
-  "bitcoin's 50% rout in 2026 deals blow to its hedging credentials",
-  "us stock futures advance as ai shares recover while bitcoin remains under pressure: dow jones, s&amp;p, nasdaq, wall str",
-  "if history is any guide, this cryptocurrency is about to go parabolic",
-  "strategy says it overissued strc, would have grown it more steadily",
-  "gemini adds bitcoin sales as a fallback for repaying its planned $50 million yield notes",
   "metaplanet moves $381m in bitcoin to coinbase, bringing total deposits to 52% of holdings",
   "opinion: “crypto is done,” per steve eisman. coinbase and strategy have the most to lose",
   "australia’s central bank just made my case for bitcoin",
@@ -1129,7 +1120,14 @@
   "wondering why iren fell 68%? here's what investors missed",
   "wall street futures decline premarket monday as us strike on cuba fuels geopolitical tensions",
   "bitcoin falls below $48k after trump announces us strike on cuba — how low can it go?",
-  "lido is moving $397 million in eth off one operator after a security incident"
+  "lido is moving $397 million in eth off one operator after a security incident",
+  "cipher digital's debt is the risk behind its leases",
+  "exchange-traded funds, equity futures lower pre-bell monday as trump announces us strike on cuba",
+  "strategy's 855,000 bitcoin sit about $23 billion below cost as shares fall",
+  "crypto stocks slide premarket as bitcoin drops on chip-curb jitters",
+  "us strike on cuba, chip export curbs cloud market’s santa rally as fed minutes loom: 3 charts to watch this week",
+  "xrp lands wall street journal ad as analyst backs $26.30 despite looming q4 record loss",
+  "prediction: these 2 popular cryptocurrencies will plunge by 50% (or more) in 2027"
  ],
  "quellen": [
   "Binance"
