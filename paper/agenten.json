@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 05:06 UTC",
+ "erstellt": "2026-12-28 06:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,12 +321,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48344.67,
+   "preis": 48414.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.25,
-   "rsi": 27.7,
+   "abstand_ema200_prozent": 0.39,
+   "rsi": 29.9,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -342,10 +341,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1558.38,
+   "preis": 1557.19,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.76,
-   "rsi": 34.7,
+   "abstand_ema200_prozent": 0.67,
+   "rsi": 34.1,
    "signale": []
   },
   {
@@ -360,10 +359,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.25,
+   "preis": 59.15,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.71,
-   "rsi": 35.5,
+   "abstand_ema200_prozent": -0.87,
+   "rsi": 34.3,
    "signale": []
   },
   {
@@ -385,7 +384,6 @@
    "abstand_ema200_prozent": 0.07,
    "rsi": 27.6,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -401,10 +399,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7798,
+   "preis": 0.7801,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.39,
-   "rsi": 27.9,
+   "abstand_ema200_prozent": -1.33,
+   "rsi": 28.4,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -423,10 +421,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1232,
+   "preis": 0.1238,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.57,
-   "rsi": 34.0,
+   "abstand_ema200_prozent": -3.07,
+   "rsi": 39.1,
    "signale": []
   },
   {
@@ -441,10 +439,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04754,
+   "preis": 0.04764,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.82,
-   "rsi": 31.9,
+   "abstand_ema200_prozent": -2.59,
+   "rsi": 34.6,
    "signale": []
   },
   {
@@ -459,13 +457,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.62,
+   "preis": 5.621,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.38,
-   "rsi": 30.1,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -3.33,
+   "rsi": 30.3,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -481,12 +477,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.609,
+   "preis": 7.618,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.99,
-   "rsi": 28.1,
+   "abstand_ema200_prozent": -1.85,
+   "rsi": 29.7,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -502,10 +497,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.64,
+   "preis": 41.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.72,
-   "rsi": 37.1,
+   "abstand_ema200_prozent": -0.83,
+   "rsi": 36.1,
    "signale": []
   },
   {
@@ -521,15 +516,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
-   "link": "https://stocktwits.com/news-articles/markets/equity/asst-mstr-ibit-short-interest-december-jumps-bitcoin-rally/cNdMJZaRaBz?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 04:41:18 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked",
-   "link": "https://beincrypto.com/coinbase-satoshi-whitepaper-pdf-discovery/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 04:06:01 +0000"
+   "titel": "Donald Trump Named America's Most Dangerous Enemy. It Isn't a Country",
+   "link": "https://beincrypto.com/trump-named-america-dangerous-enemy/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 05:27:19 +0000"
   }
  ],
  "alarme": [],
@@ -551,7 +540,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "does donald trump support xrp? what his public statements show",
   "why is bitcoin falling again? this time the dollar may be the problem",
   "bitcoin's brutal crash sends a surprising buy signal",
   "sector update: financial stocks retreat late afternoon",
@@ -1150,7 +1138,8 @@
   "what would happen to bitcoin if the u.s. entered a recession?",
   "bitcoin nears holders’ average buy price as whales scoop up 80,000 btc — is a year-end rally coming?",
   "short sellers target asst, mstr, ibit – but bitcoin’s rebound in december has complicated the trade",
-  "is satoshi's name hidden in the bitcoin whitepaper? a coinbase director checked"
+  "is satoshi's name hidden in the bitcoin whitepaper? a coinbase director checked",
+  "donald trump named america's most dangerous enemy. it isn't a country"
  ],
  "quellen": [
   "Binance"
