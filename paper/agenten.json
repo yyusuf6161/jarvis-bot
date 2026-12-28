@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 17:06 UTC",
+ "erstellt": "2026-12-28 18:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48651.32,
+   "preis": 48609.29,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.85,
-   "rsi": 46.4,
+   "abstand_ema200_prozent": 0.76,
+   "rsi": 45.4,
    "signale": []
   },
   {
@@ -303,10 +303,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1548.08,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.14,
-   "rsi": 43.8,
+   "preis": 1544.17,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.11,
+   "rsi": 41.6,
    "signale": []
   },
   {
@@ -321,10 +321,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.15,
+   "preis": 59.16,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.73,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": -0.7,
+   "rsi": 46.1,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.7,
+   "preis": 459.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.21,
-   "rsi": 46.6,
+   "abstand_ema200_prozent": 0.08,
+   "rsi": 44.8,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7616,
+   "preis": 0.7611,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.37,
-   "rsi": 23.1,
+   "abstand_ema200_prozent": -3.4,
+   "rsi": 22.7,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -379,10 +379,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1226,
+   "preis": 0.1225,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.62,
-   "rsi": 38.9,
+   "abstand_ema200_prozent": -3.67,
+   "rsi": 38.3,
    "signale": []
   },
   {
@@ -397,10 +397,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04725,
+   "preis": 0.04715,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.02,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": -3.19,
+   "rsi": 38.1,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.57,
+   "preis": 5.552,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.77,
-   "rsi": 36.9,
+   "abstand_ema200_prozent": -4.05,
+   "rsi": 34.5,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.482,
+   "preis": 7.445,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.24,
-   "rsi": 29.4,
+   "abstand_ema200_prozent": -3.68,
+   "rsi": 26.1,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -453,12 +453,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.73,
+   "preis": 39.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.92,
-   "rsi": 23.9,
+   "abstand_ema200_prozent": -4.71,
+   "rsi": 25.8,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -477,39 +476,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-   "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:58:21 +0000"
+   "titel": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:50:47 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
-   "link": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:47:56 +0000"
+   "titel": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”",
+   "link": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin?ref=yahoofinance&amp;tlnk=yf-261228-xqfhv892&amp;.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:33:39 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why XRP Is Falling Today",
-   "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:43:01 +0000"
+   "titel": "Bitcoin Drives Crypto Market’s Rebound as ETF Outflows Hit $7.4B in 2026",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-drives-crypto-markets-rebound-as-etf-outflows-hit-74b-in-2026-8546?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:32:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:22:15 +0000"
+   "titel": "South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
+   "link": "https://www.cryptoprowl.com/releases/south-koreas-gopax-partially-resumes-crypto-services-52-days-after-security-threat-8544?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:28:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback",
-   "link": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:08:15 +0000"
+   "titel": "Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck",
+   "link": "https://247wallst.com/investing/2026/12/28/coinbase-cratered-57-from-above-250-and-i-still-cant-stop-buying-the-wreck/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:23:38 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Robinhood Markets vs. Toast: Which Stock Is a Better Buy for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/robinhood-markets-vs-toast-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:05:02 +0000"
+   "titel": "U.S. strikes Cuba, bitcoin and gold still slide",
+   "link": "http://videos.coindesk.com/previews/RCPnDKLw?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 17:08:18 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:58:01 +0000"
   }
  ],
  "alarme": [],
@@ -531,13 +536,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "gemini may sell bitcoin to repay investors in proposed $50m retail yield product",
-  "5 things investors need to know about wednesday’s markets",
-  "binance, 3iq and ethereum institutional add momentum to abu dhabi’s digital finance ambitions",
-  "coinbase hops on the trading card trend",
-  "trump's family has lost nearly $4 billion in crypto wealth. but they still made money in a losing market.",
-  "stock market today: dow falls, salesforce slides; micron, anthropic, nvidia rally (live coverage)",
-  "grant cardone plans to sell bitcoin at $1 million: 'get rich for sure, not get rich quick'",
   "bitcoin hovers above $42,000 as fed rate hikes and ai jitters hit crypto",
   "strategy sinks 7% as bitcoin slides below $45,000: jim cramer blames a “double whammy”",
   "coinbase gives wall st. the crypto treatment, bank of england puts stablecoins on a leash",
@@ -1130,7 +1128,14 @@
   "why xrp is falling today",
   "michael saylor’s strategy raises $300 million, buys zero bitcoin",
   "strategy buys no bitcoin for a week, spends $242.6m on strc buyback",
-  "robinhood markets vs. toast: which stock is a better buy for 2027?"
+  "robinhood markets vs. toast: which stock is a better buy for 2027?",
+  "trump drops bombs on cuba, bitcoin drops below $48,000",
+  "strategy falls 4% as bitcoin slides below $50k: schiff says saylor “forced shareholders to sell their bitcoin”",
+  "bitcoin drives crypto market’s rebound as etf outflows hit $7.4b in 2026",
+  "south korea’s gopax partially resumes crypto services 52 days after security threat",
+  "coinbase cratered 57% from above $250 and i still can’t stop buying the wreck",
+  "u.s. strikes cuba, bitcoin and gold still slide",
+  "mt. gox wallets move $1.66 billion in bitcoin, nearly emptying the defunct exchange's stash"
  ],
  "quellen": [
   "Binance"
