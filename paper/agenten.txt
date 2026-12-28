@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 18:06 UTC
+JARVIS-AGENTEN · 2026-12-28 18:55 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -70,11 +70,7 @@ SCREENER
   LTC   1h         39.80  Trend abwärts  EMA200  -4.71 %  RSI 25.8  überverkauft (RSI < 30)
   LTC   4h         40.22  Trend abwärts  EMA200  -3.65 %  RSI 32.5  Bruch unter 20-Kerzen-Tief
 
-NEWS (7 neu)
-  BTC: Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
-  BTC: Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”
-  BTC: Bitcoin Drives Crypto Market’s Rebound as ETF Outflows Hit $7.4B in 2026
-  BTC: South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat
-  BTC: Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck
-  BTC: U.S. strikes Cuba, bitcoin and gold still slide
-  BTC: Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
+NEWS (3 neu)
+  BTC: Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery?
+  BTC: XRP Has Lost 47% This Quarter. How Quickly Could It Recover?
+  BTC: Bitcoin support and resistance zones as BTC trades near $48,600

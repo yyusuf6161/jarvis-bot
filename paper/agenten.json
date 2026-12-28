@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 18:06 UTC",
+ "erstellt": "2026-12-28 18:55 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -476,45 +476,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:50:47 +0000"
+   "titel": "Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/bitcoins-mining-difficulty-has-fallen-14-6-in-2026-could-the-unusual-mining-slowdown-affect-btcs-next-recovery/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 18:35:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”",
-   "link": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin?ref=yahoofinance&amp;tlnk=yf-261228-xqfhv892&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:33:39 +0000"
+   "titel": "XRP Has Lost 47% This Quarter. How Quickly Could It Recover?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/xrp-has-lost-47-this-quarter-how-quickly-could-it-recover/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 18:32:47 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Drives Crypto Market’s Rebound as ETF Outflows Hit $7.4B in 2026",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-drives-crypto-markets-rebound-as-etf-outflows-hit-74b-in-2026-8546?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:32:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
-   "link": "https://www.cryptoprowl.com/releases/south-koreas-gopax-partially-resumes-crypto-services-52-days-after-security-threat-8544?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:28:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck",
-   "link": "https://247wallst.com/investing/2026/12/28/coinbase-cratered-57-from-above-250-and-i-still-cant-stop-buying-the-wreck/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:23:38 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "U.S. strikes Cuba, bitcoin and gold still slide",
-   "link": "http://videos.coindesk.com/previews/RCPnDKLw?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 17:08:18 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 16:58:01 +0000"
+   "titel": "Bitcoin support and resistance zones as BTC trades near $48,600",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-support-resistance-zones-btc-181632063.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 18:16:32 +0000"
   }
  ],
  "alarme": [],
@@ -536,9 +512,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin hovers above $42,000 as fed rate hikes and ai jitters hit crypto",
-  "strategy sinks 7% as bitcoin slides below $45,000: jim cramer blames a “double whammy”",
-  "coinbase gives wall st. the crypto treatment, bank of england puts stablecoins on a leash",
   "bitcoin keeps sliding as extreme fear grips crypto market",
   "hype passes bnb by fully diluted value as it hits records against btc, eth and sol",
   "is blockchain forcing wall street into 24/7 markets?",
@@ -1135,7 +1108,10 @@
   "south korea’s gopax partially resumes crypto services 52 days after security threat",
   "coinbase cratered 57% from above $250 and i still can’t stop buying the wreck",
   "u.s. strikes cuba, bitcoin and gold still slide",
-  "mt. gox wallets move $1.66 billion in bitcoin, nearly emptying the defunct exchange's stash"
+  "mt. gox wallets move $1.66 billion in bitcoin, nearly emptying the defunct exchange's stash",
+  "bitcoin’s mining difficulty has fallen 14.6% in 2026. could the unusual mining slowdown affect btc’s next recovery?",
+  "xrp has lost 47% this quarter. how quickly could it recover?",
+  "bitcoin support and resistance zones as btc trades near $48,600"
  ],
  "quellen": [
   "Binance"
