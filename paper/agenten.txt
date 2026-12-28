@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 09:05 UTC
+JARVIS-AGENTEN · 2026-12-28 10:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -49,30 +49,32 @@ OFFENE TRADES (7)
     Budget: 0.003924 Stück, Einsatz 193.71 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        48,223  Trend abwärts  EMA200  -0.00 %  RSI 31.4  
+  BTC   1h        48,334  Trend aufwärts EMA200  +0.23 %  RSI 34.6  
   BTC   4h        48,008  Trend abwärts  EMA200  -6.83 %  RSI 42.5  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
-  ETH   1h         1,534  Trend abwärts  EMA200  -0.80 %  RSI 27.2  überverkauft (RSI < 30)
+  ETH   1h         1,537  Trend abwärts  EMA200  -0.63 %  RSI 29.4  überverkauft (RSI < 30)
   ETH   4h         1,531  Trend abwärts  EMA200  -3.42 %  RSI 40.9  kreuzt EMA50
-  SOL   1h         58.66  Trend abwärts  EMA200  -1.65 %  RSI 31.1  
+  SOL   1h         58.73  Trend abwärts  EMA200  -1.51 %  RSI 32.8  
   SOL   4h         58.50  Trend abwärts  EMA200  -7.74 %  RSI 39.5  Bruch unter 20-Kerzen-Tief
-  BNB   1h        454.70  Trend abwärts  EMA200  -0.91 %  RSI 23.2  überverkauft (RSI < 30)
+  BNB   1h        455.60  Trend abwärts  EMA200  -0.71 %  RSI 27.2  überverkauft (RSI < 30)
   BNB   4h        453.90  Trend abwärts  EMA200  -6.86 %  RSI 39.4  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
-  XRP   1h        0.7689  Trend abwärts  EMA200  -2.68 %  RSI 22.7  überverkauft (RSI < 30)
+  XRP   1h        0.7699  Trend abwärts  EMA200  -2.53 %  RSI 24.6  überverkauft (RSI < 30)
   XRP   4h        0.7679  Trend abwärts  EMA200  -8.25 %  RSI 35.5  Bruch unter 20-Kerzen-Tief
-  ADA   1h        0.1224  Trend abwärts  EMA200  -4.06 %  RSI 32.9  
+  ADA   1h        0.1229  Trend abwärts  EMA200  -3.63 %  RSI 37.3  
   ADA   4h        0.1223  Trend abwärts  EMA200  -9.41 %  RSI 33.5  Bruch unter 20-Kerzen-Tief
-  DOGE  1h        0.0469  Trend abwärts  EMA200  -4.08 %  RSI 26.0  überverkauft (RSI < 30)
+  DOGE  1h        0.0471  Trend abwärts  EMA200  -3.64 %  RSI 31.2  
   DOGE  4h        0.0471  Trend abwärts  EMA200  -8.86 %  RSI 34.5  Bruch unter 20-Kerzen-Tief
-  AVAX  1h        5.5490  Trend abwärts  EMA200  -4.44 %  RSI 25.0  überverkauft (RSI < 30)
+  AVAX  1h        5.5550  Trend abwärts  EMA200  -4.30 %  RSI 26.6  überverkauft (RSI < 30)
   AVAX  4h        5.5410  Trend abwärts  EMA200  -9.63 %  RSI 33.1  Bruch unter 20-Kerzen-Tief
-  LINK  1h        7.4740  Trend abwärts  EMA200  -3.61 %  RSI 22.3  überverkauft (RSI < 30)
+  LINK  1h        7.4760  Trend abwärts  EMA200  -3.55 %  RSI 22.7  überverkauft (RSI < 30)
   LINK  4h        7.4640  Trend abwärts  EMA200  -7.63 %  RSI 34.0  Bruch unter 20-Kerzen-Tief
-  LTC   1h         40.59  Trend abwärts  EMA200  -3.14 %  RSI 21.8  überverkauft (RSI < 30)
+  LTC   1h         40.80  Trend abwärts  EMA200  -2.61 %  RSI 28.8  überverkauft (RSI < 30)
   LTC   4h         40.71  Trend abwärts  EMA200  -2.78 %  RSI 36.1  Bruch unter 20-Kerzen-Tief
 
-NEWS (5 neu)
-  BTC: US Money Supply Is Growing, But Bitcoin Isn’t Biting Yet — Analysts See A Potential 2027–2029 Breakout
-  BTC: Metaplanet-linked wallets receive 2,272 BTC, mostly from QCP Capital
-  BTC: Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally
-  BTC: Oil, Bitcoin and Gold Markets React As Trump Strikes Cuba
-  BTC: Company News for Dec 28, 2026
+NEWS (7 neu)
+  BTC: Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba
+  BTC: Should You Buy Bitcoin While It's Under $50,000?
+  BTC: Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went
+  BTC: Gopax reopens crypto trading after a 52-day freeze, to a near-empty order book
+  BTC: Mt. Gox estate moves 34,358 BTC into six new wallets: what creditors should know
+  ADA: What Would It Take for Cardano to Get Back to $1?
+  AVAX: Aave Risk Adviser Moves to Close Borrowing on Four Volatile Tokens

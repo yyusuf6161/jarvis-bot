@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 09:05 UTC",
+ "erstellt": "2026-12-28 10:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48222.83,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.0,
-   "rsi": 31.4,
+   "preis": 48333.89,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.23,
+   "rsi": 34.6,
    "signale": []
   },
   {
@@ -304,10 +304,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1534.16,
+   "preis": 1536.68,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.8,
-   "rsi": 27.2,
+   "abstand_ema200_prozent": -0.63,
+   "rsi": 29.4,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -326,10 +326,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.66,
+   "preis": 58.73,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.65,
-   "rsi": 31.1,
+   "abstand_ema200_prozent": -1.51,
+   "rsi": 32.8,
    "signale": []
   },
   {
@@ -346,10 +346,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 454.7,
+   "preis": 455.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.91,
-   "rsi": 23.2,
+   "abstand_ema200_prozent": -0.71,
+   "rsi": 27.2,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -369,10 +369,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7689,
+   "preis": 0.7699,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.68,
-   "rsi": 22.7,
+   "abstand_ema200_prozent": -2.53,
+   "rsi": 24.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -391,10 +391,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1224,
+   "preis": 0.1229,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.06,
-   "rsi": 32.9,
+   "abstand_ema200_prozent": -3.63,
+   "rsi": 37.3,
    "signale": []
   },
   {
@@ -411,13 +411,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04686,
+   "preis": 0.04706,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.08,
-   "rsi": 26.0,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.64,
+   "rsi": 31.2,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -433,10 +431,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.549,
+   "preis": 5.555,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.44,
-   "rsi": 25.0,
+   "abstand_ema200_prozent": -4.3,
+   "rsi": 26.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -455,10 +453,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.474,
+   "preis": 7.476,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.61,
-   "rsi": 22.3,
+   "abstand_ema200_prozent": -3.55,
+   "rsi": 22.7,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -477,10 +475,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.59,
+   "preis": 40.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.14,
-   "rsi": 21.8,
+   "abstand_ema200_prozent": -2.61,
+   "rsi": 28.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -500,33 +498,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "US Money Supply Is Growing, But Bitcoin Isn’t Biting Yet — Analysts See A Potential 2027–2029 Breakout",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/us-money-supply-is-growing-but-bitcoin-isn-t-biting-yet-analysts-see-a-potential-2027-2029-breakout/cNdMhWNRa9W?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:18:33 +0000"
+   "titel": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-stocks-erase-christmas-gains-50k-us-strikes-cuba/cNdM0NORa9m?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 09:41:53 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Metaplanet-linked wallets receive 2,272 BTC, mostly from QCP Capital",
-   "link": "https://cryptonews.com/news/metaplanet-112m-bitcoin-transfer-qcp-capital/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:14:19 +0000"
+   "titel": "Should You Buy Bitcoin While It's Under $50,000?",
+   "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-bitcoin-while-it-s-under-usd50-000/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 09:15:01 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally",
-   "link": "https://beincrypto.com/bitcoin-miners-heart-starknet-rally/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:09:42 +0000"
+   "titel": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went",
+   "link": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 09:04:46 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Oil, Bitcoin and Gold Markets React As Trump Strikes Cuba",
-   "link": "https://beincrypto.com/oil-prices-trump-cuba-strike-bitcoin/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 08:02:57 +0000"
+   "titel": "Gopax reopens crypto trading after a 52-day freeze, to a near-empty order book",
+   "link": "https://www.coinspeaker.com/gopax-reopens-trading-after-52-day-freeze/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 08:14:44 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Company News for Dec 28, 2026",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-28-2026-070800222.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 07:08:00 +0000"
+   "titel": "Mt. Gox estate moves 34,358 BTC into six new wallets: what creditors should know",
+   "link": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 08:11:29 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "What Would It Take for Cardano to Get Back to $1?",
+   "link": "https://www.fool.com/investing/2026/12/28/what-would-it-take-for-cardano-to-get-back-to-usd1/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 09:50:02 +0000"
+  },
+  {
+   "coin": "AVAX",
+   "titel": "Aave Risk Adviser Moves to Close Borrowing on Four Volatile Tokens",
+   "link": "https://www.cryptoprowl.com/releases/aave-risk-adviser-moves-to-close-borrowing-on-four-volatile-tokens-8404?.tsrc=rss",
+   "datum": "Tue, 15 Dec 2026 22:44:00 +0000"
   }
  ],
  "alarme": [],
@@ -548,13 +558,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin etfs keep $50 billion in net inflows despite 65% crash",
-  "bitcoin price prediction: how high can btc go in 2027?",
-  "prediction: what could $10,000 in xrp be worth by 2030?",
-  "a whale's $68 million bitcoin long is back, despite $34 million in losses",
-  "ethereum stakers face a 26-day exit wait, and the fix won't arrive in time",
-  "bitcoin pinned below $45k amid little relief from rate hike jitters",
-  "bloomberg says some longtime bitcoin believers have had enough",
   "coin and crcl stocks hit 52-week lows: cathie wood's ark doubles down on coinbase and circle",
   "mstr stock crashes to 52-week low, strategy reconsiders $6b strc issuance: ‘we did over-issue’",
   "strategy’s bitcoin floor price risks and what could trigger forced selling",
@@ -1147,7 +1150,14 @@
   "metaplanet-linked wallets receive 2,272 btc, mostly from qcp capital",
   "why bitcoin miners are at the heart of starknet’s 49% price rally",
   "oil, bitcoin and gold markets react as trump strikes cuba",
-  "company news for dec 28, 2026"
+  "company news for dec 28, 2026",
+  "coinbase, robinhood and circle stocks give back christmas gains as bitcoin slides below $50k amid us strikes on cuba",
+  "should you buy bitcoin while it's under $50,000?",
+  "is mt. gox about to dump its bitcoin? where the 34,358 btc went",
+  "gopax reopens crypto trading after a 52-day freeze, to a near-empty order book",
+  "mt. gox estate moves 34,358 btc into six new wallets: what creditors should know",
+  "what would it take for cardano to get back to $1?",
+  "aave risk adviser moves to close borrowing on four volatile tokens"
  ],
  "quellen": [
   "Binance"
