@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 14:06 UTC",
+ "erstellt": "2026-12-28 15:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48620.7,
+   "preis": 48532.14,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.81,
-   "rsi": 44.9,
+   "abstand_ema200_prozent": 0.62,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1543.5,
+   "preis": 1539.73,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.16,
-   "rsi": 39.0,
+   "abstand_ema200_prozent": -0.4,
+   "rsi": 37.2,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.11,
+   "preis": 59.01,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.82,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": -0.98,
+   "rsi": 42.1,
    "signale": []
   },
   {
@@ -337,10 +337,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 458.6,
+   "preis": 457.8,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.03,
-   "rsi": 41.4,
+   "abstand_ema200_prozent": -0.2,
+   "rsi": 39.5,
    "signale": []
   },
   {
@@ -355,10 +355,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7666,
+   "preis": 0.7645,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.84,
-   "rsi": 24.6,
+   "abstand_ema200_prozent": -3.07,
+   "rsi": 23.1,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -375,10 +375,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.123,
+   "preis": 0.1228,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.42,
-   "rsi": 39.2,
+   "abstand_ema200_prozent": -3.54,
+   "rsi": 37.9,
    "signale": []
   },
   {
@@ -395,7 +395,7 @@
    "intervall": "1h",
    "preis": 0.04718,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.26,
+   "abstand_ema200_prozent": -3.23,
    "rsi": 36.1,
    "signale": []
   },
@@ -411,10 +411,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.586,
+   "preis": 5.576,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.61,
-   "rsi": 37.1,
+   "abstand_ema200_prozent": -3.75,
+   "rsi": 35.7,
    "signale": []
   },
   {
@@ -429,10 +429,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.483,
+   "preis": 7.467,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.32,
-   "rsi": 27.2,
+   "abstand_ema200_prozent": -3.49,
+   "rsi": 25.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -449,10 +449,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.5,
+   "preis": 40.36,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.2,
-   "rsi": 32.1,
+   "abstand_ema200_prozent": -3.5,
+   "rsi": 30.4,
    "signale": []
   },
   {
@@ -468,45 +468,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Cipher Digital's Debt Is The Risk Behind Its Leases",
-   "link": "https://www.trefis.com/stock/cifr/articles/638960/cipher-digital-s-debt-is-the-risk-behind-its-leases/2026-12-28?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:50:05 +0000"
+   "titel": "US strikes against Cuba, pushing stocks lower at market open",
+   "link": "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:13:07 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:23:42 +0000"
+   "titel": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today",
+   "link": "https://247wallst.com/investing/2026/12/28/bitcoin-btc-usd-today-cuba-strike-drives-the-cryptocurrencys-price-lower-today/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:37:50 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy's 855,000 Bitcoin Sit About $23 Billion Below Cost as Shares Fall",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/strategys-855-000-bitcoin-sit-132159421.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:21:59 +0000"
+   "titel": "Strategy Ends Eight-Week Bitcoin Buying Streak, Puts $242.6 Million Into STRC Buybacks",
+   "link": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:20:53 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-premarket-bitcoin-131200744.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:12:00 +0000"
+   "titel": "Why Strategy Stock Tracks Bitcoin Weakness More Than Its Latest Capital Moves",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-strategy-stock-tracks-bitcoin-140635765.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:06:35 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-strike-on-cuba-chip-export-curbs-cloud-market-santa-rally-as-fed-minutes-loom-3-charts-to-watch-this-week/cNdMNCzRa9w?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:02:15 +0000"
+   "titel": "He Dumps $400,000 of Bitcoin at 69 as It Crashes to a Yearly Low Near $43,000. Booking the Loss Shrinks the Tax on His Social Security",
+   "link": "https://247wallst.com/personal-finance/social-security/2026/12/28/he-dumps-400000-of-bitcoin-at-69-as-it-crashes-to-a-yearly-low-near-43000-booking-the-loss-shrinks-the-tax-on-his-social-security/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:03:27 +0000"
   },
   {
-   "coin": "XRP",
-   "titel": "XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss",
-   "link": "https://www.ccn.com/news/crypto/xrp-wall-street-journal-ad-lands-xrp-faces-worst-q4-record/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 13:37:16 +0000"
+   "coin": "BTC",
+   "titel": "Strive Lifts Bitcoin Treasury to 44,444 BTC as Stock Sales Raise $26.7 Million",
+   "link": "https://unchainedcrypto.com/strive-lifts-bitcoin-treasury-to-44444-btc-as-stock-sales-raise-26-7-million/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:00:58 +0000"
   },
   {
-   "coin": "DOGE",
-   "titel": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
-   "link": "https://www.fool.com/investing/2026/12/16/prediction-2-popular-cryptocurrencies-plunge-50-more-2027/?.tsrc=rss",
-   "datum": "Wed, 16 Dec 2026 09:49:01 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining?",
+   "link": "https://www.ccn.com/news/crypto/ethereum-loses-market-share-tokenization-boom/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:47:16 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid",
+   "link": "https://beincrypto.com/is-bitmine-done-buying-ethereum/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 14:16:56 +0000"
   }
  ],
  "alarme": [],
@@ -528,14 +534,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "metaplanet moves $381m in bitcoin to coinbase, bringing total deposits to 52% of holdings",
-  "opinion: “crypto is done,” per steve eisman. coinbase and strategy have the most to lose",
-  "australia’s central bank just made my case for bitcoin",
-  "bny (bny) stock trades below fair value on excess returns",
-  "stock market today: dow wavers after retail report; anthropic, nvidia rally (live coverage)",
-  "the new 401(k) rule opens the door to crypto. the last 2 times retirement plans opened up, savers learned hard lessons.",
-  "nvidia, micron lead stocks' bid to claw back $4 trillion december wipeout: chart of the day",
-  "from apple shares to treasuries: coinbase adds blackrock etfs to its base lineup",
   "olenox engages texas land &amp; power to identify acquisitions and joint ventures across energy, power and digital infra",
   "cathie wood dumps $42m in nvidia as she buys the crypto crash",
   "bitcoin never needed permission from australia’s central bank",
@@ -1127,7 +1125,15 @@
   "crypto stocks slide premarket as bitcoin drops on chip-curb jitters",
   "us strike on cuba, chip export curbs cloud market’s santa rally as fed minutes loom: 3 charts to watch this week",
   "xrp lands wall street journal ad as analyst backs $26.30 despite looming q4 record loss",
-  "prediction: these 2 popular cryptocurrencies will plunge by 50% (or more) in 2027"
+  "prediction: these 2 popular cryptocurrencies will plunge by 50% (or more) in 2027",
+  "us strikes against cuba, pushing stocks lower at market open",
+  "bitcoin (btc-usd) today: cuba strike drives the cryptocurrency’s price lower today",
+  "strategy ends eight-week bitcoin buying streak, puts $242.6 million into strc buybacks",
+  "why strategy stock tracks bitcoin weakness more than its latest capital moves",
+  "he dumps $400,000 of bitcoin at 69 as it crashes to a yearly low near $43,000. booking the loss shrinks the tax on his s",
+  "strive lifts bitcoin treasury to 44,444 btc as stock sales raise $26.7 million",
+  "ethereum is losing ground in the $42.7b tokenization boom — which chains are gaining?",
+  "is bitmine done buying ethereum? holiday pause or the end of the bid"
  ],
  "quellen": [
   "Binance"
