@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 20:06 UTC",
+ "erstellt": "2026-12-28 21:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48593.23,
+   "preis": 48670.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.71,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": 0.87,
+   "rsi": 48.1,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1549.99,
+   "preis": 1555.26,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.26,
-   "rsi": 46.7,
+   "abstand_ema200_prozent": 0.6,
+   "rsi": 50.4,
    "signale": []
   },
   {
@@ -397,10 +397,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.22,
+   "preis": 59.26,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.59,
-   "rsi": 48.0,
+   "abstand_ema200_prozent": -0.51,
+   "rsi": 48.8,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.0,
+   "preis": 459.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.06,
-   "rsi": 45.2,
+   "abstand_ema200_prozent": 0.25,
+   "rsi": 48.4,
    "signale": []
   },
   {
@@ -435,10 +435,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7629,
+   "preis": 0.7639,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.11,
-   "rsi": 27.1,
+   "abstand_ema200_prozent": -2.96,
+   "rsi": 29.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -455,10 +455,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1224,
+   "preis": 0.122,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.67,
-   "rsi": 37.5,
+   "abstand_ema200_prozent": -3.95,
+   "rsi": 34.7,
    "signale": []
   },
   {
@@ -473,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04698,
+   "preis": 0.04694,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.48,
-   "rsi": 35.1,
+   "abstand_ema200_prozent": -3.53,
+   "rsi": 34.4,
    "signale": []
   },
   {
@@ -491,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.557,
+   "preis": 5.564,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.88,
-   "rsi": 36.1,
+   "abstand_ema200_prozent": -3.73,
+   "rsi": 38.0,
    "signale": []
   },
   {
@@ -509,13 +509,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.425,
+   "preis": 7.458,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.86,
-   "rsi": 24.5,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.4,
+   "rsi": 32.3,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -531,14 +529,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.21,
+   "preis": 39.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.02,
-   "rsi": 20.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -4.89,
+   "rsi": 32.0,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -556,27 +551,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-   "link": "https://www.cryptoprowl.com/releases/strategy-pauses-bitcoin-buying-to-fund-243-million-strc-buyback-strive-adds-94-btc-8547?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 19:19:00 +0000"
+   "titel": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 20:57:37 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Is this bitcoin's Santa Claus rally?",
-   "link": "http://videos.coindesk.com/previews/k3O4qzbG?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 18:39:20 +0000"
+   "titel": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 20:16:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
+   "link": "https://beincrypto.com/peter-schiff-microstrategy-strc-bitcoin-warning/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 19:51:53 +0000"
   },
   {
    "coin": "ETH",
-   "titel": "Kain Warwick Says Arbitrum’s April Freeze Spurred Synthetix to Act After the Binance Hack",
-   "link": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 19:45:00 +0000"
+   "titel": "Could XRP Become More Valuable Than Ethereum? Claude AI Examines the Possibility",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/could-xrp-become-more-valuable-than-ethereum-claude-ai-examines-the-possibility/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 19:53:21 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List",
-   "link": "https://unchainedcrypto.com/south-korea-wants-quantum-threats-considered-when-crypto-exchanges-pick-coins-to-list/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 19:05:00 +0000"
+   "coin": "XRP",
+   "titel": "XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-confirmed-liquidity-152325723.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 15:23:25 +0000"
   }
  ],
  "alarme": [],
@@ -598,11 +599,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "s&amp;p 500 intraday reversals point to fragile rotation as downtrend holds",
-  "bitcoin's record era of futility nears 6 years, breaking faith",
-  "why the cryptocurrency xrp is falling again",
-  "why bitcoin is down again",
-  "the one number applied digital stock investors should watch",
   "metaplanet moves 52% of its bitcoin to coinbase prime: is a big sell-off coming?",
   "volatility's the price of admission says ponczek",
   "warren accuses regulator of corruption over trump crypto bank",
@@ -1197,7 +1193,12 @@
   "strategy pauses bitcoin buying to fund $243 million strc buyback, strive adds 94 btc",
   "is this bitcoin's santa claus rally?",
   "kain warwick says arbitrum’s april freeze spurred synthetix to act after the binance hack",
-  "south korea wants quantum threats considered when crypto exchanges pick coins to list"
+  "south korea wants quantum threats considered when crypto exchanges pick coins to list",
+  "sector update: financial stocks edge lower late afternoon",
+  "bitcoin mining difficulty drops 5.9%, set for first annual decline since 2009",
+  "peter schiff sees a disaster brewing at microstrategy after latest bitcoin move",
+  "could xrp become more valuable than ethereum? claude ai examines the possibility",
+  "xrp price prediction: confirmed liquidity sweep sets stage for a drop to $0.70"
  ],
  "quellen": [
   "Binance"
