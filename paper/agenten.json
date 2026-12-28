@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 02:06 UTC",
+ "erstellt": "2026-12-28 03:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,12 +321,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48812.09,
+   "preis": 48519.63,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.24,
-   "rsi": 32.4,
+   "abstand_ema200_prozent": 0.63,
+   "rsi": 28.6,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief"
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
    ]
   },
   {
@@ -341,10 +342,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1565.34,
+   "preis": 1559.19,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.24,
-   "rsi": 35.7,
+   "abstand_ema200_prozent": 0.83,
+   "rsi": 33.0,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -361,11 +362,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.42,
+   "preis": 59.11,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.45,
-   "rsi": 34.6,
-   "signale": []
+   "abstand_ema200_prozent": -0.96,
+   "rsi": 31.1,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "SOL",
@@ -379,11 +382,14 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 462.0,
+   "preis": 460.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.67,
-   "rsi": 31.1,
-   "signale": []
+   "abstand_ema200_prozent": 0.32,
+   "rsi": 28.1,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "BNB",
@@ -397,10 +403,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7841,
+   "preis": 0.78,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.88,
-   "rsi": 27.7,
+   "abstand_ema200_prozent": -1.38,
+   "rsi": 24.9,
    "signale": [
     "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
@@ -420,10 +426,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1236,
+   "preis": 0.123,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.36,
-   "rsi": 33.1,
+   "abstand_ema200_prozent": -3.8,
+   "rsi": 30.5,
    "signale": []
   },
   {
@@ -440,11 +446,14 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0479,
+   "preis": 0.04756,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.16,
-   "rsi": 34.2,
-   "signale": []
+   "abstand_ema200_prozent": -2.83,
+   "rsi": 29.9,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "DOGE",
@@ -460,11 +469,14 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.669,
+   "preis": 5.636,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.63,
-   "rsi": 33.0,
-   "signale": []
+   "abstand_ema200_prozent": -3.16,
+   "rsi": 29.2,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "AVAX",
@@ -478,10 +490,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.656,
+   "preis": 7.644,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.43,
-   "rsi": 31.0,
+   "abstand_ema200_prozent": -1.57,
+   "rsi": 30.1,
    "signale": []
   },
   {
@@ -499,10 +511,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.63,
+   "preis": 41.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.77,
-   "rsi": 36.0,
+   "abstand_ema200_prozent": -0.57,
+   "rsi": 38.6,
    "signale": []
   },
   {

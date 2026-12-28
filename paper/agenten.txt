@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 02:06 UTC
+JARVIS-AGENTEN · 2026-12-28 03:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,25 +54,25 @@ OFFENE TRADES (8)
     Budget: 0.006755 Stück, Einsatz 333.51 $, Gebühren ca. 0.67 $
 
 SCREENER
-  BTC   1h        48,812  Trend aufwärts EMA200  +1.24 %  RSI 32.4  Bruch unter 20-Kerzen-Tief
+  BTC   1h        48,520  Trend aufwärts EMA200  +0.63 %  RSI 28.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BTC   4h        49,282  Trend abwärts  EMA200  -4.38 %  RSI 53.3  
-  ETH   1h         1,565  Trend aufwärts EMA200  +1.24 %  RSI 35.7  Bruch unter 20-Kerzen-Tief
+  ETH   1h         1,559  Trend aufwärts EMA200  +0.83 %  RSI 33.0  Bruch unter 20-Kerzen-Tief
   ETH   4h         1,579  Trend abwärts  EMA200  -0.35 %  RSI 53.1  
-  SOL   1h         59.42  Trend abwärts  EMA200  -0.45 %  RSI 34.6  
+  SOL   1h         59.11  Trend abwärts  EMA200  -0.96 %  RSI 31.1  Bruch unter 20-Kerzen-Tief
   SOL   4h         59.79  Trend abwärts  EMA200  -5.72 %  RSI 47.3  
-  BNB   1h        462.00  Trend aufwärts EMA200  +0.67 %  RSI 31.1  
+  BNB   1h        460.40  Trend aufwärts EMA200  +0.32 %  RSI 28.1  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BNB   4h        464.30  Trend abwärts  EMA200  -4.83 %  RSI 50.8  
-  XRP   1h        0.7841  Trend abwärts  EMA200  -0.88 %  RSI 27.7  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  XRP   1h        0.7800  Trend abwärts  EMA200  -1.38 %  RSI 24.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   XRP   4h        0.7895  Trend abwärts  EMA200  -5.74 %  RSI 44.7  kreuzt EMA50
-  ADA   1h        0.1236  Trend abwärts  EMA200  -3.36 %  RSI 33.1  
+  ADA   1h        0.1230  Trend abwärts  EMA200  -3.80 %  RSI 30.5  
   ADA   4h        0.1237  Trend abwärts  EMA200  -8.37 %  RSI 36.8  Bruch unter 20-Kerzen-Tief
-  DOGE  1h        0.0479  Trend abwärts  EMA200  -2.16 %  RSI 34.2  
+  DOGE  1h        0.0476  Trend abwärts  EMA200  -2.83 %  RSI 29.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   DOGE  4h        0.0480  Trend abwärts  EMA200  -6.96 %  RSI 40.5  kreuzt EMA50
-  AVAX  1h        5.6690  Trend abwärts  EMA200  -2.63 %  RSI 33.0  
+  AVAX  1h        5.6360  Trend abwärts  EMA200  -3.16 %  RSI 29.2  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   AVAX  4h        5.7080  Trend abwärts  EMA200  -6.91 %  RSI 42.0  
-  LINK  1h        7.6560  Trend abwärts  EMA200  -1.43 %  RSI 31.0  
+  LINK  1h        7.6440  Trend abwärts  EMA200  -1.57 %  RSI 30.1  
   LINK  4h        7.7040  Trend abwärts  EMA200  -4.59 %  RSI 43.4  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
-  LTC   1h         41.63  Trend abwärts  EMA200  -0.77 %  RSI 36.0  
+  LTC   1h         41.71  Trend abwärts  EMA200  -0.57 %  RSI 38.6  
   LTC   4h         41.85  Trend aufwärts EMA200  +0.01 %  RSI 46.5  kreuzt EMA50
 
 NEWS (0 neu)
