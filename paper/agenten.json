@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 12:06 UTC",
+ "erstellt": "2026-12-28 13:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48152.4,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.15,
-   "rsi": 31.9,
+   "preis": 48325.0,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.21,
+   "rsi": 37.2,
    "signale": []
   },
   {
@@ -301,13 +301,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1528.95,
+   "preis": 1535.35,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.11,
-   "rsi": 26.6,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -0.69,
+   "rsi": 32.4,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -321,10 +319,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.55,
+   "preis": 58.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.78,
-   "rsi": 30.7,
+   "abstand_ema200_prozent": -1.28,
+   "rsi": 37.9,
    "signale": []
   },
   {
@@ -339,13 +337,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 454.8,
+   "preis": 456.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.87,
-   "rsi": 25.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -0.49,
+   "rsi": 33.4,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -359,10 +355,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7653,
+   "preis": 0.7661,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.06,
-   "rsi": 21.8,
+   "abstand_ema200_prozent": -2.93,
+   "rsi": 23.5,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -379,10 +375,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1232,
+   "preis": 0.123,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.33,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": -3.45,
+   "rsi": 39.2,
    "signale": []
   },
   {
@@ -397,13 +393,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04695,
+   "preis": 0.04715,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.79,
-   "rsi": 29.9,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.35,
+   "rsi": 35.3,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -417,13 +411,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.552,
+   "preis": 5.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.27,
-   "rsi": 28.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.92,
+   "rsi": 33.3,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -437,10 +429,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.463,
+   "preis": 7.459,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.65,
-   "rsi": 22.2,
+   "abstand_ema200_prozent": -3.66,
+   "rsi": 22.0,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -457,11 +449,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.55,
+   "preis": 40.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.14,
-   "rsi": 30.1,
-   "signale": []
+   "abstand_ema200_prozent": -3.61,
+   "rsi": 27.8,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LTC",
@@ -476,21 +470,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
-   "link": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 11:50:39 +0000"
+   "titel": "US launches 'precision strike' against Cuba, stock futures fall",
+   "link": "https://finance.yahoo.com/markets/article/us-launches-precision-strike-against-cuba-stock-futures-fall-121307193.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:13:07 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Down 45% for the Year, Is Bitcoin a Buy Right Now?",
-   "link": "https://www.fool.com/investing/2026/12/28/down-45-for-the-year-is-bitcoin-a-buy-right-now/?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 11:35:02 +0000"
+   "titel": "Bitcoin Mining Difficulty Heads for First-Ever Annual Drop — Why Are Miners Switching Off?",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-mining-difficulty-first-annual-decline/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:47:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
-   "link": "https://beincrypto.com/bitcoin-fell-america-rescued-yen/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 11:21:08 +0000"
+   "titel": "Is Bitcoin a Buy in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/28/is-bitcoin-a-buy-in-2027/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:11:01 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Wondering Why IREN Fell 68%? Here's What Investors Missed",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wondering-why-iren-fell-68-120552063.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:05:52 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
+   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:00:22 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go?",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-falls-below-trump-announces-us-strike-cuba-low-go/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 11:52:16 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Lido Is Moving $397 Million in ETH Off One Operator After a Security Incident",
+   "link": "https://unchainedcrypto.com/lido-is-moving-397-million-in-eth-off-one-operator-after-a-security-incident/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 12:45:33 +0000"
   }
  ],
  "alarme": [],
@@ -512,13 +530,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin could face ‘a bad time next year’ if developers miss january quantum deadline, anthony scaramucci warns",
-  "bitcoin slips below $44k amid little relief from rate hike jitters",
-  "coinbase (coin) raised bitcoin backed borrowing caps to $15 million",
-  "bill gates just made a bold prediction about bitcoin",
-  "prediction: these 2 popular cryptocurrencies will plunge by 50% (or more) in 2027",
-  "futures climb amid ai stock bounce; bitcoin drops - what’s moving markets",
-  "robert kiyosaki's new doomsday call backfires as critics ask where the crash is",
   "15-year-old bitcoin is moving at 10x the previous monthly record",
   "tom lee says it’s ‘very reckless’ to claim bitcoin can be hacked after bill gates’ ai warning — calls october sell-off ‘",
   "bitcoin's 50% rout in 2026 deals blow to its hedging credentials",
@@ -1111,7 +1122,14 @@
   "aave risk adviser moves to close borrowing on four volatile tokens",
   "$1.66 billion bitcoin transfer tied to mt. gox shows no sign of a sale so far",
   "down 45% for the year, is bitcoin a buy right now?",
-  "bitcoin fell nearly 4% last time america rescued the yen, and that level is close"
+  "bitcoin fell nearly 4% last time america rescued the yen, and that level is close",
+  "us launches 'precision strike' against cuba, stock futures fall",
+  "bitcoin mining difficulty heads for first-ever annual drop — why are miners switching off?",
+  "is bitcoin a buy in 2027?",
+  "wondering why iren fell 68%? here's what investors missed",
+  "wall street futures decline premarket monday as us strike on cuba fuels geopolitical tensions",
+  "bitcoin falls below $48k after trump announces us strike on cuba — how low can it go?",
+  "lido is moving $397 million in eth off one operator after a security incident"
  ],
  "quellen": [
   "Binance"
