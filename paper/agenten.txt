@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 07:05 UTC
+JARVIS-AGENTEN · 2026-12-28 07:59 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -75,8 +75,4 @@ SCREENER
   LTC   1h         41.15  Trend abwärts  EMA200  -1.86 %  RSI 28.3  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   LTC   4h         41.69  Trend abwärts  EMA200  -0.43 %  RSI 44.8  
 
-NEWS (4 neu)
-  BTC: Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite
-  BTC: Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen
-  XRP: Can the XRP Community Burn Ripple's Escrow Without Ripple? The Rules, Explained
-  ADA: Does Donald Trump Support XRP? What His Public Statements Show
+NEWS (0 neu)
