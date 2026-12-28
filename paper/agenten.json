@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28 16:06 UTC",
+ "erstellt": "2026-12-28 17:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48553.92,
+   "preis": 48651.32,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.66,
-   "rsi": 43.8,
+   "abstand_ema200_prozent": 0.85,
+   "rsi": 46.4,
    "signale": []
   },
   {
@@ -303,10 +303,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1541.23,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.3,
-   "rsi": 38.4,
+   "preis": 1548.08,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.14,
+   "rsi": 43.8,
    "signale": []
   },
   {
@@ -321,10 +321,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.89,
+   "preis": 59.15,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.17,
-   "rsi": 40.3,
+   "abstand_ema200_prozent": -0.73,
+   "rsi": 45.9,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 457.6,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.25,
-   "rsi": 39.0,
+   "preis": 459.7,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.21,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -357,12 +357,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7605,
+   "preis": 0.7616,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.54,
-   "rsi": 20.6,
+   "abstand_ema200_prozent": -3.37,
+   "rsi": 23.1,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -380,10 +379,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1221,
+   "preis": 0.1226,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.05,
-   "rsi": 33.7,
+   "abstand_ema200_prozent": -3.62,
+   "rsi": 38.9,
    "signale": []
   },
   {
@@ -398,10 +397,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04704,
+   "preis": 0.04725,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.48,
-   "rsi": 33.8,
+   "abstand_ema200_prozent": -3.02,
+   "rsi": 39.9,
    "signale": []
   },
   {
@@ -416,10 +415,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.553,
+   "preis": 5.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.1,
-   "rsi": 32.7,
+   "abstand_ema200_prozent": -3.77,
+   "rsi": 36.9,
    "signale": []
   },
   {
@@ -434,10 +433,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.471,
+   "preis": 7.482,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.41,
-   "rsi": 26.8,
+   "abstand_ema200_prozent": -3.24,
+   "rsi": 29.4,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -454,11 +453,12 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.22,
+   "preis": 39.73,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.8,
-   "rsi": 28.7,
+   "abstand_ema200_prozent": -4.92,
+   "rsi": 23.9,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -477,21 +477,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower",
-   "link": "https://finance.yahoo.com/markets/article/us-strikes-cuba-as-trump-cites-imminent-threat-pushing-stocks-lower-160410072.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 12:13:07 +0000"
+   "titel": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+   "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:58:21 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy pauses Bitcoin buying, repurchases $243M of preferred shares",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 15:53:28 +0000"
+   "titel": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
+   "link": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:47:56 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "2027 expectations in markets, AI, and healthcare",
-   "link": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
-   "datum": "Mon, 28 Dec 2026 15:06:36 +0000"
+   "titel": "Why XRP Is Falling Today",
+   "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:43:01 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:22:15 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback",
+   "link": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:08:15 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Robinhood Markets vs. Toast: Which Stock Is a Better Buy for 2027?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/robinhood-markets-vs-toast-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "datum": "Mon, 28 Dec 2026 16:05:02 +0000"
   }
  ],
  "alarme": [],
@@ -513,12 +531,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "exclusive: softbank-backed provable adds private trading of tokenized u.s. stocks",
-  "stock market today: dow falls as salesforce, unitedhealth slide; anthropic, nvidia shares rally (live coverage)",
-  "microstrategy moves $1.18b in bitcoin as its loss grows bigger than the company. is it selling?",
-  "tether overtakes ethereum to become second biggest crypto",
-  "gemini warns it may sell bitcoin to meet redemption request",
-  "bitcoin analysis: key support levels and downside targets amid ongoing decline",
   "gemini may sell bitcoin to repay investors in proposed $50m retail yield product",
   "5 things investors need to know about wednesday’s markets",
   "binance, 3iq and ethereum institutional add momentum to abu dhabi’s digital finance ambitions",
@@ -1112,7 +1124,13 @@
   "is bitmine done buying ethereum? holiday pause or the end of the bid",
   "us strikes cuba as trump cites 'imminent threat', pushing stocks lower",
   "strategy pauses bitcoin buying, repurchases $243m of preferred shares",
-  "2027 expectations in markets, ai, and healthcare"
+  "2027 expectations in markets, ai, and healthcare",
+  "why nvidia, intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+  "crypto had a terrible year. wall street is pushing ahead anyway.",
+  "why xrp is falling today",
+  "michael saylor’s strategy raises $300 million, buys zero bitcoin",
+  "strategy buys no bitcoin for a week, spends $242.6m on strc buyback",
+  "robinhood markets vs. toast: which stock is a better buy for 2027?"
  ],
  "quellen": [
   "Binance"

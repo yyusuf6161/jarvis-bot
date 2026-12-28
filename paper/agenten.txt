@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 16:06 UTC
+JARVIS-AGENTEN · 2026-12-28 17:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -49,28 +49,31 @@ OFFENE TRADES (7)
     Budget: 0.003924 Stück, Einsatz 193.71 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        48,554  Trend aufwärts EMA200  +0.66 %  RSI 43.8  
+  BTC   1h        48,651  Trend aufwärts EMA200  +0.85 %  RSI 46.4  
   BTC   4h        48,554  Trend abwärts  EMA200  -5.47 %  RSI 47.9  kreuzt EMA50
-  ETH   1h         1,541  Trend abwärts  EMA200  -0.30 %  RSI 38.4  
+  ETH   1h         1,548  Trend aufwärts EMA200  +0.14 %  RSI 43.8  
   ETH   4h         1,541  Trend abwärts  EMA200  -2.53 %  RSI 44.3  
-  SOL   1h         58.89  Trend abwärts  EMA200  -1.17 %  RSI 40.3  
+  SOL   1h         59.15  Trend abwärts  EMA200  -0.73 %  RSI 45.9  
   SOL   4h         58.89  Trend abwärts  EMA200  -6.70 %  RSI 42.9  
-  BNB   1h        457.60  Trend abwärts  EMA200  -0.25 %  RSI 39.0  
+  BNB   1h        459.70  Trend aufwärts EMA200  +0.21 %  RSI 46.6  
   BNB   4h        457.60  Trend abwärts  EMA200  -5.71 %  RSI 44.6  
-  XRP   1h        0.7605  Trend abwärts  EMA200  -3.54 %  RSI 20.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  XRP   1h        0.7616  Trend abwärts  EMA200  -3.37 %  RSI 23.1  überverkauft (RSI < 30)
   XRP   4h        0.7605  Trend abwärts  EMA200  -8.76 %  RSI 32.9  Bruch unter 20-Kerzen-Tief
-  ADA   1h        0.1221  Trend abwärts  EMA200  -4.05 %  RSI 33.7  
+  ADA   1h        0.1226  Trend abwärts  EMA200  -3.62 %  RSI 38.9  
   ADA   4h        0.1221  Trend abwärts  EMA200  -9.10 %  RSI 34.7  
-  DOGE  1h        0.0470  Trend abwärts  EMA200  -3.48 %  RSI 33.8  
+  DOGE  1h        0.0473  Trend abwärts  EMA200  -3.02 %  RSI 39.9  
   DOGE  4h        0.0470  Trend abwärts  EMA200  -8.47 %  RSI 34.9  
-  AVAX  1h        5.5530  Trend abwärts  EMA200  -4.10 %  RSI 32.7  
+  AVAX  1h        5.5700  Trend abwärts  EMA200  -3.77 %  RSI 36.9  
   AVAX  4h        5.5530  Trend abwärts  EMA200  -8.97 %  RSI 34.2  
-  LINK  1h        7.4710  Trend abwärts  EMA200  -3.41 %  RSI 26.8  überverkauft (RSI < 30)
+  LINK  1h        7.4820  Trend abwärts  EMA200  -3.24 %  RSI 29.4  überverkauft (RSI < 30)
   LINK  4h        7.4710  Trend abwärts  EMA200  -6.98 %  RSI 34.6  
-  LTC   1h         40.22  Trend abwärts  EMA200  -3.80 %  RSI 28.7  überverkauft (RSI < 30)
+  LTC   1h         39.73  Trend abwärts  EMA200  -4.92 %  RSI 23.9  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   LTC   4h         40.22  Trend abwärts  EMA200  -3.65 %  RSI 32.5  Bruch unter 20-Kerzen-Tief
 
-NEWS (3 neu)
-  BTC: US strikes Cuba as Trump cites 'imminent threat', pushing stocks lower
-  BTC: Strategy pauses Bitcoin buying, repurchases $243M of preferred shares
-  BTC: 2027 expectations in markets, AI, and healthcare
+NEWS (6 neu)
+  BTC: Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'
+  BTC: Crypto had a terrible year. Wall Street is pushing ahead anyway.
+  BTC: Why XRP Is Falling Today
+  BTC: Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin
+  BTC: Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback
+  BTC: Robinhood Markets vs. Toast: Which Stock Is a Better Buy for 2027?
