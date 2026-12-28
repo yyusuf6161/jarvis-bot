@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-28 04:06 UTC
+JARVIS-AGENTEN · 2026-12-28 05:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,26 +54,27 @@ OFFENE TRADES (8)
     Budget: 0.006755 Stück, Einsatz 333.51 $, Gebühren ca. 0.67 $
 
 SCREENER
-  BTC   1h        48,597  Trend aufwärts EMA200  +0.78 %  RSI 30.9  
+  BTC   1h        48,345  Trend aufwärts EMA200  +0.25 %  RSI 27.7  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BTC   4h        48,597  Trend abwärts  EMA200  -5.68 %  RSI 47.1  
-  ETH   1h         1,565  Trend aufwärts EMA200  +1.18 %  RSI 37.7  
+  ETH   1h         1,558  Trend aufwärts EMA200  +0.76 %  RSI 34.7  
   ETH   4h         1,565  Trend abwärts  EMA200  -1.26 %  RSI 49.0  
-  SOL   1h         59.38  Trend abwärts  EMA200  -0.50 %  RSI 37.1  
+  SOL   1h         59.25  Trend abwärts  EMA200  -0.71 %  RSI 35.5  
   SOL   4h         59.38  Trend abwärts  EMA200  -6.33 %  RSI 44.6  kreuzt EMA50
-  BNB   1h        461.00  Trend aufwärts EMA200  +0.44 %  RSI 30.8  
+  BNB   1h        459.30  Trend aufwärts EMA200  +0.07 %  RSI 27.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BNB   4h        461.00  Trend abwärts  EMA200  -5.41 %  RSI 46.7  
-  XRP   1h        0.7828  Trend abwärts  EMA200  -1.02 %  RSI 30.1  
+  XRP   1h        0.7798  Trend abwärts  EMA200  -1.39 %  RSI 27.9  überverkauft (RSI < 30)
   XRP   4h        0.7828  Trend abwärts  EMA200  -6.49 %  RSI 41.5  Bruch unter 20-Kerzen-Tief
-  ADA   1h        0.1236  Trend abwärts  EMA200  -3.29 %  RSI 35.8  
+  ADA   1h        0.1232  Trend abwärts  EMA200  -3.57 %  RSI 34.0  
   ADA   4h        0.1236  Trend abwärts  EMA200  -8.44 %  RSI 36.5  
-  DOGE  1h        0.0477  Trend abwärts  EMA200  -2.46 %  RSI 34.4  
+  DOGE  1h        0.0475  Trend abwärts  EMA200  -2.82 %  RSI 31.9  
   DOGE  4h        0.0477  Trend abwärts  EMA200  -7.54 %  RSI 38.4  
-  AVAX  1h        5.6560  Trend abwärts  EMA200  -2.79 %  RSI 34.2  
+  AVAX  1h        5.6200  Trend abwärts  EMA200  -3.38 %  RSI 30.1  Bruch unter 20-Kerzen-Tief
   AVAX  4h        5.6560  Trend abwärts  EMA200  -7.75 %  RSI 38.9  Bruch unter 20-Kerzen-Tief
-  LINK  1h        7.6500  Trend abwärts  EMA200  -1.48 %  RSI 31.2  
+  LINK  1h        7.6090  Trend abwärts  EMA200  -1.99 %  RSI 28.1  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   LINK  4h        7.6500  Trend abwärts  EMA200  -5.29 %  RSI 41.0  
-  LTC   1h         41.69  Trend abwärts  EMA200  -0.61 %  RSI 38.2  
+  LTC   1h         41.64  Trend abwärts  EMA200  -0.72 %  RSI 37.1  
   LTC   4h         41.69  Trend abwärts  EMA200  -0.43 %  RSI 44.8  
 
-NEWS (1 neu)
-  BTC: Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming?
+NEWS (2 neu)
+  BTC: Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade
+  BTC: Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked
