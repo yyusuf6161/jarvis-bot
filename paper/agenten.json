@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 09:06 UTC",
+ "erstellt": "2026-12-29 10:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48691.2,
+   "preis": 48662.99,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.76,
-   "rsi": 46.5,
+   "abstand_ema200_prozent": 0.69,
+   "rsi": 45.9,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1560.47,
+   "preis": 1558.39,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.76,
-   "rsi": 47.9,
+   "abstand_ema200_prozent": 0.62,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -395,13 +395,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.9,
+   "preis": 59.84,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.49,
-   "rsi": 54.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.39,
+   "rsi": 53.0,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -419,9 +417,7 @@
    "trend": "aufwärts",
    "abstand_ema200_prozent": 0.73,
    "rsi": 53.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -435,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7622,
+   "preis": 0.7607,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.9,
-   "rsi": 38.1,
+   "abstand_ema200_prozent": -3.06,
+   "rsi": 36.5,
    "signale": []
   },
   {
@@ -453,10 +449,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1239,
+   "preis": 0.1238,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.18,
-   "rsi": 51.2,
+   "abstand_ema200_prozent": -2.23,
+   "rsi": 50.5,
    "signale": []
   },
   {
@@ -471,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04702,
+   "preis": 0.04692,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.06,
-   "rsi": 41.6,
+   "abstand_ema200_prozent": -3.24,
+   "rsi": 39.9,
    "signale": []
   },
   {
@@ -489,10 +485,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.609,
+   "preis": 5.603,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.64,
-   "rsi": 48.3,
+   "abstand_ema200_prozent": -2.72,
+   "rsi": 47.3,
    "signale": []
   },
   {
@@ -507,10 +503,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.639,
+   "preis": 7.594,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.89,
-   "rsi": 54.5,
+   "abstand_ema200_prozent": -1.45,
+   "rsi": 50.1,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -529,10 +525,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.86,
+   "preis": 39.95,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.91,
-   "rsi": 44.2,
+   "abstand_ema200_prozent": -3.65,
+   "rsi": 46.1,
    "signale": []
   },
   {
@@ -548,27 +544,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Veteran Options Trader Tom Sosnoff Calls Bitcoin Rally A 'Contrarian Play' For 2027, Sets ‘Made Up’ Year-End Target",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/veteran-options-trader-tom-sosnoff-calls-bitcoin-rally-a-contrarian-play-for-2027-sets-made-up-year-end-target/cNdwVheRaOB?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 08:51:55 +0000"
+   "titel": "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve",
+   "link": "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 09:19:09 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It",
-   "link": "https://beincrypto.com/russia-crypto-mining-law-5-year-prison/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 07:53:38 +0000"
+   "titel": "Bitcoin slips below $49,000 as weak spot demand, ETF outflows weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-49-000-062350613.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 06:23:50 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
-   "link": "https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 08:27:07 +0000"
+   "coin": "SOL",
+   "titel": "Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+   "link": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 09:30:07 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "LlamaRisk proposes unwinding $477M of rsETH and osETH loans on Aave",
-   "link": "https://cryptonews.com/news/llamarisk-aave-rseth-oseth-unwind-477m/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 08:08:09 +0000"
+   "coin": "XRP",
+   "titel": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
+   "link": "https://www.fool.com/investing/2026/12/29/ripple-makes-quantum-security-a-new-priority-for-the-xrp-blockchain-is-xrp-a-buy-now/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 09:50:02 +0000"
+  },
+  {
+   "coin": "ADA",
+   "titel": "RealFi launches USDrf and sUSDrf on Ethereum with onchain data",
+   "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/realfi-launches-usdrf-and-susdrf-on-ethereum-with-onchain-data?.tsrc=rss",
+   "datum": "Mon, 14 Dec 2026 12:32:14 +0000"
   }
  ],
  "alarme": [],
@@ -590,11 +592,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "chainlink brings s&amp;p stablecoin assessments to canton network",
-  "2026's biggest crypto shock: the $200 billion quantum scare",
-  "terawulf soars 9% as 168 mw ai data center lands “within the timeframes and cost parameters”",
-  "bitcoin and nvidia post historic readings, with one precedent investors remember",
-  "sector update: financial stocks rise late afternoon",
   "solana holds no. 5 spot on the roundtable 100",
   "radiohead, the beatles, and nirvana meet in an analyst's playlist",
   "peter schiff warns bitcoin could crash to $25,000",
@@ -1189,7 +1186,12 @@
   "veteran options trader tom sosnoff calls bitcoin rally a 'contrarian play' for 2027, sets ‘made up’ year-end target",
   "russia's crypto mining law has a 5-year prison term. few miners will ever see it",
   "bitrue offers 80,000 usdt on quantum-resistant crypto to watch in 2027",
-  "llamarisk proposes unwinding $477m of rseth and oseth loans on aave"
+  "llamarisk proposes unwinding $477m of rseth and oseth loans on aave",
+  "kazakhstan starts sending mined bitcoin to its state crypto reserve",
+  "bitcoin slips below $49,000 as weak spot demand, etf outflows weigh",
+  "coinbase’s christmas day theft followed 340 tests at other exchanges, bitok says",
+  "ripple makes quantum security a new priority for the xrp blockchain. is xrp a buy now?",
+  "realfi launches usdrf and susdrf on ethereum with onchain data"
  ],
  "quellen": [
   "Binance"

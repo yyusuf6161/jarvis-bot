@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 09:06 UTC
+JARVIS-AGENTEN · 2026-12-29 10:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -59,29 +59,30 @@ OFFENE TRADES (9)
     Budget: 8.72818 Stück, Einsatz 342.23 $, Gebühren ca. 0.68 $
 
 SCREENER
-  BTC   1h        48,691  Trend aufwärts EMA200  +0.76 %  RSI 46.5  
+  BTC   1h        48,663  Trend aufwärts EMA200  +0.69 %  RSI 45.9  
   BTC   4h        48,513  Trend abwärts  EMA200  -5.35 %  RSI 47.2  
-  ETH   1h         1,560  Trend aufwärts EMA200  +0.76 %  RSI 47.9  
+  ETH   1h         1,558  Trend aufwärts EMA200  +0.62 %  RSI 46.7  
   ETH   4h         1,556  Trend abwärts  EMA200  -1.50 %  RSI 48.3  
-  SOL   1h         59.90  Trend aufwärts EMA200  +0.49 %  RSI 54.2  kreuzt EMA50
+  SOL   1h         59.84  Trend aufwärts EMA200  +0.39 %  RSI 53.0  
   SOL   4h         59.65  Trend abwärts  EMA200  -5.27 %  RSI 48.7  
-  BNB   1h        462.50  Trend aufwärts EMA200  +0.73 %  RSI 53.8  kreuzt EMA50
+  BNB   1h        462.50  Trend aufwärts EMA200  +0.73 %  RSI 53.8  
   BNB   4h        460.70  Trend abwärts  EMA200  -4.89 %  RSI 48.5  
-  XRP   1h        0.7622  Trend abwärts  EMA200  -2.90 %  RSI 38.1  
+  XRP   1h        0.7607  Trend abwärts  EMA200  -3.06 %  RSI 36.5  
   XRP   4h        0.7597  Trend abwärts  EMA200  -8.62 %  RSI 35.8  
-  ADA   1h        0.1239  Trend abwärts  EMA200  -2.18 %  RSI 51.2  
+  ADA   1h        0.1238  Trend abwärts  EMA200  -2.23 %  RSI 50.5  
   ADA   4h        0.1232  Trend abwärts  EMA200  -8.04 %  RSI 41.6  
-  DOGE  1h        0.0470  Trend abwärts  EMA200  -3.06 %  RSI 41.6  
+  DOGE  1h        0.0469  Trend abwärts  EMA200  -3.24 %  RSI 39.9  
   DOGE  4h        0.0469  Trend abwärts  EMA200  -8.46 %  RSI 37.0  
-  AVAX  1h        5.6090  Trend abwärts  EMA200  -2.64 %  RSI 48.3  
+  AVAX  1h        5.6030  Trend abwärts  EMA200  -2.72 %  RSI 47.3  
   AVAX  4h        5.5850  Trend abwärts  EMA200  -8.19 %  RSI 39.8  
-  LINK  1h        7.6390  Trend abwärts  EMA200  -0.89 %  RSI 54.5  kreuzt EMA50
+  LINK  1h        7.5940  Trend abwärts  EMA200  -1.45 %  RSI 50.1  kreuzt EMA50
   LINK  4h        7.5920  Trend abwärts  EMA200  -5.41 %  RSI 44.8  kreuzt EMA50
-  LTC   1h         39.86  Trend abwärts  EMA200  -3.91 %  RSI 44.2  
+  LTC   1h         39.95  Trend abwärts  EMA200  -3.65 %  RSI 46.1  
   LTC   4h         39.53  Trend abwärts  EMA200  -5.17 %  RSI 33.4  
 
-NEWS (4 neu)
-  BTC: Veteran Options Trader Tom Sosnoff Calls Bitcoin Rally A 'Contrarian Play' For 2027, Sets ‘Made Up’ Year-End Target
-  BTC: Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It
-  ETH: Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027
-  ETH: LlamaRisk proposes unwinding $477M of rsETH and osETH loans on Aave
+NEWS (5 neu)
+  BTC: Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve
+  BTC: Bitcoin slips below $49,000 as weak spot demand, ETF outflows weigh
+  SOL: Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says
+  XRP: Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?
+  ADA: RealFi launches USDrf and sUSDrf on Ethereum with onchain data
