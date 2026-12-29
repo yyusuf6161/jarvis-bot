@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 16:06 UTC",
+ "erstellt": "2026-12-29 17:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48276.84,
+   "preis": 48199.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.11,
-   "rsi": 39.8,
+   "abstand_ema200_prozent": -0.26,
+   "rsi": 38.1,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1544.65,
+   "preis": 1543.22,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.27,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": -0.35,
+   "rsi": 39.1,
    "signale": []
   },
   {
@@ -397,13 +397,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.61,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.01,
-   "rsi": 49.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "preis": 59.56,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.08,
+   "rsi": 48.2,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -417,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 458.2,
+   "preis": 458.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.21,
-   "rsi": 40.3,
+   "abstand_ema200_prozent": -0.13,
+   "rsi": 42.1,
    "signale": []
   },
   {
@@ -437,14 +435,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7497,
+   "preis": 0.7509,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.24,
-   "rsi": 29.4,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -4.05,
+   "rsi": 31.8,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -460,10 +455,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1225,
+   "preis": 0.1226,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.1,
-   "rsi": 42.3,
+   "abstand_ema200_prozent": -2.99,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -478,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04612,
+   "preis": 0.04613,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.64,
-   "rsi": 33.1,
+   "abstand_ema200_prozent": -4.57,
+   "rsi": 33.4,
    "signale": []
   },
   {
@@ -496,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.559,
+   "preis": 5.552,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.31,
-   "rsi": 41.3,
+   "abstand_ema200_prozent": -3.4,
+   "rsi": 40.2,
    "signale": []
   },
   {
@@ -514,10 +509,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.505,
+   "preis": 7.496,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.48,
-   "rsi": 42.8,
+   "abstand_ema200_prozent": -2.58,
+   "rsi": 42.0,
    "signale": []
   },
   {
@@ -532,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.05,
+   "preis": 40.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.2,
-   "rsi": 49.7,
+   "abstand_ema200_prozent": -2.98,
+   "rsi": 51.3,
    "signale": []
   },
   {
@@ -551,51 +546,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying",
-   "link": "https://247wallst.com/investing/2026/12/29/wall-street-downgraded-coinbase-right-after-it-landed-a-bank-charter-im-buying/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:45:57 +0000"
+   "titel": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 16:34:37 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "When Could Bitcoin Realistically Trade Above $70,000 Again?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/when-could-bitcoin-realistically-trade-above-70000-again/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:45:24 +0000"
+   "titel": "10-year Treasury yield tops 5% for first time since 2001",
+   "link": "http://videos.coindesk.com/previews/vOoJppRq?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 16:29:43 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
-   "link": "https://www.thestreet.com/crypto/markets/musks-billion-dollar-bitcoin-hit-how-much-spacex-and-tesla-lost-in-2026?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:30:00 +0000"
+   "titel": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-cuba-strike-fails-to-derail-bitcoin-etf-inflows?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 16:27:40 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Robinhood Fell 33.5% in 2026 as Customers Poured In $82.4 Billion: Sell, or Load Up?",
-   "link": "https://www.tikr.com/blog/robinhood-fell-33-5-in-2026-as-customers-poured-in-82-4-billion-sell-or-load-up?ref=yahoofinance&amp;tlnk=yf-261229-6x73fq2f&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:22:19 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Could XRP Reclaim $1 Before the Next Crypto Bull Market?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/could-xrp-reclaim-1-before-the-next-crypto-bull-market/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:17:40 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin's Christmas Rally Unravels as Risks Mount",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoins-christmas-rally-unravels-risks-150358883.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:03:58 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Ethereum Foundation Tells Validators to Update Before a Slashing Penalty Pause on Jan. 7",
-   "link": "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 15:45:40 +0000"
-  },
-  {
-   "coin": "AVAX",
-   "titel": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html?.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 02:30:05 +0000"
+   "titel": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/chatgpt-examines-which-crypto-could-outperform-bitcoin-over-the-next-5-years/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 16:19:37 +0000"
   }
  ],
  "alarme": [],
@@ -617,10 +588,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "coinbase just put blackrock’s bitcoin etf on a blockchain",
-  "quantum fears rattled bitcoin in december. experts weigh what 2027 holds",
-  "onramp issues year-end report on bitcoin, 'the repricing': nyse content update",
-  "stock market today: dow rallies ahead of lutnick testimony; micron jumps with earnings on tap (live coverage)",
   "clsk vs mara: comparing bitcoin mining holdings and valuations",
   "coinbase sinks 19% in a week to a 52-week low as bitcoin slides. dead money, or due for a bounce?",
   "mara sinks 21% in a week to a new 52-week low. is the selling overdone?",
@@ -1216,7 +1183,11 @@
   "could xrp reclaim $1 before the next crypto bull market?",
   "bitcoin's christmas rally unravels as risks mount",
   "ethereum foundation tells validators to update before a slashing penalty pause on jan. 7",
-  "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai"
+  "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai",
+  "bitmine leans on buybacks, yield as ethereum buying streak ends after 76 weeks",
+  "10-year treasury yield tops 5% for first time since 2001",
+  "before the bell: cuba strike fails to derail bitcoin etf inflows",
+  "chatgpt examines which crypto could outperform bitcoin over the next 5 years"
  ],
  "quellen": [
   "Binance"
