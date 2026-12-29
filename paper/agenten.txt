@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 02:20 UTC
+JARVIS-AGENTEN · 2026-12-29 03:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -59,25 +59,25 @@ OFFENE TRADES (9)
     Budget: 8.72818 Stück, Einsatz 342.23 $, Gebühren ca. 0.68 $
 
 SCREENER
-  BTC   1h        48,969  Trend aufwärts EMA200  +1.42 %  RSI 55.7  
+  BTC   1h        48,890  Trend aufwärts EMA200  +1.25 %  RSI 53.2  kreuzt EMA50
   BTC   4h        49,024  Trend abwärts  EMA200  -4.47 %  RSI 52.4  
-  ETH   1h         1,573  Trend aufwärts EMA200  +1.66 %  RSI 59.8  
+  ETH   1h         1,574  Trend aufwärts EMA200  +1.73 %  RSI 60.6  
   ETH   4h         1,575  Trend abwärts  EMA200  -0.36 %  RSI 53.6  
-  SOL   1h         59.94  Trend aufwärts EMA200  +0.61 %  RSI 59.0  
+  SOL   1h         60.03  Trend aufwärts EMA200  +0.76 %  RSI 60.2  
   SOL   4h         60.12  Trend abwärts  EMA200  -4.72 %  RSI 52.4  kreuzt EMA50
-  BNB   1h        461.30  Trend aufwärts EMA200  +0.53 %  RSI 52.2  
+  BNB   1h        462.20  Trend aufwärts EMA200  +0.72 %  RSI 55.2  kreuzt EMA50
   BNB   4h        462.90  Trend abwärts  EMA200  -4.57 %  RSI 51.5  
-  XRP   1h        0.7687  Trend abwärts  EMA200  -2.23 %  RSI 43.1  
+  XRP   1h        0.7679  Trend abwärts  EMA200  -2.31 %  RSI 42.0  
   XRP   4h        0.7732  Trend abwärts  EMA200  -7.13 %  RSI 41.7  
-  ADA   1h        0.1237  Trend abwärts  EMA200  -2.46 %  RSI 52.7  
+  ADA   1h        0.1242  Trend abwärts  EMA200  -2.05 %  RSI 56.4  
   ADA   4h        0.1236  Trend abwärts  EMA200  -7.87 %  RSI 41.2  
-  DOGE  1h        0.0474  Trend abwärts  EMA200  -2.50 %  RSI 48.5  
+  DOGE  1h        0.0474  Trend abwärts  EMA200  -2.42 %  RSI 49.2  
   DOGE  4h        0.0475  Trend abwärts  EMA200  -7.41 %  RSI 40.8  
-  AVAX  1h        5.6210  Trend abwärts  EMA200  -2.60 %  RSI 51.7  
+  AVAX  1h        5.6250  Trend abwärts  EMA200  -2.50 %  RSI 52.4  
   AVAX  4h        5.6410  Trend abwärts  EMA200  -7.47 %  RSI 42.8  
-  LINK  1h        7.5640  Trend abwärts  EMA200  -1.90 %  RSI 51.7  
+  LINK  1h        7.5790  Trend abwärts  EMA200  -1.69 %  RSI 53.3  
   LINK  4h        7.5870  Trend abwärts  EMA200  -5.55 %  RSI 43.5  
-  LTC   1h         39.84  Trend abwärts  EMA200  -4.24 %  RSI 38.6  
+  LTC   1h         39.89  Trend abwärts  EMA200  -4.08 %  RSI 39.8  
   LTC   4h         39.84  Trend abwärts  EMA200  -4.53 %  RSI 34.6  
 
 NEWS (0 neu)
