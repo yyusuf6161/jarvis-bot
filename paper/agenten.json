@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 13:06 UTC",
+ "erstellt": "2026-12-29 14:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48371.71,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.09,
-   "rsi": 40.7,
+   "preis": 48263.37,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.13,
+   "rsi": 38.4,
    "signale": []
   },
   {
@@ -379,10 +379,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1550.08,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.08,
-   "rsi": 42.3,
+   "preis": 1547.19,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.1,
+   "rsi": 40.5,
    "signale": []
   },
   {
@@ -399,10 +399,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.59,
+   "preis": 59.47,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.03,
-   "rsi": 48.6,
+   "abstand_ema200_prozent": -0.22,
+   "rsi": 46.3,
    "signale": []
   },
   {
@@ -419,10 +419,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.9,
+   "preis": 459.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.16,
-   "rsi": 45.2,
+   "abstand_ema200_prozent": 0.07,
+   "rsi": 43.8,
    "signale": []
   },
   {
@@ -437,11 +437,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7541,
+   "preis": 0.7525,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.79,
-   "rsi": 31.3,
-   "signale": []
+   "abstand_ema200_prozent": -3.96,
+   "rsi": 29.8,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -457,10 +460,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1233,
+   "preis": 0.1229,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.55,
-   "rsi": 47.6,
+   "abstand_ema200_prozent": -2.84,
+   "rsi": 44.8,
    "signale": []
   },
   {
@@ -475,10 +478,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04643,
+   "preis": 0.04616,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.12,
-   "rsi": 34.2,
+   "abstand_ema200_prozent": -4.64,
+   "rsi": 30.6,
    "signale": []
   },
   {
@@ -495,10 +498,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.597,
+   "preis": 5.571,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.74,
-   "rsi": 47.2,
+   "abstand_ema200_prozent": -3.16,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -513,10 +516,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.55,
+   "preis": 7.529,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.96,
-   "rsi": 46.6,
+   "abstand_ema200_prozent": -2.22,
+   "rsi": 44.7,
    "signale": []
   },
   {
@@ -531,10 +534,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.03,
+   "preis": 39.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.35,
-   "rsi": 49.0,
+   "abstand_ema200_prozent": -3.75,
+   "rsi": 45.8,
    "signale": []
   },
   {
@@ -550,27 +553,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 12:16:51 +0000"
+   "titel": "Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-analyst-maps-next-crypto-bull-run/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 13:47:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
-   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 12:05:41 +0000"
+   "titel": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 13:41:09 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 11:52:16 +0000"
+   "titel": "Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade",
+   "link": "https://www.tikr.com/blog/quantum-means-a-weakening-of-elliptic-curve-cryptography-not-a-break-coinbase-still-has-time-to-upgrade?ref=yahoofinance&amp;tlnk=yf-261229-95xf28hh&amp;.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 12:46:56 +0000"
   },
   {
-   "coin": "XRP",
-   "titel": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now?",
-   "link": "https://www.fool.com/investing/2026/12/29/xrp-5-year-outlook-is-this-cryptocurrency-worth-buying-right-now/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 12:20:02 +0000"
+   "coin": "BTC",
+   "titel": "Strategy Should “Admit Its Business Model Failed,” per Peter Schiff. Adam Back Says Buy More Bitcoin. Who’s Right?",
+   "link": "https://www.tikr.com/blog/strategy-should-admit-its-business-model-failed-per-peter-schiff-adam-back-says-buy-more-bitcoin-whos-right?ref=yahoofinance&amp;tlnk=yf-261229-36332grr&amp;.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 10:18:43 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
+   "link": "https://www.ccn.com/news/crypto/crypto-apps-revenue-ethereum-solana-blockchains/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 12:47:16 +0000"
   }
  ],
  "alarme": [],
@@ -592,11 +601,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "a bitcoin wallet from 2011 just moved 1,000 btc. how much has its value changed?",
-  "can you stake xrp (ripple)?",
-  "the best fidelity bond etfs to buy for monthly income",
-  "dogecoin creates new coins while xrp releases existing ones. how much more demand would xrp and dogecoin need to offset ",
-  "benjamin cowen's no-ceo case for bitcoin faces a 1.1 million btc test",
   "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai",
   "bitcoin flat below $45k with c.bank meetings in focus",
   "coinbase takes on wall street with stock perpetuals",
@@ -1191,7 +1195,12 @@
   "wall street futures lean lower amid higher bond yields",
   "$100,000 in bitcoin fund gbtc costs $1,250 a year extra. leaving may now be free of tax",
   "bitcoin’s ‘lost decade’ may already be half over — why benjamin cowen is buying despite $35k risk",
-  "xrp 5-year outlook: is this cryptocurrency worth buying right now?"
+  "xrp 5-year outlook: is this cryptocurrency worth buying right now?",
+  "bitcoin to $190k, ethereum to $8,200 and xrp to $15.61? analyst who warned of crash maps next bull run",
+  "exchange-traded funds, equity futures lower pre-bell tuesday as traders assess cuba developments",
+  "quantum means “a weakening of elliptic curve cryptography,” not a break. coinbase still has time to upgrade",
+  "strategy should “admit its business model failed,” per peter schiff. adam back says buy more bitcoin. who’s right?",
+  "crypto apps dominate revenue as ethereum and solana base chains capture less"
  ],
  "quellen": [
   "Binance"
