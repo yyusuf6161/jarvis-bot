@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 01:06 UTC",
+ "erstellt": "2026-12-29 02:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48943.51,
+   "preis": 48968.74,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.38,
-   "rsi": 55.1,
+   "abstand_ema200_prozent": 1.42,
+   "rsi": 55.7,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1569.31,
+   "preis": 1572.66,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.46,
-   "rsi": 58.0,
+   "abstand_ema200_prozent": 1.66,
+   "rsi": 59.8,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.75,
+   "preis": 59.94,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.3,
-   "rsi": 56.2,
+   "abstand_ema200_prozent": 0.61,
+   "rsi": 59.0,
    "signale": []
   },
   {
@@ -419,9 +419,7 @@
    "trend": "aufwärts",
    "abstand_ema200_prozent": 0.53,
    "rsi": 52.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -435,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7679,
+   "preis": 0.7687,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.36,
-   "rsi": 41.7,
+   "abstand_ema200_prozent": -2.23,
+   "rsi": 43.1,
    "signale": []
   },
   {
@@ -453,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1229,
+   "preis": 0.1237,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.12,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": -2.46,
+   "rsi": 52.7,
    "signale": []
   },
   {
@@ -471,10 +469,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0472,
+   "preis": 0.04737,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.88,
-   "rsi": 44.5,
+   "abstand_ema200_prozent": -2.5,
+   "rsi": 48.5,
    "signale": []
   },
   {
@@ -489,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.595,
+   "preis": 5.621,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.07,
-   "rsi": 47.0,
+   "abstand_ema200_prozent": -2.6,
+   "rsi": 51.7,
    "signale": []
   },
   {
@@ -507,10 +505,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.511,
+   "preis": 7.564,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.61,
-   "rsi": 45.5,
+   "abstand_ema200_prozent": -1.9,
+   "rsi": 51.7,
    "signale": []
   },
   {
@@ -525,10 +523,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.69,
+   "preis": 39.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.64,
-   "rsi": 35.0,
+   "abstand_ema200_prozent": -4.24,
+   "rsi": 38.6,
    "signale": []
   },
   {
@@ -543,10 +541,16 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "U.S. targets crypto scheme promising 3,000% returns",
-   "link": "https://www.thestreet.com/crypto/markets/us-targets-crypto-scheme-promising-3000-returns?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 01:00:00 +0000"
+   "coin": "ETH",
+   "titel": "Aave DAO Approves Up to 39,639 ETH to Clear Remaining Kelp Exploit Debt",
+   "link": "https://www.cryptoprowl.com/releases/aave-dao-approves-up-to-39639-eth-to-clear-remaining-kelp-exploit-debt-8550?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 01:34:00 +0000"
+  },
+  {
+   "coin": "BNB",
+   "titel": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+   "link": "https://www.cryptoprowl.com/releases/czs-yzi-labs-buys-nearly-483000-bnb-standard-shares-sec-filing-shows-8551?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 01:45:00 +0000"
   }
  ],
  "alarme": [],
@@ -568,8 +572,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "gold, bitcoin face first triple rate hike on record, and one bank could still spoil it",
-  "sector update: financial stocks rise wednesday afternoon",
   "stock market today: dow, nasdaq rebounding as nvidia turns up; bitcoin, crypto names drop (live coverage)",
   "xrp price prediction: xrp aims for new low as selling pressure ramps up at $0.76",
   "stock market today: nasdaq climbs as micron pops; bitcoin slide weighs on crypto names (live coverage)",
@@ -1167,7 +1169,9 @@
   "underdog coin outperforms bitcoin in 2026",
   "stock market today, dec. 28: stocks slip as tensions with cuba and new ai chip export curbs weigh on tech",
   "hive chairman says strong results get lost when bitcoin and nvidia fall",
-  "u.s. targets crypto scheme promising 3,000% returns"
+  "u.s. targets crypto scheme promising 3,000% returns",
+  "aave dao approves up to 39,639 eth to clear remaining kelp exploit debt",
+  "cz's yzi labs buys nearly 483,000 bnb standard shares, sec filing shows"
  ],
  "quellen": [
   "Binance"
