@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 12:06 UTC",
+ "erstellt": "2026-12-29 13:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48287.06,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.09,
-   "rsi": 38.1,
+   "preis": 48371.71,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.09,
+   "rsi": 40.7,
    "signale": []
   },
   {
@@ -379,10 +379,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1548.71,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.0,
-   "rsi": 41.1,
+   "preis": 1550.08,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.08,
+   "rsi": 42.3,
    "signale": []
   },
   {
@@ -399,10 +399,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.54,
+   "preis": 59.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.11,
-   "rsi": 47.6,
+   "abstand_ema200_prozent": -0.03,
+   "rsi": 48.6,
    "signale": []
   },
   {
@@ -419,10 +419,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.5,
+   "preis": 459.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.07,
-   "rsi": 43.6,
+   "abstand_ema200_prozent": 0.16,
+   "rsi": 45.2,
    "signale": []
   },
   {
@@ -437,10 +437,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7552,
+   "preis": 0.7541,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.69,
-   "rsi": 32.3,
+   "abstand_ema200_prozent": -3.79,
+   "rsi": 31.3,
    "signale": []
   },
   {
@@ -457,10 +457,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1232,
+   "preis": 0.1233,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.65,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -2.55,
+   "rsi": 47.6,
    "signale": []
   },
   {
@@ -475,10 +475,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04634,
+   "preis": 0.04643,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.35,
-   "rsi": 31.8,
+   "abstand_ema200_prozent": -4.12,
+   "rsi": 34.2,
    "signale": []
   },
   {
@@ -495,10 +495,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.591,
+   "preis": 5.597,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.87,
-   "rsi": 46.1,
+   "abstand_ema200_prozent": -2.74,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -513,10 +513,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.548,
+   "preis": 7.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.01,
-   "rsi": 46.4,
+   "abstand_ema200_prozent": -1.96,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -531,10 +531,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.84,
+   "preis": 40.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.84,
-   "rsi": 45.3,
+   "abstand_ema200_prozent": -3.35,
+   "rsi": 49.0,
    "signale": []
   },
   {
@@ -550,9 +550,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 11:30:00 +0000"
+   "titel": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 12:16:51 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
+   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 12:05:41 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 11:52:16 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now?",
+   "link": "https://www.fool.com/investing/2026/12/29/xrp-5-year-outlook-is-this-cryptocurrency-worth-buying-right-now/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 12:20:02 +0000"
   }
  ],
  "alarme": [],
@@ -574,10 +592,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "stock market today, dec. 16: strategy stock hits fresh lows as a $1.18 billion bitcoin transfer raises questions",
-  "jim cramer blames a 'double whammy' for crypto stocks' slide",
-  "michael saylor calls bitcoin a bargain. is btc a buy right now?",
-  "is this bitcoin’s worst bear market since 2015?",
   "a bitcoin wallet from 2011 just moved 1,000 btc. how much has its value changed?",
   "can you stake xrp (ripple)?",
   "the best fidelity bond etfs to buy for monthly income",
@@ -1173,7 +1187,11 @@
   "realfi launches usdrf and susdrf on ethereum with onchain data",
   "bitcoin’s 2026 price prediction misses — here’s how its biggest bulls got it wrong",
   "bitcoin pinned below $49,000 as weak spot demand, etf outflows weigh",
-  "ai could bust the encryption that guards bank accounts within 5 years, experts say. protect your money now"
+  "ai could bust the encryption that guards bank accounts within 5 years, experts say. protect your money now",
+  "wall street futures lean lower amid higher bond yields",
+  "$100,000 in bitcoin fund gbtc costs $1,250 a year extra. leaving may now be free of tax",
+  "bitcoin’s ‘lost decade’ may already be half over — why benjamin cowen is buying despite $35k risk",
+  "xrp 5-year outlook: is this cryptocurrency worth buying right now?"
  ],
  "quellen": [
   "Binance"
