@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 18:05 UTC
+JARVIS-AGENTEN · 2026-12-29 18:46 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -80,9 +80,8 @@ SCREENER
   LTC   1h         40.09  Trend abwärts  EMA200  -3.05 %  RSI 50.4  
   LTC   4h         40.05  Trend abwärts  EMA200  -3.86 %  RSI 39.7  
 
-NEWS (5 neu)
-  BTC: Bitcoin's 45% crash may be masking an even bigger threat to crypto
-  BTC: Bitcoin miners made AI their biggest bet in 2026
-  BTC: Could Institutional Investors Own Enough XRP to Change How Its Price Behaves?
-  BTC: US Airstrike on Cuba Could Affect Stocks, Oil Prices and Retirement Accounts - What Experts Say
-  ETH: Ethereum Weekly Forecast: Oversold Weekly RSI Sets Stage for a Strong Rebound
+NEWS (4 neu)
+  BTC: Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve
+  BTC: Soluna Holdings Lands Up to $40 Million Note Financing, Settles Texas Data Center Partnership
+  BTC: We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin
+  XRP: XRP Weekly Forecast: XRP Keeps Targeting $0.70 Ahead of New Year’s Eve
