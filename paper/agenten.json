@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 18:46 UTC",
+ "erstellt": "2026-12-29 19:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48055.84,
+   "preis": 47966.56,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.55,
-   "rsi": 35.2,
+   "abstand_ema200_prozent": -0.73,
+   "rsi": 33.4,
    "signale": []
   },
   {
@@ -377,13 +377,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1533.79,
+   "preis": 1533.72,
    "trend": "abwärts",
    "abstand_ema200_prozent": -0.95,
-   "rsi": 34.0,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "rsi": 33.9,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -399,13 +397,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.09,
+   "preis": 59.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.86,
-   "rsi": 40.1,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -0.66,
+   "rsi": 42.5,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -419,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 457.2,
+   "preis": 457.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.43,
-   "rsi": 37.9,
+   "abstand_ema200_prozent": -0.31,
+   "rsi": 40.2,
    "signale": []
   },
   {
@@ -439,13 +435,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7467,
+   "preis": 0.748,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.54,
-   "rsi": 28.2,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -4.33,
+   "rsi": 30.8,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -461,10 +455,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1222,
+   "preis": 0.1223,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.27,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": -3.16,
+   "rsi": 41.5,
    "signale": []
   },
   {
@@ -479,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04598,
+   "preis": 0.04607,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.83,
-   "rsi": 31.4,
+   "abstand_ema200_prozent": -4.6,
+   "rsi": 34.0,
    "signale": []
   },
   {
@@ -497,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.529,
+   "preis": 5.518,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.76,
-   "rsi": 36.7,
+   "abstand_ema200_prozent": -3.91,
+   "rsi": 35.2,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -517,11 +511,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.44,
+   "preis": 7.399,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.27,
-   "rsi": 37.2,
-   "signale": []
+   "abstand_ema200_prozent": -3.77,
+   "rsi": 34.1,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "LINK",
@@ -535,10 +531,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.09,
+   "preis": 39.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.05,
-   "rsi": 50.4,
+   "abstand_ema200_prozent": -3.93,
+   "rsi": 43.0,
    "signale": []
   },
   {
@@ -554,27 +550,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve",
-   "link": "https://www.cryptoprowl.com/releases/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve-8556?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 18:35:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Soluna Holdings Lands Up to $40 Million Note Financing, Settles Texas Data Center Partnership",
-   "link": "https://www.cryptoprowl.com/releases/soluna-holdings-lands-up-to-40-million-note-financing-settles-texas-data-center-partnership-8555?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 18:32:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/we-asked-chatgpt-whether-1-billion-pepe-could-ever-be-worth-more-than-a-bitcoin/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 18:13:54 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP Weekly Forecast: XRP Keeps Targeting $0.70 Ahead of New Year’s Eve",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-weekly-forecast-xrp-keeps-132708875.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 13:27:08 +0000"
+   "titel": "Sector Update: Financial Stocks Softer Tuesday Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-softer-tuesday-185822400.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 18:58:22 +0000"
   }
  ],
  "alarme": [],
@@ -596,7 +574,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "cleanspark stock rises after texas power approval and $372m bitcoin sale",
   "88% of the trump family’s crypto fortune is now gone",
   "evernorth now holds over 500 million xrp. how much xrp is behind each xrpn share?",
   "nvidia soars 8% as chip stocks rally before lutnick hearing: trump reportedly says huang is “ten years ahead”",
@@ -1195,7 +1172,8 @@
   "kazakhstan starts adding locally mined bitcoin to state crypto reserve",
   "soluna holdings lands up to $40 million note financing, settles texas data center partnership",
   "we asked chatgpt whether 1 billion pepe could ever be worth more than a bitcoin",
-  "xrp weekly forecast: xrp keeps targeting $0.70 ahead of new year’s eve"
+  "xrp weekly forecast: xrp keeps targeting $0.70 ahead of new year’s eve",
+  "sector update: financial stocks softer tuesday afternoon"
  ],
  "quellen": [
   "Binance"
