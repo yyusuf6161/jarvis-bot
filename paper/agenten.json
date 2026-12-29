@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 10:06 UTC",
+ "erstellt": "2026-12-29 10:46 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -544,33 +544,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve",
-   "link": "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 09:19:09 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin slips below $49,000 as weak spot demand, ETF outflows weigh",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-49-000-062350613.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 06:23:50 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-   "link": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 09:30:07 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
-   "link": "https://www.fool.com/investing/2026/12/29/ripple-makes-quantum-security-a-new-priority-for-the-xrp-blockchain-is-xrp-a-buy-now/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 09:50:02 +0000"
-  },
-  {
-   "coin": "ADA",
-   "titel": "RealFi launches USDrf and sUSDrf on Ethereum with onchain data",
-   "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/realfi-launches-usdrf-and-susdrf-on-ethereum-with-onchain-data?.tsrc=rss",
-   "datum": "Mon, 14 Dec 2026 12:32:14 +0000"
+   "titel": "Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-2026-price-prediction-misses-here-s-how-its-biggest-bulls-got-it-wrong/cNdwoYBRaOX?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 10:16:50 +0000"
   }
  ],
  "alarme": [],
@@ -592,7 +568,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "solana holds no. 5 spot on the roundtable 100",
   "radiohead, the beatles, and nirvana meet in an analyst's playlist",
   "peter schiff warns bitcoin could crash to $25,000",
   "stock market today, dec. 16: strategy stock hits fresh lows as a $1.18 billion bitcoin transfer raises questions",
@@ -1191,7 +1166,8 @@
   "bitcoin slips below $49,000 as weak spot demand, etf outflows weigh",
   "coinbase’s christmas day theft followed 340 tests at other exchanges, bitok says",
   "ripple makes quantum security a new priority for the xrp blockchain. is xrp a buy now?",
-  "realfi launches usdrf and susdrf on ethereum with onchain data"
+  "realfi launches usdrf and susdrf on ethereum with onchain data",
+  "bitcoin’s 2026 price prediction misses — here’s how its biggest bulls got it wrong"
  ],
  "quellen": [
   "Binance"
