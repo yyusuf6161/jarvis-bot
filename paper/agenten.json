@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 14:06 UTC",
+ "erstellt": "2026-12-29 15:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48263.37,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.13,
-   "rsi": 38.4,
+   "preis": 48374.02,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.09,
+   "rsi": 42.0,
    "signale": []
   },
   {
@@ -379,10 +379,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1547.19,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.1,
-   "rsi": 40.5,
+   "preis": 1551.46,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.17,
+   "rsi": 44.2,
    "signale": []
   },
   {
@@ -399,11 +399,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.47,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.22,
-   "rsi": 46.3,
-   "signale": []
+   "preis": 59.77,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.28,
+   "rsi": 52.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -419,10 +421,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.5,
+   "preis": 460.3,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.07,
-   "rsi": 43.8,
+   "abstand_ema200_prozent": 0.24,
+   "rsi": 47.2,
    "signale": []
   },
   {
@@ -437,14 +439,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7525,
+   "preis": 0.7544,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.96,
-   "rsi": 29.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.68,
+   "rsi": 33.7,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -460,10 +459,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1229,
+   "preis": 0.1231,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.84,
-   "rsi": 44.8,
+   "abstand_ema200_prozent": -2.65,
+   "rsi": 46.5,
    "signale": []
   },
   {
@@ -478,10 +477,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04616,
+   "preis": 0.0464,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.64,
-   "rsi": 30.6,
+   "abstand_ema200_prozent": -4.1,
+   "rsi": 36.9,
    "signale": []
   },
   {
@@ -498,10 +497,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.571,
+   "preis": 5.579,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.16,
-   "rsi": 42.9,
+   "abstand_ema200_prozent": -2.99,
+   "rsi": 44.6,
    "signale": []
   },
   {
@@ -516,10 +515,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.529,
+   "preis": 7.548,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.22,
-   "rsi": 44.7,
+   "abstand_ema200_prozent": -1.95,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -534,10 +533,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.85,
+   "preis": 40.07,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.75,
-   "rsi": 45.8,
+   "abstand_ema200_prozent": -3.18,
+   "rsi": 50.1,
    "signale": []
   },
   {
@@ -553,33 +552,51 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-analyst-maps-next-crypto-bull-run/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 13:47:16 +0000"
+   "titel": "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
+   "link": "https://finance.yahoo.com/video/stock-markets-geopolitical-blind-spots-a-holiday-sanity-check-and-crypto-traders-fears-150431611.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 15:04:31 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 13:41:09 +0000"
+   "titel": "Why 2026 losses are a major 'reset' for the crypto space",
+   "link": "https://finance.yahoo.com/video/why-2026-losses-are-a-major-reset-for-the-crypto-space-145519159.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:55:19 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade",
-   "link": "https://www.tikr.com/blog/quantum-means-a-weakening-of-elliptic-curve-cryptography-not-a-break-coinbase-still-has-time-to-upgrade?ref=yahoofinance&amp;tlnk=yf-261229-95xf28hh&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 12:46:56 +0000"
+   "titel": "The stock market's geopolitical blind spot may cost it a year-end rally",
+   "link": "https://finance.yahoo.com/video/the-stock-markets-geopolitical-blind-spot-may-cost-it-a-year-end-rally-145342596.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:45:40 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Strategy Should “Admit Its Business Model Failed,” per Peter Schiff. Adam Back Says Buy More Bitcoin. Who’s Right?",
-   "link": "https://www.tikr.com/blog/strategy-should-admit-its-business-model-failed-per-peter-schiff-adam-back-says-buy-more-bitcoin-whos-right?ref=yahoofinance&amp;tlnk=yf-261229-36332grr&amp;.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 10:18:43 +0000"
+   "titel": "OLB Group's DMint Commissions Power Study for Up to 80 MW, Marking First Major Step Into High-Performance Computing",
+   "link": "https://finance.yahoo.com/technology/ai/articles/olb-groups-dmint-commissions-power-143000827.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:30:00 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
-   "link": "https://www.ccn.com/news/crypto/crypto-apps-revenue-ethereum-solana-blockchains/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 12:47:16 +0000"
+   "coin": "BTC",
+   "titel": "Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-under-pressure-140639372.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:06:39 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Strategy’s CEO Says STRC “Can Absolutely Be a Multi-Trillion-Dollar Product.” Common Holders Foot the Dividend Bill",
+   "link": "https://www.tikr.com/blog/strategys-ceo-says-strc-can-absolutely-be-a-multi-trillion-dollar-product-common-holders-foot-the-dividend-bill?ref=yahoofinance&amp;tlnk=yf-261229-m5rhqj4g&amp;.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:02:09 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Is Buying the Bitcoin Dip a Myth? VanEck Ran the Numbers on Five Crashes",
+   "link": "https://beincrypto.com/is-buying-bitcoin-dip-a-myth/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 14:00:00 +0000"
+  },
+  {
+   "coin": "DOGE",
+   "titel": "Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Dogecoin Need to Offset New Supply?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/16/dogecoin-creates-new-coins-while-xrp-releases-existing-ones-how-much-more-demand-would-xrp-and-dogecoin-need-to-offset-new-supply/?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 02:03:03 +0000"
   }
  ],
  "alarme": [],
@@ -601,14 +618,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "‘talk is cheap’: kevin o’leary doubts ethereum will become the ‘standard’ as ‘shark tank’ star breaks down his blockchai",
-  "bitcoin flat below $45k with c.bank meetings in focus",
-  "coinbase takes on wall street with stock perpetuals",
-  "btc rebounds towards $45k: strategy ceo says ‘no proof’ quantum computing threatens bitcoin – ‘buy what fear has put on ",
-  "eric trump likens his approach to elon musk’s, shrugs off american bitcoin’s nearly $1 billion wipeout",
-  "bitcoin recovers to above $45k with c.bank meetings in focus",
-  "this bitcoin capitulation has an inflation problem 2018 did not, says cowen",
-  "$30 billion in bitcoin moves as crypto accelerates post-quantum preparations",
   "is fresh bitcoin demand real? one warning sits inside the data",
   "should tornado cash users withdraw now? privacy builders weigh in",
   "xrp whales pull back to 2020 levels on binance. who is left to buy?",
@@ -1200,7 +1209,15 @@
   "exchange-traded funds, equity futures lower pre-bell tuesday as traders assess cuba developments",
   "quantum means “a weakening of elliptic curve cryptography,” not a break. coinbase still has time to upgrade",
   "strategy should “admit its business model failed,” per peter schiff. adam back says buy more bitcoin. who’s right?",
-  "crypto apps dominate revenue as ethereum and solana base chains capture less"
+  "crypto apps dominate revenue as ethereum and solana base chains capture less",
+  "stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
+  "why 2026 losses are a major 'reset' for the crypto space",
+  "the stock market's geopolitical blind spot may cost it a year-end rally",
+  "olb group's dmint commissions power study for up to 80 mw, marking first major step into high-performance computing",
+  "strategy (mstr) stock is under pressure from new us china chip curbs",
+  "strategy’s ceo says strc “can absolutely be a multi-trillion-dollar product.” common holders foot the dividend bill",
+  "is buying the bitcoin dip a myth? vaneck ran the numbers on five crashes",
+  "dogecoin creates new coins while xrp releases existing ones. how much more demand would xrp and dogecoin need to offset "
  ],
  "quellen": [
   "Binance"
