@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 21:06 UTC
+JARVIS-AGENTEN · 2026-12-29 22:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,29 +54,28 @@ OFFENE TRADES (8)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        47,956  Trend abwärts  EMA200  -0.74 %  RSI 35.4  
+  BTC   1h        48,133  Trend abwärts  EMA200  -0.37 %  RSI 41.7  
   BTC   4h        47,849  Trend abwärts  EMA200  -6.45 %  RSI 41.2  
-  ETH   1h         1,535  Trend abwärts  EMA200  -0.83 %  RSI 36.9  
+  ETH   1h         1,540  Trend abwärts  EMA200  -0.51 %  RSI 41.6  
   ETH   4h         1,531  Trend abwärts  EMA200  -3.03 %  RSI 42.2  
-  SOL   1h         59.03  Trend abwärts  EMA200  -0.93 %  RSI 40.4  
+  SOL   1h         59.36  Trend abwärts  EMA200  -0.37 %  RSI 47.5  
   SOL   4h         58.96  Trend abwärts  EMA200  -6.26 %  RSI 43.6  kreuzt EMA50
-  BNB   1h        458.00  Trend abwärts  EMA200  -0.24 %  RSI 43.3  
+  BNB   1h        458.60  Trend abwärts  EMA200  -0.11 %  RSI 45.7  
   BNB   4h        456.50  Trend abwärts  EMA200  -5.63 %  RSI 43.2  
-  XRP   1h        0.7471  Trend abwärts  EMA200  -4.36 %  RSI 30.0  überverkauft (RSI < 30)
+  XRP   1h        0.7493  Trend abwärts  EMA200  -4.04 %  RSI 34.8  
   XRP   4h        0.7477  Trend abwärts  EMA200  -9.79 %  RSI 31.3  
-  ADA   1h        0.1223  Trend abwärts  EMA200  -3.10 %  RSI 42.2  
+  ADA   1h        0.1228  Trend abwärts  EMA200  -2.68 %  RSI 47.4  
   ADA   4h        0.1221  Trend abwärts  EMA200  -8.65 %  RSI 38.5  
-  DOGE  1h        0.0461  Trend abwärts  EMA200  -4.39 %  RSI 37.8  
+  DOGE  1h        0.0463  Trend abwärts  EMA200  -4.06 %  RSI 41.4  
   DOGE  4h        0.0459  Trend abwärts  EMA200 -10.14 %  RSI 31.0  
-  AVAX  1h        5.5030  Trend abwärts  EMA200  -4.10 %  RSI 33.0  
+  AVAX  1h        5.5240  Trend abwärts  EMA200  -3.70 %  RSI 38.8  
   AVAX  4h        5.5120  Trend abwärts  EMA200  -9.25 %  RSI 35.4  
-  LINK  1h        7.3780  Trend abwärts  EMA200  -3.97 %  RSI 32.6  
+  LINK  1h        7.4180  Trend abwärts  EMA200  -3.41 %  RSI 38.5  
   LINK  4h        7.3870  Trend abwärts  EMA200  -7.91 %  RSI 37.0  Bruch unter 20-Kerzen-Tief
-  LTC   1h         39.53  Trend abwärts  EMA200  -4.28 %  RSI 39.8  
+  LTC   1h         39.77  Trend abwärts  EMA200  -3.67 %  RSI 45.7  
   LTC   4h         39.66  Trend abwärts  EMA200  -4.71 %  RSI 36.8  
 
-NEWS (4 neu)
-  BTC: The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?
-  BTC: Analyst sees Bitcoin hitting $80K in 2027 but there's a catch
-  BTC: Coinbase's Estimated $86 Million Theft Is A Small Bill
-  ETH: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good
+NEWS (3 neu)
+  BTC: Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say
+  BTC: Sector Update: Financial Stocks Lower Late Afternoon
+  SOL: 3iQ Corp. Announces 2026 Notional Distribution for 3iQ Corp. ETFs
