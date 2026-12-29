@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 22:06 UTC",
+ "erstellt": "2026-12-29 23:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48133.33,
+   "preis": 48156.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.37,
-   "rsi": 41.7,
+   "abstand_ema200_prozent": -0.32,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1540.08,
+   "preis": 1538.78,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.51,
-   "rsi": 41.6,
+   "abstand_ema200_prozent": -0.59,
+   "rsi": 40.7,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.36,
+   "preis": 59.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.37,
-   "rsi": 47.5,
+   "abstand_ema200_prozent": -0.15,
+   "rsi": 50.1,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 458.6,
+   "preis": 457.7,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.11,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": -0.3,
+   "rsi": 42.8,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7493,
+   "preis": 0.7512,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.04,
-   "rsi": 34.8,
+   "abstand_ema200_prozent": -3.76,
+   "rsi": 38.8,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1228,
+   "preis": 0.123,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.68,
-   "rsi": 47.4,
+   "abstand_ema200_prozent": -2.5,
+   "rsi": 49.3,
    "signale": []
   },
   {
@@ -431,10 +431,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04627,
+   "preis": 0.04631,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.06,
-   "rsi": 41.4,
+   "abstand_ema200_prozent": -3.94,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -449,10 +449,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.524,
+   "preis": 5.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.7,
-   "rsi": 38.8,
+   "abstand_ema200_prozent": -3.9,
+   "rsi": 36.6,
    "signale": []
   },
   {
@@ -467,10 +467,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.418,
+   "preis": 7.439,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.41,
-   "rsi": 38.5,
+   "abstand_ema200_prozent": -3.11,
+   "rsi": 41.4,
    "signale": []
   },
   {
@@ -487,10 +487,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.77,
+   "preis": 39.66,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.67,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": -3.89,
+   "rsi": 43.6,
    "signale": []
   },
   {
@@ -506,21 +506,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 21:36:03 +0000"
+   "titel": "If you invested $1,000 in XRP last year, here's what it's worth now",
+   "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-xrp-last-year-heres-what-its-worth-now?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 23:01:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Lower Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lower-afternoon-210056793.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 21:00:56 +0000"
+   "titel": "Kazakhstan Says Some Bitcoin Mined Under a State Program Is Going Into Its Crypto Reserve",
+   "link": "https://unchainedcrypto.com/kazakhstan-says-some-bitcoin-mined-under-a-state-program-is-going-into-its-crypto-reserve/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 22:50:00 +0000"
   },
   {
-   "coin": "SOL",
-   "titel": "3iQ Corp. Announces 2026 Notional Distribution for 3iQ Corp. ETFs",
-   "link": "https://finance.yahoo.com/news/3iq-corp-announces-2026-notional-213000798.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 21:30:00 +0000"
+   "coin": "BTC",
+   "titel": "Cipher Digital (CIFR) Wins Final ERCOT Base Load Status For Colchis And Stingray",
+   "link": "https://finance.yahoo.com/energy/articles/cipher-digital-cifr-wins-final-220538184.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 22:05:38 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
+   "link": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 22:28:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Ethereum has just 8 days before it pauses a key penalty",
+   "link": "https://www.thestreet.com/crypto/markets/ethereum-has-just-8-days-before-it-pauses-a-key-penalty?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 22:15:00 +0000"
   }
  ],
  "alarme": [],
@@ -542,11 +554,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "before the bell: bitcoin bounces, but fund money keeps heading out",
-  "grant cardone reveals his $1 million bitcoin plan",
-  "changpeng zhao (cz) sends a big bnb signal after buying the bitcoin dip",
-  "bitcoin reclaims $45,000 with reasons for optimism heading into 2027",
-  "what does strategy (mstr) moving $1.18 billion in bitcoin mean now?",
   "charles hoskinson flags bitcoin's biggest quantum risk",
   "lutnick tells senate he expects alice huang and kang wei indictments soon",
   "exchanges move coins off exposed keys, \nethereum's drake warns of a worse attack",
@@ -1141,7 +1148,12 @@
   "initia foundation proposes shutting down its hacked blockchain for good",
   "coinbase hacker prepped for 19 months, stole $87 million, analysts say",
   "sector update: financial stocks lower late afternoon",
-  "3iq corp. announces 2026 notional distribution for 3iq corp. etfs"
+  "3iq corp. announces 2026 notional distribution for 3iq corp. etfs",
+  "if you invested $1,000 in xrp last year, here's what it's worth now",
+  "kazakhstan says some bitcoin mined under a state program is going into its crypto reserve",
+  "cipher digital (cifr) wins final ercot base load status for colchis and stingray",
+  "polygon tops $1 trillion in stablecoin transfers in record 2026",
+  "ethereum has just 8 days before it pauses a key penalty"
  ],
  "quellen": [
   "Binance"
