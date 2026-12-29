@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 04:06 UTC",
+ "erstellt": "2026-12-29 05:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,13 +359,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49144.53,
+   "preis": 49194.78,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.75,
-   "rsi": 59.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.84,
+   "rsi": 60.7,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -379,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1583.15,
+   "preis": 1581.21,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.3,
-   "rsi": 65.2,
+   "abstand_ema200_prozent": 2.15,
+   "rsi": 63.5,
    "signale": []
   },
   {
@@ -397,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.28,
+   "preis": 60.19,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.17,
-   "rsi": 63.7,
+   "abstand_ema200_prozent": 1.0,
+   "rsi": 61.6,
    "signale": []
   },
   {
@@ -415,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.8,
+   "preis": 463.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.05,
-   "rsi": 60.0,
+   "abstand_ema200_prozent": 0.98,
+   "rsi": 58.7,
    "signale": []
   },
   {
@@ -433,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7722,
+   "preis": 0.7716,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.75,
-   "rsi": 49.4,
+   "abstand_ema200_prozent": -1.81,
+   "rsi": 48.4,
    "signale": []
   },
   {
@@ -451,14 +449,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1253,
+   "preis": 0.125,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.17,
-   "rsi": 63.2,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.39,
+   "rsi": 60.4,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -472,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04772,
+   "preis": 0.04768,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.74,
-   "rsi": 56.1,
+   "abstand_ema200_prozent": -1.81,
+   "rsi": 55.1,
    "signale": []
   },
   {
@@ -490,14 +485,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.669,
+   "preis": 5.658,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.72,
-   "rsi": 59.4,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.89,
+   "rsi": 57.1,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -511,14 +503,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.731,
+   "preis": 7.716,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.28,
-   "rsi": 65.7,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.08,
+   "rsi": 63.9,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -534,10 +523,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.0,
+   "preis": 39.76,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.78,
-   "rsi": 42.4,
+   "abstand_ema200_prozent": -4.31,
+   "rsi": 38.4,
    "signale": []
   },
   {
@@ -550,14 +539,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/cNdwXzzRaaq?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 02:58:05 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",

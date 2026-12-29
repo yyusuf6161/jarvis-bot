@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 04:06 UTC
+JARVIS-AGENTEN · 2026-12-29 05:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -59,26 +59,25 @@ OFFENE TRADES (9)
     Budget: 8.72818 Stück, Einsatz 342.23 $, Gebühren ca. 0.68 $
 
 SCREENER
-  BTC   1h        49,145  Trend aufwärts EMA200  +1.75 %  RSI 59.6  kreuzt EMA50
+  BTC   1h        49,195  Trend aufwärts EMA200  +1.84 %  RSI 60.7  
   BTC   4h        49,145  Trend abwärts  EMA200  -4.15 %  RSI 53.5  
-  ETH   1h         1,583  Trend aufwärts EMA200  +2.30 %  RSI 65.2  
+  ETH   1h         1,581  Trend aufwärts EMA200  +2.15 %  RSI 63.5  
   ETH   4h         1,583  Trend aufwärts EMA200  +0.17 %  RSI 55.6  
-  SOL   1h         60.28  Trend aufwärts EMA200  +1.17 %  RSI 63.7  
+  SOL   1h         60.19  Trend aufwärts EMA200  +1.00 %  RSI 61.6  
   SOL   4h         60.28  Trend abwärts  EMA200  -4.39 %  RSI 53.5  
-  BNB   1h        463.80  Trend aufwärts EMA200  +1.05 %  RSI 60.0  
+  BNB   1h        463.50  Trend aufwärts EMA200  +0.98 %  RSI 58.7  
   BNB   4h        463.80  Trend abwärts  EMA200  -4.30 %  RSI 52.6  
-  XRP   1h        0.7722  Trend abwärts  EMA200  -1.75 %  RSI 49.4  
+  XRP   1h        0.7716  Trend abwärts  EMA200  -1.81 %  RSI 48.4  
   XRP   4h        0.7722  Trend abwärts  EMA200  -7.17 %  RSI 41.2  
-  ADA   1h        0.1253  Trend abwärts  EMA200  -1.17 %  RSI 63.2  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  ADA   1h        0.1250  Trend abwärts  EMA200  -1.39 %  RSI 60.4  
   ADA   4h        0.1253  Trend abwärts  EMA200  -6.55 %  RSI 47.6  
-  DOGE  1h        0.0477  Trend abwärts  EMA200  -1.74 %  RSI 56.1  
+  DOGE  1h        0.0477  Trend abwärts  EMA200  -1.81 %  RSI 55.1  
   DOGE  4h        0.0477  Trend abwärts  EMA200  -6.96 %  RSI 43.0  
-  AVAX  1h        5.6690  Trend abwärts  EMA200  -1.72 %  RSI 59.4  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  AVAX  1h        5.6580  Trend abwärts  EMA200  -1.89 %  RSI 57.1  
   AVAX  4h        5.6690  Trend abwärts  EMA200  -6.91 %  RSI 45.3  
-  LINK  1h        7.7310  Trend aufwärts EMA200  +0.28 %  RSI 65.7  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
+  LINK  1h        7.7160  Trend aufwärts EMA200  +0.08 %  RSI 63.9  
   LINK  4h        7.7310  Trend abwärts  EMA200  -3.74 %  RSI 50.9  kreuzt EMA50
-  LTC   1h         40.00  Trend abwärts  EMA200  -3.78 %  RSI 42.4  
+  LTC   1h         39.76  Trend abwärts  EMA200  -4.31 %  RSI 38.4  
   LTC   4h         40.00  Trend abwärts  EMA200  -4.05 %  RSI 36.5  
 
-NEWS (1 neu)
-  BTC: Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says
+NEWS (0 neu)
