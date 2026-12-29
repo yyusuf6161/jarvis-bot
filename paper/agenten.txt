@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-29 06:06 UTC
+JARVIS-AGENTEN · 2026-12-29 07:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -59,25 +59,27 @@ OFFENE TRADES (9)
     Budget: 8.72818 Stück, Einsatz 342.23 $, Gebühren ca. 0.68 $
 
 SCREENER
-  BTC   1h        49,045  Trend aufwärts EMA200  +1.51 %  RSI 55.7  
+  BTC   1h        48,946  Trend aufwärts EMA200  +1.30 %  RSI 52.6  
   BTC   4h        49,145  Trend abwärts  EMA200  -4.15 %  RSI 53.5  
-  ETH   1h         1,578  Trend aufwärts EMA200  +1.91 %  RSI 60.5  
+  ETH   1h         1,572  Trend aufwärts EMA200  +1.52 %  RSI 55.6  
   ETH   4h         1,583  Trend aufwärts EMA200  +0.17 %  RSI 55.6  
-  SOL   1h         60.15  Trend aufwärts EMA200  +0.93 %  RSI 60.7  
+  SOL   1h         60.09  Trend aufwärts EMA200  +0.82 %  RSI 59.2  
   SOL   4h         60.28  Trend abwärts  EMA200  -4.39 %  RSI 53.5  
-  BNB   1h        463.00  Trend aufwärts EMA200  +0.86 %  RSI 56.6  
+  BNB   1h        462.70  Trend aufwärts EMA200  +0.79 %  RSI 55.3  
   BNB   4h        463.80  Trend abwärts  EMA200  -4.30 %  RSI 52.6  
-  XRP   1h        0.7676  Trend abwärts  EMA200  -2.29 %  RSI 42.7  
+  XRP   1h        0.7672  Trend abwärts  EMA200  -2.32 %  RSI 42.2  
   XRP   4h        0.7722  Trend abwärts  EMA200  -7.17 %  RSI 41.2  
-  ADA   1h        0.1244  Trend abwärts  EMA200  -1.85 %  RSI 55.2  kreuzt EMA50
+  ADA   1h        0.1242  Trend abwärts  EMA200  -1.99 %  RSI 53.6  
   ADA   4h        0.1253  Trend abwärts  EMA200  -6.55 %  RSI 47.6  
-  DOGE  1h        0.0476  Trend abwärts  EMA200  -1.97 %  RSI 52.8  
+  DOGE  1h        0.0474  Trend abwärts  EMA200  -2.26 %  RSI 49.1  
   DOGE  4h        0.0477  Trend abwärts  EMA200  -6.96 %  RSI 43.0  
-  AVAX  1h        5.6410  Trend abwärts  EMA200  -2.17 %  RSI 53.7  kreuzt EMA50
+  AVAX  1h        5.6280  Trend abwärts  EMA200  -2.37 %  RSI 51.2  
   AVAX  4h        5.6690  Trend abwärts  EMA200  -6.91 %  RSI 45.3  
-  LINK  1h        7.6870  Trend abwärts  EMA200  -0.29 %  RSI 60.4  
+  LINK  1h        7.6560  Trend abwärts  EMA200  -0.69 %  RSI 56.9  
   LINK  4h        7.7310  Trend abwärts  EMA200  -3.74 %  RSI 50.9  kreuzt EMA50
-  LTC   1h         39.64  Trend abwärts  EMA200  -4.56 %  RSI 36.6  
+  LTC   1h         39.81  Trend abwärts  EMA200  -4.11 %  RSI 40.9  
   LTC   4h         40.00  Trend abwärts  EMA200  -4.05 %  RSI 36.5  
 
-NEWS (0 neu)
+NEWS (2 neu)
+  BTC: Bitcoin Lost Nearly Half Its Value This Year —  Why Are Most ETF Investors Still Holding On?
+  BTC: Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags

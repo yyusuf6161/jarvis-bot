@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 06:06 UTC",
+ "erstellt": "2026-12-29 07:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49045.09,
+   "preis": 48946.33,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.51,
-   "rsi": 55.7,
+   "abstand_ema200_prozent": 1.3,
+   "rsi": 52.6,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1577.86,
+   "preis": 1572.01,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.91,
-   "rsi": 60.5,
+   "abstand_ema200_prozent": 1.52,
+   "rsi": 55.6,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.15,
+   "preis": 60.09,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.93,
-   "rsi": 60.7,
+   "abstand_ema200_prozent": 0.82,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.0,
+   "preis": 462.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.86,
-   "rsi": 56.6,
+   "abstand_ema200_prozent": 0.79,
+   "rsi": 55.3,
    "signale": []
   },
   {
@@ -431,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7676,
+   "preis": 0.7672,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.29,
-   "rsi": 42.7,
+   "abstand_ema200_prozent": -2.32,
+   "rsi": 42.2,
    "signale": []
   },
   {
@@ -449,13 +449,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1244,
+   "preis": 0.1242,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.85,
-   "rsi": 55.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.99,
+   "rsi": 53.6,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -469,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04759,
+   "preis": 0.04744,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.97,
-   "rsi": 52.8,
+   "abstand_ema200_prozent": -2.26,
+   "rsi": 49.1,
    "signale": []
   },
   {
@@ -487,13 +485,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.641,
+   "preis": 5.628,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.17,
-   "rsi": 53.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.37,
+   "rsi": 51.2,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -507,10 +503,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.687,
+   "preis": 7.656,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.29,
-   "rsi": 60.4,
+   "abstand_ema200_prozent": -0.69,
+   "rsi": 56.9,
    "signale": []
   },
   {
@@ -527,10 +523,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.64,
+   "preis": 39.81,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.56,
-   "rsi": 36.6,
+   "abstand_ema200_prozent": -4.11,
+   "rsi": 40.9,
    "signale": []
   },
   {
@@ -543,7 +539,20 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Lost Nearly Half Its Value This Year —  Why Are Most ETF Investors Still Holding On?",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-lost-nearly-half-its-value-this-year-why-are-most-etf-investors-still-holding-on/cNdwjyIRaOd?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 06:41:36 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-49-000-062350613.html?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 06:23:50 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -563,8 +572,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "xrp price prediction: xrp aims for new low as selling pressure ramps up at $0.76",
-  "stock market today: nasdaq climbs as micron pops; bitcoin slide weighs on crypto names (live coverage)",
   "strategy slides 5% a day after hitting a 52-week low as its investor relations chief admits, ‘we did over-issue strc’",
   "strategy admits it overissued strc",
   "bitcoin price threatens 2026 lows as u.s. dollar jumps",
@@ -1162,10 +1169,12 @@
   "u.s. targets crypto scheme promising 3,000% returns",
   "aave dao approves up to 39,639 eth to clear remaining kelp exploit debt",
   "cz's yzi labs buys nearly 483,000 bnb standard shares, sec filing shows",
-  "bitcoin futures open interest hits 14-month high as traders brace for a big price move, glassnode says"
+  "bitcoin futures open interest hits 14-month high as traders brace for a big price move, glassnode says",
+  "bitcoin lost nearly half its value this year —  why are most etf investors still holding on?",
+  "bitcoin climbs above $49,000 as asia stocks rebound, but spot demand lags"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-28"
+ "bericht_tag": "2026-12-29"
 }
