@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29 20:06 UTC",
+ "erstellt": "2026-12-29 21:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47849.36,
+   "preis": 47955.55,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.97,
-   "rsi": 31.3,
+   "abstand_ema200_prozent": -0.74,
+   "rsi": 35.4,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1531.26,
+   "preis": 1535.27,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.1,
-   "rsi": 32.7,
+   "abstand_ema200_prozent": -0.83,
+   "rsi": 36.9,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.96,
+   "preis": 59.03,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.06,
-   "rsi": 38.8,
+   "abstand_ema200_prozent": -0.93,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 456.5,
+   "preis": 458.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.57,
-   "rsi": 36.7,
+   "abstand_ema200_prozent": -0.24,
+   "rsi": 43.3,
    "signale": []
   },
   {
@@ -395,11 +395,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7477,
+   "preis": 0.7471,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.33,
-   "rsi": 30.5,
-   "signale": []
+   "abstand_ema200_prozent": -4.36,
+   "rsi": 30.0,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -413,10 +415,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1221,
+   "preis": 0.1223,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.29,
-   "rsi": 40.0,
+   "abstand_ema200_prozent": -3.1,
+   "rsi": 42.2,
    "signale": []
   },
   {
@@ -431,10 +433,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04591,
+   "preis": 0.04613,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.89,
-   "rsi": 31.7,
+   "abstand_ema200_prozent": -4.39,
+   "rsi": 37.8,
    "signale": []
   },
   {
@@ -449,10 +451,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.512,
+   "preis": 5.503,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.98,
-   "rsi": 34.3,
+   "abstand_ema200_prozent": -4.1,
+   "rsi": 33.0,
    "signale": []
   },
   {
@@ -467,10 +469,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.387,
+   "preis": 7.378,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.89,
-   "rsi": 33.3,
+   "abstand_ema200_prozent": -3.97,
+   "rsi": 32.6,
    "signale": []
   },
   {
@@ -487,10 +489,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.66,
+   "preis": 39.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.01,
-   "rsi": 42.1,
+   "abstand_ema200_prozent": -4.28,
+   "rsi": 39.8,
    "signale": []
   },
   {
@@ -506,27 +508,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin",
-   "link": "https://247wallst.com/investing/2026/12/29/saylors-strategy-spent-10-times-more-buying-back-preferred-stock-than-buying-bitcoin/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 19:32:41 +0000"
+   "titel": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
+   "link": "https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 20:20:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/29/could-5-ethereum-or-10000-xrp-eventually-become-a-six-figure-holding/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 19:21:30 +0000"
+   "titel": "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch",
+   "link": "https://www.thestreet.com/crypto/investing/analyst-sees-bitcoin-hitting-80k-in-2027-but-theres-a-catch?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 20:05:12 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 19:16:03 +0000"
+   "titel": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
+   "link": "https://www.trefis.com/stock/coin/articles/639754/coinbase-s-estimated-86-million-theft-is-a-small-bill/2026-12-29?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 19:56:49 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "HIVE Digital Technologies joins Russell 2000 and Russell 3000 indexes, marking major milestone",
-   "link": "https://finance.yahoo.com/video/hive-digital-technologies-joins-russell-190024592.html?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 19:00:24 +0000"
+   "coin": "ETH",
+   "titel": "Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
+   "link": "https://unchainedcrypto.com/initia-foundation-proposes-shutting-down-its-hacked-blockchain-for-good/?.tsrc=rss",
+   "datum": "Tue, 29 Dec 2026 20:55:00 +0000"
   }
  ],
  "alarme": [],
@@ -548,10 +550,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "strategy soars 9% as bitcoin rebounds: ceo says quantum threat fears have “no proof”",
-  "a $10 billion clock is running against microstrategy's bitcoin plan",
-  "could bitcoin fall below $10,000 in 2027? chatgpt responds to peter schiff’s argument",
-  "bitcoin (btc-usd) today: what’s driving the cryptocurrency’s price and what investors should watch next",
   "stock market today: dow jumps 750 points as lutnick testifies; chips, ai stocks lead (live coverage)",
   "is bitcoin’s elliptic curve really exempt from the new cryptography threat?",
   "strategy is in “the very death spiral i predicted,” says peter schiff. its $4.5 billion cash pile says otherwise",
@@ -1147,7 +1145,11 @@
   "saylor’s strategy spent 10 times more buying back preferred stock than buying bitcoin",
   "could 5 ethereum or 10,000 xrp eventually become a six-figure holding?",
   "one of the world's top bitcoin mining nations is now mining for the state",
-  "hive digital technologies joins russell 2000 and russell 3000 indexes, marking major milestone"
+  "hive digital technologies joins russell 2000 and russell 3000 indexes, marking major milestone",
+  "the world’s biggest bitcoin etf has given up all its gains. is it time to buy, or is the quantum risk too great?",
+  "analyst sees bitcoin hitting $80k in 2027 but there's a catch",
+  "coinbase's estimated $86 million theft is a small bill",
+  "initia foundation proposes shutting down its hacked blockchain for good"
  ],
  "quellen": [
   "Binance"
