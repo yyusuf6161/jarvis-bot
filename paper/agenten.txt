@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 21:06 UTC
+JARVIS-AGENTEN · 2026-12-30 22:00 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -56,26 +56,30 @@ OFFENE TRADES (8)
 SCREENER
   BTC   1h        48,280  Trend abwärts  EMA200  -0.14 %  RSI 44.1  
   BTC   4h        48,417  Trend abwärts  EMA200  -5.08 %  RSI 48.1  
-  ETH   1h         1,558  Trend aufwärts EMA200  +0.46 %  RSI 46.2  
+  ETH   1h         1,569  Trend aufwärts EMA200  +1.14 %  RSI 53.8  kreuzt EMA50
   ETH   4h         1,561  Trend abwärts  EMA200  -1.14 %  RSI 50.2  
-  SOL   1h         58.77  Trend abwärts  EMA200  -1.41 %  RSI 36.8  
+  SOL   1h         59.13  Trend abwärts  EMA200  -0.79 %  RSI 43.2  
   SOL   4h         58.83  Trend abwärts  EMA200  -6.16 %  RSI 43.6  kreuzt EMA50
   BNB   1h        455.40  Trend abwärts  EMA200  -0.77 %  RSI 38.4  
   BNB   4h        455.70  Trend abwärts  EMA200  -5.50 %  RSI 43.6  kreuzt EMA50
-  XRP   1h        0.7406  Trend abwärts  EMA200  -4.41 %  RSI 31.9  
+  XRP   1h        0.7474  Trend abwärts  EMA200  -3.50 %  RSI 44.4  
   XRP   4h        0.7451  Trend abwärts  EMA200  -9.61 %  RSI 33.8  
   ADA   1h        0.1225  Trend abwärts  EMA200  -2.54 %  RSI 41.2  
   ADA   4h        0.1228  Trend abwärts  EMA200  -7.70 %  RSI 43.7  
-  DOGE  1h        0.0456  Trend abwärts  EMA200  -4.64 %  RSI 33.9  
+  DOGE  1h        0.0460  Trend abwärts  EMA200  -3.87 %  RSI 42.4  
   DOGE  4h        0.0458  Trend abwärts  EMA200  -9.80 %  RSI 36.6  
   AVAX  1h        5.4910  Trend abwärts  EMA200  -3.66 %  RSI 37.7  
   AVAX  4h        5.5160  Trend abwärts  EMA200  -8.76 %  RSI 39.5  
-  LINK  1h        7.3800  Trend abwärts  EMA200  -3.33 %  RSI 40.0  
+  LINK  1h        7.4400  Trend abwärts  EMA200  -2.52 %  RSI 47.4  
   LINK  4h        7.3800  Trend abwärts  EMA200  -7.64 %  RSI 40.2  
-  LTC   1h         39.32  Trend abwärts  EMA200  -3.97 %  RSI 40.4  
+  LTC   1h         39.56  Trend abwärts  EMA200  -3.35 %  RSI 46.8  
   LTC   4h         39.46  Trend abwärts  EMA200  -4.96 %  RSI 38.4  
 
-NEWS (3 neu)
-  BTC: What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today?
-  BTC: Riot Platforms Falls 4% as Bitcoin Miners Slide, Pushes $573 Million Bridge Loan to February
-  BTC: Pork seller-turned-crypto player now bets on AI
+NEWS (7 neu)
+  BTC: Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?
+  BTC: Coinbase director reveals Satoshi's real net worth
+  BTC: Sector Update: Financial Stocks Retreat Late Afternoon
+  BTC: Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says
+  BTC: TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market
+  ETH: What Would $100 a Month in Shiba Inu or Pepe Since 2024 Be Worth Today?
+  SOL: SOL Strategies Sells Another 20,408 SOL, Cutting Treasury to 282,000 SOL

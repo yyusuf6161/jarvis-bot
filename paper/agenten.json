@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 21:06 UTC",
+ "erstellt": "2026-12-30 22:00 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1096.44,
@@ -339,11 +339,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1558.43,
+   "preis": 1569.03,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.46,
-   "rsi": 46.2,
-   "signale": []
+   "abstand_ema200_prozent": 1.14,
+   "rsi": 53.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -357,10 +359,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.77,
+   "preis": 59.13,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.41,
-   "rsi": 36.8,
+   "abstand_ema200_prozent": -0.79,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -397,10 +399,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7406,
+   "preis": 0.7474,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.41,
-   "rsi": 31.9,
+   "abstand_ema200_prozent": -3.5,
+   "rsi": 44.4,
    "signale": []
   },
   {
@@ -433,10 +435,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04563,
+   "preis": 0.04598,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.64,
-   "rsi": 33.9,
+   "abstand_ema200_prozent": -3.87,
+   "rsi": 42.4,
    "signale": []
   },
   {
@@ -469,10 +471,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.38,
+   "preis": 7.44,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.33,
-   "rsi": 40.0,
+   "abstand_ema200_prozent": -2.52,
+   "rsi": 47.4,
    "signale": []
   },
   {
@@ -487,10 +489,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.32,
+   "preis": 39.56,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.97,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": -3.35,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -506,21 +508,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/what-would-100-a-month-in-bitcoin-or-solana-since-2021-be-worth-today/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 20:42:57 +0000"
+   "titel": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/have-ripples-biggest-partnership-announcements-historically-lifted-xrps-price/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:30:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Riot Platforms Falls 4% as Bitcoin Miners Slide, Pushes $573 Million Bridge Loan to February",
-   "link": "https://www.tikr.com/blog/riot-platforms-falls-4-as-bitcoin-miners-slide-pushes-573-million-bridge-loan-to-february?ref=yahoofinance&amp;tlnk=yf-261230-376gcrw9&amp;.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 20:42:30 +0000"
+   "titel": "Coinbase director reveals Satoshi's real net worth",
+   "link": "https://www.thestreet.com/crypto/markets/coinbase-director-reveals-satoshis-real-net-worth?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:16:26 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Pork seller-turned-crypto player now bets on AI",
-   "link": "https://www.thestreet.com/crypto/retail/pork-seller-turned-crypto-player-now-bets-on-ai?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 20:30:00 +0000"
+   "titel": "Sector Update: Financial Stocks Retreat Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210447100.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:04:47 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says",
+   "link": "https://www.cryptoprowl.com/releases/tokenized-stocks-surge-nearly-eightfold-as-crypto-enters-a-second-era-blockworks-co-founder-says-8576?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:02:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market",
+   "link": "https://www.tikr.com/blog/terawulf-sinks-8-as-ai-infrastructure-and-bitcoin-miners-slide-with-the-market?ref=yahoofinance&amp;tlnk=yf-261230-5w42q8q9&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 20:49:51 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "What Would $100 a Month in Shiba Inu or Pepe Since 2024 Be Worth Today?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/what-would-100-a-month-in-shiba-inu-or-pepe-since-2024-be-worth-today/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:06:42 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "SOL Strategies Sells Another 20,408 SOL, Cutting Treasury to 282,000 SOL",
+   "link": "https://www.cryptoprowl.com/releases/sol-strategies-sells-another-20408-sol-cutting-treasury-to-282000-sol-8577?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:38:00 +0000"
   }
  ],
  "alarme": [],
@@ -543,13 +569,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "ripple’s david schwartz says freezing xrp would hurt its value as trader maps $27",
-  "can buying xrp make you a millionaire one day?",
-  "hive ceo says efficient machines keep mining margin near 18%",
-  "ledger vendor breach exposes customer data, orders",
-  "kevin o'leary goes from a $250,000 call to a $25,000 warning",
-  "13 years ago, a bitcoin meme was born: who is still hodling?",
-  "opinion: ai is making the internet “trustless again.” that’s the environment where coinbase thrives",
   "cleanspark sells $372 million in bitcoin to fund texas ai data centers",
   "sector update: financial stocks advance friday afternoon",
   "bitcoin developers unveil \"waystone\" quantum defense plan",
@@ -1142,7 +1161,14 @@
   "has stellar become cheaper relative to xrp than it was in 2021?",
   "what would $100 a month in bitcoin or solana since 2021 be worth today?",
   "riot platforms falls 4% as bitcoin miners slide, pushes $573 million bridge loan to february",
-  "pork seller-turned-crypto player now bets on ai"
+  "pork seller-turned-crypto player now bets on ai",
+  "have ripple’s biggest partnership announcements historically lifted xrp’s price?",
+  "coinbase director reveals satoshi's real net worth",
+  "sector update: financial stocks retreat late afternoon",
+  "tokenized stocks surge nearly eightfold as crypto enters a second era, blockworks co-founder says",
+  "terawulf sinks 8% as ai infrastructure and bitcoin miners slide with the market",
+  "what would $100 a month in shiba inu or pepe since 2024 be worth today?",
+  "sol strategies sells another 20,408 sol, cutting treasury to 282,000 sol"
  ],
  "quellen": [
   "Binance"
