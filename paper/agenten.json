@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 08:06 UTC",
+ "erstellt": "2026-12-30 09:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48623.19,
+   "preis": 48834.0,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.66,
-   "rsi": 57.2,
+   "abstand_ema200_prozent": 1.08,
+   "rsi": 61.5,
    "signale": []
   },
   {
@@ -341,10 +341,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1575.0,
+   "preis": 1579.15,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.72,
-   "rsi": 65.5,
+   "abstand_ema200_prozent": 1.97,
+   "rsi": 67.4,
    "signale": []
   },
   {
@@ -361,11 +361,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.05,
+   "preis": 60.74,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.79,
-   "rsi": 59.3,
-   "signale": []
+   "abstand_ema200_prozent": 1.93,
+   "rsi": 67.6,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "SOL",
@@ -381,11 +383,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.6,
+   "preis": 461.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.14,
-   "rsi": 53.1,
-   "signale": []
+   "abstand_ema200_prozent": 0.49,
+   "rsi": 57.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -401,10 +405,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7566,
+   "preis": 0.7581,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.77,
-   "rsi": 52.6,
+   "abstand_ema200_prozent": -2.55,
+   "rsi": 54.9,
    "signale": []
   },
   {
@@ -419,11 +423,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1243,
+   "preis": 0.125,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.26,
-   "rsi": 58.7,
-   "signale": []
+   "abstand_ema200_prozent": -0.7,
+   "rsi": 62.7,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ADA",
@@ -437,11 +443,14 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04664,
+   "preis": 0.04689,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.92,
-   "rsi": 53.1,
-   "signale": []
+   "abstand_ema200_prozent": -2.38,
+   "rsi": 57.2,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -455,11 +464,14 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.58,
+   "preis": 5.619,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.38,
-   "rsi": 55.7,
-   "signale": []
+   "abstand_ema200_prozent": -1.68,
+   "rsi": 61.7,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -473,11 +485,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.497,
+   "preis": 7.537,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.08,
-   "rsi": 52.7,
-   "signale": []
+   "abstand_ema200_prozent": -1.54,
+   "rsi": 56.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -491,10 +505,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.65,
+   "preis": 39.95,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.56,
-   "rsi": 48.0,
+   "abstand_ema200_prozent": -2.81,
+   "rsi": 54.3,
    "signale": []
   },
   {
@@ -507,7 +521,20 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?",
+   "link": "https://beincrypto.com/solana-price-record-losing-months-2026/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 08:28:35 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Coinbase’s ‘Ghost Deposit’ Exploit Didn’t Happen Overnight — Attacker Had Been Circling Exchange For 6 Months",
+   "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-ghost-deposit-exploit-didnt-happen-overnight-6-months/cNdytajRaQ2?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 08:03:36 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -527,8 +554,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "can xrp really make holders rich enough to quit their jobs? ripple’s david schwartz reacts",
-  "bitcoin's computing power is turning into a market of its own",
   "sector update: financial stocks rise thursday afternoon",
   "the sec just blessed defi lending—without writing a rule",
   "is robinhood a bank now? what its new charter bid would — and wouldn't do — for your money.",
@@ -1126,7 +1151,9 @@
   "bitcoin’s coinbase discount just hit its longest streak on record— are us buyers finally coming back?",
   "satoshi nakamoto’s bitcoin fortune may be $1b bigger than estimated, coinbase exec says",
   "bitcoin slips as treasury yields top 5%, etf outflows return",
-  "was bittensor exploited? on-chain transfers show a $12 million token dump"
+  "was bittensor exploited? on-chain transfers show a $12 million token dump",
+  "solana had only 2 green months in 2026. can 2027 break the pattern?",
+  "coinbase’s ‘ghost deposit’ exploit didn’t happen overnight — attacker had been circling exchange for 6 months"
  ],
  "quellen": [
   "Binance"

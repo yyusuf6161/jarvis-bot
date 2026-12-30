@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 08:06 UTC
+JARVIS-AGENTEN · 2026-12-30 09:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,25 +54,27 @@ OFFENE TRADES (8)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        48,623  Trend aufwärts EMA200  +0.66 %  RSI 57.2  
+  BTC   1h        48,834  Trend aufwärts EMA200  +1.08 %  RSI 61.5  
   BTC   4h        48,623  Trend abwärts  EMA200  -4.80 %  RSI 50.6  kreuzt EMA50
-  ETH   1h         1,575  Trend aufwärts EMA200  +1.72 %  RSI 65.5  
+  ETH   1h         1,579  Trend aufwärts EMA200  +1.97 %  RSI 67.4  
   ETH   4h         1,575  Trend abwärts  EMA200  -0.23 %  RSI 55.0  kreuzt EMA50
-  SOL   1h         60.05  Trend aufwärts EMA200  +0.79 %  RSI 59.3  
+  SOL   1h         60.74  Trend aufwärts EMA200  +1.93 %  RSI 67.6  Ausbruch über 20-Kerzen-Hoch
   SOL   4h         60.05  Trend abwärts  EMA200  -4.37 %  RSI 52.9  kreuzt EMA50
-  BNB   1h        459.60  Trend aufwärts EMA200  +0.14 %  RSI 53.1  
+  BNB   1h        461.20  Trend aufwärts EMA200  +0.49 %  RSI 57.3  kreuzt EMA50
   BNB   4h        459.60  Trend abwärts  EMA200  -4.84 %  RSI 49.0  kreuzt EMA50
-  XRP   1h        0.7566  Trend abwärts  EMA200  -2.77 %  RSI 52.6  
+  XRP   1h        0.7581  Trend abwärts  EMA200  -2.55 %  RSI 54.9  
   XRP   4h        0.7566  Trend abwärts  EMA200  -8.48 %  RSI 39.4  
-  ADA   1h        0.1243  Trend abwärts  EMA200  -1.26 %  RSI 58.7  
+  ADA   1h        0.1250  Trend abwärts  EMA200  -0.70 %  RSI 62.7  Ausbruch über 20-Kerzen-Hoch
   ADA   4h        0.1243  Trend abwärts  EMA200  -6.78 %  RSI 48.5  
-  DOGE  1h        0.0466  Trend abwärts  EMA200  -2.92 %  RSI 53.1  
+  DOGE  1h        0.0469  Trend abwärts  EMA200  -2.38 %  RSI 57.2  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
   DOGE  4h        0.0466  Trend abwärts  EMA200  -8.46 %  RSI 41.9  
-  AVAX  1h        5.5800  Trend abwärts  EMA200  -2.38 %  RSI 55.7  
+  AVAX  1h        5.6190  Trend abwärts  EMA200  -1.68 %  RSI 61.7  Ausbruch über 20-Kerzen-Hoch, kreuzt EMA50
   AVAX  4h        5.5800  Trend abwärts  EMA200  -7.87 %  RSI 43.8  
-  LINK  1h        7.4970  Trend abwärts  EMA200  -2.08 %  RSI 52.7  
+  LINK  1h        7.5370  Trend abwärts  EMA200  -1.54 %  RSI 56.3  kreuzt EMA50
   LINK  4h        7.4970  Trend abwärts  EMA200  -6.36 %  RSI 44.4  
-  LTC   1h         39.65  Trend abwärts  EMA200  -3.56 %  RSI 48.0  
+  LTC   1h         39.95  Trend abwärts  EMA200  -2.81 %  RSI 54.3  
   LTC   4h         39.65  Trend abwärts  EMA200  -4.59 %  RSI 39.1  
 
-NEWS (0 neu)
+NEWS (2 neu)
+  BTC: Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?
+  SOL: Coinbase’s ‘Ghost Deposit’ Exploit Didn’t Happen Overnight — Attacker Had Been Circling Exchange For 6 Months
