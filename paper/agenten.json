@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 13:06 UTC",
+ "erstellt": "2026-12-30 14:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48681.55,
+   "preis": 48810.97,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.73,
-   "rsi": 55.6,
+   "abstand_ema200_prozent": 0.99,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1578.29,
+   "preis": 1580.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.84,
-   "rsi": 63.9,
+   "abstand_ema200_prozent": 1.96,
+   "rsi": 65.1,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.33,
+   "preis": 60.43,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.19,
-   "rsi": 58.5,
+   "abstand_ema200_prozent": 1.34,
+   "rsi": 59.8,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 460.8,
+   "preis": 460.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.38,
-   "rsi": 54.7,
+   "abstand_ema200_prozent": 0.33,
+   "rsi": 54.0,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7554,
+   "preis": 0.7553,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.79,
-   "rsi": 49.8,
+   "abstand_ema200_prozent": -2.77,
+   "rsi": 49.6,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.125,
+   "preis": 0.1253,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.67,
-   "rsi": 59.9,
+   "abstand_ema200_prozent": -0.43,
+   "rsi": 61.7,
    "signale": []
   },
   {
@@ -429,11 +429,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04682,
+   "preis": 0.0469,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.43,
-   "rsi": 54.8,
-   "signale": []
+   "abstand_ema200_prozent": -2.24,
+   "rsi": 56.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -447,10 +449,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.621,
+   "preis": 5.638,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.58,
-   "rsi": 59.7,
+   "abstand_ema200_prozent": -1.27,
+   "rsi": 62.3,
    "signale": []
   },
   {
@@ -465,11 +467,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.527,
+   "preis": 7.541,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.61,
-   "rsi": 53.7,
-   "signale": []
+   "abstand_ema200_prozent": -1.42,
+   "rsi": 55.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -483,10 +487,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.89,
+   "preis": 39.87,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.84,
-   "rsi": 52.4,
+   "abstand_ema200_prozent": -2.86,
+   "rsi": 51.9,
    "signale": []
   },
   {
@@ -502,21 +506,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "At $73, Block Stock Already Prices In Its Slowdown",
-   "link": "https://www.trefis.com/stock/xyz/articles/640277/at-73-block-stock-already-prices-in-its-slowdown/2026-12-30?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 12:20:16 +0000"
+   "titel": "If You'd Put $10,000 Into Bitcoin and the S&amp;P 500 5 Years Ago, Only 1 Bet Would Have Grown",
+   "link": "https://www.fool.com/investing/2026/12/30/if-you-d-put-usd10-000-into-bitcoin-and-the-s-and-p-500-five-years-ago-only-one-bet-would-have-grown/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 13:50:02 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve",
+   "titel": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity",
+   "link": "https://www.fool.com/investing/2026/12/30/why-bitcoin-s-first-back-to-back-annual-losses-could-be-a-buying-opportunity/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 13:40:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Satoshi Nakamoto’s Hidden $1 Billion in Bitcoin Uncovered as Adam Back Predicts His Return",
+   "link": "https://www.ccn.com/news/crypto/satoshi-nakamotos-bitcoin-1-billion-single-coin-moving/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 13:07:16 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Why Crypto Stock Core Scientific Could Be a Big Winner in 2027",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-crypto-stock-core-scientific-122900496.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 12:29:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Kazakhstan Is Trading Long-Term Electricity Contracts for Bitcoin",
    "link": "https://thewolfden.substack.com/p/kazakhstan-is-using-bitcoin-mining?.tsrc=rss",
    "datum": "Wed, 30 Dec 2026 12:02:28 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse",
-   "link": "https://www.ccn.com/news/crypto/crypto-market-growth-2-7-trillion-financial-powerhouse/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 12:02:16 +0000"
   }
  ],
  "alarme": [],
@@ -538,11 +554,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "3 reasons behind today's crypto rally as bitcoin jumps 8%",
-  "sector update: financial stocks higher late afternoon",
-  "gamestop just sold all its bitcoin. should you?",
-  "languishing ether finds rare edge over bitcoin on quantum fears",
-  "ethena pay opens its earn+ vault to u.s. users",
   "blockhouse, falcon join hands to offer bitcoin-denominated strategies in tokenized markets",
   "how much xrp would you need to have $50,000 if xrp gets back to its high?",
   "payward launches xpo on solana, targeting $1 billion in private company token sales",
@@ -1137,7 +1148,12 @@
   "plan to destroy $23b xrp revives david schwartz’s warning as analyst eyes $42",
   "at $73, block stock already prices in its slowdown",
   "kazakhstan is using bitcoin mining to build its national crypto reserve",
-  "from $1.5 million to $2.7 trillion: how crypto evolved into a global financial powerhouse"
+  "from $1.5 million to $2.7 trillion: how crypto evolved into a global financial powerhouse",
+  "if you'd put $10,000 into bitcoin and the s&amp;p 500 5 years ago, only 1 bet would have grown",
+  "why bitcoin's first back-to-back annual losses could be a buying opportunity",
+  "satoshi nakamoto’s hidden $1 billion in bitcoin uncovered as adam back predicts his return",
+  "why crypto stock core scientific could be a big winner in 2027",
+  "kazakhstan is trading long-term electricity contracts for bitcoin"
  ],
  "quellen": [
   "Binance"
