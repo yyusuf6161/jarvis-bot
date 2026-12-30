@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 20:06 UTC",
+ "erstellt": "2026-12-30 21:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1096.44,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48417.16,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.14,
-   "rsi": 47.1,
+   "preis": 48279.81,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.14,
+   "rsi": 44.1,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1560.82,
+   "preis": 1558.43,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.62,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": 0.46,
+   "rsi": 46.2,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.83,
+   "preis": 58.77,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.32,
-   "rsi": 37.4,
+   "abstand_ema200_prozent": -1.41,
+   "rsi": 36.8,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 455.7,
+   "preis": 455.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.72,
-   "rsi": 39.2,
+   "abstand_ema200_prozent": -0.77,
+   "rsi": 38.4,
    "signale": []
   },
   {
@@ -397,10 +397,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7451,
+   "preis": 0.7406,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.87,
-   "rsi": 37.0,
+   "abstand_ema200_prozent": -4.41,
+   "rsi": 31.9,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1228,
+   "preis": 0.1225,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.33,
-   "rsi": 42.9,
+   "abstand_ema200_prozent": -2.54,
+   "rsi": 41.2,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04583,
+   "preis": 0.04563,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.27,
-   "rsi": 36.8,
+   "abstand_ema200_prozent": -4.64,
+   "rsi": 33.9,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.516,
+   "preis": 5.491,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.25,
-   "rsi": 41.0,
+   "abstand_ema200_prozent": -3.66,
+   "rsi": 37.7,
    "signale": []
   },
   {
@@ -471,7 +471,7 @@
    "intervall": "1h",
    "preis": 7.38,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.36,
+   "abstand_ema200_prozent": -3.33,
    "rsi": 40.0,
    "signale": []
   },
@@ -487,10 +487,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.46,
+   "preis": 39.32,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.67,
-   "rsi": 43.2,
+   "abstand_ema200_prozent": -3.97,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -506,39 +506,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
-   "link": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 19:42:00 +0000"
+   "titel": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/what-would-100-a-month-in-bitcoin-or-solana-since-2021-be-worth-today/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 20:42:57 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Binance Research's 2026 review finds a new kind of Bitcoin cycle",
-   "link": "https://www.thestreet.com/crypto/markets/binance-researchs-2026-review-finds-a-new-kind-of-bitcoin-cycle?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 19:24:09 +0000"
+   "titel": "Riot Platforms Falls 4% as Bitcoin Miners Slide, Pushes $573 Million Bridge Loan to February",
+   "link": "https://www.tikr.com/blog/riot-platforms-falls-4-as-bitcoin-miners-slide-pushes-573-million-bridge-loan-to-february?ref=yahoofinance&amp;tlnk=yf-261230-376gcrw9&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 20:42:30 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Retreat Wednesday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-wednesday-190045260.html?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 19:00:45 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Interactive Brokers vs. Mastercard: Which Financial Firm Has the Stronger Revenue Trend?",
-   "link": "https://www.fool.com/coverage/charts/2026/12/30/interactive-brokers-vs-mastercard-which-financial-firm-has-the-stronger-revenue-trend/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 19:03:51 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 16:36:58 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Has Stellar Become Cheaper Relative to XRP Than It Was in 2021?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/30/has-stellar-become-cheaper-relative-to-xrp-than-it-was-in-2021/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 19:06:26 +0000"
+   "titel": "Pork seller-turned-crypto player now bets on AI",
+   "link": "https://www.thestreet.com/crypto/retail/pork-seller-turned-crypto-player-now-bets-on-ai?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 20:30:00 +0000"
   }
  ],
  "alarme": [],
@@ -561,9 +543,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "largest solana treasury reports $548 million annual loss as rivals sell or restructure",
-  "south korea court upholds 4-year term for crypto influencer in meme coin rug pull",
-  "broadridge and superstate partner on tokenised share proxy voting",
   "ripple’s david schwartz says freezing xrp would hurt its value as trader maps $27",
   "can buying xrp make you a millionaire one day?",
   "hive ceo says efficient machines keep mining margin near 18%",
@@ -1160,7 +1139,10 @@
   "sector update: financial stocks retreat wednesday afternoon",
   "interactive brokers vs. mastercard: which financial firm has the stronger revenue trend?",
   "coinbase confirms christmas day hack cost it $87.5 million, blames it on solana deposit bug in its software",
-  "has stellar become cheaper relative to xrp than it was in 2021?"
+  "has stellar become cheaper relative to xrp than it was in 2021?",
+  "what would $100 a month in bitcoin or solana since 2021 be worth today?",
+  "riot platforms falls 4% as bitcoin miners slide, pushes $573 million bridge loan to february",
+  "pork seller-turned-crypto player now bets on ai"
  ],
  "quellen": [
   "Binance"
