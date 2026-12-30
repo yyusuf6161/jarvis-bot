@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-30 22:06 UTC",
+ "erstellt": "2026-12-30 23:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
-  "Haupt-Spur": 1096.44,
+  "Haupt-Spur": 1084.21,
   "Kauf-Spur": 988.44,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200": 1028.67,
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200 NUR KAUF": 1000.0,
@@ -12,44 +12,6 @@
   "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 2.0R +Trend EMA200": 989.32
  },
  "trades": [
-  {
-   "spur": "Haupt-Spur",
-   "coin": "XRP",
-   "intervall": "1h",
-   "richtung": "VERKAUF",
-   "einstieg": 0.7476,
-   "stop": 0.7605,
-   "ziel": 0.7218000000000002,
-   "preis_jetzt": 0.7474,
-   "r_jetzt": 0.02,
-   "ziel_r": 2.0,
-   "time_machine": {
-    "ziel_zuerst_prozent": 41.2,
-    "stop_zuerst_prozent": 58.7,
-    "offen_prozent": 0.2,
-    "mittel_r": 0.12,
-    "wiederholungen": 10000,
-    "kerzen_voraus": 72,
-    "seed": 19,
-    "urteil": "nahe am Münzwurf"
-   },
-   "risiko": {
-    "status": "OK",
-    "gruende": [
-     "Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x"
-    ]
-   },
-   "budget": {
-    "menge": 849.612403,
-    "einsatz_usd": 635.17,
-    "gebuehren_usd": 1.27,
-    "beispiel_100_konto": {
-     "risiko": 1.0,
-     "menge": 77.51938,
-     "einsatz": 57.95
-    }
-   }
-  },
   {
    "spur": "Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200",
    "coin": "DOGE",
@@ -62,13 +24,13 @@
    "r_jetzt": 0.2,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 13.4,
-    "stop_zuerst_prozent": 4.9,
-    "offen_prozent": 81.7,
-    "mittel_r": 0.46,
+    "ziel_zuerst_prozent": 13.2,
+    "stop_zuerst_prozent": 4.6,
+    "offen_prozent": 82.1,
+    "mittel_r": 0.47,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 20,
+    "seed": 19,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -100,13 +62,13 @@
    "r_jetzt": 0.22,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 18.5,
-    "stop_zuerst_prozent": 6.5,
-    "offen_prozent": 75.0,
-    "mittel_r": 0.49,
+    "ziel_zuerst_prozent": 18.4,
+    "stop_zuerst_prozent": 7.1,
+    "offen_prozent": 74.5,
+    "mittel_r": 0.48,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 21,
+    "seed": 20,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -138,13 +100,13 @@
    "r_jetzt": 0.05,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 0.7,
-    "stop_zuerst_prozent": 31.6,
-    "offen_prozent": 67.7,
+    "ziel_zuerst_prozent": 0.6,
+    "stop_zuerst_prozent": 33.3,
+    "offen_prozent": 66.1,
     "mittel_r": -0.29,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 22,
+    "seed": 21,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -176,13 +138,13 @@
    "r_jetzt": -0.32,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 2.0,
-    "stop_zuerst_prozent": 64.5,
-    "offen_prozent": 33.5,
-    "mittel_r": -0.59,
+    "ziel_zuerst_prozent": 2.2,
+    "stop_zuerst_prozent": 62.9,
+    "offen_prozent": 34.9,
+    "mittel_r": -0.57,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 23,
+    "seed": 22,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -214,13 +176,13 @@
    "r_jetzt": -0.03,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 8.2,
-    "stop_zuerst_prozent": 61.4,
-    "offen_prozent": 30.4,
-    "mittel_r": -0.38,
+    "ziel_zuerst_prozent": 8.0,
+    "stop_zuerst_prozent": 62.3,
+    "offen_prozent": 29.7,
+    "mittel_r": -0.4,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 24,
+    "seed": 23,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -252,13 +214,13 @@
    "r_jetzt": 0.63,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 23.8,
-    "stop_zuerst_prozent": 33.2,
-    "offen_prozent": 43.0,
+    "ziel_zuerst_prozent": 24.1,
+    "stop_zuerst_prozent": 32.9,
+    "offen_prozent": 43.1,
     "mittel_r": 0.29,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 25,
+    "seed": 24,
     "urteil": "Vorteil auf der Seite des Trades"
    },
    "risiko": {
@@ -290,13 +252,13 @@
    "r_jetzt": -0.39,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.5,
-    "stop_zuerst_prozent": 80.9,
+    "ziel_zuerst_prozent": 5.1,
+    "stop_zuerst_prozent": 81.2,
     "offen_prozent": 13.7,
-    "mittel_r": -0.7,
+    "mittel_r": -0.71,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 26,
+    "seed": 25,
     "urteil": "eher gegen den Trade"
    },
    "risiko": {
@@ -328,13 +290,13 @@
    "r_jetzt": -0.13,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 25.1,
-    "stop_zuerst_prozent": 52.6,
-    "offen_prozent": 22.4,
-    "mittel_r": 0.06,
+    "ziel_zuerst_prozent": 25.2,
+    "stop_zuerst_prozent": 54.4,
+    "offen_prozent": 20.4,
+    "mittel_r": 0.04,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
-    "seed": 27,
+    "seed": 26,
     "urteil": "nahe am Münzwurf"
    },
    "risiko": {
@@ -359,12 +321,12 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48871.77,
+   "preis": 49646.72,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.07,
-   "rsi": 56.7,
+   "abstand_ema200_prozent": 2.65,
+   "rsi": 67.1,
    "signale": [
-    "kreuzt EMA50"
+    "Ausbruch über 20-Kerzen-Hoch"
    ]
   },
   {
@@ -379,13 +341,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1569.03,
+   "preis": 1580.25,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.14,
-   "rsi": 53.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.84,
+   "rsi": 60.2,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -399,11 +359,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.13,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.79,
-   "rsi": 43.2,
-   "signale": []
+   "preis": 59.86,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.43,
+   "rsi": 53.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -419,11 +381,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 458.8,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.03,
-   "rsi": 50.9,
-   "signale": []
+   "preis": 461.6,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.57,
+   "rsi": 58.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -439,10 +403,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7474,
+   "preis": 0.7537,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.5,
-   "rsi": 44.4,
+   "abstand_ema200_prozent": -2.66,
+   "rsi": 53.0,
    "signale": []
   },
   {
@@ -457,11 +421,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1237,
+   "preis": 0.1249,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.57,
-   "rsi": 49.7,
-   "signale": []
+   "abstand_ema200_prozent": -0.61,
+   "rsi": 56.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -475,10 +441,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04598,
+   "preis": 0.04664,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.87,
-   "rsi": 42.4,
+   "abstand_ema200_prozent": -2.47,
+   "rsi": 54.3,
    "signale": []
   },
   {
@@ -493,11 +459,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.537,
+   "preis": 5.594,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.82,
-   "rsi": 46.2,
-   "signale": []
+   "abstand_ema200_prozent": -1.8,
+   "rsi": 54.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -511,11 +479,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.44,
+   "preis": 7.531,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.52,
-   "rsi": 47.4,
-   "signale": []
+   "abstand_ema200_prozent": -1.32,
+   "rsi": 56.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -529,10 +499,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.56,
+   "preis": 39.69,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.35,
-   "rsi": 46.8,
+   "abstand_ema200_prozent": -3.01,
+   "rsi": 49.9,
    "signale": []
   },
   {
@@ -545,7 +515,26 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 22:37:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades",
+   "link": "https://www.cryptoprowl.com/releases/zec-climbs-toward-1000-on-etf-inflows-and-post-quantum-upgrades-8579?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 21:58:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Major crypto ETF issuer is closing most of its U.S. funds",
+   "link": "https://www.thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 22:13:12 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -566,9 +555,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "cleanspark sells $372 million in bitcoin to fund texas ai data centers",
-  "sector update: financial stocks advance friday afternoon",
-  "bitcoin developers unveil \"waystone\" quantum defense plan",
   "ethereum gets a perfect score from s&amp;p global",
   "blackrock crypto chief sets ‘high bar’ for xrp etf as $32.91 price back in focus",
   "ethereum reclaims second place but selling pressure caps recovery: analyst",
@@ -1165,7 +1151,10 @@
   "tokenized stocks surge nearly eightfold as crypto enters a second era, blockworks co-founder says",
   "terawulf sinks 8% as ai infrastructure and bitcoin miners slide with the market",
   "what would $100 a month in shiba inu or pepe since 2024 be worth today?",
-  "sol strategies sells another 20,408 sol, cutting treasury to 282,000 sol"
+  "sol strategies sells another 20,408 sol, cutting treasury to 282,000 sol",
+  "crypto market today, dec. 30: bitcoin holds above $48,000 as the fed signals more pain ahead",
+  "zec climbs toward $1000 on etf inflows and post-quantum upgrades",
+  "major crypto etf issuer is closing most of its u.s. funds"
  ],
  "quellen": [
   "Binance"
