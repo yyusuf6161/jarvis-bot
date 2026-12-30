@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 16:06 UTC
+JARVIS-AGENTEN · 2026-12-30 17:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -13,8 +13,8 @@ KONTEN
 
 OFFENE TRADES (9)
   DOGE 1h VERKAUF · Haupt-Spur
-    Einstieg 0.0472 · Stop 0.0479 · Ziel 0.0459 · jetzt 0.0465 (+1.09 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 73.4 % · Stop zuerst 26.6 % · offen 0.0 % · Ø +1.06 R → Vorteil auf der Seite des Trades
+    Einstieg 0.0472 · Stop 0.0479 · Ziel 0.0459 · jetzt 0.0463 (+1.42 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 83.3 % · Stop zuerst 16.7 % · offen 0.0 % · Ø +1.36 R → Vorteil auf der Seite des Trades
     Risiko: OK – Verkauf (Short): mit echtem Geld nur über Futures und nur Hebel 1x
     Budget: 16303.030303 Stück, Einsatz 770.16 $, Gebühren ca. 1.54 $
   DOGE 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -59,25 +59,33 @@ OFFENE TRADES (9)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        48,892  Trend aufwärts EMA200  +1.13 %  RSI 57.9  
+  BTC   1h        48,689  Trend aufwärts EMA200  +0.70 %  RSI 52.7  
   BTC   4h        48,892  Trend abwärts  EMA200  -4.19 %  RSI 53.4  
-  ETH   1h         1,578  Trend aufwärts EMA200  +1.73 %  RSI 60.0  
+  ETH   1h         1,571  Trend aufwärts EMA200  +1.30 %  RSI 54.6  
   ETH   4h         1,578  Trend abwärts  EMA200  -0.07 %  RSI 55.5  
-  SOL   1h         59.98  Trend aufwärts EMA200  +0.57 %  RSI 51.1  
+  SOL   1h         59.54  Trend abwärts  EMA200  -0.17 %  RSI 44.6  kreuzt EMA50
   SOL   4h         59.98  Trend abwärts  EMA200  -4.38 %  RSI 51.9  
-  BNB   1h        459.80  Trend aufwärts EMA200  +0.15 %  RSI 50.8  kreuzt EMA50
+  BNB   1h        458.90  Trend abwärts  EMA200  -0.04 %  RSI 47.7  
   BNB   4h        459.80  Trend abwärts  EMA200  -4.70 %  RSI 49.2  
-  XRP   1h        0.7496  Trend abwärts  EMA200  -3.45 %  RSI 40.1  
+  XRP   1h        0.7470  Trend abwärts  EMA200  -3.75 %  RSI 36.7  
   XRP   4h        0.7496  Trend abwärts  EMA200  -9.16 %  RSI 35.9  
-  ADA   1h        0.1251  Trend abwärts  EMA200  -0.58 %  RSI 57.6  
+  ADA   1h        0.1241  Trend abwärts  EMA200  -1.36 %  RSI 50.3  
   ADA   4h        0.1251  Trend abwärts  EMA200  -6.05 %  RSI 51.3  
-  DOGE  1h        0.0465  Trend abwärts  EMA200  -2.98 %  RSI 47.9  kreuzt EMA50
+  DOGE  1h        0.0463  Trend abwärts  EMA200  -3.41 %  RSI 43.8  
   DOGE  4h        0.0465  Trend abwärts  EMA200  -8.54 %  RSI 41.4  
-  AVAX  1h        5.6030  Trend abwärts  EMA200  -1.85 %  RSI 54.0  
+  AVAX  1h        5.5690  Trend abwärts  EMA200  -2.43 %  RSI 47.5  kreuzt EMA50
   AVAX  4h        5.6030  Trend abwärts  EMA200  -7.36 %  RSI 46.0  
-  LINK  1h        7.4870  Trend abwärts  EMA200  -2.09 %  RSI 48.5  kreuzt EMA50
+  LINK  1h        7.4390  Trend abwärts  EMA200  -2.69 %  RSI 43.8  
   LINK  4h        7.4870  Trend abwärts  EMA200  -6.40 %  RSI 44.4  
-  LTC   1h         39.87  Trend abwärts  EMA200  -2.81 %  RSI 51.1  kreuzt EMA50
+  LTC   1h         39.64  Trend abwärts  EMA200  -3.34 %  RSI 46.2  
   LTC   4h         39.87  Trend abwärts  EMA200  -4.00 %  RSI 42.1  
 
-NEWS (0 neu)
+NEWS (8 neu)
+  BTC: Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades
+  BTC: Strategy Is Down 21% in a Month. What Will It Take to Get MSTR Stock Back to $80?
+  BTC: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug
+  BTC: New Research by Coinbase Exec Adds $1B to Estimated Satoshi Bitcoin Stash
+  BTC: US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build
+  BTC: Is MARA Holdings (MARA) Undervalued As Long Ridge Pushes It Further Into AI Power?
+  BTC: Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027?
+  BTC: Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows

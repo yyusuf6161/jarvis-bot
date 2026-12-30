@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 16:06 UTC",
+ "erstellt": "2026-12-30 17:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -20,14 +20,14 @@
    "einstieg": 0.04724,
    "stop": 0.0479,
    "ziel": 0.045919999999999996,
-   "preis_jetzt": 0.04652,
-   "r_jetzt": 1.09,
+   "preis_jetzt": 0.0463,
+   "r_jetzt": 1.42,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 73.4,
-    "stop_zuerst_prozent": 26.6,
+    "ziel_zuerst_prozent": 83.3,
+    "stop_zuerst_prozent": 16.7,
     "offen_prozent": 0.0,
-    "mittel_r": 1.06,
+    "mittel_r": 1.36,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48891.74,
+   "preis": 48689.03,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.13,
-   "rsi": 57.9,
+   "abstand_ema200_prozent": 0.7,
+   "rsi": 52.7,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1577.61,
+   "preis": 1571.02,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.73,
-   "rsi": 60.0,
+   "abstand_ema200_prozent": 1.3,
+   "rsi": 54.6,
    "signale": []
   },
   {
@@ -395,11 +395,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.98,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.57,
-   "rsi": 51.1,
-   "signale": []
+   "preis": 59.54,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.17,
+   "rsi": 44.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -413,13 +415,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 459.8,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.15,
-   "rsi": 50.8,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "preis": 458.9,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.04,
+   "rsi": 47.7,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -433,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7496,
+   "preis": 0.747,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.45,
-   "rsi": 40.1,
+   "abstand_ema200_prozent": -3.75,
+   "rsi": 36.7,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1251,
+   "preis": 0.1241,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.58,
-   "rsi": 57.6,
+   "abstand_ema200_prozent": -1.36,
+   "rsi": 50.3,
    "signale": []
   },
   {
@@ -469,13 +469,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04652,
+   "preis": 0.0463,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.98,
-   "rsi": 47.9,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.41,
+   "rsi": 43.8,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -489,11 +487,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.603,
+   "preis": 5.569,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.85,
-   "rsi": 54.0,
-   "signale": []
+   "abstand_ema200_prozent": -2.43,
+   "rsi": 47.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -507,13 +507,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.487,
+   "preis": 7.439,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.09,
-   "rsi": 48.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.69,
+   "rsi": 43.8,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -527,13 +525,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.87,
+   "preis": 39.64,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.81,
-   "rsi": 51.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -3.34,
+   "rsi": 46.2,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -545,7 +541,56 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
+   "link": "https://247wallst.com/investing/2026/12/30/cipher-digital-coo-patrick-kelly-sold-about-750000-of-stock-last-week-today-cipher-is-falling-5-as-its-anthropic-rally-fades/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:52:15 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Strategy Is Down 21% in a Month. What Will It Take to Get MSTR Stock Back to $80?",
+   "link": "https://www.tikr.com/blog/strategy-is-down-23-in-a-month-what-will-it-take-to-get-mstr-stock-back-to-80?ref=yahoofinance&amp;tlnk=yf-261230-6365wj92&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:40:41 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:36:58 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "New Research by Coinbase Exec Adds $1B to Estimated Satoshi Bitcoin Stash",
+   "link": "https://www.cryptoprowl.com/releases/new-research-by-coinbase-exec-adds-1b-to-estimated-satoshi-bitcoin-stash-8573?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:18:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:08:08 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Is MARA Holdings (MARA) Undervalued As Long Ridge Pushes It Further Into AI Power?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-undervalued-long-160558769.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:05:58 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027?",
+   "link": "https://247wallst.com/investing/2026/12/30/trump-media-stock-is-sliding-8-today-and-has-lost-87-this-year-could-djt-become-a-sub-1-stock-in-2027/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:05:27 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-struggles-to-hold-recovery-as-crypto-etfs-record-17b-december-outflows-8572?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 16:01:00 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -565,14 +610,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "solana labs co-founder says post-quantum finality could arrive on solana by q1 2027",
-  "why crypto’s next big trading innovation could take over wall street",
-  "raydium executive says pairing meme coins with tokenized stocks brought wall street to traders without brokerage account",
-  "what forward industries (fwdi) said on its q4 earnings call",
-  "xrp price prediction: xrp could recover to 80 cents before the downtrend resumes",
-  "stock market today: dow, s&amp;p 500, nasdaq futures fall after micron earnings",
-  "coinsilium group says its business extends beyond digital assets and bitcoin",
-  "balchunas likens bitcoin etf slump to qqq in 2002 as fed rattles stocks",
   "kevin o’leary warns bitcoin could ‘easily’ crash to $25,000 after talks with top investors — here’s what’s spooking them",
   "fidelity's timmer says bitcoin and bonds have swapped places in 3-month returns",
   "rich tv: four stocks to watch heading into 2027",
@@ -1164,7 +1201,15 @@
   "viral post claims satoshi mined bitcoin with a playstation 3. is it true?",
   "bitcoin etfs to buy on the dip as 2027 price forecasts stretch to $150,000",
   "bittensor freezes network as roughly 229,000 tao drained from five accounts",
-  "coinbase confirms $87.5m solana exploit — hackers began testing the attack 19 months ago"
+  "coinbase confirms $87.5m solana exploit — hackers began testing the attack 19 months ago",
+  "cipher digital coo patrick kelly sold about $750,000 of stock last week. today cipher is falling 5% as its anthropic ral",
+  "strategy is down 21% in a month. what will it take to get mstr stock back to $80?",
+  "coinbase confirms christmas day hack cost it $87.5 million, blames it on solana bug",
+  "new research by coinbase exec adds $1b to estimated satoshi bitcoin stash",
+  "us stock market santa rally hopes struggle ahead of fed minutes – bitcoin tracks first gain in 5 sessions, oil falls on ",
+  "is mara holdings (mara) undervalued as long ridge pushes it further into ai power?",
+  "trump media stock is sliding 8% today and has lost 87% this year. could djt become a sub-$1 stock in 2027?",
+  "bitcoin struggles to hold recovery as crypto etfs record $1.7b december outflows"
  ],
  "quellen": [
   "Binance"
