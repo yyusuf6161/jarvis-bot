@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 07:06 UTC
+JARVIS-AGENTEN · 2026-12-30 07:51 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -75,4 +75,6 @@ SCREENER
   LTC   1h         39.63  Trend abwärts  EMA200  -3.65 %  RSI 47.5  
   LTC   4h         39.26  Trend abwärts  EMA200  -5.53 %  RSI 33.9  
 
-NEWS (0 neu)
+NEWS (2 neu)
+  BTC: Bitcoin slips as Treasury yields top 5%, ETF outflows return
+  ETH: Was Bittensor Exploited? On-Chain Transfers Show a $12 Million Token Dump

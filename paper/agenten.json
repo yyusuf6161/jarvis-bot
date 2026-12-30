@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 07:06 UTC",
+ "erstellt": "2026-12-30 07:51 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -501,7 +501,20 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-treasury-yields-top-071339742.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 07:13:39 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Was Bittensor Exploited? On-Chain Transfers Show a $12 Million Token Dump",
+   "link": "https://beincrypto.com/bittensor-exploit-12-million-token-dump/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 07:25:22 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -521,8 +534,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "s&amp;p ranks ethereum the lowest-risk chain for onchain vaults",
-  "ethereum tops s&amp;p blockchain risk test as 2 key networks fall behind",
   "can xrp really make holders rich enough to quit their jobs? ripple’s david schwartz reacts",
   "bitcoin's computing power is turning into a market of its own",
   "sector update: financial stocks rise thursday afternoon",
@@ -1120,7 +1131,9 @@
   "charles hoskinson flags bitcoin's biggest quantum risk",
   "argo blockchain cuts first-half loss but flags reliance on controlling shareholder support",
   "bitcoin’s coinbase discount just hit its longest streak on record— are us buyers finally coming back?",
-  "satoshi nakamoto’s bitcoin fortune may be $1b bigger than estimated, coinbase exec says"
+  "satoshi nakamoto’s bitcoin fortune may be $1b bigger than estimated, coinbase exec says",
+  "bitcoin slips as treasury yields top 5%, etf outflows return",
+  "was bittensor exploited? on-chain transfers show a $12 million token dump"
  ],
  "quellen": [
   "Binance"
