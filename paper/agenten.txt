@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 00:27 UTC
+JARVIS-AGENTEN · 2026-12-30 01:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,26 +54,25 @@ OFFENE TRADES (8)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        48,075  Trend abwärts  EMA200  -0.48 %  RSI 40.4  
+  BTC   1h        48,193  Trend abwärts  EMA200  -0.23 %  RSI 44.6  
   BTC   4h        48,075  Trend abwärts  EMA200  -5.96 %  RSI 44.0  
-  ETH   1h         1,538  Trend abwärts  EMA200  -0.65 %  RSI 40.0  
+  ETH   1h         1,541  Trend abwärts  EMA200  -0.42 %  RSI 43.7  
   ETH   4h         1,538  Trend abwärts  EMA200  -2.60 %  RSI 44.3  
-  SOL   1h         59.35  Trend abwärts  EMA200  -0.38 %  RSI 47.4  
+  SOL   1h         59.51  Trend abwärts  EMA200  -0.11 %  RSI 50.6  
   SOL   4h         59.35  Trend abwärts  EMA200  -5.57 %  RSI 47.0  
-  BNB   1h        457.00  Trend abwärts  EMA200  -0.45 %  RSI 40.6  
+  BNB   1h        458.00  Trend abwärts  EMA200  -0.23 %  RSI 44.9  
   BNB   4h        457.00  Trend abwärts  EMA200  -5.45 %  RSI 44.0  
-  XRP   1h        0.7503  Trend abwärts  EMA200  -3.84 %  RSI 37.6  
+  XRP   1h        0.7516  Trend abwärts  EMA200  -3.64 %  RSI 40.4  
   XRP   4h        0.7503  Trend abwärts  EMA200  -9.38 %  RSI 33.5  
-  ADA   1h        0.1228  Trend abwärts  EMA200  -2.63 %  RSI 47.4  
+  ADA   1h        0.1232  Trend abwärts  EMA200  -2.29 %  RSI 51.5  
   ADA   4h        0.1228  Trend abwärts  EMA200  -8.04 %  RSI 41.6  
-  DOGE  1h        0.0463  Trend abwärts  EMA200  -4.01 %  RSI 41.4  
+  DOGE  1h        0.0463  Trend abwärts  EMA200  -3.84 %  RSI 43.1  
   DOGE  4h        0.0463  Trend abwärts  EMA200  -9.35 %  RSI 35.4  
-  AVAX  1h        5.5000  Trend abwärts  EMA200  -4.04 %  RSI 35.0  
+  AVAX  1h        5.5130  Trend abwärts  EMA200  -3.77 %  RSI 38.7  
   AVAX  4h        5.5000  Trend abwärts  EMA200  -9.31 %  RSI 34.7  
-  LINK  1h        7.4110  Trend abwärts  EMA200  -3.44 %  RSI 38.8  
+  LINK  1h        7.4200  Trend abwärts  EMA200  -3.29 %  RSI 40.1  
   LINK  4h        7.4110  Trend abwärts  EMA200  -7.51 %  RSI 38.4  
-  LTC   1h         39.42  Trend abwärts  EMA200  -4.43 %  RSI 39.4  
+  LTC   1h         39.38  Trend abwärts  EMA200  -4.49 %  RSI 38.7  
   LTC   4h         39.42  Trend abwärts  EMA200  -5.20 %  RSI 35.1  
 
-NEWS (1 neu)
-  ADA: Charles Hoskinson flags Bitcoin's biggest quantum risk
+NEWS (0 neu)
