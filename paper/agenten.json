@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 02:06 UTC",
+ "erstellt": "2026-12-30 03:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48180.91,
+   "preis": 48230.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.26,
-   "rsi": 44.2,
+   "abstand_ema200_prozent": -0.15,
+   "rsi": 46.1,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1540.47,
+   "preis": 1545.24,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.47,
-   "rsi": 43.0,
+   "abstand_ema200_prozent": -0.16,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -359,7 +359,7 @@
    "intervall": "1h",
    "preis": 59.43,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.25,
+   "abstand_ema200_prozent": -0.24,
    "rsi": 49.0,
    "signale": []
   },
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 457.0,
+   "preis": 456.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.44,
-   "rsi": 41.6,
+   "abstand_ema200_prozent": -0.53,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7499,
+   "preis": 0.7507,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.82,
-   "rsi": 38.0,
+   "abstand_ema200_prozent": -3.68,
+   "rsi": 39.8,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1226,
+   "preis": 0.1227,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.74,
-   "rsi": 45.8,
+   "abstand_ema200_prozent": -2.63,
+   "rsi": 46.8,
    "signale": []
   },
   {
@@ -429,10 +429,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04617,
+   "preis": 0.04614,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.12,
-   "rsi": 40.0,
+   "abstand_ema200_prozent": -4.14,
+   "rsi": 39.4,
    "signale": []
   },
   {
@@ -447,10 +447,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.511,
+   "preis": 5.514,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.77,
-   "rsi": 38.3,
+   "abstand_ema200_prozent": -3.68,
+   "rsi": 39.3,
    "signale": []
   },
   {
@@ -465,10 +465,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.392,
+   "preis": 7.407,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.62,
-   "rsi": 37.4,
+   "abstand_ema200_prozent": -3.39,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -483,10 +483,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.43,
+   "preis": 39.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.32,
-   "rsi": 40.1,
+   "abstand_ema200_prozent": -3.95,
+   "rsi": 43.9,
    "signale": []
   },
   {
@@ -499,14 +499,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Argo Blockchain Cuts First-Half Loss but Flags Reliance on Controlling Shareholder Support",
-   "link": "https://www.cryptoprowl.com/releases/argo-blockchain-cuts-first-half-loss-but-flags-reliance-on-controlling-shareholder-support-8566?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 00:57:00 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
