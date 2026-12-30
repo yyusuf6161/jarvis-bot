@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 12:06 UTC",
+ "erstellt": "2026-12-30 13:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48673.83,
+   "preis": 48681.55,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.72,
-   "rsi": 55.5,
+   "abstand_ema200_prozent": 0.73,
+   "rsi": 55.6,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1579.36,
+   "preis": 1578.29,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.93,
-   "rsi": 64.9,
+   "abstand_ema200_prozent": 1.84,
+   "rsi": 63.9,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.38,
+   "preis": 60.33,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.28,
-   "rsi": 59.4,
+   "abstand_ema200_prozent": 1.19,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 461.3,
+   "preis": 460.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.49,
-   "rsi": 56.4,
+   "abstand_ema200_prozent": 0.38,
+   "rsi": 54.7,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7562,
+   "preis": 0.7554,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.71,
-   "rsi": 51.2,
+   "abstand_ema200_prozent": -2.79,
+   "rsi": 49.8,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1248,
+   "preis": 0.125,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.84,
-   "rsi": 58.8,
+   "abstand_ema200_prozent": -0.67,
+   "rsi": 59.9,
    "signale": []
   },
   {
@@ -429,13 +429,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04684,
+   "preis": 0.04682,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.41,
-   "rsi": 55.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.43,
+   "rsi": 54.8,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -449,10 +447,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.611,
+   "preis": 5.621,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.77,
-   "rsi": 58.1,
+   "abstand_ema200_prozent": -1.58,
+   "rsi": 59.7,
    "signale": []
   },
   {
@@ -467,10 +465,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.564,
+   "preis": 7.527,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.15,
-   "rsi": 58.3,
+   "abstand_ema200_prozent": -1.61,
+   "rsi": 53.7,
    "signale": []
   },
   {
@@ -485,10 +483,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.95,
+   "preis": 39.89,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.72,
-   "rsi": 53.9,
+   "abstand_ema200_prozent": -2.84,
+   "rsi": 52.4,
    "signale": []
   },
   {
@@ -504,33 +502,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Cipher Digital (CIFR) Stock Looks Fully Valued On Current Sales",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-cifr-stock-looks-110727877.html?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 11:07:27 +0000"
+   "titel": "At $73, Block Stock Already Prices In Its Slowdown",
+   "link": "https://www.trefis.com/stock/xyz/articles/640277/at-73-block-stock-already-prices-in-its-slowdown/2026-12-30?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 12:20:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 11:01:03 +0000"
+   "titel": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve",
+   "link": "https://thewolfden.substack.com/p/kazakhstan-is-using-bitcoin-mining?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 12:02:28 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin Enters 2027 Facing Two Major Technological Threats — Cybersecurity Experts Explain Why One Is Already Here",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-enters-2027-facing-two-110005913.html?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 11:00:05 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
-   "link": "https://unchainedcrypto.com/coinbase-says-fake-solana-deposits-let-attacker-withdraw-87-5-million-on-christmas-day/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 11:20:54 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Plan to Destroy $23B XRP Revives David Schwartz’s Warning as Analyst Eyes $42",
-   "link": "https://www.ccn.com/news/crypto/xrp-plan-burn-ripples-23-billion-stash-revives-david-schwartz/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 11:07:16 +0000"
+   "titel": "From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse",
+   "link": "https://www.ccn.com/news/crypto/crypto-market-growth-2-7-trillion-financial-powerhouse/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 12:02:16 +0000"
   }
  ],
  "alarme": [],
@@ -552,9 +538,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "solana's post-quantum upgrade could arrive in q1 2027. here's what that mean for sol investors.",
-  "solana price prediction: sol’s recovery won’t last as dex volumes drop to two-year low",
-  "solana recruits coinbase, mastercard and stripe for a 60-member quantum defense squad",
   "3 reasons behind today's crypto rally as bitcoin jumps 8%",
   "sector update: financial stocks higher late afternoon",
   "gamestop just sold all its bitcoin. should you?",
@@ -1151,7 +1134,10 @@
   "the year in crypto etfs 2026: wall street built more doors as investors headed for the exits",
   "bitcoin enters 2027 facing two major technological threats — cybersecurity experts explain why one is already here",
   "coinbase says fake solana deposits let attacker withdraw $87.5 million on christmas day",
-  "plan to destroy $23b xrp revives david schwartz’s warning as analyst eyes $42"
+  "plan to destroy $23b xrp revives david schwartz’s warning as analyst eyes $42",
+  "at $73, block stock already prices in its slowdown",
+  "kazakhstan is using bitcoin mining to build its national crypto reserve",
+  "from $1.5 million to $2.7 trillion: how crypto evolved into a global financial powerhouse"
  ],
  "quellen": [
   "Binance"
