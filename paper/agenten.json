@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 00:06 UTC",
+ "erstellt": "2026-12-30 00:27 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -501,28 +501,10 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card",
-   "link": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 23:10:00 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-   "link": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 23:07:00 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine",
-   "link": "https://www.cryptoprowl.com/releases/21shares-to-close-ethereum-solana-and-dogecoin-etfs-bringing-january-closures-to-nine-8565?.tsrc=rss",
-   "datum": "Tue, 29 Dec 2026 23:48:00 +0000"
-  },
-  {
-   "coin": "BNB",
-   "titel": "Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip",
-   "link": "https://beincrypto.com/changpeng-zhao-bnb-holdings-bitcoin-aster/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 17 Dec 2026 16:00:00 +0000"
+   "coin": "ADA",
+   "titel": "Charles Hoskinson flags Bitcoin's biggest quantum risk",
+   "link": "https://www.thestreet.com/crypto/markets/charles-hoskinson-flags-bitcoins-biggest-quantum-risk?.tsrc=rss",
+   "datum": "Thu, 17 Dec 2026 17:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -544,7 +526,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "bitcoin bounces but fear index stays low: is a double bottom forming?",
   "why is a senator asking ripple about its donation to trump’s ballroom?",
   "nearly 1 million bitcoin moved out of quantum-exposed counts: where did they go?",
   "why bitcoin is up today",
@@ -1143,7 +1124,8 @@
   "metaplanet starts a waitlist for its bitcoin-back credit card",
   "$2.6 billion ai stock with nvidia ties rebounds from 11% plunge",
   "21shares to close ethereum, solana and dogecoin etfs, bringing january closures to nine",
-  "changpeng zhao (cz) sends a big bnb signal after buying the bitcoin dip"
+  "changpeng zhao (cz) sends a big bnb signal after buying the bitcoin dip",
+  "charles hoskinson flags bitcoin's biggest quantum risk"
  ],
  "quellen": [
   "Binance"

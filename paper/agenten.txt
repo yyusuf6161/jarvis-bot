@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 00:06 UTC
+JARVIS-AGENTEN · 2026-12-30 00:27 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -75,8 +75,5 @@ SCREENER
   LTC   1h         39.42  Trend abwärts  EMA200  -4.43 %  RSI 39.4  
   LTC   4h         39.42  Trend abwärts  EMA200  -5.20 %  RSI 35.1  
 
-NEWS (4 neu)
-  BTC: Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card
-  BTC: $2.6 billion AI stock with Nvidia ties rebounds from 11% plunge
-  ETH: 21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine
-  BNB: Changpeng Zhao (CZ) Sends a Big BNB Signal After Buying the Bitcoin Dip
+NEWS (1 neu)
+  ADA: Charles Hoskinson flags Bitcoin's biggest quantum risk
