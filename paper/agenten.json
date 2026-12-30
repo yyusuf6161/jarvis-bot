@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 10:06 UTC",
+ "erstellt": "2026-12-30 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 48654.95,
+   "preis": 48835.11,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.7,
-   "rsi": 56.3,
+   "abstand_ema200_prozent": 1.07,
+   "rsi": 60.0,
    "signale": []
   },
   {
@@ -341,10 +341,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1573.42,
+   "preis": 1580.28,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.58,
-   "rsi": 62.4,
+   "abstand_ema200_prozent": 2.01,
+   "rsi": 65.7,
    "signale": []
   },
   {
@@ -361,10 +361,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.22,
+   "preis": 60.45,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.04,
-   "rsi": 58.0,
+   "abstand_ema200_prozent": 1.41,
+   "rsi": 60.7,
    "signale": []
   },
   {
@@ -381,10 +381,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 460.0,
+   "preis": 461.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.22,
-   "rsi": 53.4,
+   "abstand_ema200_prozent": 0.61,
+   "rsi": 58.1,
    "signale": []
   },
   {
@@ -401,10 +401,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7553,
+   "preis": 0.7579,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.88,
-   "rsi": 50.0,
+   "abstand_ema200_prozent": -2.52,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -419,10 +419,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1246,
+   "preis": 0.1253,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.01,
-   "rsi": 59.2,
+   "abstand_ema200_prozent": -0.45,
+   "rsi": 63.1,
    "signale": []
   },
   {
@@ -437,10 +437,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04663,
+   "preis": 0.0469,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.89,
-   "rsi": 52.1,
+   "abstand_ema200_prozent": -2.31,
+   "rsi": 56.5,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -457,10 +457,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.615,
+   "preis": 5.635,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.73,
-   "rsi": 60.8,
+   "abstand_ema200_prozent": -1.37,
+   "rsi": 63.6,
    "signale": []
   },
   {
@@ -475,10 +475,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.523,
+   "preis": 7.568,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.7,
-   "rsi": 54.7,
+   "abstand_ema200_prozent": -1.11,
+   "rsi": 58.8,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -495,10 +495,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.74,
+   "preis": 39.96,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.29,
-   "rsi": 49.7,
+   "abstand_ema200_prozent": -2.72,
+   "rsi": 54.1,
    "signale": []
   },
   {
@@ -514,15 +514,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced",
-   "link": "https://beincrypto.com/bitcoin-100000-2027-analysts-bettors/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 09:08:19 +0000"
+   "titel": "The Q-day threat became real this year. It might get even more real in 2027.",
+   "link": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 11:00:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bitcoin recovers toward $49,000 as Treasury yields, ETF outflows weigh",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-treasury-yields-top-071339742.html?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 07:13:39 +0000"
+   "titel": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures",
+   "link": "https://unchainedcrypto.com/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-of-u-s-fund-closures/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 10:00:36 +0000"
+  },
+  {
+   "coin": "SOL",
+   "titel": "Solana Lender Save Is Closing, Saying a Team Its Size ‘Can’t Keep Up’ on Security",
+   "link": "https://unchainedcrypto.com/solana-lender-save-is-closing-saying-a-team-its-size-cant-keep-up-on-security/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 10:40:59 +0000"
   }
  ],
  "alarme": [],
@@ -544,9 +550,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "is robinhood a bank now? what its new charter bid would — and wouldn't do — for your money.",
-  "musk’s favorite coin must crash for bitcoin’s bottom, analyst warns",
-  "bitcoin slips 12 places on the roundtable 100",
   "brazil’s mercado bitcoin reopens crypto withdrawals six weeks after hack",
   "prediction: where could bitcoin end 2026?",
   "binance post-quantum overhaul is 80% done, with one american wildcard",
@@ -1143,7 +1146,10 @@
   "solana had only 2 green months in 2026. can 2027 break the pattern?",
   "coinbase’s ‘ghost deposit’ exploit didn’t happen overnight — attacker had been circling exchange for 6 months",
   "some analysts see bitcoin at $100,000. bettors are not convinced",
-  "bitcoin recovers toward $49,000 as treasury yields, etf outflows weigh"
+  "bitcoin recovers toward $49,000 as treasury yields, etf outflows weigh",
+  "the q-day threat became real this year. it might get even more real in 2027.",
+  "21shares adds ethereum, solana and dogecoin etfs to its list of u.s. fund closures",
+  "solana lender save is closing, saying a team its size ‘can’t keep up’ on security"
  ],
  "quellen": [
   "Binance"
