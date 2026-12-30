@@ -1,21 +1,7 @@
 {
  "start": 1795123533945,
- "konto": 1076.46,
- "offen": [
-  {
-   "coin": "DOGEUSDT",
-   "intervall": "1h",
-   "strategie": "TJR 1h Ziel 2R + Trendfilter",
-   "richtung": "VERKAUF",
-   "einstieg": 0.04724,
-   "stop": 0.0479,
-   "ziel": 0.045919999999999996,
-   "risiko_usd": 10.76,
-   "eroeffnet": 1798639200000,
-   "geprueft_bis": 1798650000000,
-   "kerzen": 4
-  }
- ],
+ "konto": 1096.44,
+ "offen": [],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -232,6 +218,24 @@
    "r": -1.179,
    "gewinn_usd": -12.62,
    "geschlossen": 1798412400000
+  },
+  {
+   "coin": "DOGEUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "VERKAUF",
+   "einstieg": 0.04724,
+   "stop": 0.0479,
+   "ziel": 0.045919999999999996,
+   "risiko_usd": 10.76,
+   "eroeffnet": 1798639200000,
+   "geprueft_bis": 1798653600000,
+   "kerzen": 5,
+   "ergebnis": "ZIEL",
+   "ausstieg": 0.045919999999999996,
+   "r": 1.857,
+   "gewinn_usd": 19.98,
+   "geschlossen": 1798653600000
   }
  ],
  "gemeldet": [
@@ -257,15 +261,15 @@
  ],
  "geprueft_strategie": "TJR 1h Ziel 2R + Trendfilter",
  "geprueft_kerze": {
-  "BTCUSDT": 1798650000000,
-  "ETHUSDT": 1798650000000,
-  "SOLUSDT": 1798650000000,
-  "BNBUSDT": 1798650000000,
-  "XRPUSDT": 1798650000000,
-  "ADAUSDT": 1798650000000,
-  "DOGEUSDT": 1798650000000,
-  "AVAXUSDT": 1798650000000,
-  "LINKUSDT": 1798650000000,
-  "LTCUSDT": 1798650000000
+  "BTCUSDT": 1798653600000,
+  "ETHUSDT": 1798653600000,
+  "SOLUSDT": 1798653600000,
+  "BNBUSDT": 1798653600000,
+  "XRPUSDT": 1798653600000,
+  "ADAUSDT": 1798653600000,
+  "DOGEUSDT": 1798653600000,
+  "AVAXUSDT": 1798653600000,
+  "LINKUSDT": 1798653600000,
+  "LTCUSDT": 1798653600000
  }
 }
