@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 15:06 UTC",
+ "erstellt": "2026-12-30 15:59 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -546,27 +546,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "A $12 Billion Fund Bought These 3 Stocks Last Quarter",
-   "link": "https://www.tikr.com/blog/a-12-billion-fund-bought-these-3-stocks-last-quarter-2?ref=yahoofinance&amp;tlnk=yf-261230-5f8hchrf&amp;.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 14:38:40 +0000"
+   "titel": "Will Power Plant Acquisition Change MARA Holdings (MARA) AI Infrastructure Narrative",
+   "link": "https://finance.yahoo.com/technology/ai/articles/power-plant-acquisition-change-mara-151033744.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 15:10:33 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-141545248.html?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 14:15:45 +0000"
+   "titel": "Big in Japan, Absent from Trial: GMO Internet Seeks Half a Billion in Damages But CEO Refuses Court Appearance",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/big-japan-absent-trial-gmo-150314902.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 15:03:14 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True?",
+   "link": "https://beincrypto.com/satoshi-bitcoin-mining-playstation-3/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 15:00:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-buy-dip-2027-143600088.html?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 14:36:00 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts",
+   "link": "https://www.cryptoprowl.com/releases/bittensor-freezes-network-as-roughly-229000-tao-drained-from-five-accounts-8570?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 15:12:00 +0000"
   },
   {
    "coin": "SOL",
-   "titel": "Coinbase puts Christmas exploit loss at $87.5M, says attacker also tested other exchanges",
-   "link": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit/?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 14:25:46 +0000"
-  },
-  {
-   "coin": "AVAX",
-   "titel": "Ethena Pay Opens Its Earn+ Vault to U.S. Users",
-   "link": "https://www.bankless.com/read/news/ethena-pay-opens-its-earn-vault-to-u-s-users?.tsrc=rss",
-   "datum": "Wed, 09 Dec 2026 19:11:21 +0000"
+   "titel": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago",
+   "link": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 15:02:16 +0000"
   }
  ],
  "alarme": [],
@@ -588,12 +600,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R|XRPUSDT|4h|1798185600000|Stop"
  ],
  "news_gesehen": [
-  "coinbase stock in focus after crypto loan limits expanded for bigger clients",
-  "brazil's largest crypto exchange resumes withdrawals after $49 million hack",
-  "why arizona's bitcoin reserve push feels like déjà vu",
-  "crypto market today, dec. 17: bitcoin surges 4.5% as ethereum jumps nearly 10% on major sec defi development",
-  "jack dorsey's block to pay nearly $1 billion over cash app's money-laundering failures",
-  "s&amp;p rates ethereum safest network for defi lending, base ranks last",
   "solana labs co-founder says post-quantum finality could arrive on solana by q1 2027",
   "why crypto’s next big trading innovation could take over wall street",
   "raydium executive says pairing meme coins with tokenized stocks brought wall street to traders without brokerage account",
@@ -1187,7 +1193,13 @@
   "a $12 billion fund bought these 3 stocks last quarter",
   "exchange-traded funds higher, equity futures mixed pre-bell wednesday ahead of fomc meeting minutes",
   "coinbase puts christmas exploit loss at $87.5m, says attacker also tested other exchanges",
-  "ethena pay opens its earn+ vault to u.s. users"
+  "ethena pay opens its earn+ vault to u.s. users",
+  "will power plant acquisition change mara holdings (mara) ai infrastructure narrative",
+  "big in japan, absent from trial: gmo internet seeks half a billion in damages but ceo refuses court appearance",
+  "viral post claims satoshi mined bitcoin with a playstation 3. is it true?",
+  "bitcoin etfs to buy on the dip as 2027 price forecasts stretch to $150,000",
+  "bittensor freezes network as roughly 229,000 tao drained from five accounts",
+  "coinbase confirms $87.5m solana exploit — hackers began testing the attack 19 months ago"
  ],
  "quellen": [
   "Binance"

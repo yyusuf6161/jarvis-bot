@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-30 15:06 UTC
+JARVIS-AGENTEN · 2026-12-30 15:59 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -80,8 +80,10 @@ SCREENER
   LTC   1h         40.13  Trend abwärts  EMA200  -2.21 %  RSI 57.6  kreuzt EMA50
   LTC   4h         39.95  Trend abwärts  EMA200  -3.85 %  RSI 42.8  
 
-NEWS (4 neu)
-  BTC: A $12 Billion Fund Bought These 3 Stocks Last Quarter
-  BTC: Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes
-  SOL: Coinbase puts Christmas exploit loss at $87.5M, says attacker also tested other exchanges
-  AVAX: Ethena Pay Opens Its Earn+ Vault to U.S. Users
+NEWS (6 neu)
+  BTC: Will Power Plant Acquisition Change MARA Holdings (MARA) AI Infrastructure Narrative
+  BTC: Big in Japan, Absent from Trial: GMO Internet Seeks Half a Billion in Damages But CEO Refuses Court Appearance
+  BTC: Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True?
+  BTC: Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000
+  ETH: Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts
+  SOL: Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago
