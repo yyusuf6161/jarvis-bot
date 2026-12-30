@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30 04:06 UTC",
+ "erstellt": "2026-12-30 05:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1076.46,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47896.45,
+   "preis": 47929.45,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.83,
-   "rsi": 37.2,
+   "abstand_ema200_prozent": -0.76,
+   "rsi": 38.5,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1539.11,
+   "preis": 1543.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.55,
-   "rsi": 42.8,
+   "abstand_ema200_prozent": -0.25,
+   "rsi": 47.4,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.08,
+   "preis": 59.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.82,
-   "rsi": 42.2,
+   "abstand_ema200_prozent": -0.78,
+   "rsi": 42.7,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 454.6,
+   "preis": 455.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.95,
-   "rsi": 34.7,
+   "abstand_ema200_prozent": -0.77,
+   "rsi": 38.4,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7482,
+   "preis": 0.7487,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.97,
-   "rsi": 36.3,
+   "abstand_ema200_prozent": -3.86,
+   "rsi": 37.5,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1218,
+   "preis": 0.1224,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.31,
-   "rsi": 39.4,
+   "abstand_ema200_prozent": -2.81,
+   "rsi": 45.6,
    "signale": []
   },
   {
@@ -429,10 +429,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04581,
+   "preis": 0.04599,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.78,
-   "rsi": 33.4,
+   "abstand_ema200_prozent": -4.36,
+   "rsi": 38.9,
    "signale": []
   },
   {
@@ -447,10 +447,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.489,
+   "preis": 5.503,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.08,
-   "rsi": 34.6,
+   "abstand_ema200_prozent": -3.8,
+   "rsi": 39.0,
    "signale": []
   },
   {
@@ -465,10 +465,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.358,
+   "preis": 7.377,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.99,
-   "rsi": 35.1,
+   "abstand_ema200_prozent": -3.71,
+   "rsi": 38.1,
    "signale": []
   },
   {
@@ -483,10 +483,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.26,
+   "preis": 39.4,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.65,
-   "rsi": 38.1,
+   "abstand_ema200_prozent": -4.27,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -499,14 +499,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-coinbase-discount-just-hit-its-longest-streak-ever-are-us-buyers-finally-coming-back/cNdyNRORafF?.tsrc=rss",
-   "datum": "Wed, 30 Dec 2026 03:32:03 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
