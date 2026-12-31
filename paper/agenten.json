@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 01:06 UTC",
+ "erstellt": "2026-12-31 02:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -321,12 +321,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 51037.86,
+   "preis": 50855.01,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.43,
-   "rsi": 78.0,
+   "abstand_ema200_prozent": 5.0,
+   "rsi": 74.4,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -342,10 +341,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1636.48,
+   "preis": 1641.48,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.38,
-   "rsi": 77.8,
+   "abstand_ema200_prozent": 5.64,
+   "rsi": 78.7,
    "signale": [
     "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
@@ -363,13 +362,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.5,
+   "preis": 61.01,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.13,
-   "rsi": 68.2,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 2.29,
+   "rsi": 61.8,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -385,12 +382,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 471.6,
+   "preis": 470.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.71,
-   "rsi": 74.3,
+   "abstand_ema200_prozent": 2.45,
+   "rsi": 71.0,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -408,13 +404,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7678,
+   "preis": 0.7667,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.81,
-   "rsi": 66.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -0.94,
+   "rsi": 64.8,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -428,14 +422,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1301,
+   "preis": 0.1289,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.48,
-   "rsi": 73.9,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 2.5,
+   "rsi": 67.1,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -451,13 +442,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04787,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.12,
-   "rsi": 68.2,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "preis": 0.04771,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.21,
+   "rsi": 65.3,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -471,14 +460,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.786,
+   "preis": 5.761,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.56,
-   "rsi": 71.6,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 1.11,
+   "rsi": 68.0,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -492,12 +478,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.856,
+   "preis": 7.818,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.91,
-   "rsi": 73.9,
+   "abstand_ema200_prozent": 2.39,
+   "rsi": 70.2,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -515,12 +500,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.86,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.13,
-   "rsi": 68.6,
+   "preis": 41.12,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.5,
+   "rsi": 71.3,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
+    "Ausbruch über 20-Kerzen-Hoch",
+    "überkauft (RSI > 70)"
    ]
   },
   {
@@ -535,10 +521,10 @@
  ],
  "news": [
   {
-   "coin": "ADA",
-   "titel": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/gemini-predicts-solana-cardano-and-stellar-prices-if-bitcoin-hits-its-2022-low/?.tsrc=rss",
-   "datum": "Fri, 18 Dec 2026 16:16:07 +0000"
+   "coin": "BTC",
+   "titel": "Cipher Digital Is No Longer Just A Bitcoin Miner",
+   "link": "https://www.trefis.com/stock/cifr/articles/639815/cipher-digital-is-no-longer-just-a-bitcoin-miner/2026-12-30?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 01:04:46 +0000"
   }
  ],
  "alarme": [],
@@ -561,7 +547,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin is having a brutal december. what usually happens to btc in january after a december loss?",
   "bitcoin crashes because ai exposed this major flaw, assessing portfolio “dogs,” and lasting lessons from warren buffett",
   "prediction: could xrp ever be worth $20?",
   "standard chartered sees one crypto delivering nearly 100x returns",
@@ -1160,7 +1145,8 @@
   "asiastrategy opens door to merger with bitcoin lender salt",
   "how will the next decade of halvings affect bitcoin and litecoin’s supply?",
   "cipher digital has $16.6 billion of rent already signed",
-  "gemini predicts solana, cardano and stellar prices if bitcoin hits its 2022 low"
+  "gemini predicts solana, cardano and stellar prices if bitcoin hits its 2022 low",
+  "cipher digital is no longer just a bitcoin miner"
  ],
  "quellen": [
   "Binance"
