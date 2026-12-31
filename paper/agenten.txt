@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 18:06 UTC
+JARVIS-AGENTEN · 2026-12-31 18:37 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -75,7 +75,6 @@ SCREENER
   LTC   1h         40.02  Trend abwärts  EMA200  -2.26 %  RSI 38.8  
   LTC   4h         40.45  Trend abwärts  EMA200  -2.48 %  RSI 48.5  kreuzt EMA50
 
-NEWS (3 neu)
-  BTC: A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026
-  BTC: Trading Stocks for Gold or Crypto? Watch for These 3 Tax Surprises
-  BTC: A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase
+NEWS (2 neu)
+  BTC: Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin
+  ETH: Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?
