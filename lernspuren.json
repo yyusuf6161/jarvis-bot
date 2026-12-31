@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-30",
+ "getestet": "2026-12-31",
  "spuren": [
   {
    "id": "Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R",
@@ -16,11 +16,11 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 822,
+    "n": 820,
     "quote": 31,
-    "summe": 151.0,
-    "pro_trade": 0.184,
-    "guete": 2.853920842902165
+    "summe": 153.1,
+    "pro_trade": 0.187,
+    "guete": 2.8947462204259313
    },
    "pruefung_a": {
     "n": 332,
@@ -56,7 +56,7 @@
     "quote": 40,
     "summe": 97.5,
     "pro_trade": 0.164,
-    "guete": 2.7220303750025354
+    "guete": 2.7219391176846077
    },
    "pruefung_a": {
     "n": 222,
@@ -66,11 +66,11 @@
     "guete": 0.666380266145362
    },
    "pruefung_b": {
-    "n": 174,
+    "n": 175,
     "quote": 43,
-    "summe": 42.8,
-    "pro_trade": 0.246,
-    "guete": 2.178598092998634
+    "summe": 41.8,
+    "pro_trade": 0.239,
+    "guete": 2.1210909115331327
    }
   },
   {
@@ -88,11 +88,11 @@
     "richtung": "beide"
    },
    "training": {
-    "n": 602,
+    "n": 600,
     "quote": 40,
-    "summe": 95.7,
-    "pro_trade": 0.159,
-    "guete": 2.6703766282206303
+    "summe": 97.7,
+    "pro_trade": 0.163,
+    "guete": 2.730582717359887
    },
    "pruefung_a": {
     "n": 239,
@@ -128,7 +128,7 @@
     "quote": 40,
     "summe": 107.8,
     "pro_trade": 0.14,
-    "guete": 2.6392310095210405
+    "guete": 2.6390992643807576
    },
    "pruefung_a": {
     "n": 285,
