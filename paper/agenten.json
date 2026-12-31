@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 10:36 UTC",
+ "erstellt": "2026-12-31 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 50898.14,
+   "preis": 50904.54,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.64,
-   "rsi": 64.2,
+   "abstand_ema200_prozent": 4.6,
+   "rsi": 64.3,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1634.76,
+   "preis": 1633.44,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.74,
-   "rsi": 64.5,
+   "abstand_ema200_prozent": 4.6,
+   "rsi": 63.7,
    "signale": []
   },
   {
@@ -319,10 +319,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.68,
+   "preis": 60.78,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.54,
-   "rsi": 53.6,
+   "abstand_ema200_prozent": 1.69,
+   "rsi": 54.8,
    "signale": []
   },
   {
@@ -337,10 +337,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 473.6,
+   "preis": 474.0,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.84,
-   "rsi": 63.0,
+   "abstand_ema200_prozent": 2.9,
+   "rsi": 63.7,
    "signale": []
   },
   {
@@ -355,13 +355,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7597,
+   "preis": 0.7553,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.77,
-   "rsi": 50.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.32,
+   "rsi": 45.1,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -375,10 +373,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1295,
+   "preis": 0.1286,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.74,
-   "rsi": 66.3,
+   "abstand_ema200_prozent": 2.0,
+   "rsi": 59.5,
    "signale": []
   },
   {
@@ -393,10 +391,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04801,
+   "preis": 0.04786,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.37,
-   "rsi": 63.8,
+   "abstand_ema200_prozent": 0.05,
+   "rsi": 60.3,
    "signale": []
   },
   {
@@ -411,10 +409,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.69,
+   "preis": 5.661,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.19,
-   "rsi": 54.4,
+   "abstand_ema200_prozent": -0.69,
+   "rsi": 50.3,
    "signale": []
   },
   {
@@ -429,10 +427,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.706,
+   "preis": 7.671,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.77,
-   "rsi": 56.0,
+   "abstand_ema200_prozent": 0.3,
+   "rsi": 52.5,
    "signale": []
   },
   {
@@ -447,10 +445,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.49,
+   "preis": 41.25,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.33,
-   "rsi": 70.0,
+   "abstand_ema200_prozent": 0.73,
+   "rsi": 63.4,
    "signale": []
   },
   {
@@ -468,9 +466,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-2027-back-to-back-annual-losses-brutal-2026-year/cN3bc6PRaXU?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 10:16:36 +0000"
+   "titel": "Bitcoin just hit a 26-day high",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoin-just-hit-a-26-day-high?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 11:02:45 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes",
+   "link": "https://unchainedcrypto.com/bitcoin-climbs-back-above-51000-hours-after-fed-minutes-point-to-more-rate-hikes/?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 10:45:15 +0000"
   }
  ],
  "alarme": [],
@@ -493,8 +497,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "atb cormark’s $50 target says riot platforms’ selloff went too far",
-  "ethereum hits 2-week high as etf inflows return, s&amp;p ranks eth lowest-risk score",
   "coinbase gives itself 40 days to quantum-proof every bitcoin it holds amid new warning",
   "nyse moves closer to tokenized stock trading with clear street deal",
   "grant cardone says he'll sell bitcoin if it hits $1 million. his own forecast doesn't get it halfway there. so what now?",
@@ -1092,7 +1094,9 @@
   "coinbase ceo sees bitcoin at $400,000 by 2030 — now his own strategist warns the rally could take years",
   "riot platforms (riot) stock looks overvalued on extended credit line news",
   "xrp to $70.56? ripple’s $30b tokenization bet gets a year-end reality check",
-  "bitcoin heads into 2027 facing its first back-to-back annual losses — why this year was so brutal"
+  "bitcoin heads into 2027 facing its first back-to-back annual losses — why this year was so brutal",
+  "bitcoin just hit a 26-day high",
+  "bitcoin climbs back above $51,000 hours after fed minutes point to more rate hikes"
  ],
  "quellen": [
   "Binance"
