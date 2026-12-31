@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 02:06 UTC
+JARVIS-AGENTEN · 2026-12-31 02:30 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -75,5 +75,4 @@ SCREENER
   LTC   1h         41.12  Trend aufwärts EMA200  +0.50 %  RSI 71.3  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LTC   4h         40.19  Trend abwärts  EMA200  -3.19 %  RSI 47.2  
 
-NEWS (1 neu)
-  BTC: Cipher Digital Is No Longer Just A Bitcoin Miner
+NEWS (0 neu)
