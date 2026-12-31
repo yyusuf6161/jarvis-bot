@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 07:06 UTC",
+ "erstellt": "2026-12-31 08:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 0.04704,
    "stop": 0.053073553351680645,
    "ziel": 0.03798966997247903,
-   "preis_jetzt": 0.0481,
-   "r_jetzt": -0.18,
+   "preis_jetzt": 0.04818,
+   "r_jetzt": -0.19,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.4,
-    "stop_zuerst_prozent": 16.8,
-    "offen_prozent": 76.8,
-    "mittel_r": 0.06,
+    "ziel_zuerst_prozent": 5.9,
+    "stop_zuerst_prozent": 18.4,
+    "offen_prozent": 75.7,
+    "mittel_r": 0.04,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 19,
@@ -58,14 +58,14 @@
    "einstieg": 7.562,
    "stop": 8.396586998852731,
    "ziel": 6.310119501720903,
-   "preis_jetzt": 7.842,
-   "r_jetzt": -0.34,
+   "preis_jetzt": 7.772,
+   "r_jetzt": -0.25,
    "ziel_r": 1.5,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.1,
-    "stop_zuerst_prozent": 32.1,
-    "offen_prozent": 62.8,
-    "mittel_r": -0.13,
+    "ziel_zuerst_prozent": 6.5,
+    "stop_zuerst_prozent": 26.1,
+    "offen_prozent": 67.4,
+    "mittel_r": -0.03,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 20,
@@ -96,14 +96,14 @@
    "einstieg": 453.8,
    "stop": 414.03155519770115,
    "ziel": 533.3368896045977,
-   "preis_jetzt": 476.7,
-   "r_jetzt": 0.58,
+   "preis_jetzt": 476.1,
+   "r_jetzt": 0.56,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.8,
-    "stop_zuerst_prozent": 14.0,
-    "offen_prozent": 81.2,
-    "mittel_r": 0.23,
+    "ziel_zuerst_prozent": 4.2,
+    "stop_zuerst_prozent": 15.7,
+    "offen_prozent": 80.1,
+    "mittel_r": 0.19,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 21,
@@ -134,14 +134,14 @@
    "einstieg": 5.677,
    "stop": 5.175488348361955,
    "ziel": 6.680023303276089,
-   "preis_jetzt": 5.74,
+   "preis_jetzt": 5.743,
    "r_jetzt": 0.13,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.0,
-    "stop_zuerst_prozent": 40.3,
-    "offen_prozent": 53.7,
-    "mittel_r": -0.2,
+    "ziel_zuerst_prozent": 5.6,
+    "stop_zuerst_prozent": 40.1,
+    "offen_prozent": 54.3,
+    "mittel_r": -0.21,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 22,
@@ -172,14 +172,14 @@
    "einstieg": 7.395,
    "stop": 6.927520339072771,
    "ziel": 8.329959321854457,
-   "preis_jetzt": 7.842,
-   "r_jetzt": 0.96,
+   "preis_jetzt": 7.772,
+   "r_jetzt": 0.81,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 38.0,
-    "stop_zuerst_prozent": 26.7,
-    "offen_prozent": 35.3,
-    "mittel_r": 0.6,
+    "ziel_zuerst_prozent": 30.4,
+    "stop_zuerst_prozent": 31.1,
+    "offen_prozent": 38.5,
+    "mittel_r": 0.42,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 23,
@@ -210,14 +210,14 @@
    "einstieg": 1497.22,
    "stop": 1396.098648632194,
    "ziel": 1699.462702735612,
-   "preis_jetzt": 1645.05,
-   "r_jetzt": 1.46,
+   "preis_jetzt": 1645.73,
+   "r_jetzt": 1.47,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 63.5,
-    "stop_zuerst_prozent": 11.5,
-    "offen_prozent": 25.0,
-    "mittel_r": 1.25,
+    "ziel_zuerst_prozent": 65.1,
+    "stop_zuerst_prozent": 11.4,
+    "offen_prozent": 23.5,
+    "mittel_r": 1.27,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 24,
@@ -248,14 +248,14 @@
    "einstieg": 49370.35,
    "stop": 46903.17658957064,
    "ziel": 54304.69682085871,
-   "preis_jetzt": 51128.1,
-   "r_jetzt": 0.71,
+   "preis_jetzt": 51264.68,
+   "r_jetzt": 0.77,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 32.3,
-    "stop_zuerst_prozent": 41.0,
-    "offen_prozent": 26.7,
-    "mittel_r": 0.3,
+    "ziel_zuerst_prozent": 33.5,
+    "stop_zuerst_prozent": 39.3,
+    "offen_prozent": 27.2,
+    "mittel_r": 0.35,
     "wiederholungen": 10000,
     "kerzen_voraus": 30,
     "seed": 25,
@@ -283,30 +283,30 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 50986.17,
+   "preis": 51264.68,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.98,
-   "rsi": 68.9,
-   "signale": []
+   "abstand_ema200_prozent": 5.49,
+   "rsi": 71.3,
+   "signale": [
+    "überkauft (RSI > 70)"
+   ]
   },
   {
    "coin": "BTC",
    "intervall": "4h",
-   "preis": 51128.1,
+   "preis": 51264.68,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.24,
-   "rsi": 68.2,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 0.51,
+   "rsi": 68.9,
+   "signale": []
   },
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1642.85,
+   "preis": 1645.73,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.42,
-   "rsi": 70.9,
+   "abstand_ema200_prozent": 5.54,
+   "rsi": 71.7,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -314,157 +314,145 @@
   {
    "coin": "ETH",
    "intervall": "4h",
-   "preis": 1645.05,
+   "preis": 1645.73,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.13,
-   "rsi": 67.6,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
-  },
-  {
-   "coin": "SOL",
-   "intervall": "1h",
-   "preis": 61.06,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.23,
-   "rsi": 58.8,
-   "signale": []
-  },
-  {
-   "coin": "SOL",
-   "intervall": "4h",
-   "preis": 61.2,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -2.31,
-   "rsi": 58.7,
-   "signale": []
-  },
-  {
-   "coin": "BNB",
-   "intervall": "1h",
-   "preis": 474.6,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.15,
+   "abstand_ema200_prozent": 4.14,
    "rsi": 67.7,
    "signale": []
   },
   {
+   "coin": "SOL",
+   "intervall": "1h",
+   "preis": 61.02,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 2.14,
+   "rsi": 58.3,
+   "signale": []
+  },
+  {
+   "coin": "SOL",
+   "intervall": "4h",
+   "preis": 61.02,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -2.55,
+   "rsi": 57.3,
+   "signale": []
+  },
+  {
+   "coin": "BNB",
+   "intervall": "1h",
+   "preis": 476.1,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 3.44,
+   "rsi": 69.5,
+   "signale": []
+  },
+  {
    "coin": "BNB",
    "intervall": "4h",
-   "preis": 476.7,
+   "preis": 476.1,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.15,
-   "rsi": 66.0,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -1.27,
+   "rsi": 65.1,
+   "signale": []
   },
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7655,
+   "preis": 0.7669,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.06,
-   "rsi": 59.6,
+   "abstand_ema200_prozent": -0.87,
+   "rsi": 61.1,
    "signale": []
   },
   {
    "coin": "XRP",
    "intervall": "4h",
-   "preis": 0.7698,
+   "preis": 0.7669,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.49,
-   "rsi": 51.3,
+   "abstand_ema200_prozent": -6.77,
+   "rsi": 49.6,
    "signale": []
   },
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1294,
+   "preis": 0.1296,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.75,
-   "rsi": 66.8,
+   "abstand_ema200_prozent": 2.87,
+   "rsi": 67.5,
    "signale": []
   },
   {
    "coin": "ADA",
    "intervall": "4h",
-   "preis": 0.1298,
+   "preis": 0.1296,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.38,
-   "rsi": 62.6,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
-  },
-  {
-   "coin": "DOGE",
-   "intervall": "1h",
-   "preis": 0.04812,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.61,
-   "rsi": 67.2,
+   "abstand_ema200_prozent": -2.5,
+   "rsi": 61.9,
    "signale": []
   },
   {
    "coin": "DOGE",
-   "intervall": "4h",
-   "preis": 0.0481,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -5.22,
-   "rsi": 55.5,
-   "signale": [
-    "kreuzt EMA50"
-   ]
-  },
-  {
-   "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.742,
+   "preis": 0.04818,
    "trend": "aufwärts",
    "abstand_ema200_prozent": 0.73,
-   "rsi": 62.8,
+   "rsi": 67.8,
+   "signale": []
+  },
+  {
+   "coin": "DOGE",
+   "intervall": "4h",
+   "preis": 0.04818,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -5.01,
+   "rsi": 56.0,
+   "signale": []
+  },
+  {
+   "coin": "AVAX",
+   "intervall": "1h",
+   "preis": 5.743,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.74,
+   "rsi": 62.9,
    "signale": []
   },
   {
    "coin": "AVAX",
    "intervall": "4h",
-   "preis": 5.74,
+   "preis": 5.743,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.99,
-   "rsi": 57.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -4.88,
+   "rsi": 57.2,
+   "signale": []
   },
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.779,
+   "preis": 7.772,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.75,
-   "rsi": 63.7,
+   "abstand_ema200_prozent": 1.65,
+   "rsi": 62.9,
    "signale": []
   },
   {
    "coin": "LINK",
    "intervall": "4h",
-   "preis": 7.842,
+   "preis": 7.772,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.85,
-   "rsi": 59.0,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.66,
+   "rsi": 56.0,
+   "signale": []
   },
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.47,
+   "preis": 41.57,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.32,
-   "rsi": 71.2,
+   "abstand_ema200_prozent": 1.55,
+   "rsi": 72.2,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -472,19 +460,45 @@
   {
    "coin": "LTC",
    "intervall": "4h",
-   "preis": 40.84,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -1.59,
-   "rsi": 53.5,
-   "signale": []
+   "preis": 41.57,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.19,
+   "rsi": 59.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   }
  ],
  "news": [
   {
    "coin": "BTC",
-   "titel": "Arbitrum Is Bouncing, but 3 On-Chain Signals Look Weak",
-   "link": "https://beincrypto.com/arbitrum-price-bounce-on-chain-signals/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 06:29:47 +0000"
+   "titel": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
+   "link": "https://beincrypto.com/top-crypto-gainers-losers-2026/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 07:21:40 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/hyperliquid-zcash-crypto-2026-winners-grayscale/cN3GzBaRaXY?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 07:19:50 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 07:02:59 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/zacks-analyst-blog-highlights-ibit-063700608.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 06:37:00 +0000"
+  },
+  {
+   "coin": "LINK",
+   "titel": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-what-could-100-a-month-in-xrp-chainlink-or-litecoin-be-worth-by-2030/?.tsrc=rss",
+   "datum": "Sat, 19 Dec 2026 00:18:45 +0000"
   }
  ],
  "alarme": [],
@@ -507,11 +521,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "citi slashes strategy price target by more than half as ai quantum fears weigh on bitcoin’s 2027 outlook",
-  "dave portnoy dumped his bitcoin at a loss just before the 2020-21 bull run — had he held on, it would be worth $8 millio",
-  "why the faster ethereum timeline applies to one elliptic curve, not every asset",
-  "xrp price prediction: null xrp etf inflows sentiment sets stage for 10% drop",
-  "will bitcoin crash in 2027? what the data says.",
   "bitcoin down 65% from all-time high: could a us dollar reversal signal a market bottom?",
   "why riot's ai pivot matters more after texas upends bitcoin miners' power-bill playbook",
   "this cryptocurrency is the most likely to turn $1,000 into $1 million",
@@ -1106,7 +1115,12 @@
   "iren co-ceo touts microsoft, nvidia wins as bitcoin mining era winds down — so why are investors still worried?",
   "vaneck reveals 6 stocks to watch for 2027",
   "upbit lists 2 meme coins, and one jumps 25% in minutes",
-  "arbitrum is bouncing, but 3 on-chain signals look weak"
+  "arbitrum is bouncing, but 3 on-chain signals look weak",
+  "meet 2026's 3 biggest crypto winners and the 3 that crashed hardest",
+  "take out hyperliquid and zcash, and crypto’s 2026 winners look very different, grayscale data shows",
+  "bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+  "the zacks analyst blog highlights ibit, fbtc,btc and msbt",
+  "prediction: what could $100 a month in xrp, chainlink or litecoin be worth by 2030?"
  ],
  "quellen": [
   "Binance"
