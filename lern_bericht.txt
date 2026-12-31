@@ -1,22 +1,22 @@
-🧠 Memecoin-Lernen 30.12. 11:47
-Daten: 2318 Coins, 216 Std., 43425 Kaufmomente
-Getestet: 40527 Strategien, 2110 im Training im Plus
+🧠 Memecoin-Lernen 31.12. 11:58
+Daten: 2320 Coins, 213 Std., 43755 Kaufmomente
+Getestet: 40527 Strategien, 2030 im Training im Plus
 Kosten pro Trade: 4 % schon abgezogen
-Alte v4-Regel (Stop -10/Ziel +20/30 Min): Training 29 Trades -12.4 %/Trade, Pruefung 20 Trades -0.1 %/Trade
+Alte v4-Regel (Stop -10/Ziel +20/30 Min): Training 28 Trades -9.9 %/Trade, Pruefung 19 Trades +6.4 %/Trade
 ✅ BESTANDEN - wird ab jetzt mit Spielgeld getestet (Lern-Spur):
-5 Min 12 bis 1000 %, Liq ab 30k $, Marktwert 0k-1 Mio $, Kaeufer 2.5x Verkaeufer, Alter 0-100000 Min, nur mit Socials, Stop -10 % / Ziel +50 % / max 30 Min
-Training: 69 Trades, 36 % Treffer, +5.3 %/Trade
-Pruefung: 43 Trades, 37 % Treffer, +3.3 %/Trade
+5 Min 12 bis 60 %, Liq ab 30k $, Marktwert 0k-1 Mio $, Kaeufer 2.5x Verkaeufer, Alter 0-360 Min, Stop -10 % / Ziel +50 % / max 30 Min
+Training: 63 Trades, 41 % Treffer, +7.4 %/Trade
+Pruefung: 28 Trades, 32 % Treffer, +1.9 %/Trade
 
-📒 Gedaechtnis: 11 Regeln unter Beobachtung (1 neu, 1 rausgeflogen)
-- vom 2026-12-25, ab +12 %, Stop -35/Ziel +20/90 Min: 11 neue Trades, -10.5 %/Trade
-- vom 2026-12-28, ab +12 %, Stop -10/Ziel +50/90 Min: 9 neue Trades, -9.3 %/Trade
-- vom 2026-12-28, ab +12 %, Stop -10/Ziel +50/240 Min: 9 neue Trades, -9.3 %/Trade
+📒 Gedaechtnis: 10 Regeln unter Beobachtung (3 neu, 4 rausgeflogen)
+- vom 2026-12-25, ab +12 %, Stop -35/Ziel +20/90 Min: 14 neue Trades, -5.2 %/Trade
+- vom 2026-12-30, ab +12 %, Stop -10/Ziel +50/30 Min: 7 neue Trades, -17.4 %/Trade
+- vom 2026-12-25, ab +8 %, Stop -35/Ziel +20/30 Min: 13 neue Trades, -13.6 %/Trade
 
 Top 5 aus dem Training und wie sie in der Pruefung waren:
-- ab +12 %, Liq 30k, Stop -10/Ziel +50/240 Min: Training +5.7 % (109), Pruefung -3.5 % (73)
-- ab +20 %, Liq 30k, Stop -10/Ziel +50/90 Min: Training +6.2 % (87), Pruefung -1.6 % (59)
-- ab +20 %, Liq 30k, Stop -10/Ziel +50/240 Min: Training +6.2 % (87), Pruefung -1.2 % (59)
-- ab +12 %, Liq 30k, Stop -10/Ziel +50/90 Min: Training +5.2 % (109), Pruefung -3.8 % (73)
-- ab +20 %, Liq 30k, Stop -10/Ziel +50/30 Min: Training +5.3 % (87), Pruefung -1.5 % (59)
-Dauer: 18 Sek.
+- ab +12 %, Liq 30k, Stop -10/Ziel +50/30 Min: Training +7.4 % (63), Pruefung +1.9 % (28)
+- ab +5 %, Liq 30k, Stop -10/Ziel +50/30 Min: Training +7.0 % (70), Pruefung -10.6 % (31)
+- ab +5 %, Liq 30k, Stop -10/Ziel +50/90 Min: Training +6.7 % (70), Pruefung -10.7 % (31)
+- ab +12 %, Liq 30k, Stop -10/Ziel +50/90 Min: Training +6.8 % (63), Pruefung +2.9 % (28)
+- ab +3 %, Liq 30k, Stop -10/Ziel +50/30 Min: Training +6.3 % (72), Pruefung -6.8 % (34)
+Dauer: 20 Sek.
