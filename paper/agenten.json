@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 06:06 UTC",
+ "erstellt": "2026-12-31 07:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -283,13 +283,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 51418.08,
+   "preis": 50986.17,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.92,
-   "rsi": 78.1,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 4.98,
+   "rsi": 68.9,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -305,10 +303,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1654.5,
+   "preis": 1642.85,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 6.22,
-   "rsi": 79.1,
+   "abstand_ema200_prozent": 5.42,
+   "rsi": 70.9,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -327,10 +325,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.33,
+   "preis": 61.06,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.71,
-   "rsi": 62.5,
+   "abstand_ema200_prozent": 2.23,
+   "rsi": 58.8,
    "signale": []
   },
   {
@@ -345,13 +343,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 478.5,
+   "preis": 474.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.03,
-   "rsi": 78.8,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 3.15,
+   "rsi": 67.7,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -367,10 +363,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7685,
+   "preis": 0.7655,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.69,
-   "rsi": 64.5,
+   "abstand_ema200_prozent": -1.06,
+   "rsi": 59.6,
    "signale": []
   },
   {
@@ -387,7 +383,7 @@
    "intervall": "1h",
    "preis": 0.1294,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.77,
+   "abstand_ema200_prozent": 2.75,
    "rsi": 66.8,
    "signale": []
   },
@@ -405,13 +401,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04826,
+   "preis": 0.04812,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.91,
-   "rsi": 70.2,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 0.61,
+   "rsi": 67.2,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -427,10 +421,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.762,
+   "preis": 5.742,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.09,
-   "rsi": 66.1,
+   "abstand_ema200_prozent": 0.73,
+   "rsi": 62.8,
    "signale": []
   },
   {
@@ -447,13 +441,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.84,
+   "preis": 7.779,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.57,
-   "rsi": 70.6,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 1.75,
+   "rsi": 63.7,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -469,12 +461,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.49,
+   "preis": 41.47,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.38,
-   "rsi": 71.7,
+   "abstand_ema200_prozent": 1.32,
+   "rsi": 71.2,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -491,21 +482,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
-   "link": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 05:29:48 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "VanEck Reveals 6 Stocks To Watch For 2027",
-   "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 05:00:00 +0000"
-  },
-  {
-   "coin": "SOL",
-   "titel": "Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes",
-   "link": "https://beincrypto.com/upbit-listing-popcat-turbo-meme-coins/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 05:02:40 +0000"
+   "titel": "Arbitrum Is Bouncing, but 3 On-Chain Signals Look Weak",
+   "link": "https://beincrypto.com/arbitrum-price-bounce-on-chain-signals/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 06:29:47 +0000"
   }
  ],
  "alarme": [],
@@ -528,7 +507,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "prediction: what could $100 a month in xrp, chainlink or litecoin be worth by 2030?",
   "citi slashes strategy price target by more than half as ai quantum fears weigh on bitcoin’s 2027 outlook",
   "dave portnoy dumped his bitcoin at a loss just before the 2020-21 bull run — had he held on, it would be worth $8 millio",
   "why the faster ethereum timeline applies to one elliptic curve, not every asset",
@@ -1127,10 +1105,11 @@
   "is bank of new york mellon corporation (bny) undervalued or is its digital push priced in?",
   "iren co-ceo touts microsoft, nvidia wins as bitcoin mining era winds down — so why are investors still worried?",
   "vaneck reveals 6 stocks to watch for 2027",
-  "upbit lists 2 meme coins, and one jumps 25% in minutes"
+  "upbit lists 2 meme coins, and one jumps 25% in minutes",
+  "arbitrum is bouncing, but 3 on-chain signals look weak"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-30"
+ "bericht_tag": "2026-12-31"
 }
