@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 20:05 UTC",
+ "erstellt": "2026-12-31 21:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 462.0,
-   "r_jetzt": -0.41,
+   "preis_jetzt": 460.9,
+   "r_jetzt": -0.47,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.0,
-    "stop_zuerst_prozent": 76.5,
-    "offen_prozent": 19.5,
-    "mittel_r": -0.68,
+    "ziel_zuerst_prozent": 3.9,
+    "stop_zuerst_prozent": 80.0,
+    "offen_prozent": 16.1,
+    "mittel_r": -0.72,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49342.73,
+   "preis": 49283.99,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.15,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": 1.02,
+   "rsi": 39.7,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1592.05,
+   "preis": 1587.36,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.67,
-   "rsi": 42.4,
+   "abstand_ema200_prozent": 1.36,
+   "rsi": 40.6,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.5,
+   "preis": 59.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.57,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": -0.54,
+   "rsi": 42.0,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 462.0,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.17,
-   "rsi": 38.7,
+   "preis": 460.9,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.07,
+   "rsi": 36.9,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7408,
+   "preis": 0.74,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.92,
-   "rsi": 37.3,
+   "abstand_ema200_prozent": -3.98,
+   "rsi": 36.7,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1241,
+   "preis": 0.1236,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.61,
-   "rsi": 38.7,
+   "abstand_ema200_prozent": -1.99,
+   "rsi": 37.1,
    "signale": []
   },
   {
@@ -471,10 +471,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04605,
+   "preis": 0.04595,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.57,
-   "rsi": 33.2,
+   "abstand_ema200_prozent": -3.74,
+   "rsi": 32.1,
    "signale": []
   },
   {
@@ -489,10 +489,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.51,
+   "preis": 5.496,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.16,
-   "rsi": 37.9,
+   "abstand_ema200_prozent": -3.37,
+   "rsi": 36.7,
    "signale": []
   },
   {
@@ -507,10 +507,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.435,
+   "preis": 7.409,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.67,
-   "rsi": 39.3,
+   "abstand_ema200_prozent": -2.98,
+   "rsi": 37.9,
    "signale": []
   },
   {
@@ -525,10 +525,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.89,
+   "preis": 39.76,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.53,
-   "rsi": 37.7,
+   "abstand_ema200_prozent": -2.82,
+   "rsi": 36.0,
    "signale": []
   },
   {
@@ -544,21 +544,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Gemini Predicts How Much of XRP’s Lost Value It Could Recover by 2028",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/gemini-predicts-how-much-of-xrps-lost-value-it-could-recover-by-2028/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 19:51:53 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path",
-   "link": "https://www.cryptoprowl.com/releases/cryptoquant-sees-99000-bitcoin-in-2027-but-key-factors-could-shape-its-path-8591?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 19:19:00 +0000"
-  },
-  {
-   "coin": "ETH",
-   "titel": "Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-price-prediction-nsa-statement-140917562.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 14:09:17 +0000"
+   "titel": "Sector Update: Financial Stocks Decline Late Afternoon",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-201314422.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 20:13:14 +0000"
   }
  ],
  "alarme": [],
@@ -581,7 +569,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitgo beats coinbase, keeper of blackrock's bitcoin, by 0.8 points",
   "xrp, stellar and chainlink have new financial-market catalysts. which could gain the most in 2027?",
   "hedge fund manager says bitcoin's screaming buy zone just got louder",
   "tom lee says ethereum is the ‘answer’ to the missing link in crypto’s next financial system",
@@ -1180,7 +1167,8 @@
   "sector update: financial stocks fall in afternoon trading",
   "gemini predicts how much of xrp’s lost value it could recover by 2028",
   "cryptoquant sees $99,000 bitcoin in 2027, but key factors could shape its path",
-  "ethereum price prediction: nsa statement could help eth recapture $1.8k"
+  "ethereum price prediction: nsa statement could help eth recapture $1.8k",
+  "sector update: financial stocks decline late afternoon"
  ],
  "quellen": [
   "Binance"
