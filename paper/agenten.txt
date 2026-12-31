@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 10:06 UTC
+JARVIS-AGENTEN · 2026-12-31 10:36 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -70,8 +70,5 @@ SCREENER
   LTC   1h         41.49  Trend aufwärts EMA200  +1.33 %  RSI 70.0  
   LTC   4h         41.57  Trend aufwärts EMA200  +0.19 %  RSI 59.4  kreuzt EMA50
 
-NEWS (4 neu)
-  BTC: Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch
-  BTC: Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years
-  BTC: Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News
-  XRP: XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check
+NEWS (1 neu)
+  BTC: Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal

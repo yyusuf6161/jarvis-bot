@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 10:06 UTC",
+ "erstellt": "2026-12-31 10:36 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -468,27 +468,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch",
-   "link": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 09:22:24 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years",
-   "link": "https://stocktwits.com/news-articles/markets/equity/coinbase-ceo-sees-bitcoin-at-400-000-by-2030-now-his-own-strategist-warns-the-rally-could-take-years/cN3bRaZRaXH?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 09:13:12 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Riot Platforms (RIOT) Stock Looks Overvalued On Extended Credit Line News",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-stock-looks-090737881.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 09:07:37 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check",
-   "link": "https://www.ccn.com/news/crypto/xrp-70-56-ripples-30b-tokenization-year-end-reality-check/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 09:29:29 +0000"
+   "titel": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-2027-back-to-back-annual-losses-brutal-2026-year/cN3bc6PRaXU?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 10:16:36 +0000"
   }
  ],
  "alarme": [],
@@ -511,7 +493,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin trades above $47k as custody risks reshape crypto market",
   "atb cormark’s $50 target says riot platforms’ selloff went too far",
   "ethereum hits 2-week high as etf inflows return, s&amp;p ranks eth lowest-risk score",
   "coinbase gives itself 40 days to quantum-proof every bitcoin it holds amid new warning",
@@ -1110,7 +1091,8 @@
   "is wall street done with bitcoin? $7.4 billion left etfs in 2026, with one catch",
   "coinbase ceo sees bitcoin at $400,000 by 2030 — now his own strategist warns the rally could take years",
   "riot platforms (riot) stock looks overvalued on extended credit line news",
-  "xrp to $70.56? ripple’s $30b tokenization bet gets a year-end reality check"
+  "xrp to $70.56? ripple’s $30b tokenization bet gets a year-end reality check",
+  "bitcoin heads into 2027 facing its first back-to-back annual losses — why this year was so brutal"
  ],
  "quellen": [
   "Binance"
