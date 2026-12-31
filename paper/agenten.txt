@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 00:06 UTC
+JARVIS-AGENTEN · 2026-12-31 01:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,29 +54,26 @@ OFFENE TRADES (8)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        50,000  Trend aufwärts EMA200  +3.34 %  RSI 70.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  BTC   1h        51,038  Trend aufwärts EMA200  +5.43 %  RSI 78.0  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   BTC   4h        50,000  Trend abwärts  EMA200  -1.97 %  RSI 61.8  
-  ETH   1h         1,596  Trend aufwärts EMA200  +2.84 %  RSI 67.2  
+  ETH   1h         1,636  Trend aufwärts EMA200  +5.38 %  RSI 77.8  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   ETH   4h         1,596  Trend aufwärts EMA200  +1.08 %  RSI 59.1  
-  SOL   1h         60.40  Trend aufwärts EMA200  +1.32 %  RSI 59.4  
+  SOL   1h         61.50  Trend aufwärts EMA200  +3.13 %  RSI 68.2  Ausbruch über 20-Kerzen-Hoch
   SOL   4h         60.40  Trend abwärts  EMA200  -3.62 %  RSI 54.3  kreuzt EMA50
-  BNB   1h        463.70  Trend aufwärts EMA200  +1.02 %  RSI 62.9  
+  BNB   1h        471.60  Trend aufwärts EMA200  +2.71 %  RSI 74.3  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   BNB   4h        463.70  Trend abwärts  EMA200  -3.82 %  RSI 54.5  kreuzt EMA50
-  XRP   1h        0.7571  Trend abwärts  EMA200  -2.20 %  RSI 56.9  kreuzt EMA50
+  XRP   1h        0.7678  Trend abwärts  EMA200  -0.81 %  RSI 66.3  Ausbruch über 20-Kerzen-Hoch
   XRP   4h        0.7571  Trend abwärts  EMA200  -8.09 %  RSI 43.3  
-  ADA   1h        0.1266  Trend aufwärts EMA200  +0.73 %  RSI 64.0  
+  ADA   1h        0.1301  Trend aufwärts EMA200  +3.48 %  RSI 73.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   ADA   4h        0.1266  Trend abwärts  EMA200  -4.82 %  RSI 55.5  kreuzt EMA50
-  DOGE  1h        0.0470  Trend abwärts  EMA200  -1.61 %  RSI 59.7  kreuzt EMA50
+  DOGE  1h        0.0479  Trend aufwärts EMA200  +0.12 %  RSI 68.2  Ausbruch über 20-Kerzen-Hoch
   DOGE  4h        0.0470  Trend abwärts  EMA200  -7.36 %  RSI 48.0  
-  AVAX  1h        5.6300  Trend abwärts  EMA200  -1.16 %  RSI 58.9  
+  AVAX  1h        5.7860  Trend aufwärts EMA200  +1.56 %  RSI 71.6  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   AVAX  4h        5.6300  Trend abwärts  EMA200  -6.91 %  RSI 49.6  
-  LINK  1h        7.6360  Trend aufwärts EMA200  +0.06 %  RSI 63.7  Ausbruch über 20-Kerzen-Hoch
+  LINK  1h        7.8560  Trend aufwärts EMA200  +2.91 %  RSI 73.9  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
   LINK  4h        7.6360  Trend abwärts  EMA200  -4.47 %  RSI 52.0  kreuzt EMA50
-  LTC   1h         40.19  Trend abwärts  EMA200  -1.77 %  RSI 59.7  kreuzt EMA50
+  LTC   1h         40.86  Trend abwärts  EMA200  -0.13 %  RSI 68.6  Ausbruch über 20-Kerzen-Hoch
   LTC   4h         40.19  Trend abwärts  EMA200  -3.19 %  RSI 47.2  
 
-NEWS (4 neu)
-  BTC: Crypto ATMs must leave the Land of 10,000 Lakes
-  BTC: AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT
-  BTC: How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply?
-  BTC: Cipher Digital Has $16.6 Billion Of Rent Already Signed
+NEWS (1 neu)
+  ADA: Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low
