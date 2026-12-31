@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 02:30 UTC",
+ "erstellt": "2026-12-31 03:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 50855.01,
+   "preis": 51014.98,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.0,
-   "rsi": 74.4,
+   "abstand_ema200_prozent": 5.27,
+   "rsi": 75.5,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -341,12 +341,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1641.48,
+   "preis": 1649.23,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.64,
-   "rsi": 78.7,
+   "abstand_ema200_prozent": 6.07,
+   "rsi": 80.1,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
     "überkauft (RSI > 70)"
    ]
   },
@@ -362,10 +361,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.01,
+   "preis": 61.45,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.29,
-   "rsi": 61.8,
+   "abstand_ema200_prozent": 2.99,
+   "rsi": 65.0,
    "signale": []
   },
   {
@@ -382,10 +381,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 470.5,
+   "preis": 473.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.45,
-   "rsi": 71.0,
+   "abstand_ema200_prozent": 3.11,
+   "rsi": 74.6,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -404,10 +403,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7667,
+   "preis": 0.7696,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.94,
-   "rsi": 64.8,
+   "abstand_ema200_prozent": -0.56,
+   "rsi": 67.0,
    "signale": []
   },
   {
@@ -422,10 +421,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1289,
+   "preis": 0.1295,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.5,
-   "rsi": 67.1,
+   "abstand_ema200_prozent": 2.95,
+   "rsi": 68.6,
    "signale": []
   },
   {
@@ -442,10 +441,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04771,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.21,
-   "rsi": 65.3,
+   "preis": 0.04792,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.23,
+   "rsi": 67.2,
    "signale": []
   },
   {
@@ -460,10 +459,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.761,
+   "preis": 5.759,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.11,
-   "rsi": 68.0,
+   "abstand_ema200_prozent": 1.07,
+   "rsi": 67.7,
    "signale": []
   },
   {
@@ -478,10 +477,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.818,
+   "preis": 7.844,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.39,
-   "rsi": 70.2,
+   "abstand_ema200_prozent": 2.7,
+   "rsi": 71.3,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -500,14 +499,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.12,
+   "preis": 40.93,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.5,
-   "rsi": 71.3,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 0.04,
+   "rsi": 66.8,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -519,7 +515,14 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Why Strategy’s Stretch Stock Could Be ‘Borderline Worse Than Debt’",
+   "link": "https://unchainedcrypto.com/why-strategys-stretch-stock-could-be-borderline-worse-than-debt/?.tsrc=rss",
+   "datum": "Wed, 30 Dec 2026 22:15:00 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -540,7 +543,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin crashes because ai exposed this major flaw, assessing portfolio “dogs,” and lasting lessons from warren buffett",
   "prediction: could xrp ever be worth $20?",
   "standard chartered sees one crypto delivering nearly 100x returns",
   "why bitcoin holders may escape quantum and ai risk without a protocol upgrade",
@@ -1139,7 +1141,8 @@
   "how will the next decade of halvings affect bitcoin and litecoin’s supply?",
   "cipher digital has $16.6 billion of rent already signed",
   "gemini predicts solana, cardano and stellar prices if bitcoin hits its 2022 low",
-  "cipher digital is no longer just a bitcoin miner"
+  "cipher digital is no longer just a bitcoin miner",
+  "why strategy’s stretch stock could be ‘borderline worse than debt’"
  ],
  "quellen": [
   "Binance"

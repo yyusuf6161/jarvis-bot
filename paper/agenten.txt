@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 02:30 UTC
+JARVIS-AGENTEN · 2026-12-31 03:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,25 +54,26 @@ OFFENE TRADES (8)
     Budget: 5.022195 Stück, Einsatz 196.92 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        50,855  Trend aufwärts EMA200  +5.00 %  RSI 74.4  überkauft (RSI > 70)
+  BTC   1h        51,015  Trend aufwärts EMA200  +5.27 %  RSI 75.5  überkauft (RSI > 70)
   BTC   4h        50,000  Trend abwärts  EMA200  -1.97 %  RSI 61.8  
-  ETH   1h         1,641  Trend aufwärts EMA200  +5.64 %  RSI 78.7  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  ETH   1h         1,649  Trend aufwärts EMA200  +6.07 %  RSI 80.1  überkauft (RSI > 70)
   ETH   4h         1,596  Trend aufwärts EMA200  +1.08 %  RSI 59.1  
-  SOL   1h         61.01  Trend aufwärts EMA200  +2.29 %  RSI 61.8  
+  SOL   1h         61.45  Trend aufwärts EMA200  +2.99 %  RSI 65.0  
   SOL   4h         60.40  Trend abwärts  EMA200  -3.62 %  RSI 54.3  kreuzt EMA50
-  BNB   1h        470.50  Trend aufwärts EMA200  +2.45 %  RSI 71.0  überkauft (RSI > 70)
+  BNB   1h        473.70  Trend aufwärts EMA200  +3.11 %  RSI 74.6  überkauft (RSI > 70)
   BNB   4h        463.70  Trend abwärts  EMA200  -3.82 %  RSI 54.5  kreuzt EMA50
-  XRP   1h        0.7667  Trend abwärts  EMA200  -0.94 %  RSI 64.8  
+  XRP   1h        0.7696  Trend abwärts  EMA200  -0.56 %  RSI 67.0  
   XRP   4h        0.7571  Trend abwärts  EMA200  -8.09 %  RSI 43.3  
-  ADA   1h        0.1289  Trend aufwärts EMA200  +2.50 %  RSI 67.1  
+  ADA   1h        0.1295  Trend aufwärts EMA200  +2.95 %  RSI 68.6  
   ADA   4h        0.1266  Trend abwärts  EMA200  -4.82 %  RSI 55.5  kreuzt EMA50
-  DOGE  1h        0.0477  Trend abwärts  EMA200  -0.21 %  RSI 65.3  
+  DOGE  1h        0.0479  Trend aufwärts EMA200  +0.23 %  RSI 67.2  
   DOGE  4h        0.0470  Trend abwärts  EMA200  -7.36 %  RSI 48.0  
-  AVAX  1h        5.7610  Trend aufwärts EMA200  +1.11 %  RSI 68.0  
+  AVAX  1h        5.7590  Trend aufwärts EMA200  +1.07 %  RSI 67.7  
   AVAX  4h        5.6300  Trend abwärts  EMA200  -6.91 %  RSI 49.6  
-  LINK  1h        7.8180  Trend aufwärts EMA200  +2.39 %  RSI 70.2  überkauft (RSI > 70)
+  LINK  1h        7.8440  Trend aufwärts EMA200  +2.70 %  RSI 71.3  überkauft (RSI > 70)
   LINK  4h        7.6360  Trend abwärts  EMA200  -4.47 %  RSI 52.0  kreuzt EMA50
-  LTC   1h         41.12  Trend aufwärts EMA200  +0.50 %  RSI 71.3  Ausbruch über 20-Kerzen-Hoch, überkauft (RSI > 70)
+  LTC   1h         40.93  Trend aufwärts EMA200  +0.04 %  RSI 66.8  
   LTC   4h         40.19  Trend abwärts  EMA200  -3.19 %  RSI 47.2  
 
-NEWS (0 neu)
+NEWS (1 neu)
+  BTC: Why Strategy’s Stretch Stock Could Be ‘Borderline Worse Than Debt’
