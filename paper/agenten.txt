@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2026-12-31 18:37 UTC
+JARVIS-AGENTEN · 2026-12-31 19:05 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -13,8 +13,8 @@ KONTEN
 
 OFFENE TRADES (8)
   BNB 1h KAUF · Haupt-Spur
-    Einstieg 469.10 · Stop 451.60 · Ziel 504.10 · jetzt 461.50 (-0.43 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 4.0 % · Stop zuerst 78.1 % · offen 17.9 % · Ø -0.70 R → eher gegen den Trade
+    Einstieg 469.10 · Stop 451.60 · Ziel 504.10 · jetzt 461.20 (-0.45 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 3.8 % · Stop zuerst 79.1 % · offen 17.0 % · Ø -0.71 R → eher gegen den Trade
     Risiko: OK – alle Regeln eingehalten
     Budget: 0.619429 Stück, Einsatz 290.57 $, Gebühren ca. 0.58 $
   DOGE 4h VERKAUF · Lern-Spur Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 1.5R +Trend EMA200
@@ -54,27 +54,27 @@ OFFENE TRADES (8)
     Budget: 0.003924 Stück, Einsatz 193.71 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        49,150  Trend aufwärts EMA200  +0.78 %  RSI 36.6  
+  BTC   1h        49,124  Trend aufwärts EMA200  +0.72 %  RSI 36.4  
   BTC   4h        49,647  Trend abwärts  EMA200  -2.66 %  RSI 53.3  
-  ETH   1h         1,583  Trend aufwärts EMA200  +1.13 %  RSI 36.9  
+  ETH   1h         1,581  Trend aufwärts EMA200  +0.95 %  RSI 36.1  
   ETH   4h         1,610  Trend aufwärts EMA200  +1.78 %  RSI 56.9  
-  SOL   1h         59.38  Trend abwärts  EMA200  -0.78 %  RSI 39.8  
+  SOL   1h         59.17  Trend abwärts  EMA200  -1.12 %  RSI 38.5  
   SOL   4h         59.90  Trend abwärts  EMA200  -4.27 %  RSI 49.2  
-  BNB   1h        461.50  Trend aufwärts EMA200  +0.06 %  RSI 37.0  
+  BNB   1h        461.20  Trend abwärts  EMA200  -0.00 %  RSI 36.6  
   BNB   4h        465.10  Trend abwärts  EMA200  -3.49 %  RSI 51.7  
-  XRP   1h        0.7370  Trend abwärts  EMA200  -4.49 %  RSI 32.1  
+  XRP   1h        0.7369  Trend abwärts  EMA200  -4.46 %  RSI 32.0  
   XRP   4h        0.7440  Trend abwärts  EMA200  -9.40 %  RSI 38.2  
-  ADA   1h        0.1237  Trend abwärts  EMA200  -1.97 %  RSI 35.3  
+  ADA   1h        0.1232  Trend abwärts  EMA200  -2.34 %  RSI 33.8  
   ADA   4h        0.1261  Trend abwärts  EMA200  -5.06 %  RSI 51.0  kreuzt EMA50
-  DOGE  1h        0.0461  Trend abwärts  EMA200  -3.64 %  RSI 32.3  
+  DOGE  1h        0.0460  Trend abwärts  EMA200  -3.77 %  RSI 31.5  
   DOGE  4h        0.0465  Trend abwärts  EMA200  -8.17 %  RSI 43.8  kreuzt EMA50
-  AVAX  1h        5.4880  Trend abwärts  EMA200  -3.61 %  RSI 34.8  
+  AVAX  1h        5.4940  Trend abwärts  EMA200  -3.47 %  RSI 35.6  
   AVAX  4h        5.5110  Trend abwärts  EMA200  -8.57 %  RSI 41.4  
-  LINK  1h        7.3570  Trend abwärts  EMA200  -3.75 %  RSI 32.5  
+  LINK  1h        7.3690  Trend abwärts  EMA200  -3.56 %  RSI 33.5  
   LINK  4h        7.4780  Trend abwärts  EMA200  -6.18 %  RSI 45.0  kreuzt EMA50
-  LTC   1h         40.02  Trend abwärts  EMA200  -2.26 %  RSI 38.8  
+  LTC   1h         39.84  Trend abwärts  EMA200  -2.68 %  RSI 36.6  
   LTC   4h         40.45  Trend abwärts  EMA200  -2.48 %  RSI 48.5  kreuzt EMA50
 
 NEWS (2 neu)
-  BTC: Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin
-  ETH: Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?
+  BTC: Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027.
+  BTC: Sector Update: Financial Stocks Fall in Afternoon Trading

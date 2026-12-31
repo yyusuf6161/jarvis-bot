@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 18:37 UTC",
+ "erstellt": "2026-12-31 19:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 461.5,
-   "r_jetzt": -0.43,
+   "preis_jetzt": 461.2,
+   "r_jetzt": -0.45,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.0,
-    "stop_zuerst_prozent": 78.1,
-    "offen_prozent": 17.9,
-    "mittel_r": -0.7,
+    "ziel_zuerst_prozent": 3.8,
+    "stop_zuerst_prozent": 79.1,
+    "offen_prozent": 17.0,
+    "mittel_r": -0.71,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -321,10 +321,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49149.89,
+   "preis": 49124.24,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.78,
-   "rsi": 36.6,
+   "abstand_ema200_prozent": 0.72,
+   "rsi": 36.4,
    "signale": []
   },
   {
@@ -339,10 +339,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1583.14,
+   "preis": 1580.53,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.13,
-   "rsi": 36.9,
+   "abstand_ema200_prozent": 0.95,
+   "rsi": 36.1,
    "signale": []
   },
   {
@@ -357,10 +357,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.38,
+   "preis": 59.17,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.78,
-   "rsi": 39.8,
+   "abstand_ema200_prozent": -1.12,
+   "rsi": 38.5,
    "signale": []
   },
   {
@@ -375,10 +375,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 461.5,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.06,
-   "rsi": 37.0,
+   "preis": 461.2,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.0,
+   "rsi": 36.6,
    "signale": []
   },
   {
@@ -393,10 +393,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.737,
+   "preis": 0.7369,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.49,
-   "rsi": 32.1,
+   "abstand_ema200_prozent": -4.46,
+   "rsi": 32.0,
    "signale": []
   },
   {
@@ -411,10 +411,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1237,
+   "preis": 0.1232,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.97,
-   "rsi": 35.3,
+   "abstand_ema200_prozent": -2.34,
+   "rsi": 33.8,
    "signale": []
   },
   {
@@ -431,10 +431,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04605,
+   "preis": 0.04597,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.64,
-   "rsi": 32.3,
+   "abstand_ema200_prozent": -3.77,
+   "rsi": 31.5,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.488,
+   "preis": 5.494,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.61,
-   "rsi": 34.8,
+   "abstand_ema200_prozent": -3.47,
+   "rsi": 35.6,
    "signale": []
   },
   {
@@ -469,10 +469,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.357,
+   "preis": 7.369,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.75,
-   "rsi": 32.5,
+   "abstand_ema200_prozent": -3.56,
+   "rsi": 33.5,
    "signale": []
   },
   {
@@ -489,10 +489,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.02,
+   "preis": 39.84,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.26,
-   "rsi": 38.8,
+   "abstand_ema200_prozent": -2.68,
+   "rsi": 36.6,
    "signale": []
   },
   {
@@ -510,15 +510,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
-   "link": "https://nypost.com/2026/12/31/business/crypto-hackers-stole-record-10b-in-2026-as-ai-fears-weigh-on-bitcoin/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 18:00:43 +0000"
+   "titel": "Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027.",
+   "link": "https://www.ibtimes.com/crypto-hacks-binance-theft-losses-2026-3811467?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 18:43:01 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-new-us-stablecoin-rules-change-xrps-role-in-ripple-payments/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 18:16:58 +0000"
+   "coin": "BTC",
+   "titel": "Sector Update: Financial Stocks Fall in Afternoon Trading",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-184053148.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 18:40:53 +0000"
   }
  ],
  "alarme": [],
@@ -541,8 +541,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin drops 4% as fed warning sends crypto stocks tumbling",
-  "is the ai elliptic curve paper really of ‘zero practical concern’ for bitcoin?",
   "dubai’s new stablecoin rules could give rlusd an edge over usdt. what does it mean for xrp?",
   "strategy (mstr) drew a death spiral warning over its 2027 survival",
   "3 things to know about twenty one capital's q3",
@@ -1140,7 +1138,9 @@
   "trading stocks for gold or crypto? watch for these 3 tax surprises",
   "a judge halts stock perpetuals, finding trump’s cftc likely overstepped. that’s a setback for coinbase",
   "crypto hackers stole record $10b in 2026 as ai fears, rising rates weigh on bitcoin",
-  "could new us stablecoin rules change xrp’s role in ripple payments?"
+  "could new us stablecoin rules change xrp’s role in ripple payments?",
+  "bitcoin plunged 42% in 2026. then crypto thieves stole a record $10 billion, and ai could make things worse in 2027.",
+  "sector update: financial stocks fall in afternoon trading"
  ],
  "quellen": [
   "Binance"
