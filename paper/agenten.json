@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 21:06 UTC",
+ "erstellt": "2026-12-31 22:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 460.9,
-   "r_jetzt": -0.47,
+   "preis_jetzt": 462.2,
+   "r_jetzt": -0.39,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 3.9,
-    "stop_zuerst_prozent": 80.0,
-    "offen_prozent": 16.1,
-    "mittel_r": -0.72,
+    "ziel_zuerst_prozent": 4.7,
+    "stop_zuerst_prozent": 76.6,
+    "offen_prozent": 18.7,
+    "mittel_r": -0.67,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49283.99,
+   "preis": 49420.28,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.02,
-   "rsi": 39.7,
+   "abstand_ema200_prozent": 1.29,
+   "rsi": 42.3,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1587.36,
+   "preis": 1596.23,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.36,
-   "rsi": 40.6,
+   "abstand_ema200_prozent": 1.91,
+   "rsi": 45.3,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.51,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.54,
-   "rsi": 42.0,
+   "preis": 59.97,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.22,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -415,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 460.9,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.07,
-   "rsi": 36.9,
+   "preis": 462.2,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.21,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -433,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.74,
+   "preis": 0.7416,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.98,
-   "rsi": 36.7,
+   "abstand_ema200_prozent": -3.74,
+   "rsi": 38.9,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1236,
+   "preis": 0.1239,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.99,
-   "rsi": 37.1,
+   "abstand_ema200_prozent": -1.73,
+   "rsi": 38.7,
    "signale": []
   },
   {
@@ -471,10 +471,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04595,
+   "preis": 0.0461,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.74,
-   "rsi": 32.1,
+   "abstand_ema200_prozent": -3.4,
+   "rsi": 35.5,
    "signale": []
   },
   {
@@ -489,10 +489,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.496,
+   "preis": 5.534,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.37,
-   "rsi": 36.7,
+   "abstand_ema200_prozent": -2.68,
+   "rsi": 42.1,
    "signale": []
   },
   {
@@ -507,10 +507,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.409,
+   "preis": 7.436,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.98,
-   "rsi": 37.9,
+   "abstand_ema200_prozent": -2.61,
+   "rsi": 40.3,
    "signale": []
   },
   {
@@ -525,10 +525,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.76,
+   "preis": 40.09,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.82,
-   "rsi": 36.0,
+   "abstand_ema200_prozent": -2.0,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -544,9 +544,33 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Sector Update: Financial Stocks Decline Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-201314422.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 20:13:14 +0000"
+   "titel": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027.",
+   "link": "https://www.fool.com/investing/2026/12/31/bitcoin-fell-below-usd50-000-i-still-think-it-will-top-usd100k-by-the-end-of-2027/?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 21:20:02 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Digi Power X Issues Shareholder Letter: 2026 Accomplishments, Financial Position and 2027 Growth Plan",
+   "link": "https://finance.yahoo.com/technology/ai/articles/digi-power-x-issues-shareholder-211000266.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 21:10:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "First Trust Advisors L.P. Announces Distributions for Exchange-Traded Funds",
+   "link": "https://finance.yahoo.com/markets/options/articles/first-trust-advisors-l-p-211000594.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 21:10:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/31/claude-predicts-how-much-bitcoin-could-gain-in-the-next-halving-cycle/?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 20:56:45 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
+   "link": "https://www.cryptoprowl.com/releases/ethereum-researcher-warns-500m-in-crypto-privacy-pools-could-be-at-risk-8593?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 19:08:00 +0000"
   }
  ],
  "alarme": [],
@@ -569,11 +593,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "xrp, stellar and chainlink have new financial-market catalysts. which could gain the most in 2027?",
-  "hedge fund manager says bitcoin's screaming buy zone just got louder",
-  "tom lee says ethereum is the ‘answer’ to the missing link in crypto’s next financial system",
-  "can cleanspark (clsk) trade at a premium on sales alone?",
-  "ethereum could keep beating bitcoin, says van de poppe — uni is his ‘straightforward’ trade",
   "dollar retraces its 2018 path, and that year ended with a pullback",
   "bitcoin falls below $46,000 as etf outflows, security fears weigh",
   "a suspected $4.97 million bridge drain just sent tac to its lowest price ever",
@@ -1168,7 +1187,12 @@
   "gemini predicts how much of xrp’s lost value it could recover by 2028",
   "cryptoquant sees $99,000 bitcoin in 2027, but key factors could shape its path",
   "ethereum price prediction: nsa statement could help eth recapture $1.8k",
-  "sector update: financial stocks decline late afternoon"
+  "sector update: financial stocks decline late afternoon",
+  "bitcoin fell below $50,000. i still think it will top $100k by the end of 2027.",
+  "digi power x issues shareholder letter: 2026 accomplishments, financial position and 2027 growth plan",
+  "first trust advisors l.p. announces distributions for exchange-traded funds",
+  "claude predicts how much bitcoin could gain in the next halving cycle",
+  "ethereum researcher warns $500m in crypto privacy pools could be at risk"
  ],
  "quellen": [
   "Binance"
