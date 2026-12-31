@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 08:06 UTC",
+ "erstellt": "2026-12-31 09:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -283,13 +283,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 51264.68,
+   "preis": 51005.35,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.49,
-   "rsi": 71.3,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 4.91,
+   "rsi": 66.3,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -303,13 +301,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1645.73,
+   "preis": 1636.48,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.54,
-   "rsi": 71.7,
-   "signale": [
-    "überkauft (RSI > 70)"
-   ]
+   "abstand_ema200_prozent": 4.9,
+   "rsi": 65.6,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -323,10 +319,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.02,
+   "preis": 60.78,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.14,
-   "rsi": 58.3,
+   "abstand_ema200_prozent": 1.72,
+   "rsi": 55.0,
    "signale": []
   },
   {
@@ -341,10 +337,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 476.1,
+   "preis": 474.3,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.44,
-   "rsi": 69.5,
+   "abstand_ema200_prozent": 3.02,
+   "rsi": 64.8,
    "signale": []
   },
   {
@@ -359,10 +355,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7669,
+   "preis": 0.7627,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.87,
-   "rsi": 61.1,
+   "abstand_ema200_prozent": -1.4,
+   "rsi": 54.6,
    "signale": []
   },
   {
@@ -377,10 +373,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1296,
+   "preis": 0.1297,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.87,
-   "rsi": 67.5,
+   "abstand_ema200_prozent": 2.92,
+   "rsi": 67.9,
    "signale": []
   },
   {
@@ -395,10 +391,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04818,
+   "preis": 0.04812,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.73,
-   "rsi": 67.8,
+   "abstand_ema200_prozent": 0.6,
+   "rsi": 66.4,
    "signale": []
   },
   {
@@ -413,10 +409,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.743,
+   "preis": 5.716,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.74,
-   "rsi": 62.9,
+   "abstand_ema200_prozent": 0.26,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -431,10 +427,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.772,
+   "preis": 7.719,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.65,
-   "rsi": 62.9,
+   "abstand_ema200_prozent": 0.94,
+   "rsi": 57.3,
    "signale": []
   },
   {
@@ -449,10 +445,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 41.57,
+   "preis": 41.56,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.55,
-   "rsi": 72.2,
+   "abstand_ema200_prozent": 1.51,
+   "rsi": 72.0,
    "signale": [
     "überkauft (RSI > 70)"
    ]
@@ -472,33 +468,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
-   "link": "https://beincrypto.com/top-crypto-gainers-losers-2026/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 07:21:40 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/hyperliquid-zcash-crypto-2026-winners-grayscale/cN3GzBaRaXY?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 07:19:50 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-51-000-quantum-070259379.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 07:02:59 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/zacks-analyst-blog-highlights-ibit-063700608.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 06:37:00 +0000"
-  },
-  {
-   "coin": "LINK",
-   "titel": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-what-could-100-a-month-in-xrp-chainlink-or-litecoin-be-worth-by-2030/?.tsrc=rss",
-   "datum": "Sat, 19 Dec 2026 00:18:45 +0000"
+   "titel": "Bitcoin Was The ‘Biggest Loser’ Of 2026, Says Early Uber Investor Jason Calacanis — Doesn't See Another Record High Ever Again",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-was-the-biggest-loser-of-2026-says-early-uber-investor-jason-calacanis/cN3G60DRaXs?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 08:04:19 +0000"
   }
  ],
  "alarme": [],
@@ -521,7 +493,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin down 65% from all-time high: could a us dollar reversal signal a market bottom?",
   "why riot's ai pivot matters more after texas upends bitcoin miners' power-bill playbook",
   "this cryptocurrency is the most likely to turn $1,000 into $1 million",
   "bitcoin would need an 89% gain in 2027 just to erase its 2026 loss",
@@ -1120,7 +1091,8 @@
   "take out hyperliquid and zcash, and crypto’s 2026 winners look very different, grayscale data shows",
   "bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
   "the zacks analyst blog highlights ibit, fbtc,btc and msbt",
-  "prediction: what could $100 a month in xrp, chainlink or litecoin be worth by 2030?"
+  "prediction: what could $100 a month in xrp, chainlink or litecoin be worth by 2030?",
+  "bitcoin was the ‘biggest loser’ of 2026, says early uber investor jason calacanis — doesn't see another record high ever"
  ],
  "quellen": [
   "Binance"
