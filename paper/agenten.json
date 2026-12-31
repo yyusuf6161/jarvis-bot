@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31 12:06 UTC",
+ "erstellt": "2026-12-31 13:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -283,10 +283,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 51068.96,
+   "preis": 51007.55,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 4.89,
-   "rsi": 66.1,
+   "abstand_ema200_prozent": 4.71,
+   "rsi": 64.8,
    "signale": []
   },
   {
@@ -301,10 +301,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1642.32,
+   "preis": 1639.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 5.12,
-   "rsi": 66.9,
+   "abstand_ema200_prozent": 4.89,
+   "rsi": 65.0,
    "signale": []
   },
   {
@@ -319,11 +319,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 61.42,
+   "preis": 62.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.73,
-   "rsi": 61.7,
-   "signale": []
+   "abstand_ema200_prozent": 4.49,
+   "rsi": 70.0,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "SOL",
@@ -337,10 +339,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 474.4,
+   "preis": 474.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.95,
-   "rsi": 64.3,
+   "abstand_ema200_prozent": 3.03,
+   "rsi": 65.1,
    "signale": []
   },
   {
@@ -355,11 +357,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7593,
+   "preis": 0.7616,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.78,
-   "rsi": 50.3,
-   "signale": []
+   "abstand_ema200_prozent": -1.47,
+   "rsi": 53.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -373,10 +377,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1295,
+   "preis": 0.1303,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.69,
-   "rsi": 63.5,
+   "abstand_ema200_prozent": 3.29,
+   "rsi": 66.7,
    "signale": []
   },
   {
@@ -391,10 +395,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04792,
+   "preis": 0.0481,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.18,
-   "rsi": 61.3,
+   "abstand_ema200_prozent": 0.55,
+   "rsi": 63.9,
    "signale": []
   },
   {
@@ -409,10 +413,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.686,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.25,
-   "rsi": 53.6,
+   "preis": 5.703,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.05,
+   "rsi": 55.7,
    "signale": []
   },
   {
@@ -429,10 +433,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.724,
+   "preis": 7.795,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.99,
-   "rsi": 56.9,
+   "abstand_ema200_prozent": 1.9,
+   "rsi": 61.9,
    "signale": []
   },
   {
@@ -449,7 +453,7 @@
    "intervall": "1h",
    "preis": 41.62,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.62,
+   "abstand_ema200_prozent": 1.6,
    "rsi": 68.3,
    "signale": []
   },
@@ -466,33 +470,45 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing",
-   "link": "https://www.fool.com/investing/2026/12/31/warren-buffett-called-bitcoin-rat-poison-squared-after-its-44-plunge-in-2026-history-says-he-was-right-about-1-thing/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 11:33:01 +0000"
+   "titel": "Could Extended Credit Alter The Investment Case For Riot Platforms (RIOT)?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-extended-credit-alter-investment-121028018.html?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 12:10:28 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
-   "link": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 11:22:02 +0000"
+   "titel": "Five U.S. agencies warn on the math that protects Bitcoin",
+   "link": "https://www.thestreet.com/crypto/artificial-intelligence/five-u-s-agencies-warn-on-the-math-that-protects-bitcoin?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 12:03:45 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Russia’s Largest Bank Opens Bitcoin and Ethereum Trading — Is Sberbank Bringing Crypto to the Masses?",
-   "link": "https://www.ccn.com/news/crypto/russia-sberbank-bitcoin-ethereum-trading/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 11:02:17 +0000"
+   "titel": "Bitcoin Faces Its First Back-to-Back Annual Losses — Can 2027 Undo the Damage?",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-back-to-back-annual-losses-2027-undo-damage/?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 12:02:16 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Bull of the Day: Block (XYZ)",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-block-xyz-101000065.html?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 10:10:00 +0000"
+   "titel": "Should You Trim Or Add To Your Applied Digital Position?",
+   "link": "https://www.trefis.com/stock/apld/articles/640659/should-you-trim-or-add-to-your-applied-digital-position/2026-12-31?.tsrc=rss",
+   "datum": "Thu, 31 Dec 2026 12:00:15 +0000"
   },
   {
-   "coin": "ETH",
-   "titel": "Bittensor Attacker Tied to Six or More Recent DeFi Hacks, Chainalysis Says",
-   "link": "https://unchainedcrypto.com/bittensor-attacker-tied-to-six-or-more-recent-defi-hacks-chainalysis-says/?.tsrc=rss",
-   "datum": "Thu, 31 Dec 2026 11:15:32 +0000"
+   "coin": "AVAX",
+   "titel": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/19/an-etf-executive-predicted-a-blackrock-xrp-etf-by-early-2027-what-is-blackrock-saying-now/?.tsrc=rss",
+   "datum": "Sat, 19 Dec 2026 17:13:59 +0000"
+  },
+  {
+   "coin": "AVAX",
+   "titel": "NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal",
+   "link": "https://www.cryptoprowl.com/releases/nyse-moves-closer-to-tokenized-stock-trading-with-clear-street-deal-8335?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:30:00 +0000"
+  },
+  {
+   "coin": "LTC",
+   "titel": "Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
+   "link": "https://beincrypto.com/coinbase-40-days-quantum-proof-bitcoin/?.tsrc=rss",
+   "datum": "Thu, 10 Dec 2026 15:41:28 +0000"
   }
  ],
  "alarme": [],
@@ -515,13 +531,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin etf forecast: how much could spot bitcoin etfs hold by 2030?",
-  "crypto stocks cap brutal year of hacks, ai fears and politics",
-  "traders are shorting 51 million shares of blackrock’s bitcoin etf. what’s driving the selling?",
-  "bold claim: “bitcoin hits $200k by the end of 2027” per salim ismail. coinbase and strategy holders would be the big win",
-  "can bitcoin get back above $58,000 before year-end? gemini responds to fidelity’s jurrien timmer",
-  "chainlink launches ai-backed service to settle prediction markets faster",
-  "bitcoin has fallen in the last week of the year 5 years in a row. could 2026 be different?",
   "prediction: could 10,000 dogecoin ever be worth as much as 1,000 xrp?",
   "xrp etfs record their worst month. will price drop lower?",
   "france drops controversial crypto tax plans from its 2027 budget",
@@ -1114,7 +1123,14 @@
   "better buy in 2027: xrp, solana, or bitcoin?",
   "russia’s largest bank opens bitcoin and ethereum trading — is sberbank bringing crypto to the masses?",
   "bull of the day: block (xyz)",
-  "bittensor attacker tied to six or more recent defi hacks, chainalysis says"
+  "bittensor attacker tied to six or more recent defi hacks, chainalysis says",
+  "could extended credit alter the investment case for riot platforms (riot)?",
+  "five u.s. agencies warn on the math that protects bitcoin",
+  "bitcoin faces its first back-to-back annual losses — can 2027 undo the damage?",
+  "should you trim or add to your applied digital position?",
+  "an etf executive predicted a blackrock xrp etf by early 2027. what is blackrock saying now?",
+  "nyse moves closer to tokenized stock trading with clear street deal",
+  "coinbase gives itself 40 days to quantum-proof every bitcoin it holds amid new warning"
  ],
  "quellen": [
   "Binance"
