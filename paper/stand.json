@@ -1,21 +1,7 @@
 {
  "start": 1795123533945,
- "konto": 1084.21,
- "offen": [
-  {
-   "coin": "BNBUSDT",
-   "intervall": "1h",
-   "strategie": "TJR 1h Ziel 2R + Trendfilter",
-   "richtung": "KAUF",
-   "einstieg": 469.1,
-   "stop": 451.6,
-   "ziel": 504.1,
-   "risiko_usd": 10.84,
-   "eroeffnet": 1798725600000,
-   "geprueft_bis": 1798833600000,
-   "kerzen": 31
-  }
- ],
+ "konto": 1072.79,
+ "offen": [],
  "geschlossen": [
   {
    "coin": "SOLUSDT",
@@ -268,6 +254,24 @@
    "r": -1.116,
    "gewinn_usd": -12.23,
    "geschlossen": 1798668000000
+  },
+  {
+   "coin": "BNBUSDT",
+   "intervall": "1h",
+   "strategie": "TJR 1h Ziel 2R + Trendfilter",
+   "richtung": "KAUF",
+   "einstieg": 469.1,
+   "stop": 451.6,
+   "ziel": 504.1,
+   "risiko_usd": 10.84,
+   "eroeffnet": 1798725600000,
+   "geprueft_bis": 1798837200000,
+   "kerzen": 32,
+   "ergebnis": "STOP",
+   "ausstieg": 451.6,
+   "r": -1.054,
+   "gewinn_usd": -11.42,
+   "geschlossen": 1798837200000
   }
  ],
  "gemeldet": [
