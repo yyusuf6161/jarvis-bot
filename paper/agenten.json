@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 14:06 UTC",
+ "erstellt": "2027-01-01 15:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 465.1,
-   "r_jetzt": -0.23,
+   "preis_jetzt": 461.9,
+   "r_jetzt": -0.41,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.4,
-    "stop_zuerst_prozent": 69.4,
-    "offen_prozent": 24.2,
-    "mittel_r": -0.54,
+    "ziel_zuerst_prozent": 4.3,
+    "stop_zuerst_prozent": 77.3,
+    "offen_prozent": 18.4,
+    "mittel_r": -0.68,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,11 +359,12 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49535.0,
+   "preis": 48955.33,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.35,
-   "rsi": 49.8,
+   "abstand_ema200_prozent": 0.16,
+   "rsi": 38.0,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "kreuzt EMA50"
    ]
   },
@@ -379,10 +380,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1621.93,
+   "preis": 1607.39,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.18,
-   "rsi": 59.7,
+   "abstand_ema200_prozent": 2.24,
+   "rsi": 50.7,
    "signale": []
   },
   {
@@ -397,10 +398,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.99,
+   "preis": 60.44,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.82,
-   "rsi": 58.8,
+   "abstand_ema200_prozent": 0.89,
+   "rsi": 50.9,
    "signale": []
   },
   {
@@ -415,10 +416,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 465.1,
+   "preis": 461.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.76,
-   "rsi": 51.9,
+   "abstand_ema200_prozent": 0.07,
+   "rsi": 42.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -435,10 +436,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7508,
+   "preis": 0.7439,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.05,
-   "rsi": 56.8,
+   "abstand_ema200_prozent": -2.92,
+   "rsi": 45.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -455,13 +456,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1306,
+   "preis": 0.1291,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 3.61,
-   "rsi": 68.8,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": 2.39,
+   "rsi": 60.7,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -477,10 +476,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04674,
+   "preis": 0.04624,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.63,
-   "rsi": 54.0,
+   "abstand_ema200_prozent": -2.66,
+   "rsi": 44.6,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -497,13 +496,11 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.685,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.33,
-   "rsi": 67.0,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "preis": 5.639,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.48,
+   "rsi": 58.5,
+   "signale": []
   },
   {
    "coin": "AVAX",
@@ -517,11 +514,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.588,
+   "preis": 7.487,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.27,
-   "rsi": 58.5,
-   "signale": []
+   "abstand_ema200_prozent": -1.58,
+   "rsi": 48.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -535,10 +534,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.21,
+   "preis": 39.73,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.34,
-   "rsi": 52.7,
+   "abstand_ema200_prozent": -2.49,
+   "rsi": 43.9,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -556,15 +555,21 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Galaxy Digital Is Down 14% in a Week. What Will It Take to Get GLXY Stock Back to $10?",
-   "link": "https://www.tikr.com/blog/galaxy-digital-is-down-14-in-a-week-what-will-it-take-to-get-glxy-stock-back-to-10?ref=yahoofinance&amp;tlnk=yf-270101-jjjmw2cq&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 10:34:36 +0000"
+   "titel": "Inflation didn't stop cash beating Bitcoin",
+   "link": "https://www.thestreet.com/crypto/markets/inflation-didnt-stop-cash-beating-bitcoin?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 14:06:01 +0000"
   },
   {
-   "coin": "DOGE",
-   "titel": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying?",
-   "link": "https://www.fool.com/investing/2027/01/01/dogecoin-is-94-below-its-all-time-high-why-are-investors-still-buying/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 13:28:01 +0000"
+   "coin": "BTC",
+   "titel": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 14:01:03 +0000"
+  },
+  {
+   "coin": "XRP",
+   "titel": "Can XRP Reach $2 by the End of 2027?",
+   "link": "https://www.fool.com/investing/2027/01/01/can-xrp-reach-usd2-by-the-end-of-2027/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 14:02:01 +0000"
   }
  ],
  "alarme": [],
@@ -587,9 +592,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitmine hits goal of owning 5% of ethereum’s circulating supply",
-  "tom lee's bitmine hits 5% of ethereum supply with latest eth purchase",
-  "bitmine holds 5% of all ethereum after record 17-month buying spree",
   "forward industries confirms $548m loss in audited 10-k as solana treasury halves",
   "two years after trump’s election, bitcoin is down 35% while xrp is up 47%.",
   "xrp has fallen in the final 11 days of the year for 8 straight years. will 2026 break the streak?",
@@ -1186,7 +1188,10 @@
   "coinbase fell by nearly 60% in 12 months: this wainwright analyst predicts 190% gains in the next 12 months",
   "when will bitcoin recover? two reports point to the same month",
   "galaxy digital is down 14% in a week. what will it take to get glxy stock back to $10?",
-  "dogecoin is 94% below its all-time high. why are investors still buying?"
+  "dogecoin is 94% below its all-time high. why are investors still buying?",
+  "inflation didn't stop cash beating bitcoin",
+  "crypto crystal ball 2027: can crypto make a comeback?",
+  "can xrp reach $2 by the end of 2027?"
  ],
  "quellen": [
   "Binance"
