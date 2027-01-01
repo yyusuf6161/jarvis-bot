@@ -1,9 +1,9 @@
 {
- "name": "TJR 1h Ziel 2R + Trendfilter",
+ "name": "TJR 4h Ziel 3R + Trendfilter",
  "aktiv": true,
- "intervall": "1h",
- "ziel_r": 2.0,
+ "intervall": "4h",
+ "ziel_r": 3.0,
  "trendfilter": true,
- "trend_ema": 200,
- "getestet": "2026-12-31"
+ "trend_ema": 50,
+ "getestet": "2027-01-01"
 }
