@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 20:06 UTC",
+ "erstellt": "2027-01-01 21:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.8,
-   "r_jetzt": -0.3,
+   "preis_jetzt": 462.7,
+   "r_jetzt": -0.37,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.7,
-    "stop_zuerst_prozent": 72.6,
-    "offen_prozent": 21.8,
-    "mittel_r": -0.6,
+    "ziel_zuerst_prozent": 4.8,
+    "stop_zuerst_prozent": 74.8,
+    "offen_prozent": 20.4,
+    "mittel_r": -0.64,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49089.83,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.41,
-   "rsi": 42.7,
+   "preis": 48862.52,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.06,
+   "rsi": 38.3,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1611.44,
+   "preis": 1605.54,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.36,
-   "rsi": 51.5,
+   "abstand_ema200_prozent": 1.96,
+   "rsi": 48.0,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.78,
+   "preis": 60.5,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.39,
-   "rsi": 54.3,
+   "abstand_ema200_prozent": 0.91,
+   "rsi": 50.2,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.8,
+   "preis": 462.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.45,
-   "rsi": 48.6,
+   "abstand_ema200_prozent": 0.21,
+   "rsi": 45.5,
    "signale": []
   },
   {
@@ -431,11 +431,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7514,
+   "preis": 0.7477,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.84,
-   "rsi": 55.5,
-   "signale": []
+   "abstand_ema200_prozent": -2.3,
+   "rsi": 49.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -449,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1277,
+   "preis": 0.127,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.19,
-   "rsi": 52.8,
+   "abstand_ema200_prozent": 0.62,
+   "rsi": 49.2,
    "signale": []
   },
   {
@@ -467,11 +469,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04614,
+   "preis": 0.04584,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.74,
-   "rsi": 43.6,
-   "signale": []
+   "abstand_ema200_prozent": -3.34,
+   "rsi": 38.6,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "DOGE",
@@ -485,10 +489,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.649,
+   "preis": 5.618,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.29,
-   "rsi": 58.5,
+   "abstand_ema200_prozent": -0.83,
+   "rsi": 52.4,
    "signale": []
   },
   {
@@ -503,11 +507,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.531,
+   "preis": 7.488,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.96,
-   "rsi": 51.8,
-   "signale": []
+   "abstand_ema200_prozent": -1.51,
+   "rsi": 47.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -521,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.6,
+   "preis": 40.57,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.32,
-   "rsi": 57.2,
+   "abstand_ema200_prozent": -0.39,
+   "rsi": 56.6,
    "signale": []
   },
   {
@@ -540,21 +546,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Gemini Predicts Where Solana Could Be by the End of January",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 19:46:16 +0000"
+   "titel": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 20:41:14 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 19:18:12 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours",
-   "link": "https://beincrypto.com/xrp-escrow-unlock-delay-ripple-outsiders/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 18:47:23 +0000"
+   "titel": "Prediction: Could Cardano Return to 20 Cents Before February?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 20:13:52 +0000"
   }
  ],
  "alarme": [],
@@ -577,8 +577,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "xrp price prediction: confirmed liquidity sweep at $0.80 sets stage for xrp’s next leg down",
-  "could 100,000 dogecoin or 20,000 xrp still turn into life-changing money?",
   "bitcoin slips back under $45,000 as ether drops 4.6% ahead of pce data",
   "kraken parent payward sued over alleged data sharing with belarus",
   "bitcoin slides below $45,000 as etf outflows continue",
@@ -1176,7 +1174,9 @@
   "chatgpt predicts xrp’s price if its etf assets double in 2027",
   "gemini predicts where solana could be by the end of january",
   "shiba inu’s rsi is below 35: here’s what history suggests happens next",
-  "why ripple’s $752 million xrp unlock took nearly 12 hours"
+  "why ripple’s $752 million xrp unlock took nearly 12 hours",
+  "prediction: could bitcoin reclaim its $2 trillion valuation in 2027?",
+  "prediction: could cardano return to 20 cents before february?"
  ],
  "quellen": [
   "Binance"
