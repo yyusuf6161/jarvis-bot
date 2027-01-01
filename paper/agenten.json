@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 06:06 UTC",
+ "erstellt": "2027-01-01 07:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 462.1,
-   "r_jetzt": -0.4,
+   "preis_jetzt": 463.7,
+   "r_jetzt": -0.31,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.4,
-    "stop_zuerst_prozent": 76.3,
-    "offen_prozent": 19.3,
-    "mittel_r": -0.67,
+    "ziel_zuerst_prozent": 5.2,
+    "stop_zuerst_prozent": 73.3,
+    "offen_prozent": 21.6,
+    "mittel_r": -0.62,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49163.1,
+   "preis": 49389.49,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.68,
-   "rsi": 40.4,
+   "abstand_ema200_prozent": 1.14,
+   "rsi": 45.7,
    "signale": []
   },
   {
@@ -377,11 +377,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1593.12,
+   "preis": 1602.93,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.56,
-   "rsi": 45.6,
-   "signale": []
+   "abstand_ema200_prozent": 2.17,
+   "rsi": 51.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ETH",
@@ -395,11 +397,13 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.86,
+   "preis": 60.22,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.03,
-   "rsi": 46.6,
-   "signale": []
+   "abstand_ema200_prozent": 0.62,
+   "rsi": 50.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "SOL",
@@ -413,10 +417,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 462.1,
+   "preis": 463.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.15,
-   "rsi": 42.4,
+   "abstand_ema200_prozent": 0.49,
+   "rsi": 46.7,
    "signale": []
   },
   {
@@ -431,10 +435,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7402,
+   "preis": 0.7433,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.63,
-   "rsi": 39.8,
+   "abstand_ema200_prozent": -3.2,
+   "rsi": 45.5,
    "signale": []
   },
   {
@@ -449,11 +453,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.124,
+   "preis": 0.1256,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.54,
-   "rsi": 42.5,
-   "signale": []
+   "abstand_ema200_prozent": -0.27,
+   "rsi": 51.3,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "ADA",
@@ -467,10 +473,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04602,
+   "preis": 0.04651,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.31,
-   "rsi": 38.9,
+   "abstand_ema200_prozent": -2.26,
+   "rsi": 49.2,
    "signale": []
   },
   {
@@ -485,10 +491,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.503,
+   "preis": 5.547,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.98,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": -2.18,
+   "rsi": 48.9,
    "signale": []
   },
   {
@@ -503,10 +509,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.387,
+   "preis": 7.446,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.02,
-   "rsi": 40.6,
+   "abstand_ema200_prozent": -2.22,
+   "rsi": 46.4,
    "signale": []
   },
   {
@@ -521,10 +527,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.53,
+   "preis": 39.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.17,
-   "rsi": 36.2,
+   "abstand_ema200_prozent": -2.37,
+   "rsi": 43.7,
    "signale": []
   },
   {
@@ -540,9 +546,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes",
-   "link": "https://beincrypto.com/franklin-crypto-ai-unmask-satoshi-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 04:47:16 +0000"
+   "titel": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch",
+   "link": "https://beincrypto.com/january-2027-dates-bitcoin-ethereum/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 05:57:55 +0000"
   }
  ],
  "alarme": [],
@@ -565,7 +571,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "quantum risk puts early bitcoin miners' addresses in focus",
   "aptos holders approve post-quantum security upgrade",
   "5 big funds bought hut 8 last quarter. it’s down 28% since. time to buy?",
   "decrypt’s person of the year 2026: jensen huang, the man the ai industry can’t afford to lose",
@@ -1164,10 +1169,11 @@
   "is bitcoin too cheap to ignore at $49,300?",
   "peter schiff tells bitcoin holders to stop hoping but his own pick fell just as far",
   "crypto hackers ended 2026 with their busiest month of the year",
-  "could ai crack bitcoin's oldest mystery in 2027? franklin crypto says yes"
+  "could ai crack bitcoin's oldest mystery in 2027? franklin crypto says yes",
+  "bitcoin and ethereum in january 2027: 4 dates to watch"
  ],
  "quellen": [
   "Binance"
  ],
- "bericht_tag": "2026-12-31"
+ "bericht_tag": "2027-01-01"
 }
