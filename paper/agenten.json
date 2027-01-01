@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 13:06 UTC",
+ "erstellt": "2027-01-01 14:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.6,
-   "r_jetzt": -0.31,
+   "preis_jetzt": 465.1,
+   "r_jetzt": -0.23,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.4,
-    "stop_zuerst_prozent": 73.0,
-    "offen_prozent": 21.5,
-    "mittel_r": -0.6,
+    "ziel_zuerst_prozent": 6.4,
+    "stop_zuerst_prozent": 69.4,
+    "offen_prozent": 24.2,
+    "mittel_r": -0.54,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,11 +359,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49381.35,
+   "preis": 49535.0,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.04,
-   "rsi": 45.7,
-   "signale": []
+   "abstand_ema200_prozent": 1.35,
+   "rsi": 49.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -377,10 +379,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1615.51,
+   "preis": 1621.93,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.81,
-   "rsi": 56.6,
+   "abstand_ema200_prozent": 3.18,
+   "rsi": 59.7,
    "signale": []
   },
   {
@@ -395,10 +397,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.71,
+   "preis": 60.99,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.37,
-   "rsi": 55.6,
+   "abstand_ema200_prozent": 1.82,
+   "rsi": 58.8,
    "signale": []
   },
   {
@@ -413,11 +415,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.6,
+   "preis": 465.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.44,
-   "rsi": 47.0,
-   "signale": []
+   "abstand_ema200_prozent": 0.76,
+   "rsi": 51.9,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -431,11 +435,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.748,
+   "preis": 0.7508,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.43,
-   "rsi": 52.6,
-   "signale": []
+   "abstand_ema200_prozent": -2.05,
+   "rsi": 56.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -449,11 +455,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1285,
+   "preis": 0.1306,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.98,
-   "rsi": 62.2,
-   "signale": []
+   "abstand_ema200_prozent": 3.61,
+   "rsi": 68.8,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "ADA",
@@ -469,11 +477,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0465,
+   "preis": 0.04674,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.15,
-   "rsi": 49.2,
-   "signale": []
+   "abstand_ema200_prozent": -1.63,
+   "rsi": 54.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -487,11 +497,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.63,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.64,
-   "rsi": 60.7,
-   "signale": []
+   "preis": 5.685,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.33,
+   "rsi": 67.0,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch"
+   ]
   },
   {
    "coin": "AVAX",
@@ -505,10 +517,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.529,
+   "preis": 7.588,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.05,
-   "rsi": 53.5,
+   "abstand_ema200_prozent": -0.27,
+   "rsi": 58.5,
    "signale": []
   },
   {
@@ -523,11 +535,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.01,
+   "preis": 40.21,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.84,
-   "rsi": 48.7,
-   "signale": []
+   "abstand_ema200_prozent": -1.34,
+   "rsi": 52.7,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -542,15 +556,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
-   "link": "https://247wallst.com/investing/2027/01/01/coinbase-fell-by-nearly-60-in-12-months-this-wainwright-analyst-predicts-190-gains-in-the-next-12-months/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 12:27:26 +0000"
+   "titel": "Galaxy Digital Is Down 14% in a Week. What Will It Take to Get GLXY Stock Back to $10?",
+   "link": "https://www.tikr.com/blog/galaxy-digital-is-down-14-in-a-week-what-will-it-take-to-get-glxy-stock-back-to-10?ref=yahoofinance&amp;tlnk=yf-270101-jjjmw2cq&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 10:34:36 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "When Will Bitcoin Recover? Two Reports Point to the Same Month",
-   "link": "https://beincrypto.com/bitcoin-bottom-zone-recovery-months-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 11:50:24 +0000"
+   "coin": "DOGE",
+   "titel": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying?",
+   "link": "https://www.fool.com/investing/2027/01/01/dogecoin-is-94-below-its-all-time-high-why-are-investors-still-buying/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 13:28:01 +0000"
   }
  ],
  "alarme": [],
@@ -573,8 +587,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitmine hits ‘alchemy of 5%’ goal: tom lee claims bmnr plays ‘an important leadership role’ in ethereum",
-  "coinbase and kakao pay explore korean won-backed stablecoin for payments",
   "bitmine hits goal of owning 5% of ethereum’s circulating supply",
   "tom lee's bitmine hits 5% of ethereum supply with latest eth purchase",
   "bitmine holds 5% of all ethereum after record 17-month buying spree",
@@ -1172,7 +1184,9 @@
   "bitcoin pinned below $50k as 2027 heralds more rate pain",
   "bitcoin is struggling to hold $50,000. but the 'godfather of crypto' says it could hit $1 million by 2037.",
   "coinbase fell by nearly 60% in 12 months: this wainwright analyst predicts 190% gains in the next 12 months",
-  "when will bitcoin recover? two reports point to the same month"
+  "when will bitcoin recover? two reports point to the same month",
+  "galaxy digital is down 14% in a week. what will it take to get glxy stock back to $10?",
+  "dogecoin is 94% below its all-time high. why are investors still buying?"
  ],
  "quellen": [
   "Binance"
