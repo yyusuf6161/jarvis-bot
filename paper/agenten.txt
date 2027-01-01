@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-01 00:06 UTC
+JARVIS-AGENTEN · 2027-01-01 00:19 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -80,4 +80,4 @@ SCREENER
   LTC   1h         40.00  Trend abwärts  EMA200  -2.17 %  RSI 41.6  
   LTC   4h         40.00  Trend abwärts  EMA200  -3.46 %  RSI 45.2  
 
-NEWS (0 neu, 1 Quellen nicht erreichbar)
+NEWS (0 neu)
