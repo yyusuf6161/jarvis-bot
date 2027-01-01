@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 17:06 UTC",
+ "erstellt": "2027-01-01 18:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 464.3,
-   "r_jetzt": -0.27,
+   "preis_jetzt": 465.3,
+   "r_jetzt": -0.22,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.4,
-    "stop_zuerst_prozent": 70.7,
-    "offen_prozent": 22.9,
-    "mittel_r": -0.55,
+    "ziel_zuerst_prozent": 6.6,
+    "stop_zuerst_prozent": 68.5,
+    "offen_prozent": 24.9,
+    "mittel_r": -0.52,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49159.9,
+   "preis": 49203.07,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.57,
-   "rsi": 43.2,
+   "abstand_ema200_prozent": 0.65,
+   "rsi": 44.4,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1616.4,
+   "preis": 1620.16,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.75,
-   "rsi": 55.1,
+   "abstand_ema200_prozent": 2.96,
+   "rsi": 57.0,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.77,
+   "preis": 60.96,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.42,
-   "rsi": 55.0,
+   "abstand_ema200_prozent": 1.71,
+   "rsi": 57.3,
    "signale": []
   },
   {
@@ -413,11 +413,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 464.3,
+   "preis": 465.3,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.58,
-   "rsi": 50.1,
-   "signale": []
+   "abstand_ema200_prozent": 0.79,
+   "rsi": 52.8,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -431,13 +433,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.751,
+   "preis": 0.7524,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.95,
-   "rsi": 55.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -1.75,
+   "rsi": 57.3,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -451,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1291,
+   "preis": 0.1289,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.34,
-   "rsi": 60.5,
+   "abstand_ema200_prozent": 2.16,
+   "rsi": 59.3,
    "signale": []
   },
   {
@@ -469,10 +469,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04629,
+   "preis": 0.04637,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.5,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": -2.31,
+   "rsi": 47.5,
    "signale": []
   },
   {
@@ -487,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.658,
+   "preis": 5.664,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.14,
-   "rsi": 60.7,
+   "abstand_ema200_prozent": -0.03,
+   "rsi": 61.5,
    "signale": []
   },
   {
@@ -505,10 +505,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.556,
+   "preis": 7.571,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.66,
-   "rsi": 54.5,
+   "abstand_ema200_prozent": -0.45,
+   "rsi": 55.7,
    "signale": []
   },
   {
@@ -523,13 +523,12 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.39,
+   "preis": 40.73,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.84,
-   "rsi": 55.4,
+   "abstand_ema200_prozent": -0.01,
+   "rsi": 60.1,
    "signale": [
-    "Ausbruch über 20-Kerzen-Hoch",
-    "kreuzt EMA50"
+    "Ausbruch über 20-Kerzen-Hoch"
    ]
   },
   {
@@ -545,9 +544,39 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin ends 2026 down 43.7%, its worst year since 2022",
-   "link": "https://cryptonews.com/news/bitcoin-ends-2026-down-43-percent-worst-year-since-2022/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 16:26:26 +0000"
+   "titel": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 18:01:03 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Prediction: Could XRP Fall Below 70 Cents in January?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-xrp-fall-below-70-cents-in-january/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:40:42 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Relay Starts Restoring Cross-Chain Swaps in Stages After New Year’s Day Shutdown",
+   "link": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:31:00 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Has Buying Bitcoin on New Year’s Day Historically Paid Off?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:29:32 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:08:23 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "COIN Stock Is at the Center of a Bigger Crypto Market Story",
+   "link": "https://247wallst.com/investing/2027/01/01/coin-stock-is-at-the-center-of-a-bigger-crypto-market-story/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:04:26 +0000"
   }
  ],
  "alarme": [],
@@ -570,12 +599,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "armada acquisition corp. ii investor update: evernorth puts xrp treasury to work",
-  "hyperscale technologies ltd. (cse: hype) expands mining operations with purchase of 1,000 asic rigs and explores distrib",
-  "michael saylor just got $4.5 billion poorer",
-  "crypto tycoon’s sudden death at 32 sparks nasty family feud over $1.1b fortune",
-  "mara sinks 9%, cleanspark down 7% as bitcoin slides below $45,000: “the crypto ice age”",
-  "coinbase ceo believes speculative phase for crypto, bitcoin, defi is finally over",
   "is coinbase giving up on altcoins? ceo hints at major business shift",
   "justin sun ate a $6.2 million banana, but his bitcoin gift was pricier",
   "how tokenization reshapes the capital markets; ai agents start trading for retail",
@@ -1169,7 +1192,13 @@
   "92-year-old burger chain thanks bitcoin for its strongest 2026 quarter",
   "‘i buy bitcoin on every floor,’ says michael saylor. strategy stock plunged 58% in 2026 as bitcoin’s slide weighed on ms",
   "opinion: bitcoin won’t “ever hit an all-time high again,” per jason calacanis. strategy holders have the most at stake",
-  "bitcoin ends 2026 down 43.7%, its worst year since 2022"
+  "bitcoin ends 2026 down 43.7%, its worst year since 2022",
+  "satoshi-era wallets keep waking up. here's who moved their bitcoin in 2026",
+  "prediction: could xrp fall below 70 cents in january?",
+  "relay starts restoring cross-chain swaps in stages after new year’s day shutdown",
+  "has buying bitcoin on new year’s day historically paid off?",
+  "is strategy (mstr) a bargain after bitcoin’s 45% slide?",
+  "coin stock is at the center of a bigger crypto market story"
  ],
  "quellen": [
   "Binance"
