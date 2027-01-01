@@ -12,8 +12,8 @@
      "ziel": 0.03798966997247903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 163
+     "geprueft_bis": 1798776000000,
+     "kerzen": 164
     },
     {
      "coin": "LINKUSDT",
@@ -24,8 +24,8 @@
      "ziel": 6.310119501720903,
      "risiko_usd": 10.57,
      "eroeffnet": 1796414400000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 163
+     "geprueft_bis": 1798776000000,
+     "kerzen": 164
     }
    ],
    "geschlossen": [
@@ -274,8 +274,8 @@
      "ziel": 533.3368896045977,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 147
+     "geprueft_bis": 1798776000000,
+     "kerzen": 148
     },
     {
      "coin": "AVAXUSDT",
@@ -286,8 +286,8 @@
      "ziel": 6.680023303276089,
      "risiko_usd": 10.0,
      "eroeffnet": 1796644800000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 147
+     "geprueft_bis": 1798776000000,
+     "kerzen": 148
     },
     {
      "coin": "LINKUSDT",
@@ -298,8 +298,8 @@
      "ziel": 8.329959321854457,
      "risiko_usd": 9.49,
      "eroeffnet": 1797480000000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 89
+     "geprueft_bis": 1798776000000,
+     "kerzen": 90
     },
     {
      "coin": "ETHUSDT",
@@ -310,8 +310,8 @@
      "ziel": 1699.462702735612,
      "risiko_usd": 9.49,
      "eroeffnet": 1797595200000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 81
+     "geprueft_bis": 1798776000000,
+     "kerzen": 82
     },
     {
      "coin": "BTCUSDT",
@@ -322,8 +322,8 @@
      "ziel": 54304.69682085871,
      "risiko_usd": 9.68,
      "eroeffnet": 1798113600000,
-     "geprueft_bis": 1798761600000,
-     "kerzen": 45
+     "geprueft_bis": 1798776000000,
+     "kerzen": 46
     }
    ],
    "geschlossen": [
@@ -474,16 +474,16 @@
    ],
    "start": 1796443471237,
    "geprueft_kerze": {
-    "BTCUSDT": 1798761600000,
-    "ETHUSDT": 1798761600000,
-    "SOLUSDT": 1798761600000,
-    "BNBUSDT": 1798761600000,
-    "XRPUSDT": 1798761600000,
-    "ADAUSDT": 1798761600000,
-    "DOGEUSDT": 1798761600000,
-    "AVAXUSDT": 1798761600000,
-    "LINKUSDT": 1798761600000,
-    "LTCUSDT": 1798761600000
+    "BTCUSDT": 1798776000000,
+    "ETHUSDT": 1798776000000,
+    "SOLUSDT": 1798776000000,
+    "BNBUSDT": 1798776000000,
+    "XRPUSDT": 1798776000000,
+    "ADAUSDT": 1798776000000,
+    "DOGEUSDT": 1798776000000,
+    "AVAXUSDT": 1798776000000,
+    "LINKUSDT": 1798776000000,
+    "LTCUSDT": 1798776000000
    }
   },
   "Keltner (n=20, mult=2.5) 4h Stop 2.5xATR Ziel 2.0R +Trend EMA200": {
@@ -573,16 +573,16 @@
    ],
    "start": 1796967687763,
    "geprueft_kerze": {
-    "BTCUSDT": 1798761600000,
-    "ETHUSDT": 1798761600000,
-    "SOLUSDT": 1798761600000,
-    "BNBUSDT": 1798761600000,
-    "XRPUSDT": 1798761600000,
-    "ADAUSDT": 1798761600000,
-    "DOGEUSDT": 1798761600000,
-    "AVAXUSDT": 1798761600000,
-    "LINKUSDT": 1798761600000,
-    "LTCUSDT": 1798761600000
+    "BTCUSDT": 1798776000000,
+    "ETHUSDT": 1798776000000,
+    "SOLUSDT": 1798776000000,
+    "BNBUSDT": 1798776000000,
+    "XRPUSDT": 1798776000000,
+    "ADAUSDT": 1798776000000,
+    "DOGEUSDT": 1798776000000,
+    "AVAXUSDT": 1798776000000,
+    "LINKUSDT": 1798776000000,
+    "LTCUSDT": 1798776000000
    }
   },
   "Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R": {
@@ -656,16 +656,16 @@
    ],
    "start": 1798111347033,
    "geprueft_kerze": {
-    "BTCUSDT": 1798761600000,
-    "ETHUSDT": 1798761600000,
-    "SOLUSDT": 1798761600000,
-    "BNBUSDT": 1798761600000,
-    "XRPUSDT": 1798761600000,
-    "ADAUSDT": 1798761600000,
-    "DOGEUSDT": 1798761600000,
-    "AVAXUSDT": 1798761600000,
-    "LINKUSDT": 1798761600000,
-    "LTCUSDT": 1798761600000
+    "BTCUSDT": 1798776000000,
+    "ETHUSDT": 1798776000000,
+    "SOLUSDT": 1798776000000,
+    "BNBUSDT": 1798776000000,
+    "XRPUSDT": 1798776000000,
+    "ADAUSDT": 1798776000000,
+    "DOGEUSDT": 1798776000000,
+    "AVAXUSDT": 1798776000000,
+    "LINKUSDT": 1798776000000,
+    "LTCUSDT": 1798776000000
    }
   },
   "Keltner (n=20, mult=2.5) 4h Stop 1.5xATR Ziel 2.0R +Trend EMA200": {
@@ -691,16 +691,16 @@
    ],
    "start": 1798111347361,
    "geprueft_kerze": {
-    "BTCUSDT": 1798761600000,
-    "ETHUSDT": 1798761600000,
-    "SOLUSDT": 1798761600000,
-    "BNBUSDT": 1798761600000,
-    "XRPUSDT": 1798761600000,
-    "ADAUSDT": 1798761600000,
-    "DOGEUSDT": 1798761600000,
-    "AVAXUSDT": 1798761600000,
-    "LINKUSDT": 1798761600000,
-    "LTCUSDT": 1798761600000
+    "BTCUSDT": 1798776000000,
+    "ETHUSDT": 1798776000000,
+    "SOLUSDT": 1798776000000,
+    "BNBUSDT": 1798776000000,
+    "XRPUSDT": 1798776000000,
+    "ADAUSDT": 1798776000000,
+    "DOGEUSDT": 1798776000000,
+    "AVAXUSDT": 1798776000000,
+    "LINKUSDT": 1798776000000,
+    "LTCUSDT": 1798776000000
    }
   }
  },
