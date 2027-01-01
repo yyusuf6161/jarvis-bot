@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 16:38 UTC",
+ "erstellt": "2027-01-01 17:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.5,
-   "r_jetzt": -0.32,
+   "preis_jetzt": 464.3,
+   "r_jetzt": -0.27,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.1,
-    "stop_zuerst_prozent": 74.1,
-    "offen_prozent": 20.8,
-    "mittel_r": -0.62,
+    "ziel_zuerst_prozent": 6.4,
+    "stop_zuerst_prozent": 70.7,
+    "offen_prozent": 22.9,
+    "mittel_r": -0.55,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49102.2,
+   "preis": 49159.9,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.45,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": 0.57,
+   "rsi": 43.2,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1617.02,
+   "preis": 1616.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.82,
-   "rsi": 55.5,
+   "abstand_ema200_prozent": 2.75,
+   "rsi": 55.1,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.58,
+   "preis": 60.77,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.11,
-   "rsi": 52.7,
+   "abstand_ema200_prozent": 1.42,
+   "rsi": 55.0,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.5,
+   "preis": 464.3,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.41,
-   "rsi": 47.8,
+   "abstand_ema200_prozent": 0.58,
+   "rsi": 50.1,
    "signale": []
   },
   {
@@ -431,11 +431,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.748,
+   "preis": 0.751,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.36,
-   "rsi": 51.8,
-   "signale": []
+   "abstand_ema200_prozent": -1.95,
+   "rsi": 55.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -449,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1292,
+   "preis": 0.1291,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.45,
-   "rsi": 61.0,
+   "abstand_ema200_prozent": 2.34,
+   "rsi": 60.5,
    "signale": []
   },
   {
@@ -467,10 +469,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04624,
+   "preis": 0.04629,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.63,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -2.5,
+   "rsi": 45.7,
    "signale": []
   },
   {
@@ -485,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.657,
+   "preis": 5.658,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.16,
-   "rsi": 60.6,
+   "abstand_ema200_prozent": -0.14,
+   "rsi": 60.7,
    "signale": []
   },
   {
@@ -503,13 +505,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.528,
+   "preis": 7.556,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.03,
-   "rsi": 52.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -0.66,
+   "rsi": 54.5,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -523,11 +523,14 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.97,
+   "preis": 40.39,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.88,
-   "rsi": 48.5,
-   "signale": []
+   "abstand_ema200_prozent": -0.84,
+   "rsi": 55.4,
+   "signale": [
+    "Ausbruch über 20-Kerzen-Hoch",
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LTC",
@@ -539,7 +542,14 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin ends 2026 down 43.7%, its worst year since 2022",
+   "link": "https://cryptonews.com/news/bitcoin-ends-2026-down-43-percent-worst-year-since-2022/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 16:26:26 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -560,7 +570,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "xrp to $10,000? flare ceo explains $1.5t scenario as traders doubt even $2",
   "armada acquisition corp. ii investor update: evernorth puts xrp treasury to work",
   "hyperscale technologies ltd. (cse: hype) expands mining operations with purchase of 1,000 asic rigs and explores distrib",
   "michael saylor just got $4.5 billion poorer",
@@ -1159,7 +1168,8 @@
   "can xrp reach $2 by the end of 2027?",
   "92-year-old burger chain thanks bitcoin for its strongest 2026 quarter",
   "‘i buy bitcoin on every floor,’ says michael saylor. strategy stock plunged 58% in 2026 as bitcoin’s slide weighed on ms",
-  "opinion: bitcoin won’t “ever hit an all-time high again,” per jason calacanis. strategy holders have the most at stake"
+  "opinion: bitcoin won’t “ever hit an all-time high again,” per jason calacanis. strategy holders have the most at stake",
+  "bitcoin ends 2026 down 43.7%, its worst year since 2022"
  ],
  "quellen": [
   "Binance"
