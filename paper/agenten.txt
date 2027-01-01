@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-01 22:40 UTC
+JARVIS-AGENTEN · 2027-01-01 23:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -54,27 +54,26 @@ OFFENE TRADES (8)
     Budget: 0.003924 Stück, Einsatz 193.71 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        47,847  Trend abwärts  EMA200  -2.11 %  RSI 25.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  BTC   1h        47,582  Trend abwärts  EMA200  -2.63 %  RSI 23.4  überverkauft (RSI < 30)
   BTC   4h        49,090  Trend abwärts  EMA200  -3.46 %  RSI 48.4  
-  ETH   1h         1,572  Trend abwärts  EMA200  -0.16 %  RSI 33.8  Bruch unter 20-Kerzen-Tief, kreuzt EMA50
+  ETH   1h         1,563  Trend abwärts  EMA200  -0.73 %  RSI 31.1  
   ETH   4h         1,611  Trend aufwärts EMA200  +1.84 %  RSI 56.2  
-  SOL   1h         59.47  Trend abwärts  EMA200  -0.80 %  RSI 38.5  kreuzt EMA50
+  SOL   1h         58.92  Trend abwärts  EMA200  -1.70 %  RSI 33.9  Bruch unter 20-Kerzen-Tief
   SOL   4h         60.78  Trend abwärts  EMA200  -2.51 %  RSI 55.2  
-  BNB   1h        454.50  Trend abwärts  EMA200  -1.55 %  RSI 30.2  Bruch unter 20-Kerzen-Tief
+  BNB   1h        451.20  Trend abwärts  EMA200  -2.24 %  RSI 26.4  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   BNB   4h        463.80  Trend abwärts  EMA200  -3.43 %  RSI 50.4  
-  XRP   1h        0.7392  Trend abwärts  EMA200  -3.38 %  RSI 39.5  
+  XRP   1h        0.7304  Trend abwärts  EMA200  -4.49 %  RSI 32.1  Bruch unter 20-Kerzen-Tief
   XRP   4h        0.7514  Trend abwärts  EMA200  -7.92 %  RSI 45.7  
-  ADA   1h        0.1244  Trend abwärts  EMA200  -1.42 %  RSI 38.6  kreuzt EMA50
+  ADA   1h        0.1230  Trend abwärts  EMA200  -2.51 %  RSI 34.3  
   ADA   4h        0.1277  Trend abwärts  EMA200  -3.45 %  RSI 54.5  
-  DOGE  1h        0.0445  Trend abwärts  EMA200  -6.13 %  RSI 24.7  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
+  DOGE  1h        0.0438  Trend abwärts  EMA200  -7.52 %  RSI 20.6  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
   DOGE  4h        0.0461  Trend abwärts  EMA200  -8.30 %  RSI 42.5  
-  AVAX  1h        5.5260  Trend abwärts  EMA200  -2.43 %  RSI 39.2  kreuzt EMA50
+  AVAX  1h        5.4340  Trend abwärts  EMA200  -4.02 %  RSI 30.9  Bruch unter 20-Kerzen-Tief
   AVAX  4h        5.6490  Trend abwärts  EMA200  -5.64 %  RSI 52.7  
-  LINK  1h        7.3480  Trend abwärts  EMA200  -3.32 %  RSI 37.2  Bruch unter 20-Kerzen-Tief
+  LINK  1h        7.2370  Trend abwärts  EMA200  -4.74 %  RSI 31.4  Bruch unter 20-Kerzen-Tief
   LINK  4h        7.5310  Trend abwärts  EMA200  -5.03 %  RSI 48.7  
-  LTC   1h         39.84  Trend abwärts  EMA200  -2.16 %  RSI 44.7  kreuzt EMA50
+  LTC   1h         39.29  Trend abwärts  EMA200  -3.48 %  RSI 38.2  Bruch unter 20-Kerzen-Tief
   LTC   4h         40.60  Trend abwärts  EMA200  -1.77 %  RSI 52.3  
 
-NEWS (2 neu)
-  BTC: Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?
-  BTC: Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000
+NEWS (1 neu)
+  BTC: USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse

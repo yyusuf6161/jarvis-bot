@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 22:40 UTC",
+ "erstellt": "2027-01-01 23:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -321,12 +321,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47847.46,
+   "preis": 47581.52,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.11,
-   "rsi": 25.6,
+   "abstand_ema200_prozent": -2.63,
+   "rsi": 23.4,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -342,14 +341,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1572.05,
+   "preis": 1562.95,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.16,
-   "rsi": 33.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -0.73,
+   "rsi": 31.1,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -363,12 +359,12 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.47,
+   "preis": 58.92,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.8,
-   "rsi": 38.5,
+   "abstand_ema200_prozent": -1.7,
+   "rsi": 33.9,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -383,12 +379,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 454.5,
+   "preis": 451.2,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.55,
-   "rsi": 30.2,
+   "abstand_ema200_prozent": -2.24,
+   "rsi": 26.4,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief"
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
    ]
   },
   {
@@ -403,11 +400,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7392,
+   "preis": 0.7304,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.38,
-   "rsi": 39.5,
-   "signale": []
+   "abstand_ema200_prozent": -4.49,
+   "rsi": 32.1,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "XRP",
@@ -421,13 +420,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1244,
+   "preis": 0.123,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.42,
-   "rsi": 38.6,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.51,
+   "rsi": 34.3,
+   "signale": []
   },
   {
    "coin": "ADA",
@@ -441,10 +438,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04449,
+   "preis": 0.0438,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.13,
-   "rsi": 24.7,
+   "abstand_ema200_prozent": -7.52,
+   "rsi": 20.6,
    "signale": [
     "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
@@ -462,12 +459,12 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.526,
+   "preis": 5.434,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.43,
-   "rsi": 39.2,
+   "abstand_ema200_prozent": -4.02,
+   "rsi": 30.9,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -482,10 +479,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.348,
+   "preis": 7.237,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.32,
-   "rsi": 37.2,
+   "abstand_ema200_prozent": -4.74,
+   "rsi": 31.4,
    "signale": [
     "Bruch unter 20-Kerzen-Tief"
    ]
@@ -502,12 +499,12 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.84,
+   "preis": 39.29,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.16,
-   "rsi": 44.7,
+   "abstand_ema200_prozent": -3.48,
+   "rsi": 38.2,
    "signale": [
-    "kreuzt EMA50"
+    "Bruch unter 20-Kerzen-Tief"
    ]
   },
   {
@@ -523,15 +520,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
-   "link": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 22:05:09 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 22:02:08 +0000"
+   "titel": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse",
+   "link": "https://beincrypto.com/usdt-dominance-signal-bitcoin-altcoins/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 22:19:02 +0000"
   }
  ],
  "alarme": [],
@@ -554,7 +545,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin dominance falls to july 2024 levels. why are altcoin holders still losing?",
   "coinbase ceo says ‘post-quantum migration is well underway’ – exchange’s bitcoin security overhaul reaches 92%",
   "moonpay rolls out stablecoin-powered visa card service",
   "before the bell: did bitcoin take a christmas break?",
@@ -1153,7 +1143,8 @@
   "xrp lost nearly 60% in 2026: what usually happens after such a loss?",
   "xrp forecast 2027: back to the sideways consolidation as crypto regulation in the u.s. stalls",
   "crypto market today, jan. 1: bitcoin starts 2027 in the red after a brutal year. can crypto stage a comeback?",
-  "elon musk’s grok predicts dogecoin’s price if bitcoin hits $100,000"
+  "elon musk’s grok predicts dogecoin’s price if bitcoin hits $100,000",
+  "usdt dominance flashes a signal not seen since the ftx collapse"
  ],
  "quellen": [
   "Binance"
