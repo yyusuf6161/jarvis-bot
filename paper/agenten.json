@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 09:06 UTC",
+ "erstellt": "2027-01-01 10:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.2,
-   "r_jetzt": -0.34,
+   "preis_jetzt": 463.8,
+   "r_jetzt": -0.3,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.3,
-    "stop_zuerst_prozent": 74.4,
-    "offen_prozent": 20.3,
-    "mittel_r": -0.63,
+    "ziel_zuerst_prozent": 5.2,
+    "stop_zuerst_prozent": 72.1,
+    "offen_prozent": 22.7,
+    "mittel_r": -0.6,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49392.58,
+   "preis": 49508.89,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.12,
-   "rsi": 45.9,
+   "abstand_ema200_prozent": 1.34,
+   "rsi": 48.7,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1601.36,
+   "preis": 1612.05,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.03,
-   "rsi": 50.2,
+   "abstand_ema200_prozent": 2.68,
+   "rsi": 55.9,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.28,
+   "preis": 60.67,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.71,
-   "rsi": 51.6,
+   "abstand_ema200_prozent": 1.35,
+   "rsi": 56.2,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.2,
+   "preis": 463.8,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.38,
-   "rsi": 45.6,
+   "abstand_ema200_prozent": 0.5,
+   "rsi": 47.3,
    "signale": []
   },
   {
@@ -431,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7436,
+   "preis": 0.7476,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.1,
-   "rsi": 46.2,
+   "abstand_ema200_prozent": -2.55,
+   "rsi": 53.0,
    "signale": []
   },
   {
@@ -449,10 +449,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1255,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.34,
-   "rsi": 50.7,
+   "preis": 0.1261,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.13,
+   "rsi": 53.9,
    "signale": []
   },
   {
@@ -467,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04633,
+   "preis": 0.0465,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.59,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": -2.21,
+   "rsi": 49.5,
    "signale": []
   },
   {
@@ -485,10 +485,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.557,
+   "preis": 5.574,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.97,
-   "rsi": 50.6,
+   "abstand_ema200_prozent": -1.65,
+   "rsi": 53.2,
    "signale": []
   },
   {
@@ -503,10 +503,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.445,
+   "preis": 7.51,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.19,
-   "rsi": 46.6,
+   "abstand_ema200_prozent": -1.32,
+   "rsi": 52.7,
    "signale": []
   },
   {
@@ -521,10 +521,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.71,
+   "preis": 39.92,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.66,
-   "rsi": 41.8,
+   "abstand_ema200_prozent": -2.12,
+   "rsi": 46.5,
    "signale": []
   },
   {
@@ -539,10 +539,16 @@
  ],
  "news": [
   {
-   "coin": "ETH",
-   "titel": "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage",
-   "link": "https://beincrypto.com/ethereum-whales-buying-2026-price-drop/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 08:15:24 +0000"
+   "coin": "BTC",
+   "titel": "Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-100-invested-new-year-since-2018-today/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 09:32:16 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 09:22:26 +0000"
   }
  ],
  "alarme": [],
@@ -565,8 +571,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "decrypt’s person of the year 2026: jensen huang, the man the ai industry can’t afford to lose",
-  "strategy keeps stacking bitcoin through the drawdown",
   "arbitrum breaks crypto’s sacred rule again to recover binance funds",
   "bitmine crosses 5% of eth supply as price gains outpace its weekly buying",
   "ethereum etfs post $47.8m weekly inflow, but eth slips 6% from saturday’s high",
@@ -1164,7 +1168,9 @@
   "could ai crack bitcoin's oldest mystery in 2027? franklin crypto says yes",
   "bitcoin and ethereum in january 2027: 4 dates to watch",
   "bitcoin fell 44% in 2026. here's what a crypto winter means for coinbase in 2027.",
-  "ethereum lost 46% in 2026. whales are now buying the wreckage"
+  "ethereum lost 46% in 2026. whales are now buying the wreckage",
+  "bitcoin vs. ethereum vs. xrp: what $100 invested every new year since 2018 is worth today",
+  "bitcoin pinned below $50k as 2027 heralds more rate pain"
  ],
  "quellen": [
   "Binance"
