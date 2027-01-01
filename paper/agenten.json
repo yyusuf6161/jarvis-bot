@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 22:06 UTC",
+ "erstellt": "2027-01-01 22:40 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -523,27 +523,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Can Stellar Stay Above 10 Cents After Another Losing Year?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/can-stellar-stay-above-10-cents-after-another-losing-year/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 21:36:36 +0000"
+   "titel": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+   "link": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 22:05:09 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Binance Wallet suspends crucial service after third-party security incident",
-   "link": "https://www.thestreet.com/crypto/markets/binance-wallet-suspends-crucial-service-after-third-party-security-incident?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 21:18:15 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "XRP Lost Nearly 60% in 2026: What Usually Happens After Such a Loss?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/xrp-lost-nearly-60-in-2026-what-usually-happens-after-such-a-loss/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 21:08:30 +0000"
-  },
-  {
-   "coin": "XRP",
-   "titel": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-forecast-2027-back-sideways-160923276.html?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 16:09:23 +0000"
+   "titel": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 22:02:08 +0000"
   }
  ],
  "alarme": [],
@@ -566,8 +554,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin’s quantum threat isn’t scaring wall street, says bitwise cio — why is grayscale warning holders?",
-  "korea's biggest bitcoin treasury firm is dumping its btc, and its stock is soaring",
   "bitcoin dominance falls to july 2024 levels. why are altcoin holders still losing?",
   "coinbase ceo says ‘post-quantum migration is well underway’ – exchange’s bitcoin security overhaul reaches 92%",
   "moonpay rolls out stablecoin-powered visa card service",
@@ -1165,7 +1151,9 @@
   "can stellar stay above 10 cents after another losing year?",
   "binance wallet suspends crucial service after third-party security incident",
   "xrp lost nearly 60% in 2026: what usually happens after such a loss?",
-  "xrp forecast 2027: back to the sideways consolidation as crypto regulation in the u.s. stalls"
+  "xrp forecast 2027: back to the sideways consolidation as crypto regulation in the u.s. stalls",
+  "crypto market today, jan. 1: bitcoin starts 2027 in the red after a brutal year. can crypto stage a comeback?",
+  "elon musk’s grok predicts dogecoin’s price if bitcoin hits $100,000"
  ],
  "quellen": [
   "Binance"
