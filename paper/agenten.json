@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 10:06 UTC",
+ "erstellt": "2027-01-01 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.8,
-   "r_jetzt": -0.3,
+   "preis_jetzt": 464.1,
+   "r_jetzt": -0.29,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.2,
-    "stop_zuerst_prozent": 72.1,
-    "offen_prozent": 22.7,
-    "mittel_r": -0.6,
+    "ziel_zuerst_prozent": 5.5,
+    "stop_zuerst_prozent": 71.2,
+    "offen_prozent": 23.2,
+    "mittel_r": -0.58,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,11 +359,13 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49508.89,
+   "preis": 49581.47,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.34,
-   "rsi": 48.7,
-   "signale": []
+   "abstand_ema200_prozent": 1.48,
+   "rsi": 50.5,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BTC",
@@ -377,10 +379,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1612.05,
+   "preis": 1619.69,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.68,
-   "rsi": 55.9,
+   "abstand_ema200_prozent": 3.13,
+   "rsi": 59.4,
    "signale": []
   },
   {
@@ -395,10 +397,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.67,
+   "preis": 60.96,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.35,
-   "rsi": 56.2,
+   "abstand_ema200_prozent": 1.81,
+   "rsi": 59.2,
    "signale": []
   },
   {
@@ -413,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.8,
+   "preis": 464.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.5,
-   "rsi": 47.3,
+   "abstand_ema200_prozent": 0.56,
+   "rsi": 48.3,
    "signale": []
   },
   {
@@ -431,11 +433,13 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7476,
+   "preis": 0.7508,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.55,
-   "rsi": 53.0,
-   "signale": []
+   "abstand_ema200_prozent": -2.11,
+   "rsi": 57.6,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "XRP",
@@ -449,10 +453,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1261,
+   "preis": 0.1289,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.13,
-   "rsi": 53.9,
+   "abstand_ema200_prozent": 2.33,
+   "rsi": 65.2,
    "signale": []
   },
   {
@@ -467,11 +471,13 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.0465,
+   "preis": 0.04671,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.21,
-   "rsi": 49.5,
-   "signale": []
+   "abstand_ema200_prozent": -1.75,
+   "rsi": 53.4,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "DOGE",
@@ -485,11 +491,13 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.574,
+   "preis": 5.617,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.65,
-   "rsi": 53.2,
-   "signale": []
+   "abstand_ema200_prozent": -0.88,
+   "rsi": 59.1,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "AVAX",
@@ -503,11 +511,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.51,
+   "preis": 7.565,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.32,
-   "rsi": 52.7,
-   "signale": []
+   "abstand_ema200_prozent": -0.59,
+   "rsi": 57.2,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "LINK",
@@ -521,10 +531,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.92,
+   "preis": 40.09,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.12,
-   "rsi": 46.5,
+   "abstand_ema200_prozent": -1.69,
+   "rsi": 50.0,
    "signale": []
   },
   {
@@ -537,20 +547,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today",
-   "link": "https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-100-invested-new-year-since-2018-today/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 09:32:16 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 09:22:26 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
