@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 05:06 UTC",
+ "erstellt": "2027-01-01 06:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.0,
-   "r_jetzt": -0.35,
+   "preis_jetzt": 462.1,
+   "r_jetzt": -0.4,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.9,
-    "stop_zuerst_prozent": 74.9,
-    "offen_prozent": 20.3,
-    "mittel_r": -0.64,
+    "ziel_zuerst_prozent": 4.4,
+    "stop_zuerst_prozent": 76.3,
+    "offen_prozent": 19.3,
+    "mittel_r": -0.67,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49142.4,
+   "preis": 49163.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.65,
-   "rsi": 39.9,
+   "abstand_ema200_prozent": 0.68,
+   "rsi": 40.4,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1589.81,
+   "preis": 1593.12,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.37,
-   "rsi": 43.7,
+   "abstand_ema200_prozent": 1.56,
+   "rsi": 45.6,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.92,
+   "preis": 59.86,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.13,
-   "rsi": 47.2,
+   "abstand_ema200_prozent": 0.03,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -413,13 +413,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.0,
+   "preis": 462.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.35,
-   "rsi": 44.3,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 0.15,
+   "rsi": 42.4,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -433,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7399,
+   "preis": 0.7402,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.71,
-   "rsi": 39.2,
+   "abstand_ema200_prozent": -3.63,
+   "rsi": 39.8,
    "signale": []
   },
   {
@@ -451,10 +449,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1238,
+   "preis": 0.124,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.71,
-   "rsi": 41.3,
+   "abstand_ema200_prozent": -1.54,
+   "rsi": 42.5,
    "signale": []
   },
   {
@@ -469,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04597,
+   "preis": 0.04602,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.45,
-   "rsi": 37.7,
+   "abstand_ema200_prozent": -3.31,
+   "rsi": 38.9,
    "signale": []
   },
   {
@@ -487,10 +485,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.48,
+   "preis": 5.503,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.42,
-   "rsi": 37.5,
+   "abstand_ema200_prozent": -2.98,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -505,10 +503,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.362,
+   "preis": 7.387,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.37,
-   "rsi": 37.9,
+   "abstand_ema200_prozent": -3.02,
+   "rsi": 40.6,
    "signale": []
   },
   {
@@ -523,13 +521,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.57,
+   "preis": 39.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.11,
-   "rsi": 36.8,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief"
-   ]
+   "abstand_ema200_prozent": -3.17,
+   "rsi": 36.2,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -543,10 +539,10 @@
  ],
  "news": [
   {
-   "coin": "SOL",
-   "titel": "Crypto Hackers Ended 2026 With Their Busiest Month of the Year",
-   "link": "https://beincrypto.com/crypto-hacks-december-2026-peckshield/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 04:00:00 +0000"
+   "coin": "BTC",
+   "titel": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes",
+   "link": "https://beincrypto.com/franklin-crypto-ai-unmask-satoshi-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 04:47:16 +0000"
   }
  ],
  "alarme": [],
@@ -569,7 +565,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitcoin is down 60% from its high. how often did btc recover after similar crashes?",
   "quantum risk puts early bitcoin miners' addresses in focus",
   "aptos holders approve post-quantum security upgrade",
   "5 big funds bought hut 8 last quarter. it’s down 28% since. time to buy?",
@@ -1168,7 +1163,8 @@
   "security breach could be a game changer for coinbase stock (coin)",
   "is bitcoin too cheap to ignore at $49,300?",
   "peter schiff tells bitcoin holders to stop hoping but his own pick fell just as far",
-  "crypto hackers ended 2026 with their busiest month of the year"
+  "crypto hackers ended 2026 with their busiest month of the year",
+  "could ai crack bitcoin's oldest mystery in 2027? franklin crypto says yes"
  ],
  "quellen": [
   "Binance"
