@@ -1,5 +1,5 @@
 {
- "getestet": "2026-12-31",
+ "getestet": "2027-01-01",
  "spuren": [
   {
    "id": "Momentum (n=12, schwelle=8) 4h Stop 1.5xATR Ziel 3.0R",
@@ -20,7 +20,7 @@
     "quote": 31,
     "summe": 153.1,
     "pro_trade": 0.187,
-    "guete": 2.8947462204259313
+    "guete": 2.8947462204492376
    },
    "pruefung_a": {
     "n": 332,
@@ -56,7 +56,7 @@
     "quote": 40,
     "summe": 97.5,
     "pro_trade": 0.164,
-    "guete": 2.7219391176846077
+    "guete": 2.7220303749849277
    },
    "pruefung_a": {
     "n": 222,
@@ -92,7 +92,7 @@
     "quote": 40,
     "summe": 97.7,
     "pro_trade": 0.163,
-    "guete": 2.730582717359887
+    "guete": 2.7305827173804005
    },
    "pruefung_a": {
     "n": 239,
@@ -128,7 +128,7 @@
     "quote": 40,
     "summe": 107.8,
     "pro_trade": 0.14,
-    "guete": 2.6390992643807576
+    "guete": 2.639231009494418
    },
    "pruefung_a": {
     "n": 285,
