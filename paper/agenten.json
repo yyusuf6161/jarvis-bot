@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 02:05 UTC",
+ "erstellt": "2027-01-01 03:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 462.3,
-   "r_jetzt": -0.39,
+   "preis_jetzt": 465.1,
+   "r_jetzt": -0.23,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 4.4,
-    "stop_zuerst_prozent": 76.8,
-    "offen_prozent": 18.8,
-    "mittel_r": -0.67,
+    "ziel_zuerst_prozent": 6.6,
+    "stop_zuerst_prozent": 69.3,
+    "offen_prozent": 24.1,
+    "mittel_r": -0.53,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49181.27,
+   "preis": 49336.7,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.75,
-   "rsi": 39.6,
+   "abstand_ema200_prozent": 1.06,
+   "rsi": 42.9,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1588.37,
+   "preis": 1595.41,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.32,
-   "rsi": 42.5,
+   "abstand_ema200_prozent": 1.76,
+   "rsi": 46.2,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.58,
-   "trend": "abwärts",
-   "abstand_ema200_prozent": -0.43,
-   "rsi": 43.4,
+   "preis": 60.16,
+   "trend": "aufwärts",
+   "abstand_ema200_prozent": 0.53,
+   "rsi": 49.6,
    "signale": []
   },
   {
@@ -415,11 +415,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 462.3,
+   "preis": 465.1,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.22,
-   "rsi": 41.6,
-   "signale": []
+   "abstand_ema200_prozent": 0.81,
+   "rsi": 49.0,
+   "signale": [
+    "kreuzt EMA50"
+   ]
   },
   {
    "coin": "BNB",
@@ -433,10 +435,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7394,
+   "preis": 0.742,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.88,
-   "rsi": 37.4,
+   "abstand_ema200_prozent": -3.5,
+   "rsi": 41.7,
    "signale": []
   },
   {
@@ -451,10 +453,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1235,
+   "preis": 0.1244,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.0,
-   "rsi": 38.8,
+   "abstand_ema200_prozent": -1.27,
+   "rsi": 43.8,
    "signale": []
   },
   {
@@ -469,10 +471,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.046,
+   "preis": 0.04625,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.48,
-   "rsi": 36.3,
+   "abstand_ema200_prozent": -2.93,
+   "rsi": 41.9,
    "signale": []
   },
   {
@@ -487,10 +489,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.49,
+   "preis": 5.505,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.33,
-   "rsi": 37.8,
+   "abstand_ema200_prozent": -3.04,
+   "rsi": 40.3,
    "signale": []
   },
   {
@@ -505,10 +507,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.372,
+   "preis": 7.419,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.33,
-   "rsi": 37.1,
+   "abstand_ema200_prozent": -2.69,
+   "rsi": 41.7,
    "signale": []
   },
   {
@@ -523,10 +525,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.85,
+   "preis": 40.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.49,
-   "rsi": 39.2,
+   "abstand_ema200_prozent": -1.81,
+   "rsi": 45.5,
    "signale": []
   },
   {
@@ -542,9 +544,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
-   "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 01:25:52 +0000"
+   "titel": "What Riot Platforms (RIOT) Doubters Overlooked",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-doubters-overlooked-020807711.html?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 02:08:07 +0000"
+  },
+  {
+   "coin": "ETH",
+   "titel": "Security Breach Could Be A Game Changer For Coinbase Stock (COIN)",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 02:09:33 +0000"
   }
  ],
  "alarme": [],
@@ -567,8 +575,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "3 token unlocks to watch in the fourth week of december 2026",
-  "wall street buys ethereum etfs again after a record 11-week exit",
   "panoptic v2 drained for ~$400k amid a spate of new defi hacks",
   "strategy adds 1,500 btc, spends nearly five times as much buying back strc",
   "barclays cut its strategy target to $75 from $175. it still sees 27% upside",
@@ -1166,7 +1172,9 @@
   "crypto market today, dec. 31: bitcoin's rally fizzles as prices slip below $50,000. can crypto rebound in 2027?",
   "spread-your-bets investing again trails stocks in volatile year",
   "xrp, stellar and chainlink have new financial-market catalysts. which could gain the most in 2027?",
-  "microstrategy's new financial experiment puts mstr stock on the line"
+  "microstrategy's new financial experiment puts mstr stock on the line",
+  "what riot platforms (riot) doubters overlooked",
+  "security breach could be a game changer for coinbase stock (coin)"
  ],
  "quellen": [
   "Binance"
