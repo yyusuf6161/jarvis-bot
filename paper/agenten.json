@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 12:06 UTC",
+ "erstellt": "2027-01-01 13:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.2,
-   "r_jetzt": -0.34,
+   "preis_jetzt": 463.6,
+   "r_jetzt": -0.31,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.3,
-    "stop_zuerst_prozent": 73.6,
-    "offen_prozent": 21.1,
-    "mittel_r": -0.62,
+    "ziel_zuerst_prozent": 5.4,
+    "stop_zuerst_prozent": 73.0,
+    "offen_prozent": 21.5,
+    "mittel_r": -0.6,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,13 +359,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49468.14,
+   "preis": 49381.35,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.23,
-   "rsi": 47.7,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.04,
+   "rsi": 45.7,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -379,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1614.0,
+   "preis": 1615.51,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.74,
-   "rsi": 55.8,
+   "abstand_ema200_prozent": 2.81,
+   "rsi": 56.6,
    "signale": []
   },
   {
@@ -397,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.7,
+   "preis": 60.71,
    "trend": "aufwärts",
    "abstand_ema200_prozent": 1.37,
-   "rsi": 55.5,
+   "rsi": 55.6,
    "signale": []
   },
   {
@@ -415,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.2,
+   "preis": 463.6,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.36,
-   "rsi": 45.7,
+   "abstand_ema200_prozent": 0.44,
+   "rsi": 47.0,
    "signale": []
   },
   {
@@ -433,13 +431,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7495,
+   "preis": 0.748,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.26,
-   "rsi": 55.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.43,
+   "rsi": 52.6,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -453,10 +449,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1282,
+   "preis": 0.1285,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.76,
-   "rsi": 61.1,
+   "abstand_ema200_prozent": 1.98,
+   "rsi": 62.2,
    "signale": []
   },
   {
@@ -473,13 +469,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04655,
+   "preis": 0.0465,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.07,
-   "rsi": 50.2,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": -2.15,
+   "rsi": 49.2,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -493,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.614,
+   "preis": 5.63,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.93,
-   "rsi": 58.6,
+   "abstand_ema200_prozent": -0.64,
+   "rsi": 60.7,
    "signale": []
   },
   {
@@ -511,10 +505,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.536,
+   "preis": 7.529,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.96,
-   "rsi": 54.2,
+   "abstand_ema200_prozent": -1.05,
+   "rsi": 53.5,
    "signale": []
   },
   {
@@ -529,10 +523,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.88,
+   "preis": 40.01,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.18,
-   "rsi": 46.0,
+   "abstand_ema200_prozent": -1.84,
+   "rsi": 48.7,
    "signale": []
   },
   {
@@ -548,9 +542,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037.",
-   "link": "https://www.ibtimes.com/michael-terpin-bitcoin-million-2037-3811386?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 11:05:17 +0000"
+   "titel": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
+   "link": "https://247wallst.com/investing/2027/01/01/coinbase-fell-by-nearly-60-in-12-months-this-wainwright-analyst-predicts-190-gains-in-the-next-12-months/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 12:27:26 +0000"
+  },
+  {
+   "coin": "BTC",
+   "titel": "When Will Bitcoin Recover? Two Reports Point to the Same Month",
+   "link": "https://beincrypto.com/bitcoin-bottom-zone-recovery-months-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 11:50:24 +0000"
   }
  ],
  "alarme": [],
@@ -573,8 +573,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "bitmine crosses 5% of eth supply as price gains outpace its weekly buying",
-  "ethereum etfs post $47.8m weekly inflow, but eth slips 6% from saturday’s high",
   "bitmine hits ‘alchemy of 5%’ goal: tom lee claims bmnr plays ‘an important leadership role’ in ethereum",
   "coinbase and kakao pay explore korean won-backed stablecoin for payments",
   "bitmine hits goal of owning 5% of ethereum’s circulating supply",
@@ -1172,7 +1170,9 @@
   "ethereum lost 46% in 2026. whales are now buying the wreckage",
   "bitcoin vs. ethereum vs. xrp: what $100 invested every new year since 2018 is worth today",
   "bitcoin pinned below $50k as 2027 heralds more rate pain",
-  "bitcoin is struggling to hold $50,000. but the 'godfather of crypto' says it could hit $1 million by 2037."
+  "bitcoin is struggling to hold $50,000. but the 'godfather of crypto' says it could hit $1 million by 2037.",
+  "coinbase fell by nearly 60% in 12 months: this wainwright analyst predicts 190% gains in the next 12 months",
+  "when will bitcoin recover? two reports point to the same month"
  ],
  "quellen": [
   "Binance"
