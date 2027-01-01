@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 01:05 UTC",
+ "erstellt": "2027-01-01 02:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.5,
-   "r_jetzt": -0.32,
+   "preis_jetzt": 462.3,
+   "r_jetzt": -0.39,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 5.1,
-    "stop_zuerst_prozent": 74.0,
-    "offen_prozent": 20.9,
-    "mittel_r": -0.63,
+    "ziel_zuerst_prozent": 4.4,
+    "stop_zuerst_prozent": 76.8,
+    "offen_prozent": 18.8,
+    "mittel_r": -0.67,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49279.47,
+   "preis": 49181.27,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.96,
-   "rsi": 41.0,
+   "abstand_ema200_prozent": 0.75,
+   "rsi": 39.6,
    "signale": []
   },
   {
@@ -377,13 +377,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1594.8,
+   "preis": 1588.37,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.75,
-   "rsi": 45.1,
-   "signale": [
-    "kreuzt EMA50"
-   ]
+   "abstand_ema200_prozent": 1.32,
+   "rsi": 42.5,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -397,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 59.91,
-   "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.12,
-   "rsi": 46.4,
+   "preis": 59.58,
+   "trend": "abwärts",
+   "abstand_ema200_prozent": -0.43,
+   "rsi": 43.4,
    "signale": []
   },
   {
@@ -417,10 +415,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.5,
+   "preis": 462.3,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.48,
-   "rsi": 44.2,
+   "abstand_ema200_prozent": 0.22,
+   "rsi": 41.6,
    "signale": []
   },
   {
@@ -435,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7403,
+   "preis": 0.7394,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.8,
-   "rsi": 38.3,
+   "abstand_ema200_prozent": -3.88,
+   "rsi": 37.4,
    "signale": []
   },
   {
@@ -453,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1242,
+   "preis": 0.1235,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.46,
-   "rsi": 41.4,
+   "abstand_ema200_prozent": -2.0,
+   "rsi": 38.8,
    "signale": []
   },
   {
@@ -471,10 +469,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04607,
+   "preis": 0.046,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.37,
-   "rsi": 37.3,
+   "abstand_ema200_prozent": -3.48,
+   "rsi": 36.3,
    "signale": []
   },
   {
@@ -489,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.506,
+   "preis": 5.49,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.09,
-   "rsi": 39.4,
+   "abstand_ema200_prozent": -3.33,
+   "rsi": 37.8,
    "signale": []
   },
   {
@@ -507,10 +505,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.393,
+   "preis": 7.372,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.09,
-   "rsi": 38.4,
+   "abstand_ema200_prozent": -3.33,
+   "rsi": 37.1,
    "signale": []
   },
   {
@@ -525,10 +523,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.94,
+   "preis": 39.85,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.3,
-   "rsi": 40.6,
+   "abstand_ema200_prozent": -2.49,
+   "rsi": 39.2,
    "signale": []
   },
   {
@@ -541,7 +539,14 @@
    "signale": []
   }
  ],
- "news": [],
+ "news": [
+  {
+   "coin": "BTC",
+   "titel": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+   "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 01:25:52 +0000"
+  }
+ ],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
@@ -562,7 +567,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "michael saylor says bitcoin’s biggest quantum test may be satoshi’s untouched $50b fortune — cracking his keys could tak",
   "3 token unlocks to watch in the fourth week of december 2026",
   "wall street buys ethereum etfs again after a record 11-week exit",
   "panoptic v2 drained for ~$400k amid a spate of new defi hacks",
@@ -1161,7 +1165,8 @@
   "ethereum researcher warns $500m in crypto privacy pools could be at risk",
   "crypto market today, dec. 31: bitcoin's rally fizzles as prices slip below $50,000. can crypto rebound in 2027?",
   "spread-your-bets investing again trails stocks in volatile year",
-  "xrp, stellar and chainlink have new financial-market catalysts. which could gain the most in 2027?"
+  "xrp, stellar and chainlink have new financial-market catalysts. which could gain the most in 2027?",
+  "microstrategy's new financial experiment puts mstr stock on the line"
  ],
  "quellen": [
   "Binance"

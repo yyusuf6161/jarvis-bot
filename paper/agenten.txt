@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-01 01:05 UTC
+JARVIS-AGENTEN · 2027-01-01 02:05 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -13,8 +13,8 @@ KONTEN
 
 OFFENE TRADES (9)
   BNB 1h KAUF · Haupt-Spur
-    Einstieg 469.10 · Stop 451.60 · Ziel 504.10 · jetzt 463.50 (-0.32 R)
-    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 5.1 % · Stop zuerst 74.0 % · offen 20.9 % · Ø -0.63 R → eher gegen den Trade
+    Einstieg 469.10 · Stop 451.60 · Ziel 504.10 · jetzt 462.30 (-0.39 R)
+    Time Machine (10,000x, 72 Kerzen): Ziel zuerst 4.4 % · Stop zuerst 76.8 % · offen 18.8 % · Ø -0.67 R → eher gegen den Trade
     Risiko: OK – alle Regeln eingehalten
     Budget: 0.619429 Stück, Einsatz 290.57 $, Gebühren ca. 0.58 $
   ETH 4h KAUF · Kauf-Spur
@@ -59,25 +59,26 @@ OFFENE TRADES (9)
     Budget: 0.003924 Stück, Einsatz 193.71 $, Gebühren ca. 0.39 $
 
 SCREENER
-  BTC   1h        49,279  Trend aufwärts EMA200  +0.96 %  RSI 41.0  
+  BTC   1h        49,181  Trend aufwärts EMA200  +0.75 %  RSI 39.6  
   BTC   4h        49,383  Trend abwärts  EMA200  -3.10 %  RSI 51.3  
-  ETH   1h         1,595  Trend aufwärts EMA200  +1.75 %  RSI 45.1  kreuzt EMA50
+  ETH   1h         1,588  Trend aufwärts EMA200  +1.32 %  RSI 42.5  
   ETH   4h         1,600  Trend aufwärts EMA200  +1.11 %  RSI 54.1  
-  SOL   1h         59.91  Trend aufwärts EMA200  +0.12 %  RSI 46.4  
+  SOL   1h         59.58  Trend abwärts  EMA200  -0.43 %  RSI 43.4  
   SOL   4h         59.81  Trend abwärts  EMA200  -4.31 %  RSI 48.9  kreuzt EMA50
-  BNB   1h        463.50  Trend aufwärts EMA200  +0.48 %  RSI 44.2  
+  BNB   1h        462.30  Trend aufwärts EMA200  +0.22 %  RSI 41.6  
   BNB   4h        463.60  Trend abwärts  EMA200  -3.70 %  RSI 50.3  
-  XRP   1h        0.7403  Trend abwärts  EMA200  -3.80 %  RSI 38.3  
+  XRP   1h        0.7394  Trend abwärts  EMA200  -3.88 %  RSI 37.4  
   XRP   4h        0.7398  Trend abwärts  EMA200  -9.73 %  RSI 36.4  
-  ADA   1h        0.1242  Trend abwärts  EMA200  -1.46 %  RSI 41.4  
+  ADA   1h        0.1235  Trend abwärts  EMA200  -2.00 %  RSI 38.8  
   ADA   4h        0.1247  Trend abwärts  EMA200  -5.95 %  RSI 47.6  
-  DOGE  1h        0.0461  Trend abwärts  EMA200  -3.37 %  RSI 37.3  
+  DOGE  1h        0.0460  Trend abwärts  EMA200  -3.48 %  RSI 36.3  
   DOGE  4h        0.0461  Trend abwärts  EMA200  -8.73 %  RSI 41.9  
-  AVAX  1h        5.5060  Trend abwärts  EMA200  -3.09 %  RSI 39.4  
+  AVAX  1h        5.4900  Trend abwärts  EMA200  -3.33 %  RSI 37.8  
   AVAX  4h        5.5130  Trend abwärts  EMA200  -8.33 %  RSI 41.6  
-  LINK  1h        7.3930  Trend abwärts  EMA200  -3.09 %  RSI 38.4  
+  LINK  1h        7.3720  Trend abwärts  EMA200  -3.33 %  RSI 37.1  
   LINK  4h        7.4080  Trend abwärts  EMA200  -6.91 %  RSI 42.8  
-  LTC   1h         39.94  Trend abwärts  EMA200  -2.30 %  RSI 40.6  
+  LTC   1h         39.85  Trend abwärts  EMA200  -2.49 %  RSI 39.2  
   LTC   4h         40.00  Trend abwärts  EMA200  -3.46 %  RSI 45.2  
 
-NEWS (0 neu)
+NEWS (1 neu)
+  BTC: MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line
