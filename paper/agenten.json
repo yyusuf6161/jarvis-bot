@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 08:05 UTC",
+ "erstellt": "2027-01-01 09:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 463.3,
-   "r_jetzt": -0.33,
+   "preis_jetzt": 463.2,
+   "r_jetzt": -0.34,
    "ziel_r": 2.0,
    "time_machine": {
     "ziel_zuerst_prozent": 5.3,
-    "stop_zuerst_prozent": 73.7,
-    "offen_prozent": 21.0,
-    "mittel_r": -0.62,
+    "stop_zuerst_prozent": 74.4,
+    "offen_prozent": 20.3,
+    "mittel_r": -0.63,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49422.96,
+   "preis": 49392.58,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.19,
-   "rsi": 46.5,
+   "abstand_ema200_prozent": 1.12,
+   "rsi": 45.9,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1600.36,
+   "preis": 1601.36,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.98,
-   "rsi": 49.6,
+   "abstand_ema200_prozent": 2.03,
+   "rsi": 50.2,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.18,
+   "preis": 60.28,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.55,
-   "rsi": 50.4,
+   "abstand_ema200_prozent": 0.71,
+   "rsi": 51.6,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 463.3,
+   "preis": 463.2,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.4,
-   "rsi": 45.8,
+   "abstand_ema200_prozent": 0.38,
+   "rsi": 45.6,
    "signale": []
   },
   {
@@ -431,10 +431,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7427,
+   "preis": 0.7436,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.24,
-   "rsi": 44.6,
+   "abstand_ema200_prozent": -3.1,
+   "rsi": 46.2,
    "signale": []
   },
   {
@@ -449,10 +449,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1257,
+   "preis": 0.1255,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.19,
-   "rsi": 51.8,
+   "abstand_ema200_prozent": -0.34,
+   "rsi": 50.7,
    "signale": []
   },
   {
@@ -467,10 +467,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04644,
+   "preis": 0.04633,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.39,
-   "rsi": 48.0,
+   "abstand_ema200_prozent": -2.59,
+   "rsi": 46.0,
    "signale": []
   },
   {
@@ -485,10 +485,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.543,
+   "preis": 5.557,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.23,
-   "rsi": 48.4,
+   "abstand_ema200_prozent": -1.97,
+   "rsi": 50.6,
    "signale": []
   },
   {
@@ -503,10 +503,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.433,
+   "preis": 7.445,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.37,
-   "rsi": 45.4,
+   "abstand_ema200_prozent": -2.19,
+   "rsi": 46.6,
    "signale": []
   },
   {
@@ -521,10 +521,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.66,
+   "preis": 39.71,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.8,
-   "rsi": 40.6,
+   "abstand_ema200_prozent": -2.66,
+   "rsi": 41.8,
    "signale": []
   },
   {
@@ -539,10 +539,10 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
-   "link": "https://www.fool.com/investing/2027/01/01/bitcoin-fell-44-in-2026-here-s-what-a-crypto-winter-means-for-coinbase-in-2027/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 07:53:01 +0000"
+   "coin": "ETH",
+   "titel": "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage",
+   "link": "https://beincrypto.com/ethereum-whales-buying-2026-price-drop/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 08:15:24 +0000"
   }
  ],
  "alarme": [],
@@ -565,7 +565,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "5 big funds bought hut 8 last quarter. it’s down 28% since. time to buy?",
   "decrypt’s person of the year 2026: jensen huang, the man the ai industry can’t afford to lose",
   "strategy keeps stacking bitcoin through the drawdown",
   "arbitrum breaks crypto’s sacred rule again to recover binance funds",
@@ -1164,7 +1163,8 @@
   "crypto hackers ended 2026 with their busiest month of the year",
   "could ai crack bitcoin's oldest mystery in 2027? franklin crypto says yes",
   "bitcoin and ethereum in january 2027: 4 dates to watch",
-  "bitcoin fell 44% in 2026. here's what a crypto winter means for coinbase in 2027."
+  "bitcoin fell 44% in 2026. here's what a crypto winter means for coinbase in 2027.",
+  "ethereum lost 46% in 2026. whales are now buying the wreckage"
  ],
  "quellen": [
   "Binance"
