@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-01 18:06 UTC",
+ "erstellt": "2027-01-01 19:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1084.21,
@@ -20,14 +20,14 @@
    "einstieg": 469.1,
    "stop": 451.6,
    "ziel": 504.1,
-   "preis_jetzt": 465.3,
-   "r_jetzt": -0.22,
+   "preis_jetzt": 463.4,
+   "r_jetzt": -0.33,
    "ziel_r": 2.0,
    "time_machine": {
-    "ziel_zuerst_prozent": 6.6,
-    "stop_zuerst_prozent": 68.5,
-    "offen_prozent": 24.9,
-    "mittel_r": -0.52,
+    "ziel_zuerst_prozent": 5.0,
+    "stop_zuerst_prozent": 74.1,
+    "offen_prozent": 20.9,
+    "mittel_r": -0.62,
     "wiederholungen": 10000,
     "kerzen_voraus": 72,
     "seed": 19,
@@ -359,10 +359,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 49203.07,
+   "preis": 49015.15,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.65,
-   "rsi": 44.4,
+   "abstand_ema200_prozent": 0.26,
+   "rsi": 40.6,
    "signale": []
   },
   {
@@ -377,10 +377,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1620.16,
+   "preis": 1613.31,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.96,
-   "rsi": 57.0,
+   "abstand_ema200_prozent": 2.5,
+   "rsi": 52.7,
    "signale": []
   },
   {
@@ -395,10 +395,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 60.96,
+   "preis": 60.67,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 1.71,
-   "rsi": 57.3,
+   "abstand_ema200_prozent": 1.22,
+   "rsi": 52.9,
    "signale": []
   },
   {
@@ -413,10 +413,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 465.3,
+   "preis": 463.4,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 0.79,
-   "rsi": 52.8,
+   "abstand_ema200_prozent": 0.37,
+   "rsi": 47.4,
    "signale": [
     "kreuzt EMA50"
    ]
@@ -433,10 +433,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7524,
+   "preis": 0.7506,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.75,
-   "rsi": 57.3,
+   "abstand_ema200_prozent": -1.97,
+   "rsi": 54.4,
    "signale": []
   },
   {
@@ -451,10 +451,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1289,
+   "preis": 0.1278,
    "trend": "aufwärts",
-   "abstand_ema200_prozent": 2.16,
-   "rsi": 59.3,
+   "abstand_ema200_prozent": 1.28,
+   "rsi": 53.4,
    "signale": []
   },
   {
@@ -469,10 +469,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04637,
+   "preis": 0.04606,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.31,
-   "rsi": 47.5,
+   "abstand_ema200_prozent": -2.94,
+   "rsi": 41.7,
    "signale": []
   },
   {
@@ -487,10 +487,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.664,
+   "preis": 5.651,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.03,
-   "rsi": 61.5,
+   "abstand_ema200_prozent": -0.26,
+   "rsi": 58.9,
    "signale": []
   },
   {
@@ -505,10 +505,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.571,
+   "preis": 7.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.45,
-   "rsi": 55.7,
+   "abstand_ema200_prozent": -0.98,
+   "rsi": 51.7,
    "signale": []
   },
   {
@@ -523,13 +523,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 40.73,
+   "preis": 40.48,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -0.01,
-   "rsi": 60.1,
-   "signale": [
-    "Ausbruch über 20-Kerzen-Hoch"
-   ]
+   "abstand_ema200_prozent": -0.62,
+   "rsi": 55.5,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -544,39 +542,27 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 18:01:03 +0000"
+   "titel": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+   "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 18:33:00 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Prediction: Could XRP Fall Below 70 Cents in January?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-xrp-fall-below-70-cents-in-january/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 17:40:42 +0000"
+   "titel": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly",
+   "link": "https://247wallst.com/investing/2027/01/01/buy-coinbase-near-95-users-are-fleeing-binance-giving-patient-investors-one-reason-to-size-in-slowly/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:57:58 +0000"
   },
   {
    "coin": "BTC",
-   "titel": "Relay Starts Restoring Cross-Chain Swaps in Stages After New Year’s Day Shutdown",
-   "link": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 17:31:00 +0000"
+   "titel": "Could Ethereum Reach $2,000 After Reclaiming Its 50-Day Average?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-ethereum-reach-2000-after-reclaiming-its-50-day-average/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 17:57:19 +0000"
   },
   {
-   "coin": "BTC",
-   "titel": "Has Buying Bitcoin on New Year’s Day Historically Paid Off?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 17:29:32 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 17:08:23 +0000"
-  },
-  {
-   "coin": "BTC",
-   "titel": "COIN Stock Is at the Center of a Bigger Crypto Market Story",
-   "link": "https://247wallst.com/investing/2027/01/01/coin-stock-is-at-the-center-of-a-bigger-crypto-market-story/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 17:04:26 +0000"
+   "coin": "XRP",
+   "titel": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/chatgpt-predicts-xrps-price-if-its-etf-assets-double-in-2027/?.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 18:52:45 +0000"
   }
  ],
  "alarme": [],
@@ -599,10 +585,6 @@
   "Haupt-Spur|DOGEUSDT|1h|1798639200000|Ziel"
  ],
  "news_gesehen": [
-  "is coinbase giving up on altcoins? ceo hints at major business shift",
-  "justin sun ate a $6.2 million banana, but his bitcoin gift was pricier",
-  "how tokenization reshapes the capital markets; ai agents start trading for retail",
-  "ethdenver taps anvil to secure hackathon prizes onchain",
   "ethereum price prediction: downtrend may resume as selling pressure ramps up at $1,500",
   "solana speeds up quantum-safety timeline to february 2027",
   "blackrock sees a $319 trillion opportunity coming to crypto",
@@ -1198,7 +1180,11 @@
   "relay starts restoring cross-chain swaps in stages after new year’s day shutdown",
   "has buying bitcoin on new year’s day historically paid off?",
   "is strategy (mstr) a bargain after bitcoin’s 45% slide?",
-  "coin stock is at the center of a bigger crypto market story"
+  "coin stock is at the center of a bigger crypto market story",
+  "bitcoin starts 2027 below $50k as etfs post record $7.29b annual outflows",
+  "buy coinbase near $95: users are fleeing binance, giving patient investors one reason to size in slowly",
+  "could ethereum reach $2,000 after reclaiming its 50-day average?",
+  "chatgpt predicts xrp’s price if its etf assets double in 2027"
  ],
  "quellen": [
   "Binance"
