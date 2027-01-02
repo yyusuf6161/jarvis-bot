@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-02 04:05 UTC
+JARVIS-AGENTEN · 2027-01-02 05:05 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -74,26 +74,25 @@ OFFENE TRADES (12)
     Budget: 6600.131276 Stück, Einsatz 290.47 $, Gebühren ca. 0.58 $
 
 SCREENER
-  BTC   1h        47,291  Trend abwärts  EMA200  -3.06 %  RSI 29.0  überverkauft (RSI < 30)
+  BTC   1h        46,993  Trend abwärts  EMA200  -3.64 %  RSI 26.3  überverkauft (RSI < 30)
   BTC   4h        47,291  Trend abwärts  EMA200  -6.88 %  RSI 35.1  
-  ETH   1h         1,544  Trend abwärts  EMA200  -1.82 %  RSI 31.2  
+  ETH   1h         1,531  Trend abwärts  EMA200  -2.65 %  RSI 27.7  überverkauft (RSI < 30)
   ETH   4h         1,544  Trend abwärts  EMA200  -2.38 %  RSI 40.0  
-  SOL   1h         58.06  Trend abwärts  EMA200  -2.99 %  RSI 34.1  
+  SOL   1h         57.67  Trend abwärts  EMA200  -3.60 %  RSI 31.6  
   SOL   4h         58.06  Trend abwärts  EMA200  -6.77 %  RSI 38.3  Bruch unter 20-Kerzen-Tief
-  BNB   1h        449.00  Trend abwärts  EMA200  -2.58 %  RSI 31.4  
+  BNB   1h        446.90  Trend abwärts  EMA200  -3.01 %  RSI 28.9  überverkauft (RSI < 30)
   BNB   4h        449.00  Trend abwärts  EMA200  -6.39 %  RSI 35.6  
-  XRP   1h        0.7236  Trend abwärts  EMA200  -5.13 %  RSI 32.3  
+  XRP   1h        0.7207  Trend abwärts  EMA200  -5.45 %  RSI 30.3  
   XRP   4h        0.7236  Trend abwärts  EMA200 -11.15 %  RSI 32.3  
-  ADA   1h        0.1212  Trend abwärts  EMA200  -3.75 %  RSI 32.5  
+  ADA   1h        0.1200  Trend abwärts  EMA200  -4.66 %  RSI 29.3  überverkauft (RSI < 30)
   ADA   4h        0.1212  Trend abwärts  EMA200  -8.24 %  RSI 40.1  
-  DOGE  1h        0.0438  Trend abwärts  EMA200  -7.09 %  RSI 28.0  überverkauft (RSI < 30)
+  DOGE  1h        0.0438  Trend abwärts  EMA200  -7.17 %  RSI 27.4  überverkauft (RSI < 30)
   DOGE  4h        0.0438  Trend abwärts  EMA200 -12.67 %  RSI 29.4  überverkauft (RSI < 30)
-  AVAX  1h        5.3400  Trend abwärts  EMA200  -5.42 %  RSI 28.3  überverkauft (RSI < 30)
+  AVAX  1h        5.3180  Trend abwärts  EMA200  -5.76 %  RSI 26.9  überverkauft (RSI < 30)
   AVAX  4h        5.3400  Trend abwärts  EMA200 -10.70 %  RSI 35.0  Bruch unter 20-Kerzen-Tief
-  LINK  1h        7.1650  Trend abwärts  EMA200  -5.43 %  RSI 32.2  
+  LINK  1h        7.1160  Trend abwärts  EMA200  -6.02 %  RSI 29.9  überverkauft (RSI < 30)
   LINK  4h        7.1650  Trend abwärts  EMA200  -9.48 %  RSI 35.5  
-  LTC   1h         38.62  Trend abwärts  EMA200  -4.90 %  RSI 33.0  
+  LTC   1h         38.58  Trend abwärts  EMA200  -4.96 %  RSI 32.6  
   LTC   4h         38.62  Trend abwärts  EMA200  -6.48 %  RSI 37.0  Bruch unter 20-Kerzen-Tief
 
-NEWS (1 neu)
-  BTC: TeraWulf (WULF) Fell While It Turned A Profit
+NEWS (0 neu)

@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 04:05 UTC",
+ "erstellt": "2027-01-02 05:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -473,10 +473,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47291.41,
+   "preis": 46992.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.06,
-   "rsi": 29.0,
+   "abstand_ema200_prozent": -3.64,
+   "rsi": 26.3,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -493,11 +493,13 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1544.48,
+   "preis": 1530.96,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.82,
-   "rsi": 31.2,
-   "signale": []
+   "abstand_ema200_prozent": -2.65,
+   "rsi": 27.7,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "ETH",
@@ -511,10 +513,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.06,
+   "preis": 57.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.99,
-   "rsi": 34.1,
+   "abstand_ema200_prozent": -3.6,
+   "rsi": 31.6,
    "signale": []
   },
   {
@@ -531,11 +533,13 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 449.0,
+   "preis": 446.9,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.58,
-   "rsi": 31.4,
-   "signale": []
+   "abstand_ema200_prozent": -3.01,
+   "rsi": 28.9,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "BNB",
@@ -549,10 +553,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7236,
+   "preis": 0.7207,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.13,
-   "rsi": 32.3,
+   "abstand_ema200_prozent": -5.45,
+   "rsi": 30.3,
    "signale": []
   },
   {
@@ -567,11 +571,13 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1212,
+   "preis": 0.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.75,
-   "rsi": 32.5,
-   "signale": []
+   "abstand_ema200_prozent": -4.66,
+   "rsi": 29.3,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "ADA",
@@ -585,10 +591,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04384,
+   "preis": 0.04377,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.09,
-   "rsi": 28.0,
+   "abstand_ema200_prozent": -7.17,
+   "rsi": 27.4,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -607,10 +613,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.34,
+   "preis": 5.318,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.42,
-   "rsi": 28.3,
+   "abstand_ema200_prozent": -5.76,
+   "rsi": 26.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -629,11 +635,13 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.165,
+   "preis": 7.116,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.43,
-   "rsi": 32.2,
-   "signale": []
+   "abstand_ema200_prozent": -6.02,
+   "rsi": 29.9,
+   "signale": [
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -647,10 +655,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.62,
+   "preis": 38.58,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.9,
-   "rsi": 33.0,
+   "abstand_ema200_prozent": -4.96,
+   "rsi": 32.6,
    "signale": []
   },
   {
@@ -665,14 +673,7 @@
    ]
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "TeraWulf (WULF) Fell While It Turned A Profit",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-fell-while-turned-031203919.html?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 03:12:03 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
