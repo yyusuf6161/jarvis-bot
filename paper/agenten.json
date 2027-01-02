@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 08:06 UTC",
+ "erstellt": "2027-01-02 09:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -549,10 +549,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46784.56,
+   "preis": 46950.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.95,
-   "rsi": 25.2,
+   "abstand_ema200_prozent": -3.58,
+   "rsi": 29.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -569,10 +569,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1522.62,
+   "preis": 1523.83,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.09,
-   "rsi": 25.7,
+   "abstand_ema200_prozent": -2.99,
+   "rsi": 26.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -591,13 +591,11 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.27,
+   "preis": 57.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.16,
-   "rsi": 29.1,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.73,
+   "rsi": 32.7,
+   "signale": []
   },
   {
    "coin": "SOL",
@@ -611,13 +609,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 445.5,
+   "preis": 446.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.22,
-   "rsi": 28.0,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -2.97,
+   "rsi": 31.1,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -631,10 +627,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7157,
+   "preis": 0.7172,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.95,
-   "rsi": 26.9,
+   "abstand_ema200_prozent": -5.7,
+   "rsi": 29.7,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -654,11 +650,12 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1184,
+   "preis": 0.1179,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.77,
-   "rsi": 25.8,
+   "abstand_ema200_prozent": -6.11,
+   "rsi": 24.6,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -676,13 +673,11 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04354,
+   "preis": 0.04379,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.46,
-   "rsi": 25.4,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.86,
+   "rsi": 31.4,
+   "signale": []
   },
   {
    "coin": "DOGE",
@@ -698,10 +693,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.321,
+   "preis": 5.31,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.55,
-   "rsi": 27.9,
+   "abstand_ema200_prozent": -5.69,
+   "rsi": 27.0,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -718,14 +713,11 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.048,
+   "preis": 7.075,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.73,
-   "rsi": 26.7,
-   "signale": [
-    "Bruch unter 20-Kerzen-Tief",
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -6.32,
+   "rsi": 30.0,
+   "signale": []
   },
   {
    "coin": "LINK",
@@ -741,13 +733,11 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.07,
+   "preis": 38.27,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.05,
-   "rsi": 28.5,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.5,
+   "rsi": 33.1,
+   "signale": []
   },
   {
    "coin": "LTC",
@@ -763,10 +753,10 @@
  ],
  "news": [
   {
-   "coin": "BTC",
-   "titel": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'",
-   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-bitcoin-new-year-plunge-2027-btc-another-disastrous-year/cAuXs76RaWW?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 07:44:01 +0000"
+   "coin": "SOL",
+   "titel": "Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move?",
+   "link": "https://www.fool.com/investing/2027/01/02/solana-has-skyrocketed-in-value-before-is-tokenization-the-next-big-catalyst/?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 08:20:02 +0000"
   }
  ],
  "alarme": [],
@@ -790,7 +780,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1798113600000|Stop"
  ],
  "news_gesehen": [
-  "5% of ethereum supply has bitmine immersion technologies (bmnr) looking cheap or risky",
   "beyond ethereum: how tron became the powerhouse of usdt payments",
   "bitmine’s $20 billion ethereum buying spree is over",
   "why is xrp’s price still falling despite etf outflows slowing?",
@@ -1389,7 +1378,8 @@
   "crypto’s brutal 2026 had some unlikely winners — these 5 coins defied the rout, with one surging nearly 1,900%",
   "could pepe outperform dogecoin for a second straight year?",
   "terawulf (wulf) fell while it turned a profit",
-  "peter schiff says bitcoin's new year's plunge is an 'ominous start' to 2027, warns btc could be headed for 'another disa"
+  "peter schiff says bitcoin's new year's plunge is an 'ominous start' to 2027, warns btc could be headed for 'another disa",
+  "solana has skyrocketed in value before. is tokenization the next big catalyst for a massive price move?"
  ],
  "quellen": [
   "Binance"
