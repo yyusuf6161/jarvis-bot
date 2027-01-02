@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 02:06 UTC",
+ "erstellt": "2027-01-02 03:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -397,10 +397,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47195.93,
+   "preis": 47228.61,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.32,
-   "rsi": 26.8,
+   "abstand_ema200_prozent": -3.22,
+   "rsi": 27.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -420,10 +420,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1548.77,
+   "preis": 1544.59,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.58,
-   "rsi": 32.3,
+   "abstand_ema200_prozent": -1.83,
+   "rsi": 31.2,
    "signale": []
   },
   {
@@ -440,10 +440,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.19,
+   "preis": 57.92,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.83,
-   "rsi": 34.0,
+   "abstand_ema200_prozent": -3.25,
+   "rsi": 32.3,
    "signale": []
   },
   {
@@ -460,13 +460,11 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 448.3,
+   "preis": 448.5,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.78,
-   "rsi": 29.5,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -2.71,
+   "rsi": 30.0,
+   "signale": []
   },
   {
    "coin": "BNB",
@@ -483,13 +481,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7219,
+   "preis": 0.7224,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.45,
-   "rsi": 29.9,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.33,
+   "rsi": 30.6,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -507,7 +503,7 @@
    "intervall": "1h",
    "preis": 0.1211,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.9,
+   "abstand_ema200_prozent": -3.87,
    "rsi": 31.9,
    "signale": []
   },
@@ -525,10 +521,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04379,
+   "preis": 0.04384,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.33,
-   "rsi": 27.1,
+   "abstand_ema200_prozent": -7.16,
+   "rsi": 28.0,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -547,10 +543,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.349,
+   "preis": 5.329,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.37,
-   "rsi": 27.7,
+   "abstand_ema200_prozent": -5.67,
+   "rsi": 26.5,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -569,10 +565,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.18,
+   "preis": 7.189,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.33,
-   "rsi": 32.5,
+   "abstand_ema200_prozent": -5.16,
+   "rsi": 33.4,
    "signale": []
   },
   {
@@ -589,10 +585,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.77,
+   "preis": 38.64,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.63,
-   "rsi": 34.4,
+   "abstand_ema200_prozent": -4.9,
+   "rsi": 33.2,
    "signale": []
   },
   {
@@ -608,9 +604,15 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030/?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 01:41:51 +0000"
+   "titel": "Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-brutal-2026-had-unlikely-013006426.html?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 01:30:06 +0000"
+  },
+  {
+   "coin": "DOGE",
+   "titel": "Could Pepe Outperform Dogecoin for a Second Straight Year?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-pepe-outperform-dogecoin-for-a-second-straight-year/?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 02:08:50 +0000"
   }
  ],
  "alarme": [],
@@ -634,8 +636,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1798113600000|Stop"
  ],
  "news_gesehen": [
-  "are bitcoin’s biggest gains already behind it?",
-  "riot platforms keeps losing ground: why cantor fitzgerald still sees 88% upside",
   "tom lee ends bitmine's eth buying spree after $11b loss",
   "tom lee reiterates that bitmine is done buying ethereum",
   "5% of ethereum supply has bitmine immersion technologies (bmnr) looking cheap or risky",
@@ -1233,7 +1233,9 @@
   "what could 50,000 dogecoin be worth by 2032?",
   "is quantum computing the 'big bad wolf' threatening bitcoin and cybersecurity? d-wave ceo says it's 'actually the soluti",
   "us-israel strikes on iran wipe out bitcoin’s new year recovery",
-  "could $5,000 in avalanche or solana become $25,000 by 2030?"
+  "could $5,000 in avalanche or solana become $25,000 by 2030?",
+  "crypto’s brutal 2026 had some unlikely winners — these 5 coins defied the rout, with one surging nearly 1,900%",
+  "could pepe outperform dogecoin for a second straight year?"
  ],
  "quellen": [
   "Binance"
