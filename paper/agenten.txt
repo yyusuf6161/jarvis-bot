@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-02 11:06 UTC
+JARVIS-AGENTEN · 2027-01-02 11:19 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -105,5 +105,4 @@ SCREENER
   LTC   1h         38.45  Trend abwärts  EMA200  -4.96 %  RSI 37.1  
   LTC   4h         38.07  Trend abwärts  EMA200  -7.74 %  RSI 33.9  Bruch unter 20-Kerzen-Tief
 
-NEWS (1 neu)
-  BTC: Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran
+NEWS (0 neu)

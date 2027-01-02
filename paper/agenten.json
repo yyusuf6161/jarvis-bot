@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 11:06 UTC",
+ "erstellt": "2027-01-02 11:19 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -744,14 +744,7 @@
    ]
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/oil-linked-crypto-futures-surge-104613525.html?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 10:46:13 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
