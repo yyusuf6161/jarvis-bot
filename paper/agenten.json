@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 00:05 UTC",
+ "erstellt": "2027-01-02 01:05 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -397,11 +397,12 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 47381.01,
+   "preis": 46827.94,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.01,
-   "rsi": 21.9,
+   "abstand_ema200_prozent": -4.1,
+   "rsi": 18.4,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -420,10 +421,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1550.28,
+   "preis": 1535.12,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -1.52,
-   "rsi": 27.7,
+   "abstand_ema200_prozent": -2.46,
+   "rsi": 24.4,
    "signale": [
     "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
@@ -443,11 +444,14 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 58.63,
+   "preis": 57.53,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.16,
-   "rsi": 31.8,
-   "signale": []
+   "abstand_ema200_prozent": -3.96,
+   "rsi": 25.3,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "SOL",
@@ -463,11 +467,12 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 449.7,
+   "preis": 445.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.54,
-   "rsi": 24.8,
+   "abstand_ema200_prozent": -3.53,
+   "rsi": 20.7,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -486,11 +491,14 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7298,
+   "preis": 0.7184,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.52,
-   "rsi": 31.7,
-   "signale": []
+   "abstand_ema200_prozent": -5.96,
+   "rsi": 24.8,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "XRP",
@@ -506,11 +514,14 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1225,
+   "preis": 0.1203,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.87,
-   "rsi": 32.9,
-   "signale": []
+   "abstand_ema200_prozent": -4.58,
+   "rsi": 27.6,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "ADA",
@@ -526,10 +537,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04401,
+   "preis": 0.0435,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -7.01,
-   "rsi": 24.7,
+   "abstand_ema200_prozent": -8.01,
+   "rsi": 21.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -548,11 +559,12 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.415,
+   "preis": 5.327,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.31,
-   "rsi": 29.5,
+   "abstand_ema200_prozent": -5.81,
+   "rsi": 24.1,
    "signale": [
+    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -570,11 +582,14 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.215,
+   "preis": 7.117,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -4.98,
-   "rsi": 30.3,
-   "signale": []
+   "abstand_ema200_prozent": -6.21,
+   "rsi": 26.2,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief",
+    "überverkauft (RSI < 30)"
+   ]
   },
   {
    "coin": "LINK",
@@ -590,11 +605,13 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 39.25,
+   "preis": 38.62,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.54,
-   "rsi": 37.8,
-   "signale": []
+   "abstand_ema200_prozent": -5.04,
+   "rsi": 31.7,
+   "signale": [
+    "Bruch unter 20-Kerzen-Tief"
+   ]
   },
   {
    "coin": "LTC",
@@ -609,26 +626,24 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-hyperliquid-reach-a-new-all-time-high-in-2027/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 22:57:12 +0000"
+   "titel": "What Could 50,000 Dogecoin Be Worth by 2032?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-could-50000-dogecoin-be-worth-by-2032/?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 00:46:18 +0000"
   },
   {
-   "coin": "ADA",
-   "titel": "What Could $1,000 in Aptos or Cardano Be Worth by 2030?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/what-could-1000-in-aptos-or-cardano-be-worth-by-2030/?.tsrc=rss",
-   "datum": "Fri, 01 Jan 2027 23:24:59 +0000"
+   "coin": "BTC",
+   "titel": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+   "link": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-big-bad-wolf-000106101.html?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 00:01:06 +0000"
   },
   {
-   "coin": "LINK",
-   "titel": "Bitcoin Dominance Falls to July 2024 Levels. Why Are Altcoin Holders Still Losing?",
-   "link": "https://beincrypto.com/bitcoin-dominance-july-2024-altcoin-losses/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-   "datum": "Tue, 22 Dec 2026 04:57:28 +0000"
+   "coin": "BTC",
+   "titel": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+   "link": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+   "datum": "Fri, 01 Jan 2027 23:36:23 +0000"
   }
  ],
- "alarme": [
-  "⚠️ BTC KAUF (Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R) ist kurz vor dem Stop: jetzt 47,381 $, Stop 46,903 $"
- ],
+ "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|SOLUSDT|4h|1796601600000|Stop",
@@ -649,9 +664,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1798113600000|Stop"
  ],
  "news_gesehen": [
-  "why bitcoin’s quantum problem may need satoshi nakamoto to return",
-  "cleanspark sinks 7% as kbw cuts target on quantum fears: “cryptographic uncertainty keeps us sidelined”",
-  "'leverage has not left the market' as bitcoin holds near $45k",
   "hive digital technologies joins russell 2000 and russell 3000 indexes",
   "are bitcoin’s biggest gains already behind it?",
   "riot platforms keeps losing ground: why cantor fitzgerald still sees 88% upside",
@@ -1248,7 +1260,10 @@
   "usdt dominance flashes a signal not seen since the ftx collapse",
   "prediction: could hyperliquid reach a new all-time high in 2027?",
   "what could $1,000 in aptos or cardano be worth by 2030?",
-  "bitcoin dominance falls to july 2024 levels. why are altcoin holders still losing?"
+  "bitcoin dominance falls to july 2024 levels. why are altcoin holders still losing?",
+  "what could 50,000 dogecoin be worth by 2032?",
+  "is quantum computing the 'big bad wolf' threatening bitcoin and cybersecurity? d-wave ceo says it's 'actually the soluti",
+  "us-israel strikes on iran wipe out bitcoin’s new year recovery"
  ],
  "quellen": [
   "Binance"
