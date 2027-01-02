@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 09:05 UTC",
+ "erstellt": "2027-01-02 10:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -549,10 +549,10 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46950.5,
+   "preis": 46938.29,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.58,
-   "rsi": 29.6,
+   "abstand_ema200_prozent": -3.57,
+   "rsi": 29.5,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -569,10 +569,10 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1523.83,
+   "preis": 1521.43,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.99,
-   "rsi": 26.6,
+   "abstand_ema200_prozent": -3.11,
+   "rsi": 25.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -591,10 +591,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.5,
+   "preis": 57.42,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.73,
-   "rsi": 32.7,
+   "abstand_ema200_prozent": -3.83,
+   "rsi": 32.1,
    "signale": []
   },
   {
@@ -609,10 +609,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 446.5,
+   "preis": 447.0,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.97,
-   "rsi": 31.1,
+   "abstand_ema200_prozent": -2.84,
+   "rsi": 32.7,
    "signale": []
   },
   {
@@ -627,10 +627,10 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7172,
+   "preis": 0.7173,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.7,
-   "rsi": 29.7,
+   "abstand_ema200_prozent": -5.63,
+   "rsi": 29.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -650,12 +650,11 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1179,
+   "preis": 0.1175,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.11,
-   "rsi": 24.6,
+   "abstand_ema200_prozent": -6.37,
+   "rsi": 23.7,
    "signale": [
-    "Bruch unter 20-Kerzen-Tief",
     "überverkauft (RSI < 30)"
    ]
   },
@@ -673,10 +672,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04379,
+   "preis": 0.04377,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.86,
-   "rsi": 31.4,
+   "abstand_ema200_prozent": -6.84,
+   "rsi": 31.2,
    "signale": []
   },
   {
@@ -693,10 +692,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.31,
+   "preis": 5.295,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.69,
-   "rsi": 27.0,
+   "abstand_ema200_prozent": -5.9,
+   "rsi": 25.8,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -713,10 +712,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.075,
+   "preis": 7.077,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.32,
-   "rsi": 30.0,
+   "abstand_ema200_prozent": -6.23,
+   "rsi": 30.3,
    "signale": []
   },
   {
@@ -733,10 +732,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.27,
+   "preis": 38.34,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.5,
-   "rsi": 33.1,
+   "abstand_ema200_prozent": -5.28,
+   "rsi": 34.6,
    "signale": []
   },
   {
@@ -753,10 +752,10 @@
  ],
  "news": [
   {
-   "coin": "SOL",
-   "titel": "Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move?",
-   "link": "https://www.fool.com/investing/2027/01/02/solana-has-skyrocketed-in-value-before-is-tokenization-the-next-big-catalyst/?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 08:20:02 +0000"
+   "coin": "BTC",
+   "titel": "Bitcoin founder’s £40bn hoard threatened by quantum advances",
+   "link": "https://uk.finance.yahoo.com/news/bitcoin-founder-40bn-hoard-threatened-090000590.html?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 09:00:00 +0000"
   }
  ],
  "alarme": [],
@@ -780,7 +779,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1798113600000|Stop"
  ],
  "news_gesehen": [
-  "beyond ethereum: how tron became the powerhouse of usdt payments",
   "bitmine’s $20 billion ethereum buying spree is over",
   "why is xrp’s price still falling despite etf outflows slowing?",
   "bitmine's tom lee says the crypto market sell-off is \"largely behind us.\" here's why he's right.",
@@ -1379,7 +1377,8 @@
   "could pepe outperform dogecoin for a second straight year?",
   "terawulf (wulf) fell while it turned a profit",
   "peter schiff says bitcoin's new year's plunge is an 'ominous start' to 2027, warns btc could be headed for 'another disa",
-  "solana has skyrocketed in value before. is tokenization the next big catalyst for a massive price move?"
+  "solana has skyrocketed in value before. is tokenization the next big catalyst for a massive price move?",
+  "bitcoin founder’s £40bn hoard threatened by quantum advances"
  ],
  "quellen": [
   "Binance"
