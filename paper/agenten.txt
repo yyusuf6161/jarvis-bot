@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-02 03:06 UTC
+JARVIS-AGENTEN · 2027-01-02 03:20 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -85,6 +85,4 @@ SCREENER
   LTC   1h         38.64  Trend abwärts  EMA200  -4.90 %  RSI 33.2  
   LTC   4h         39.25  Trend abwärts  EMA200  -4.99 %  RSI 41.0  
 
-NEWS (2 neu)
-  BTC: Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%
-  DOGE: Could Pepe Outperform Dogecoin for a Second Straight Year?
+NEWS (0 neu)

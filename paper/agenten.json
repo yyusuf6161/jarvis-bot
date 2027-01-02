@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 03:06 UTC",
+ "erstellt": "2027-01-02 03:20 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -601,20 +601,7 @@
    "signale": []
   }
  ],
- "news": [
-  {
-   "coin": "BTC",
-   "titel": "Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-brutal-2026-had-unlikely-013006426.html?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 01:30:06 +0000"
-  },
-  {
-   "coin": "DOGE",
-   "titel": "Could Pepe Outperform Dogecoin for a Second Straight Year?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-pepe-outperform-dogecoin-for-a-second-straight-year/?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 02:08:50 +0000"
-  }
- ],
+ "news": [],
  "alarme": [],
  "alarme_gemeldet": [
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|LINKUSDT|4h|1796644800000|Stop",
