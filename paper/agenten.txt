@@ -1,4 +1,4 @@
-JARVIS-AGENTEN · 2027-01-02 10:06 UTC
+JARVIS-AGENTEN · 2027-01-02 11:06 UTC
 Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage.
 
 KONTEN
@@ -84,26 +84,26 @@ OFFENE TRADES (14)
     Budget: 6600.131276 Stück, Einsatz 290.47 $, Gebühren ca. 0.58 $
 
 SCREENER
-  BTC   1h        46,938  Trend abwärts  EMA200  -3.57 %  RSI 29.5  überverkauft (RSI < 30)
+  BTC   1h        47,175  Trend abwärts  EMA200  -3.05 %  RSI 35.7  
   BTC   4h        46,785  Trend abwärts  EMA200  -7.83 %  RSI 32.2  
-  ETH   1h         1,521  Trend abwärts  EMA200  -3.11 %  RSI 25.9  überverkauft (RSI < 30)
+  ETH   1h         1,527  Trend abwärts  EMA200  -2.75 %  RSI 30.1  
   ETH   4h         1,523  Trend abwärts  EMA200  -3.78 %  RSI 36.1  Bruch unter 20-Kerzen-Tief
-  SOL   1h         57.42  Trend abwärts  EMA200  -3.83 %  RSI 32.1  
+  SOL   1h         57.67  Trend abwärts  EMA200  -3.38 %  RSI 36.2  
   SOL   4h         57.27  Trend abwärts  EMA200  -8.02 %  RSI 34.8  
-  BNB   1h        447.00  Trend abwärts  EMA200  -2.84 %  RSI 32.7  
+  BNB   1h        449.60  Trend abwärts  EMA200  -2.25 %  RSI 40.5  
   BNB   4h        445.50  Trend abwärts  EMA200  -7.08 %  RSI 32.9  
-  XRP   1h        0.7173  Trend abwärts  EMA200  -5.63 %  RSI 29.8  überverkauft (RSI < 30)
+  XRP   1h        0.7206  Trend abwärts  EMA200  -5.15 %  RSI 35.9  
   XRP   4h        0.7157  Trend abwärts  EMA200 -12.08 %  RSI 29.5  Bruch unter 20-Kerzen-Tief, überverkauft (RSI < 30)
-  ADA   1h        0.1175  Trend abwärts  EMA200  -6.37 %  RSI 23.7  überverkauft (RSI < 30)
+  ADA   1h        0.1178  Trend abwärts  EMA200  -6.08 %  RSI 25.9  überverkauft (RSI < 30)
   ADA   4h        0.1184  Trend abwärts  EMA200 -10.29 %  RSI 35.5  Bruch unter 20-Kerzen-Tief
-  DOGE  1h        0.0438  Trend abwärts  EMA200  -6.84 %  RSI 31.2  
+  DOGE  1h        0.0439  Trend abwärts  EMA200  -6.50 %  RSI 34.4  
   DOGE  4h        0.0435  Trend abwärts  EMA200 -13.20 %  RSI 28.1  überverkauft (RSI < 30)
-  AVAX  1h        5.2950  Trend abwärts  EMA200  -5.90 %  RSI 25.8  überverkauft (RSI < 30)
+  AVAX  1h        5.2800  Trend abwärts  EMA200  -6.11 %  RSI 24.6  überverkauft (RSI < 30)
   AVAX  4h        5.3210  Trend abwärts  EMA200 -10.94 %  RSI 34.2  
-  LINK  1h        7.0770  Trend abwärts  EMA200  -6.23 %  RSI 30.3  
+  LINK  1h        7.0970  Trend abwärts  EMA200  -5.91 %  RSI 33.0  
   LINK  4h        7.0480  Trend abwärts  EMA200 -10.86 %  RSI 32.3  Bruch unter 20-Kerzen-Tief
-  LTC   1h         38.34  Trend abwärts  EMA200  -5.28 %  RSI 34.6  
+  LTC   1h         38.45  Trend abwärts  EMA200  -4.96 %  RSI 37.1  
   LTC   4h         38.07  Trend abwärts  EMA200  -7.74 %  RSI 33.9  Bruch unter 20-Kerzen-Tief
 
 NEWS (1 neu)
-  BTC: Bitcoin founder’s £40bn hoard threatened by quantum advances
+  BTC: Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran

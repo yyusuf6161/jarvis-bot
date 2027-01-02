@@ -1,5 +1,5 @@
 {
- "erstellt": "2027-01-02 10:06 UTC",
+ "erstellt": "2027-01-02 11:06 UTC",
  "hinweis": "Nur Spielgeld. Die Agenten handeln nicht. Simulation, keine Vorhersage, keine Anlageberatung.",
  "konten": {
   "Haupt-Spur": 1072.79,
@@ -549,13 +549,11 @@
   {
    "coin": "BTC",
    "intervall": "1h",
-   "preis": 46938.29,
+   "preis": 47174.86,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.57,
-   "rsi": 29.5,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -3.05,
+   "rsi": 35.7,
+   "signale": []
   },
   {
    "coin": "BTC",
@@ -569,13 +567,11 @@
   {
    "coin": "ETH",
    "intervall": "1h",
-   "preis": 1521.43,
+   "preis": 1526.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.11,
-   "rsi": 25.9,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -2.75,
+   "rsi": 30.1,
+   "signale": []
   },
   {
    "coin": "ETH",
@@ -591,10 +587,10 @@
   {
    "coin": "SOL",
    "intervall": "1h",
-   "preis": 57.42,
+   "preis": 57.67,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -3.83,
-   "rsi": 32.1,
+   "abstand_ema200_prozent": -3.38,
+   "rsi": 36.2,
    "signale": []
   },
   {
@@ -609,10 +605,10 @@
   {
    "coin": "BNB",
    "intervall": "1h",
-   "preis": 447.0,
+   "preis": 449.6,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -2.84,
-   "rsi": 32.7,
+   "abstand_ema200_prozent": -2.25,
+   "rsi": 40.5,
    "signale": []
   },
   {
@@ -627,13 +623,11 @@
   {
    "coin": "XRP",
    "intervall": "1h",
-   "preis": 0.7173,
+   "preis": 0.7206,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.63,
-   "rsi": 29.8,
-   "signale": [
-    "überverkauft (RSI < 30)"
-   ]
+   "abstand_ema200_prozent": -5.15,
+   "rsi": 35.9,
+   "signale": []
   },
   {
    "coin": "XRP",
@@ -650,10 +644,10 @@
   {
    "coin": "ADA",
    "intervall": "1h",
-   "preis": 0.1175,
+   "preis": 0.1178,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.37,
-   "rsi": 23.7,
+   "abstand_ema200_prozent": -6.08,
+   "rsi": 25.9,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -672,10 +666,10 @@
   {
    "coin": "DOGE",
    "intervall": "1h",
-   "preis": 0.04377,
+   "preis": 0.0439,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.84,
-   "rsi": 31.2,
+   "abstand_ema200_prozent": -6.5,
+   "rsi": 34.4,
    "signale": []
   },
   {
@@ -692,10 +686,10 @@
   {
    "coin": "AVAX",
    "intervall": "1h",
-   "preis": 5.295,
+   "preis": 5.28,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.9,
-   "rsi": 25.8,
+   "abstand_ema200_prozent": -6.11,
+   "rsi": 24.6,
    "signale": [
     "überverkauft (RSI < 30)"
    ]
@@ -712,10 +706,10 @@
   {
    "coin": "LINK",
    "intervall": "1h",
-   "preis": 7.077,
+   "preis": 7.097,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -6.23,
-   "rsi": 30.3,
+   "abstand_ema200_prozent": -5.91,
+   "rsi": 33.0,
    "signale": []
   },
   {
@@ -732,10 +726,10 @@
   {
    "coin": "LTC",
    "intervall": "1h",
-   "preis": 38.34,
+   "preis": 38.45,
    "trend": "abwärts",
-   "abstand_ema200_prozent": -5.28,
-   "rsi": 34.6,
+   "abstand_ema200_prozent": -4.96,
+   "rsi": 37.1,
    "signale": []
   },
   {
@@ -753,9 +747,9 @@
  "news": [
   {
    "coin": "BTC",
-   "titel": "Bitcoin founder’s £40bn hoard threatened by quantum advances",
-   "link": "https://uk.finance.yahoo.com/news/bitcoin-founder-40bn-hoard-threatened-090000590.html?.tsrc=rss",
-   "datum": "Sat, 02 Jan 2027 09:00:00 +0000"
+   "titel": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/oil-linked-crypto-futures-surge-104613525.html?.tsrc=rss",
+   "datum": "Sat, 02 Jan 2027 10:46:13 +0000"
   }
  ],
  "alarme": [],
@@ -779,7 +773,6 @@
   "Lern-Spur Momentum (n=12, schwelle=8) 4h Stop 2.5xATR Ziel 2.0R|BTCUSDT|4h|1798113600000|Stop"
  ],
  "news_gesehen": [
-  "bitmine’s $20 billion ethereum buying spree is over",
   "why is xrp’s price still falling despite etf outflows slowing?",
   "bitmine's tom lee says the crypto market sell-off is \"largely behind us.\" here's why he's right.",
   "ether falls 6.2% from weekend high as bitmine ends 76 weeks of buying",
@@ -1378,7 +1371,8 @@
   "terawulf (wulf) fell while it turned a profit",
   "peter schiff says bitcoin's new year's plunge is an 'ominous start' to 2027, warns btc could be headed for 'another disa",
   "solana has skyrocketed in value before. is tokenization the next big catalyst for a massive price move?",
-  "bitcoin founder’s £40bn hoard threatened by quantum advances"
+  "bitcoin founder’s £40bn hoard threatened by quantum advances",
+  "oil-linked crypto futures surge on hyperliquid after us-israel strikes on iran"
  ],
  "quellen": [
   "Binance"
